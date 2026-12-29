@@ -1,0 +1,270 @@
+{
+  "id": 337,
+  "slug": "dji-mini-4k-vs-holy-stone-hs900",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "drones-camara-ultraligeros",
+  "title": "DJI Mini 4K vs Holy Stone HS900: Comparativa de Vuelo, Alcance y Cámara",
+  "metaDescription": "Comparativa directa DJI Mini 4K vs Holy Stone HS900: tabla de autonomía, cámara 4K, alcance, normativa y cuál comprar en Amazon.",
+  "primaryKeyword": "dji mini 4k vs holy stone hs900",
+  "secondaryKeywords": [
+    "dji mini 4k",
+    "holy stone hs900",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en dji mini 4k vs holy stone hs900 con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "DJI Mini 4K",
+    "Holy Stone HS900"
+  ],
+  "droneSpecBadge": {
+    "category": "Duelo Sub-250g · 4K Gimbal 3 Ejes",
+    "weight": "246 g (Mini 4K) vs 249 g (HS900)",
+    "camera": "4K/30fps 100 Mbps (DJI) vs Sony 1/2.3\" 48MP 4K/30fps (HS900)",
+    "flightTime": "31 min (DJI) vs 32 min (HS900)",
+    "regulationAlert": "Ambos pesan <250 g; permiten vuelo en categoría abierta A1 sin examen teórico en AESA."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-27",
+  "publishedAt": "2027-04-27",
+  "updatedAt": "2027-04-27",
+  "wordCount": 1245,
+  "readTime": "6 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El DJI Mini 4K es superior al Holy Stone HS900 en calidad de vídeo real (100 Mbps de bitrate), fiabilidad de transmisión OcuSync 2 (hasta 10 km FCC / 6 km CE) y madurez de aplicación. El Holy Stone HS900 solo resulta atractivo si lo encuentras en Amazon con un descuento fuerte (por debajo de 230 € con baterías extra) o si valoras su seguimiento visual de sujetos.",
+  "comparisonTable": {
+    "caption": "Comparativa directa: DJI Mini 4K vs Holy Stone HS900",
+    "headers": [
+      "Especificación",
+      "DJI Mini 4K",
+      "Holy Stone HS900"
+    ],
+    "rows": [
+      [
+        "Peso al despegue",
+        "246 g (Clase C0)",
+        "249 g (Sub-250g)"
+      ],
+      [
+        "Cámara y estabilización",
+        "1/2.3\" 12 MP · 4K/30fps (100 Mbps) · 3 ejes",
+        "Sony 1/2.3\" · 4K/30fps · Gimbal 3 ejes"
+      ],
+      [
+        "Transmisión de vídeo",
+        "DJI O2 (10 km FCC / 6 km CE)",
+        "Transmisión digital (hasta 6 km)"
+      ],
+      [
+        "Autonomía nominal",
+        "31 minutos",
+        "32 minutos"
+      ],
+      [
+        "Seguimiento de sujetos",
+        "No (solo QuickShots)",
+        "Sí (Visual Tracking en app)"
+      ],
+      [
+        "Fotografía RAW (DNG)",
+        "Sí",
+        "No (solo JPG)"
+      ],
+      [
+        "Precio aproximado en Amazon",
+        "279 € – 439 € (Fly More)",
+        "249 € – 329 € (según cupones)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4K",
+      "badge": "Ganador en Imagen, Enlace O2 y Fiabilidad",
+      "bestFor": "Pilotos que buscan la máxima calidad de vídeo 4K, fotografía RAW y un ecosistema sin fallos bajo 300 €",
+      "category": "Ultraligero Sub-250g · C0",
+      "flightTime": "31 minutos nominales (25–27 minutos reales)",
+      "cameraSpec": "CMOS 1/2.3\" 12 MP · 4K/30fps a 100 Mbps · Gimbal 3 ejes · RAW + JPG",
+      "rangeSpec": "10 km FCC / 6 km CE con DJI O2",
+      "weightClass": "246 g (Clase C0)",
+      "priceRange": "279 € – 439 €",
+      "keySpecs": [
+        "Bitrate de 100 Mbps que preserva el detalle fino en paisajes y movimiento",
+        "Fotografía RAW (DNG) de 12 MP para edición profesional de luces y sombras",
+        "Transmisión DJI OcuSync 2 con latencia mínima y gran estabilidad en zonas urbanas",
+        "Resistencia al viento nivel 5 (10,7 m/s) y retorno automático RTH muy preciso",
+        "Amplio ecosistema de accesorios, filtros ND y baterías fáciles de conseguir"
+      ],
+      "pros": [
+        "Calidad de imagen, rango dinámico y nitidez claramente superiores",
+        "Aplicación DJI Fly estable, intuitiva y con actualizaciones constantes",
+        "Excelente valor de reventa y disponibilidad de repuestos en todo el mundo"
+      ],
+      "cons": [
+        "No incluye seguimiento visual automático de personas o vehículos",
+        "El kit básico viene con 1 sola batería; el Fly More sube a ~439 €"
+      ],
+      "analysis": "El DJI Mini 4K se ha convertido en el estándar de entrada para quien quiere un dron serio sin gastar una fortuna. Frente al Holy Stone HS900, su mayor ventaja no está en los megapíxeles del papel, sino en el procesamiento de imagen y en la tasa de bits de 100 Mbps: el vídeo 4K del Mini 4K muestra colores más naturales, menos artefactos de compresión y transiciones de luz mucho más suaves. Sumado al soporte RAW (DNG) y al enlace OcuSync 2, es una apuesta segura.",
+      "queryES": "DJI Mini 4K",
+      "queryUS": "DJI Mini 4K drone"
+    },
+    {
+      "name": "Holy Stone HS900",
+      "badge": "Alternativa con Seguimiento Visual y Ofertas Amazon",
+      "bestFor": "Usuarios que encuentran un cupón fuerte en Amazon y quieren seguimiento visual en menos de 250 g",
+      "category": "Ultraligero Sub-250g · 3 Ejes",
+      "flightTime": "32 minutos nominales (25–27 minutos reales)",
+      "cameraSpec": "Sony CMOS 1/2.3\" · 4K/30fps · Gimbal mecánico 3 ejes",
+      "rangeSpec": "Hasta 6 km mediante enlace digital con cable",
+      "weightClass": "249 g",
+      "priceRange": "249 € – 329 €",
+      "keySpecs": [
+        "Primer dron sub-250g de Holy Stone con gimbal mecánico de 3 ejes y enlace por cable",
+        "Seguimiento visual inteligente (Visual Tracking) y modos QuickShots",
+        "Sensor Sony CMOS de 1/2.3\" con grabación 4K/30fps",
+        "Motores brushless resistentes al viento nivel 5",
+        "Diseño plegable compacto con batería de 32 minutos"
+      ],
+      "pros": [
+        "Da un salto enorme respecto a los antiguos Holy Stone Wi-Fi sin gimbal",
+        "Incluye seguimiento visual de sujetos, función que el DJI Mini 4K no tiene",
+        "Suele contar con cupones de descuento frecuentes en Amazon"
+      ],
+      "cons": [
+        "No dispara fotos en formato RAW (DNG) y el rango dinámico del vídeo es más limitado",
+        "A igualdad de precio (~280 €) no compite en refinamiento contra DJI ni Potensic ATOM"
+      ],
+      "analysis": "El Holy Stone HS900 representa el intento más ambicioso de la marca por competir directamente contra los sub-250 g de DJI y Potensic. Por fin abandona el Wi-Fi limitado para adoptar un mando conectado por cable con hasta 6 km de alcance, monta un gimbal mecánico de 3 ejes real y añade seguimiento visual de sujetos. Es un avance notable dentro del catálogo de Holy Stone, pero su compresión de vídeo y la ausencia de formato RAW lo dejan un peldaño por debajo del DJI Mini 4K cuando sus precios se igualan.",
+      "queryES": "Holy Stone HS900",
+      "queryUS": "Holy Stone HS900 drone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calidad-camara-y-raw",
+      "level": 2,
+      "heading": "Cámara 4K, Bitrate y Fotografía RAW: Donde DJI Marca Distancia",
+      "paragraphs": [
+        "Aunque ambos anuncian sensor de 1/2.3 pulgadas y grabación 4K/30fps sobre un gimbal de 3 ejes, el resultado final en pantalla es distinto. El DJI Mini 4K trabaja a 100 Mbps con una colorimetría equilibrada y permite disparar fotografías en formato RAW (DNG) de 12 MP.",
+        "El Holy Stone HS900 tiende a aplicar mayor contraste y nitidez artificial para que las imágenes parezcan llamativas en el móvil, pero pierde detalle en sombras y cielos brillantes, además de carecer de soporte RAW para quienes editan sus fotos."
+      ],
+      "bullets": [
+        "DJI Mini 4K: 100 Mbps de bitrate + fotos DNG (RAW) + mejor rango dinámico.",
+        "Holy Stone HS900: buen vídeo diurno para redes, pero sin RAW y menor margen de edición."
+      ]
+    },
+    {
+      "id": "transmision-o2-vs-hs900",
+      "level": 2,
+      "heading": "OcuSync 2 vs Enlace Digital del HS900: Estabilidad en Vuelo",
+      "paragraphs": [
+        "Ambos drones conectan el smartphone al mando mediante cable físico, superando por completo a los drones económicos por Wi-Fi. No obstante, el protocolo DJI O2 lleva años perfeccionado para esquivar interferencias en ciudades o playas concurridas.",
+        "El enlace del Holy Stone HS900 funciona correctamente en campo abierto hasta varios kilómetros, pero en entornos con ruido electromagnético puede mostrar microcortes en la vista previa antes que el Mini 4K."
+      ],
+      "callout": {
+        "type": "info",
+        "label": "Comparación con Potensic ATOM",
+        "text": "Si buscas seguimiento visual en menos de 250 g fuera de DJI, el Potensic ATOM 4K (3 ejes) ofrece soporte RAW (DNG), app más pulida y mejor reputación que el HS900 en un precio similar."
+      }
+    },
+    {
+      "id": "seguimiento-visual-y-modos",
+      "level": 2,
+      "heading": "Seguimiento Visual de Sujetos: El Único Punto a Favor del HS900",
+      "paragraphs": [
+        "Si hay un apartado donde el Holy Stone HS900 puede presumir frente al DJI Mini 4K es en el seguimiento visual. DJI reservó ActiveTrack para modelos superiores como el Mini 3 Pro y el Mini 4 Pro, dejando al Mini 4K únicamente con los QuickShots breves (Órbita, Dronie, Cohete, etc.).",
+        "El HS900 sí permite seleccionar a una persona en movimiento en la pantalla para que el dron la siga de forma continua, aunque al no tener sensores anticolisión hay que usarlo siempre en espacios muy despejados."
+      ],
+      "table": {
+        "caption": "Resumen técnico cara a cara",
+        "headers": [
+          "Criterio",
+          "DJI Mini 4K",
+          "Holy Stone HS900"
+        ],
+        "rows": [
+          [
+            "Bitrate y calidad 4K",
+            "Excelente (100 Mbps)",
+            "Correcta (compresión media)"
+          ],
+          [
+            "Foto RAW (DNG)",
+            "Sí",
+            "No"
+          ],
+          [
+            "Seguimiento visual",
+            "No",
+            "Sí"
+          ],
+          [
+            "Ecosistema y reventa",
+            "Muy alto",
+            "Moderado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "autonomia-viento-y-normativa",
+      "level": 2,
+      "heading": "Autonomía Real, Viento y Normativa Sub-250g",
+      "paragraphs": [
+        "En prestaciones puras de vuelo están muy igualados. Con 246 g y 249 g respectivamente, ambos aguantan brisas de nivel 5 (hasta 38 km/h) y rondan los 25 a 27 minutos de vuelo efectivo por batería antes de regresar a casa.",
+        "Legalmente, los dos se benefician de la franja sub-250 g en España, Europa y Latinoamérica: no requieren examen teórico en categoría A1 de AESA, bastando con el registro gratuito de operador de UAS."
+      ],
+      "callout": {
+        "type": "tip",
+        "label": "Vigila el Precio con Cupones",
+        "text": "El DJI Mini 4K suele costar 279 € en versión básica. Nunca pagues más de 240 € por el HS900 si el Mini 4K está disponible por 279 €."
+      }
+    },
+    {
+      "id": "valor-reventa-y-repuestos",
+      "level": 2,
+      "heading": "Repuestos, Accesorios y Valor de Reventa a Medio Plazo",
+      "paragraphs": [
+        "Comprar un DJI Mini 4K te asegura encontrar baterías nuevas, filtros ND de marcas como PGYTECH o Freewell, hélices originales y fundas en cualquier tienda durante años, además de poder venderlo rápido si decides subir a un Mini 4 Pro o Air 3S.",
+        "En el Holy Stone HS900 la disponibilidad de accesorios específicos de terceros es mucho más limitada y su depreciación en el mercado de segunda mano es mayor."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto Final: ¿DJI Mini 4K o Holy Stone HS900?",
+    "paragraphs": [
+      "Elige el DJI Mini 4K en prácticamente cualquier escenario si el presupuesto te alcanza los 279 €: ofrece mejor calidad 4K real (100 Mbps), fotos RAW, transmisión OcuSync 2 más robusta, app superior y mejor soporte de accesorios.",
+      "Solo merece la pena optar por el Holy Stone HS900 si lo encuentras en una oferta agresiva de Amazon por debajo de 220–230 € (idealmente con dos baterías) y valoras mucho contar con seguimiento visual de sujetos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál graba mejor vídeo en 4K: DJI Mini 4K o Holy Stone HS900?",
+      "answer": "El DJI Mini 4K graba mejor vídeo 4K real gracias a su bitrate de 100 Mbps, mejor procesamiento de color y mayor rango dinámico frente a la compresión más agresiva del HS900."
+    },
+    {
+      "question": "¿Tienen sensores de obstáculos el DJI Mini 4K o el Holy Stone HS900?",
+      "answer": "No. Ninguno de los dos cuenta con sensores frontales, traseros o laterales para esquivar árboles o paredes. Ambos se limitan a sensores inferiores para asistir el aterrizaje."
+    },
+    {
+      "question": "¿Cuál tiene mejor alcance real sin cortes?",
+      "answer": "El DJI Mini 4K con su sistema OcuSync 2 mantiene una señal más limpia y estable frente a interferencias urbanas que el sistema de transmisión del Holy Stone HS900."
+    },
+    {
+      "question": "¿Necesito licencia para volar alguno de los dos en España?",
+      "answer": "No. Al pesar menos de 250 gramos, ambos entran en categoría abierta A1 sin necesidad de examen teórico; solo necesitas registrarte gratuitamente como operador de UAS en AESA."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-flip-analisis-opiniones",
+    "dji-mini-4-pro-opiniones-analisis",
+    "dji-mini-4k-analisis-opiniones",
+    "dji-neo-analisis-opiniones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

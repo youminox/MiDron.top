@@ -1,0 +1,218 @@
+{
+  "id": 98,
+  "slug": "como-hacer-hyperlapse-aereo-dia-y-noche",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-optica-tarjetas-sd",
+  "title": "Cómo Grabar Hyperlapses Aéreos (Libre, Círculo, Rumbo y Waypoints) sin Saltos",
+  "metaDescription": "Guía práctica en español sobre como hacer hyperlapse con dron: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "como hacer hyperlapse con dron",
+  "secondaryKeywords": [
+    "dji air 3s",
+    "freewell all day 6-pack",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre como hacer hyperlapse con dron para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Air 3S",
+    "Freewell All Day 6-Pack"
+  ],
+  "droneSpecBadge": {
+    "category": "Técnica de Vídeo Time-Lapse Aéreo",
+    "weight": "Requiere batería >= 60% y viento suave",
+    "camera": "Intervalo 2 s · Obturación 1/2 s o 1/4 s (con filtro ND)",
+    "flightTime": "10 segundos de vídeo 24fps = 240 fotos = 8 min de vuelo",
+    "regulationAlert": "Vigila siempre la batería restante: un hyperlapse largo consume mucha autonomía"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "wordCount": 1288,
+  "readTime": "7 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para grabar hyperlapses aéreos fluidos y sin saltos debes calcular la duración antes de despegar (240 fotos a intervalo de 2 segundos equivalen a 8 minutos de vuelo para un clip de 10 segundos a 24 fps), bloquear la exposición y el balance de blancos en modo Manual, guardar las capturas individuales en formato RAW (DNG) para estabilizarlas en postproducción, y usar un filtro ND de día para lograr desenfoque de movimiento natural en nubes y tráfico.",
+  "comparisonTable": {
+    "caption": "Modos de Hyperlapse aéreo y parámetros recomendados según la escena",
+    "headers": [
+      "Modo Hyperlapse",
+      "Trayectoria del Dron",
+      "Intervalo Típico",
+      "Mejor Aplicación"
+    ],
+    "rows": [
+      [
+        "Libre (Free)",
+        "Pilotaje manual libre de sticks",
+        "2 a 3 segundos",
+        "Movimientos personalizados sencillos (difícil mantener ritmo constante)"
+      ],
+      [
+        "Círculo (Circle)",
+        "Órbita automática alrededor de un sujeto",
+        "2 segundos",
+        "Edificios icónicos, rotondas, faros y monumentos"
+      ],
+      [
+        "Rumbo Fijo (Course Lock)",
+        "Línea recta constante aunque gires la cámara",
+        "2 a 3 segundos",
+        "Desplazamiento lateral paralelo a un skyline o costa"
+      ],
+      [
+        "Trayectoria (Waypoints)",
+        "Ruta curva automática entre puntos guardados",
+        "2 a 5 segundos",
+        "Transiciones día-noche repetibles (Holy Grail) y planos complejos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Air 3S",
+      "badge": "Rey del Hyperlapse Nocturno",
+      "bestFor": "Hyperlapses largos de atardecer y noche con 45 min de batería y sensor de 1 pulgada",
+      "category": "Dron Prosumer Doble Cámara",
+      "flightTime": "45 min",
+      "cameraSpec": "CMOS 1\" 50 MP + Tele 70 mm",
+      "rangeSpec": "20 km FCC / 10 km CE (O4)",
+      "weightClass": "724 g (Clase C1)",
+      "priceRange": "1.099–1.599 EUR / USD",
+      "keySpecs": [
+        "45 minutos de autonomía para completar hyperlapses de 15–20 s de vídeo final",
+        "Sensor CMOS de 1 pulgada muy limpio en ISOs medios al anochecer",
+        "Teleobjetivo de 70 mm ideal para hyperlapses de tráfico y luna/sol",
+        "Sensores LiDAR frontales para vuelos nocturnos más seguros"
+      ],
+      "pros": [
+        "Autonomía suficiente para capturar 400+ fotos en un solo vuelo",
+        "Estabilidad en viento que reduce el parpadeo en postproducción"
+      ],
+      "cons": [
+        "Requiere tarjeta microSD rápida V30 para escribir RAW cada 2 segundos"
+      ],
+      "analysis": "El DJI Air 3S es una máquina diseñada para el hyperlapse exigente. Su batería de 45 minutos permite programar rutas Waypoints de más de 15 minutos reales obteniendo clips de hasta 20 segundos a 24 fps, algo imposible en drones de poca autonomía. Además, su sensor de 1 pulgada y el teleobjetivo de 70 mm permiten captar estelas de coches al anochecer con ruido mínimo.",
+      "queryES": "DJI Air 3S",
+      "queryUS": "DJI Air 3S"
+    },
+    {
+      "name": "Freewell All Day 6-Pack",
+      "badge": "Filtro ND para Estelas Fluidas",
+      "bestFor": "Conseguir velocidades de obturación lentas (1/2 s o 1/4 s) en hyperlapses diurnos y al atardecer",
+      "category": "Kit Filtros ND / ND-PL",
+      "flightTime": "N/A (Accesorio óptico)",
+      "cameraSpec": "ND16 a ND1000 / ND-PL",
+      "rangeSpec": "Vidrio óptico multicapa GimbalSafe",
+      "weightClass": "Ultrafino equilibrado",
+      "priceRange": "65–85 EUR / USD",
+      "keySpecs": [
+        "Incluye densidades altas (ND64, ND128, ND256/ND1000 según pack)",
+        "Construcción ligera que no sobrecarga los motores del gimbal",
+        "Recubrimiento resistente al agua, polvo y arañazos",
+        "Permite efecto seda en agua, nubes y tráfico en movimiento"
+      ],
+      "pros": [
+        "Elimina el efecto estroboscópico (saltos bruscos) en coches y olas",
+        "Colores neutros sin dominantes magentas"
+      ],
+      "cons": [
+        "Debes calcular la densidad exacta antes de despegar según la luz"
+      ],
+      "analysis": "Si grabas un hyperlapse de día sin filtro ND, la cámara disparará a 1/1000 s congelando cada coche y cada ola, lo que produce un vídeo nervioso y entrecortado. Montar un filtro ND64 o ND256 del pack Freewell All Day permite bajar la obturación a 1/4 s o 1/2 s para obtener ese desenfoque de movimiento cinematográfico que hace fluido el hyperlapse.",
+      "queryES": "Freewell All Day filtros ND DJI",
+      "queryUS": "Freewell All Day ND filters DJI"
+    }
+  ],
+  "sections": [
+    {
+      "id": "matematicas-del-hyperlapse",
+      "heading": "La Matemática del Hyperlapse: Cuánto Tiempo de Vuelo Necesitas",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al empezar con hyperlapses es elegir un intervalo demasiado largo o aterrizar antes de tiempo y descubrir un clip de apenas tres segundos. La fórmula es sencilla: para un vídeo estándar a 24 o 25 fotogramas por segundo, cada segundo de vídeo final consume 24–25 fotografías.",
+        "Si configuras un intervalo de 2 segundos entre disparos (el estándar mínimo para guardar RAW sin saturar el buffer) y quieres un plano usable de 10 segundos en tu montaje, necesitarás 240 fotos, lo que equivale a 480 segundos (8 minutos exactos) de vuelo continuo en la trayectoria. Inicia siempre el hyperlapse con la batería por encima del 70%."
+      ],
+      "bullets": [
+        "Clip de 6 segundos (24 fps) = 144 fotos = ~5 minutos de vuelo a intervalo de 2 s.",
+        "Clip de 10 segundos (24 fps) = 240 fotos = ~8 minutos de vuelo a intervalo de 2 s.",
+        "Velocidad de desplazamiento recomendada del dron: muy lenta, entre 0,5 m/s y 1,5 m/s."
+      ]
+    },
+    {
+      "id": "obturacion-lenta-filtros-nd",
+      "heading": "Velocidad de Obturación y Filtros ND para Evitar el Efecto Estroboscópico",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia visual entre un hyperlapse amateur y uno profesional está en el 'motion blur' (desenfoque de movimiento). Si disparas a 1/500 s, los vehículos o personas aparecerán congelados saltando de un punto a otro de la pantalla.",
+        "Lo ideal es trabajar con velocidades de obturación entre 1/4 s y 1/2 s (o incluso 1 segundo al anochecer con el dron volando muy despacio). Para lograr esa exposición lenta a plena luz del día sin quemar la imagen, necesitarás montar un filtro ND128, ND256 o ND1000 en la cámara con el ISO al mínimo (ISO 100)."
+      ]
+    },
+    {
+      "id": "guardar-raw-y-estabilizar",
+      "heading": "Por Qué Guardar en RAW (DNG) y Estabilizar en Postproducción",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el dron genera automáticamente un archivo MP4 rápido al terminar el hyperlapse, el viento inevitablemente provoca microdesviaciones entre foto y foto que se notan como temblor en el vídeo automático.",
+        "Activa siempre el guardado de las fotos originales en formato RAW (DNG) dentro del menú de Hyperlapse. Después, importa la secuencia en Adobe Lightroom (o LRTimelapse para transiciones día-noche), sincroniza los ajustes de color en todas las fotos, exporta en JPEG/TIFF a 4K y aplica el efecto 'Estabilizador de deformación' (Warp Stabilizer) en Premiere Pro o DaVinci Resolve al 5–10% de suavidad. El resultado parecerá grabado sobre un raíl en el cielo."
+      ],
+      "callout": {
+        "type": "tip",
+        "label": "Bloquea Balance de Blancos",
+        "text": "Nunca dejes el Balance de Blancos (WB) en Automático durante un hyperlapse. Fíjalo manualmente en Kelvin (ej. 5500K de día o 4000K en hora azul) para evitar parpadeos de color entre fotogramas."
+      }
+    },
+    {
+      "id": "hyperlapse-noche-holy-grail",
+      "heading": "Hyperlapse Nocturno y Transición Día-Noche (Holy Grail)",
+      "level": 2,
+      "paragraphs": [
+        "En vuelos nocturnos sobre tráfico urbano, usa el modo Rumbo Fijo (Course Lock) o Waypoints volando muy lento (0,3–0,5 m/s) y ajusta la exposición manual a 0,5 s o 1 s con ISO 400–800. Si expones más de 1 segundo con viento, las luces de los edificios saldrán movidas.",
+        "Para una transición día-noche (atardecer completo), utiliza Prioridad de Apertura/Obturación con Compensación de Exposición bloqueada o ajusta manualmente el ISO paso a paso durante el vuelo (si el dron lo permite) y suaviza las diferencias de brillo en postproducción con LRTimelapse."
+      ]
+    },
+    {
+      "id": "seguridad-en-vuelo-automatico",
+      "heading": "Seguridad Durante el Hyperlapse: Obstáculos y Retorno",
+      "level": 2,
+      "paragraphs": [
+        "Durante un hyperlapse en modo Círculo o Waypoints, el dron vuela de forma autónoma durante varios minutos, a menudo desplazándose lateralmente hacia un ángulo donde muchos modelos no tienen sensores de obstáculos (o quedan desactivados en ciertos modos).",
+        "Antes de iniciar la captura, realiza una vuelta de reconocimiento en vuelo manual a la misma altitud para asegurarte de que no hay grúas, cables, antenas ni árboles altos en la trayectoria prevista."
+      ],
+      "callout": {
+        "type": "warning",
+        "label": "Cuidado con el Modo Nocturno",
+        "text": "Recuerda que los sensores ópticos de obstáculos de casi todos los drones dejan de funcionar en la oscuridad total (salvo modelos con LiDAR frontal como el Air 3S). Planifica siempre de día la ruta Waypoints que volarás de noche."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el mejor intervalo para hacer un hyperlapse con dron?",
+      "answer": "El intervalo más equilibrado es de 2 segundos si disparas en formato RAW (DNG) + JPEG. Permite al dron escribir cada foto en la tarjeta microSD sin saltarse capturas y ofrece una fluidez excelente para nubes y tráfico."
+    },
+    {
+      "question": "¿Por qué mi hyperlapse sale movido o con saltos?",
+      "answer": "Ocurre por dos razones: ráfagas de viento que mueven el dron entre fotos (solucionable estabilizando la secuencia RAW en Premiere o DaVinci Resolve) o velocidad de obturación demasiado rápida sin filtro ND."
+    },
+    {
+      "question": "¿Qué tarjeta microSD necesito para hyperlapses en RAW?",
+      "answer": "Necesitas una tarjeta microSD con certificación U3 y V30 (como SanDisk Extreme o Samsung PRO Plus). Una tarjeta lenta bloqueará el disparo continuo al intentar guardar archivos DNG cada 2 segundos."
+    },
+    {
+      "question": "¿Cuánto dura la batería haciendo un hyperlapse?",
+      "answer": "Consume prácticamente lo mismo que un vuelo estacionario o lento normal, pero como necesitas entre 6 y 10 minutos para obtener un clip de 8–12 segundos, conviene empezar con la batería al 100%."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-nd-polarizados-drones",
+    "mejores-tarjetas-microsd-drones-4k",
+    "filtros-freewell-drones-dji",
+    "filtros-kf-concept-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

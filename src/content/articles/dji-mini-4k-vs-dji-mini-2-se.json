@@ -1,0 +1,270 @@
+{
+  "id": 331,
+  "slug": "dji-mini-4k-vs-dji-mini-2-se",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "drones-camara-ultraligeros",
+  "title": "DJI Mini 4K vs DJI Mini 2 SE: ¿Qué Cambia en Cámara 4K y Bitrate?",
+  "metaDescription": "Comparativa directa DJI Mini 4K vs DJI Mini 2 SE: tabla de autonomía, cámara 4K, alcance, normativa y cuál comprar en Amazon.",
+  "primaryKeyword": "dji mini 4k vs dji mini 2 se",
+  "secondaryKeywords": [
+    "dji mini 4k",
+    "dji mini 2 se",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en dji mini 4k vs dji mini 2 se con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "DJI Mini 4K",
+    "DJI Mini 2 SE"
+  ],
+  "droneSpecBadge": {
+    "category": "Ultraligeros de Entrada · Sub-250g",
+    "weight": "246 g ambos (Clase C0)",
+    "camera": "4K/30fps a 100 Mbps (Mini 4K) vs 2.7K/30fps a 40 Mbps (Mini 2 SE)",
+    "flightTime": "31 minutos nominales en ambos",
+    "regulationAlert": "Ambos pesan <249 g (C0); vuelan en categoría A1 sin examen teórico en AESA/EASA."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-25",
+  "publishedAt": "2027-04-25",
+  "updatedAt": "2027-04-25",
+  "wordCount": 1245,
+  "readTime": "6 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El DJI Mini 4K es la compra recomendada frente al DJI Mini 2 SE porque por apenas 20 a 30 € de diferencia pasa de grabación 2.7K (40 Mbps) a vídeo 4K/30fps real con bitrate de 100 Mbps y zoom digital 2× en 4K. Ambos comparten exactamente el mismo chasis de 246 g, gimbal de 3 ejes, batería de 31 minutos y transmisión OcuSync 2.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: DJI Mini 4K vs DJI Mini 2 SE",
+    "headers": [
+      "Especificación",
+      "DJI Mini 4K",
+      "DJI Mini 2 SE"
+    ],
+    "rows": [
+      [
+        "Peso al despegue",
+        "< 249 g (246 g aprox. · C0)",
+        "< 249 g (246 g aprox. · C0)"
+      ],
+      [
+        "Resolución máxima de vídeo",
+        "4K a 24/25/30 fps",
+        "2.7K a 24/25/30 fps"
+      ],
+      [
+        "Bitrate máximo de vídeo",
+        "100 Mbps",
+        "40 Mbps"
+      ],
+      [
+        "Zoom digital en vídeo",
+        "4K: 2× / 2.7K: 3× / 1080p: 4×",
+        "2.7K: 3× / 1080p: 4×"
+      ],
+      [
+        "Sensor y fotografía",
+        "1/2.3\" CMOS · 12 MP (RAW + JPG)",
+        "1/2.3\" CMOS · 12 MP (RAW + JPG)"
+      ],
+      [
+        "Transmisión y mando",
+        "DJI O2 (10 km FCC / 6 km CE) · RC-N1C",
+        "DJI O2 (10 km FCC / 6 km CE) · RC-N1C"
+      ],
+      [
+        "Precio aproximado en Amazon",
+        "279 € – 439 € (Fly More)",
+        "259 € – 399 € (Fly More)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4K",
+      "badge": "Mejor Calidad-Precio Sub-250g de Entrada",
+      "bestFor": "Principiantes y viajeros que quieren grabación 4K nítida con gimbal de 3 ejes al menor precio posible en DJI",
+      "category": "Ultraligero Sub-250g · C0",
+      "flightTime": "31 minutos nominales (25–27 minutos reales)",
+      "cameraSpec": "CMOS 1/2.3\" 12 MP · 4K/30fps a 100 Mbps · Gimbal mecánico de 3 ejes",
+      "rangeSpec": "Hasta 10 km FCC / 6 km CE con DJI O2",
+      "weightClass": "246 g (Clase C0)",
+      "priceRange": "279 € – 439 €",
+      "keySpecs": [
+        "Grabación 4K UHD real hasta 30 fps con tasa de bits de 100 Mbps (2,5× más datos que el Mini 2 SE)",
+        "Gimbal motorizado de 3 ejes con estabilización fluida frente a viento nivel 5 (38 km/h)",
+        "Fotografía en formato RAW (DNG) + JPG y modos QuickShots (Dronie, Hélice, Cohete, Órbita, Boomerang)",
+        "Transmisión digital DJI O2 mediante mando RC-N1C conectado por cable",
+        "Compatible con baterías, hélices y cargadores del DJI Mini 2 y Mini 2 SE"
+      ],
+      "pros": [
+        "Salto enorme en detalle de vídeo gracias al 4K y los 100 Mbps de bitrate",
+        "Mantiene el precio de entrada muy cerca de los 280 € en Amazon",
+        "Vuelo sumamente fiable con OcuSync 2 y resistencia al viento de 10,7 m/s"
+      ],
+      "cons": [
+        "Sin sensores anticolisión laterales ni frontales (solo sensores inferiores)",
+        "Sin seguimiento automático ActiveTrack ni grabación vertical nativa"
+      ],
+      "analysis": "El DJI Mini 4K es, en esencia, la actualización lógica que el Mini 2 SE necesitaba para no quedar rezagado frente a alternativas como el Potensic ATOM. Al desbloquear la grabación 4K/30fps y elevar el bitrate máximo de 40 Mbps a 100 Mbps sobre el sensor de 1/2.3 pulgadas, el Mini 4K elimina la compresión excesiva en escenas con vegetación densa, olas del mar o texturas urbanas. Conserva la fiabilidad legendaria del chasis Mini 2, con 31 minutos de autonomía, resistencia al viento nivel 5 y enlace OcuSync 2 por debajo de los 300 euros.",
+      "queryES": "DJI Mini 4K",
+      "queryUS": "DJI Mini 4K drone"
+    },
+    {
+      "name": "DJI Mini 2 SE",
+      "badge": "Solo Interesante con Gran Descuento",
+      "bestFor": "Quienes solo necesitan clips 1080p/2.7K para redes y lo encuentran muy rebajado en Amazon",
+      "category": "Ultraligero Sub-250g · C0",
+      "flightTime": "31 minutos nominales (25–27 minutos reales)",
+      "cameraSpec": "CMOS 1/2.3\" 12 MP · 2.7K/30fps a 40 Mbps · Gimbal de 3 ejes",
+      "rangeSpec": "Hasta 10 km FCC / 6 km CE con DJI O2",
+      "weightClass": "246 g (Clase C0)",
+      "priceRange": "259 € – 399 €",
+      "keySpecs": [
+        "Mismo chasis plegable de 246 gramos y motores brushless que el Mini 4K",
+        "Vídeo máximo en 2.7K/30fps y 1080p/60fps con bitrate limitado a 40 Mbps",
+        "Transmisión OcuSync 2 fiable y resistencia al viento de 38 km/h",
+        "Incluye modos QuickShots y panorámicas esféricas / 180°",
+        "Compatible con todos los accesorios del ecosistema Mini 2"
+      ],
+      "pros": [
+        "Misma autonomía, estabilidad de vuelo y calidad de foto RAW 12 MP que el Mini 4K",
+        "Puede encontrarse en liquidaciones puntuales por debajo de 250 €",
+        "Archivos de vídeo más ligeros que ocupan menos espacio en el móvil"
+      ],
+      "cons": [
+        "Limitado a 2.7K y 40 Mbps, lo que resta nitidez en televisores 4K o recortes en edición",
+        "Cuando su precio se acerca al del Mini 4K pierde todo atractivo comercial"
+      ],
+      "analysis": "El DJI Mini 2 SE fue el dron económico estrella de DJI hasta la llegada del Mini 4K. En el aire vuela exactamente igual: comparte motores, hélices, baterías, mando RC-N1C, alcance O2 y sensor de 12 MP. Incluso en fotografía fija (JPG y DNG) los resultados son idénticos. Su única limitación —deliberada por firmware y procesador de imagen— es topar el vídeo en 2.7K a 40 Mbps, una cifra justa cuando grabas paisajes con mucho detalle fino como hojas de árboles o agua en movimiento.",
+      "queryES": "DJI Mini 2 SE",
+      "queryUS": "DJI Mini 2 SE drone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-bitrate-40-vs-100-mbps",
+      "level": 2,
+      "heading": "4K a 100 Mbps vs 2.7K a 40 Mbps: Lo que Cambia en Pantalla",
+      "paragraphs": [
+        "Mucha gente piensa que pasar de 2.7K a 4K es solo una cuestión de tamaño de pantalla, pero en vídeo digital el dato verdaderamente decisivo es el bitrate (tasa de bits por segundo). El DJI Mini 2 SE comprime la imagen a un máximo de 40 Mbps, mientras que el DJI Mini 4K alcanza los 100 Mbps.",
+        "Ese flujo de datos 2,5 veces mayor permite que el códec H.264 conserve la nitidez en escenas complejas: bosques movidos por el viento, tejados con tejas pequeñas o reflejos en el mar. Además, grabar en 4K te permite hacer reencuadres o estabilizaciones extra en edición y seguir exportando un Full HD 1080p impecable."
+      ],
+      "bullets": [
+        "Mini 4K: 100 Mbps en 4K/30fps + zoom digital 2× en 4K sin pérdida severa.",
+        "Mini 2 SE: 40 Mbps en 2.7K/30fps; válido para móvil, pero más blando en monitores grandes."
+      ]
+    },
+    {
+      "id": "mismo-hardware-y-baterias",
+      "level": 2,
+      "heading": "Chasis, Baterías y Mando: Prácticamente Gemelos en Vuelo",
+      "paragraphs": [
+        "Si pones ambos drones sobre una mesa sin mirar la inscripción lateral, es imposible distinguirlos. Los dos montan el mismo chasis plegable de 246 gramos, las mismas hélices de bajo ruido y el gimbal mecánico de 3 ejes.",
+        "Esta coincidencia tiene una ventaja práctica enorme: las baterías de 2.250 mAh (que ofrecen unos 26 minutos reales de vuelo), el centro de carga bidireccional, los protectores de hélices y los filtros ND del Mini 2 y Mini 2 SE son 100% compatibles con el DJI Mini 4K."
+      ],
+      "callout": {
+        "type": "info",
+        "label": "Nota sobre el Mando RC-N1C",
+        "text": "Ambos modelos incluyen el mando sin pantalla DJI RC-N1C (transmisión OcuSync 2) y no son compatibles con el mando con pantalla DJI RC ni DJI RC 2."
+      }
+    },
+    {
+      "id": "fotografia-y-modos-vuelo",
+      "level": 2,
+      "heading": "Fotografía RAW de 12 MP, QuickShots y Estabilidad con Viento",
+      "paragraphs": [
+        "En fotografía aérea hay un empate técnico absoluto. Ambos integran un sensor CMOS de 1/2.3 pulgadas con apertura f/2.8 capaz de disparar en formato JPEG y RAW (DNG) de 12 megapíxeles, además de generar panorámicas automáticas esféricas, de 180 grados y gran angular.",
+        "También comparten la suite de maniobras automáticas QuickShots (Dronie, Cohete, Órbita, Hélice y Boomerang) y una sorprendente resistencia al viento de nivel 5 (hasta 38 km/h) pese a su peso pluma. Eso sí, ninguno incluye sensores de obstáculos ni seguimiento activo ActiveTrack."
+      ],
+      "table": {
+        "caption": "Qué comparten y en qué difieren el Mini 4K y el Mini 2 SE",
+        "headers": [
+          "Apartado",
+          "¿Igual o diferente?",
+          "Detalle técnico"
+        ],
+        "rows": [
+          [
+            "Resolución de vídeo y bitrate",
+            "Diferente (gana Mini 4K)",
+            "4K/30fps 100 Mbps vs 2.7K/30fps 40 Mbps"
+          ],
+          [
+            "Fotografía fija (DNG/JPG)",
+            "Idéntico",
+            "12 MP · Sensor 1/2.3\" f/2.8"
+          ],
+          [
+            "Vuelo, autonomía y viento",
+            "Idéntico",
+            "31 min nominales · Nivel 5 (10,7 m/s)"
+          ],
+          [
+            "Baterías y accesorios",
+            "100% compatibles",
+            "Misma batería de 2.250 mAh"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "normativa-espana-latam-c0",
+      "level": 2,
+      "heading": "Normativa C0 (<250 g) en España y Latinoamérica",
+      "paragraphs": [
+        "Tanto el DJI Mini 4K como el DJI Mini 2 SE cuentan con certificación de clase C0 en Europa (<250 g). Esto te permite volar en categoría abierta A1 sin aprobar el examen A1/A3, necesitando únicamente el registro gratuito como operador de UAS en AESA (con el número pegado en el dron) y consultar las zonas geográficas en ENAIRE Drones.",
+        "En México, Colombia, Chile o Argentina, su peso de 246 gramos también los mantiene en la categoría recreativa más permisiva, ideal para viajar en equipaje de mano sin trámites complejos."
+      ],
+      "callout": {
+        "type": "tip",
+        "label": "Tarjeta microSD Recomendada",
+        "text": "Para aprovechar los 100 Mbps del DJI Mini 4K sin cortes de grabación, utiliza una tarjeta microSD de clase U3 / V30 (como SanDisk Extreme o Samsung PRO Plus de 64 GB o 128 GB)."
+      }
+    },
+    {
+      "id": "precio-amazon-y-pack-fly-more",
+      "level": 2,
+      "heading": "Diferencia de Precio en Amazon y Por Qué Elegir el Fly More Combo",
+      "paragraphs": [
+        "En Amazon España y Amazon USA, la diferencia de precio entre el DJI Mini 2 SE y el DJI Mini 4K suele ser mínima (entre 20 y 40 euros en kits estándar). Por esa diferencia tan estrecha, el Mini 4K es una compra mucho más longeva y con mejor valor de reventa.",
+        "Además, si tu presupuesto lo permite, el paquete Fly More Combo (que suma 3 baterías en total, centro de carga múltiple, protector de hélices/sujeta-hélices y bolsa bandolera) compensa con creces frente a comprar baterías sueltas por separado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: ¿DJI Mini 4K o DJI Mini 2 SE?",
+    "paragraphs": [
+      "Compra el DJI Mini 4K en el 95% de los casos. Por una diferencia de precio marginal respecto al Mini 2 SE obtienes vídeo 4K real a 100 Mbps de bitrate, mayor margen para recortar en edición y mejor valor de reventa, manteniendo exactamente la misma portabilidad de 246 gramos.",
+      "Solo te compensará el DJI Mini 2 SE si encuentras una oferta puntual de liquidación al menos 70 o 80 euros por debajo del Mini 4K y tienes claro que solo vas a publicar vídeos rápidos en redes sociales sin pasar por edición 4K."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia real entre DJI Mini 4K y DJI Mini 2 SE?",
+      "answer": "La única diferencia técnica está en la grabación de vídeo: el DJI Mini 4K graba en 4K a 30 fps con un bitrate de 100 Mbps (y zoom 2× en 4K), mientras que el DJI Mini 2 SE se limita a 2.7K/30fps a 40 Mbps. En peso, batería, mando, alcance y fotos de 12 MP son idénticos."
+    },
+    {
+      "question": "¿Las baterías del DJI Mini 2 SE valen para el DJI Mini 4K?",
+      "answer": "Sí, son exactamente las mismas baterías de vuelo inteligente de 2.250 mAh (compatibles también con el DJI Mini 2 original), al igual que el cargador múltiple y las hélices."
+    },
+    {
+      "question": "¿El DJI Mini 4K tiene modo de seguimiento automático ActiveTrack?",
+      "answer": "No. Ni el DJI Mini 4K ni el Mini 2 SE tienen seguimiento continuo de sujetos ni sensores anticolisión laterales. Solo disponen de modos automáticos breves QuickShots (Dronie, Órbita, Cohete, Hélice y Boomerang)."
+    },
+    {
+      "question": "¿Sirve el DJI Mini 4K para grabar vídeos verticales de Instagram o TikTok?",
+      "answer": "No tiene rotación física vertical del gimbal como el Mini 3 o Mini 4 Pro. Puedes grabar en 4K horizontal y recortar a formato vertical 9:16 en edición manteniendo resolución Full HD limpia gracias a sus 100 Mbps."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-flip-analisis-opiniones",
+    "dji-mini-4-pro-opiniones-analisis",
+    "dji-mini-4k-analisis-opiniones",
+    "dji-neo-analisis-opiniones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

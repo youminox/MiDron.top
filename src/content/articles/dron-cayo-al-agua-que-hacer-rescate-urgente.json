@@ -1,0 +1,214 @@
+{
+  "id": 124,
+  "slug": "dron-cayo-al-agua-que-hacer-rescate-urgente",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "helices-repuestos-seguridad",
+  "title": "Mi Dron Cayó al Agua Dulce o Salada: Pasos de Rescate Inmediato y Qué NO Hacer",
+  "metaDescription": "Guía práctica en español sobre que hacer si mi dron cae al agua: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "que hacer si mi dron cae al agua",
+  "secondaryKeywords": [
+    "lykus titan mm410",
+    "ifixit essential electronics kit",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre que hacer si mi dron cae al agua para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "Lykus Titan MM410",
+    "iFixit Essential Electronics Kit"
+  ],
+  "droneSpecBadge": {
+    "category": "Protocolo de Emergencia · Rescate Acuático",
+    "weight": "Regla #1: NUNCA encender el dron ni intentar secarlo en arroz",
+    "camera": "Agua salada: requiere enjuague inmediato con agua destilada + alcohol isopropílico",
+    "flightTime": "Tiempo de secado seguro: mínimo 48 a 72 horas ventiladas",
+    "regulationAlert": "La batería mojada debe retirarse al instante y desecharse en punto limpio por riesgo de cortocircuito."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "wordCount": 1514,
+  "readTime": "8 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu dron cae al agua, extrae la batería inmediatamente en el primer minuto y NO intentes encenderlo para comprobar si funciona ni lo metas en arroz. Si cayó en agua dulce limpia, déjalo escurrir y secar con flujo de aire frío durante 48–72 horas tras limpiar placas con alcohol isopropílico al 99%. Si cayó en agua salada, enjuágalo primero con agua destilada sin batería para disolver la sal antes de aplicar alcohol isopropílico.",
+  "comparisonTable": {
+    "caption": "Protocolo de rescate diferenciado según el tipo de agua del accidente",
+    "headers": [
+      "Tipo de agua",
+      "Nivel de riesgo",
+      "Paso inmediato tras quitar batería",
+      "Probabilidad de recuperación"
+    ],
+    "rows": [
+      [
+        "Agua dulce limpia (río / piscina sin cloro fuerte)",
+        "Medio",
+        "Escurrir + alcohol isopropílico 99% + secado 48–72 h",
+        "Alta (60% – 80% si no hubo cortocircuito)"
+      ],
+      [
+        "Agua dulce sucia / barro",
+        "Alto",
+        "Limpiar lodo con agua destilada + abrir carcasa + isopropílico",
+        "Media (requiere desmontaje completo)"
+      ],
+      [
+        "Agua salada (mar / ría)",
+        "Crítico (corrosión rápida)",
+        "Enjuague rápido con agua destilada + baño en isopropílico",
+        "Baja – Media (actuar en menos de 1 hora)"
+      ],
+      [
+        "Batería LiPo / Li-ion sumergida",
+        "Peligro de incendio",
+        "Aislar en exterior y desechar en punto limpio",
+        "0% (NUNCA reutilizar ni cargar)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "iFixit Essential Electronics Kit",
+      "badge": "Herramienta Crítica de Rescate",
+      "bestFor": "Abrir la carcasa del dron con puntas Torx/Phillips exactas para limpiar la placa base con alcohol isopropílico",
+      "category": "Kit Herramientas Precisión",
+      "flightTime": "16 puntas de precisión + palancas plásticas antiestáticas",
+      "cameraSpec": "Incluye puntas Torx T4/T5/T6 y Phillips PH000 habituales en drones DJI",
+      "rangeSpec": "Pinzas de precisión para desconectar cables flexibles sin dañarlos",
+      "weightClass": "260 g",
+      "priceRange": "29 € / 29 $",
+      "keySpecs": [
+        "Puntas magnetizadas de acero S2 que no redondean los microtornillos del dron",
+        "Palancas de apertura de plástico (spudgers) para separar carcasas a presión sin marcas",
+        "Pinzas anguladas para retirar cables coaxiales y restos de arena o algas",
+        "Estuche compacto con bandeja magnética integrada para clasificar tornillos"
+      ],
+      "pros": [
+        "Permite desmontar la cubierta superior de drones DJI para ventilar y limpiar la placa",
+        "Evita dañar los tornillos diminutos frente a destornilladores genéricos"
+      ],
+      "cons": [
+        "No incluye alcohol isopropílico ni bote de aire comprimido",
+        "Abrir el dron por cuenta propia anula la garantía oficial si aún está vigente"
+      ],
+      "analysis": "Si tu dron cae al agua y no cuentas con seguro DJI Care Refresh vigente, la única forma de salvar la electrónica de la corrosión interna es abrir el fuselaje para ventilar y limpiar las placas con alcohol isopropílico. Los drones actuales emplean microtornillos Torx y Phillips PH000 muy blandos junto a carcasas cerradas con pestañas ocultas. El iFixit Essential Electronics Kit reúne las puntas exactas y las palancas plásticas necesarias para abrir el chasis sin provocar cortocircuitos ni romper plásticos.",
+      "queryES": "iFixit Essential Electronics Kit",
+      "queryUS": "iFixit Essential Electronics Kit"
+    },
+    {
+      "name": "Lykus Titan MM410",
+      "badge": "Prevención y Rescate Seguro",
+      "bestFor": "Transportar el dron en embarcaciones, kayaks o costa protegiéndolo de salpicaduras y caídas al agua",
+      "category": "Maletín Estanco IP67",
+      "flightTime": "Flota brevemente en superficie si cae cerrado",
+      "cameraSpec": "Espuma CNC precortada para serie DJI Mini + 7 baterías",
+      "rangeSpec": "Certificación IP67 estanca frente a agua y arena fina",
+      "weightClass": "1,65 kg",
+      "priceRange": "59 € / 59 $",
+      "keySpecs": [
+        "Junta estanca perimetral certificada IP67 contra inmersión temporal",
+        "Carcasa rígida de polipropileno resistente a impactos en cubierta",
+        "Válvula automática de compensación de presión atmosférica",
+        "Espuma interior que absorbe golpes y aísla cada componente"
+      ],
+      "pros": [
+        "Protege por completo el equipo en traslados en lancha o días de lluvia",
+        "Cierres de doble paso seguros frente a aperturas accidentales"
+      ],
+      "cons": [
+        "No protege al dron mientras está volando, solo durante el transporte",
+        "Más pesado y voluminoso que una funda EVA estándar"
+      ],
+      "analysis": "Muchos accidentes acuáticos no ocurren en pleno vuelo, sino al embarcar, desembarcar o apoyar la mochila en una roca húmeda alcanzada por una ola. Contar con un maletín certificado IP67 como el Lykus Titan MM410 garantiza que el dron, las baterías y la emisora permanezcan completamente secos y libres de salitre hasta el momento exacto del despegue.",
+      "queryES": "Lykus Titan MM410",
+      "queryUS": "Lykus Titan MM410"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Los Primeros 60 Segundos: Qué Hacer Nada Más Sacarlo del Agua",
+      "level": 2,
+      "paragraphs": [
+        "Cuando recuperas el dron del agua, el enemigo número uno no es la humedad en sí, sino la corriente eléctrica circulando por circuitos mojados (electrólisis), que destruye las pistas de cobre de la placa base en cuestión de segundos. Por eso, lo primero y más urgente es extraer la batería inmediatamente.",
+        "No presiones el botón de encendido para apagarlo si ya está apagado ni intentes comprobar si las luces LED siguen funcionando. Saca también la tarjeta microSD para poner a salvo tus grabaciones (las tarjetas de calidad suelen sobrevivir perfectamente a inmersiones breves tras secarse)."
+      ],
+      "bullets": [
+        "Retira la batería con rapidez y colócala aparte en un lugar ventilado y lejos de materiales inflamables.",
+        "Extrae la tarjeta microSD y sécala suavemente con un paño limpio sin pelusa.",
+        "Coloca el dron en posición inclinada sobre una toalla para que escurra el agua atrapada en los brazos."
+      ]
+    },
+    {
+      "heading": "Por Qué NUNCA Debes Meter el Dron en Arroz",
+      "level": 2,
+      "paragraphs": [
+        "El mito popular de sumergir electrónica mojada en un bol de arroz crudo es especialmente dañino en el caso de los drones. El arroz absorbe humedad superficial con extrema lentitud, mucho más despacio que el aire circulando de un ventilador, mientras deja entrar polvo fino de almidón dentro de los motores sin escobillas, los rodamientos del gimbal y los conectores microscópicos.",
+        "Cuando ese polvo de almidón se mezcla con el agua residual dentro del gimbal, forma una pasta pegajosa que bloquea los ejes de la cámara incluso después de haberse secado."
+      ],
+      "callout": {
+        "label": "Jamás uses secador de pelo con aire caliente",
+        "text": "Aplicar aire caliente con un secador de pelo o dejar el dron sobre un radiador puede derretir los cables flexibles del gimbal, deformar las hélices plásticas y empujar el agua más adentro hacia el sensor de la cámara, generando condensación permanente tras la lente."
+      }
+    },
+    {
+      "heading": "Agua Dulce vs Agua Salada: El Peligro de la Corrosión",
+      "level": 2,
+      "paragraphs": [
+        "Si el dron cayó en agua dulce limpia (un río cristalino o piscina), el residuo mineral tras secarse es moderado. Aun así, desplazar la humedad interna con alcohol isopropílico de alta pureza (99%) acelera la evaporación y evita el óxido en las soldaduras.",
+        "En cambio, el agua salada del mar es altamente conductora y corrosiva: si simplemente dejas secar un dron caído al mar, la sal cristalizará sobre los chips y corroerá las placas en horas. En ese escenario (sin batería puesta), debes enjuagarlo brevemente con agua destilada o desionizada para arrastrar la sal y, acto seguido, aplicar abundante alcohol isopropílico al 99%."
+      ]
+    },
+    {
+      "heading": "Secado Completo, Limpieza de Motores y Prueba Segura",
+      "level": 2,
+      "paragraphs": [
+        "Tras limpiar la electrónica accesible (idealmente abriendo la carcasa superior si no tienes cobertura de seguro oficial), sitúa el dron frente a un ventilador de mesa con aire frío a temperatura ambiente o dentro de una caja hermética con bolsitas de gel de sílice (silica gel) durante un mínimo de 48 a 72 horas.",
+        "Pasado ese tiempo, gira manualmente los cuatro motores y los ejes del gimbal para comprobar que no rascan por arena o sal. Introduce una batería nueva y seca (nunca la que cayó al agua) en un espacio abierto y realiza una prueba de encendido."
+      ],
+      "bullets": [
+        "Vigila si aparece vaho o condensación dentro de la lente de la cámara durante los primeros minutos.",
+        "Si el dron emite pitidos de error de ESC o IMU, apágalo de inmediato y acude al servicio técnico.",
+        "Desecha la batería sumergida en un punto limpio de reciclaje electrónico aunque parezca intacta."
+      ]
+    },
+    {
+      "heading": "Seguro DJI Care Refresh y Recuperación de Datos",
+      "level": 2,
+      "paragraphs": [
+        "Si cuentas con un plan DJI Care Refresh activo y lograste recuperar físicamente el cuerpo del dron (aunque esté inservible), no lo desmontes ni apliques químicos por tu cuenta: contacta directamente con el soporte oficial para tramitar una sustitución por accidente acuático abonando la franquicia correspondiente.",
+        "Si el dron se hundió en aguas profundas y no puedes recuperarlo, el registro de vuelo sincronizado en la nube de tu aplicación puede servir en algunos casos para tramitar la cobertura Flyaway si la pérdida se debió a un fallo técnico comprobable."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede reutilizar la batería del dron después de caer al agua?",
+      "answer": "No, bajo ningún concepto. Aunque la seques por fuera, el agua penetra en el circuito electrónico BMS interno de la batería inteligente y provoca corrosión oculta que puede desencadenar un cortocircuito o incendio durante la carga o en pleno vuelo."
+    },
+    {
+      "question": "¿Funciona meter el dron en gel de sílice (silica gel) en lugar de arroz?",
+      "answer": "Sí, las bolsitas de gel de sílice son infinitamente mejores que el arroz porque absorben humedad ambiental sin soltar polvo ni almidón. Aun así, primero hay que escurrir el agua líquida y limpiar el salitre o suciedad con agua destilada y alcohol isopropílico."
+    },
+    {
+      "question": "¿Cubre la garantía estándar de fabricante una caída al agua?",
+      "answer": "No. La garantía legal estándar solo cubre defectos de fabricación, y todos los drones llevan testigos internos que cambian de color al entrar en contacto con agua. Para accidentes acuáticos necesitas un seguro adicional como DJI Care Refresh (recuperando el dron) o una póliza privada de daños propios."
+    },
+    {
+      "question": "¿Cuánto tiempo debo esperar antes de intentar encender un dron mojado?",
+      "answer": "Debes esperar un mínimo absoluto de 48 a 72 horas en un ambiente seco y ventilado tras haber realizado la limpieza con alcohol isopropílico. Encenderlo antes por impaciencia suele provocar el cortocircuito definitivo de la placa principal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-imprescindibles-dron",
+    "accesorios-sunnylife-startrc-drones",
+    "mando-dji-rc-2-vs-dji-rc-n2",
+    "mejores-helices-landing-pad-protectores-dron",
+    "mejores-baterias-cargadores-hubs-drones"
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "id": 317,
+  "slug": "dji-flip-vs-dji-mini-4-pro",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "drones-camara-ultraligeros",
+  "title": "DJI Flip vs DJI Mini 4 Pro: Protectores Plegables o Sensores 360°",
+  "metaDescription": "Comparativa directa DJI Flip vs DJI Mini 4 Pro: tabla de autonomía, cámara 4K, alcance, normativa y cuál comprar en Amazon.",
+  "primaryKeyword": "dji flip vs dji mini 4 pro",
+  "secondaryKeywords": [
+    "dji flip",
+    "dji mini 4 pro",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en dji flip vs dji mini 4 pro con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "DJI Flip",
+    "DJI Mini 4 Pro"
+  ],
+  "droneSpecBadge": {
+    "category": "Drones Sub-250g (Clase C0)",
+    "weight": "< 249 g ambos modelos",
+    "camera": "Sensor 1/1.3\" 48 MP, 4K 60fps HDR",
+    "flightTime": "31 min vs 34 min nominales",
+    "regulationAlert": "Ambos pesan menos de 249 g (Clase C0), pero el Flip añade jaula integral de fibra de carbono para despegue en mano."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-18",
+  "publishedAt": "2027-04-18",
+  "updatedAt": "2027-04-18",
+  "wordCount": 1613,
+  "readTime": "8 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El DJI Flip y el DJI Mini 4 Pro comparten exactamente el mismo sensor de 1/1.3 pulgadas, 4K a 60 fps HDR y D-Log M de 10 bits por debajo de 249 gramos. La elección depende de cómo vueles: elige el DJI Flip (desde 439 €) si quieres despegar desde la palma sin mando, volar con seguridad física gracias a sus protectores plegables y ahorrar más de 300 €. Elige el DJI Mini 4 Pro si necesitas grabación vertical real sin recorte, sensores omnidireccionales 360° y mejor resistencia al viento.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica directa: DJI Flip vs DJI Mini 4 Pro",
+    "headers": [
+      "Especificación",
+      "DJI Flip",
+      "DJI Mini 4 Pro"
+    ],
+    "rows": [
+      [
+        "Peso al despegue",
+        "< 249 g (Clase C0)",
+        "< 249 g (Clase C0)"
+      ],
+      [
+        "Sensor CMOS",
+        "1/1.3\" 48 MP, f/1.7",
+        "1/1.3\" 48 MP, f/1.7"
+      ],
+      [
+        "Vídeo horizontal",
+        "4K 60 fps HDR / 4K 100 fps",
+        "4K 60 fps HDR / 4K 100 fps"
+      ],
+      [
+        "Vídeo vertical",
+        "2.7K recorte vertical (sin giro de gimbal)",
+        "4K 60 fps nativo (giro de gimbal 90°)"
+      ],
+      [
+        "Sensores de obstáculos",
+        "Frontal infrarrojo 3D ToF + inferior",
+        "Omnidireccionales 360° + APAS"
+      ],
+      [
+        "Protectores de hélices",
+        "Integrados plegables de fibra de carbono",
+        "No incluidos (hélices expuestas)"
+      ],
+      [
+        "Vuelo sin mando (en palma)",
+        "Sí (botón lateral + modos IA)",
+        "No (requiere mando RC-N2 / RC 2)"
+      ],
+      [
+        "Autonomía nominal",
+        "31 minutos",
+        "34 minutos"
+      ],
+      [
+        "Precio aproximado",
+        "439 € – 779 €",
+        "799 € – 999 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Flip",
+      "badge": "Híbrido Todoterreno Más Económico",
+      "bestFor": "Creadores solitarios, viajes en familia, vlogs rápidos sin mando y vuelos cerca de personas",
+      "category": "Dron Ultraligero Plegable",
+      "flightTime": "31 min nominales (23–25 min reales)",
+      "cameraSpec": "1/1.3\" 48 MP f/1.7, 4K 60 fps HDR, 10 bits D-Log M",
+      "rangeSpec": "O4: 8 km CE / 13 km FCC (con mando) / 50 m Wi-Fi",
+      "weightClass": "< 249 g (Clase C0)",
+      "priceRange": "439 € / 439 $",
+      "keySpecs": [
+        "Protectores de hélices integrados con tirantes de fibra de carbono plegables",
+        "Despegue automático desde la palma de la mano sin necesidad de mando ni móvil",
+        "Sensor infrarrojo 3D frontal capaz de frenar incluso en completa oscuridad",
+        "Transmisión DJI O4 compatible con mandos RC-N3 y DJI RC 2"
+      ],
+      "pros": [
+        "Misma calidad de imagen principal 4K 60 fps 10 bits que el Mini 4 Pro por casi la mitad de precio",
+        "Seguridad física total para las manos y el entorno al llevar las hélices cubiertas",
+        "Versatilidad dual: dron selfie autónomo en segundos o dron O4 tradicional con mando"
+      ],
+      "cons": [
+        "El gimbal no gira 90°: el vídeo vertical se limita a 2.7K mediante recorte del sensor",
+        "Mayor superficie lateral al viento y sin sensores traseros/laterales anticolisión"
+      ],
+      "analysis": "El DJI Flip fusiona el concepto de dron autónomo de bolsillo con la calidad óptica de un dron de gama media-alta. Al heredar el sensor de 1/1.3 pulgadas con apertura f/1.7 y soporte para 4K 60 fps HDR y D-Log M de 10 bits del Mini 4 Pro, ofrece una nitidez y rango dinámico sorprendentes para su precio de 439 euros. Su diseño plegable con aros protectores de fibra de carbono permite despegarlo de la mano en cuestión de segundos pulsando un botón lateral para que te siga caminando o haga una órbita, pero también puedes emparejarlo con el mando DJI RC 2 para volar a kilómetros con transmisión O4.",
+      "queryES": "DJI Flip",
+      "queryUS": "DJI Flip Drone"
+    },
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "Superior en Viento, Vertical 4K y 360°",
+      "bestFor": "Creadores de Reels/TikTok en 4K nativo, vuelos en viento costero y entorno arbolado",
+      "category": "Dron Ultraligero Pro",
+      "flightTime": "34 min nominales (26–28 min reales)",
+      "cameraSpec": "1/1.3\" 48 MP f/1.7, 4K 60 fps HDR nativo vertical y horizontal",
+      "rangeSpec": "O4: 10 km CE / 20 km FCC",
+      "weightClass": "< 249 g (Clase C0)",
+      "priceRange": "799 € / 759 $",
+      "keySpecs": [
+        "Detección omnidireccional de obstáculos en las 6 direcciones con esquiva APAS",
+        "Gimbal rotatorio real para vídeo vertical 9:16 en 4K 60 fps sin recorte",
+        "Perfil aerodinámico más limpio con mejor comportamiento ante rachas laterales",
+        "Vuelo programado por Waypoints y ActiveTrack 360° completo"
+      ],
+      "pros": [
+        "Grabación vertical 4K real aprovechando todo el sensor",
+        "Sensores anticolisión laterales y traseros ausentes en el DJI Flip",
+        "Mayor autonomía y estabilidad en días ventosos"
+      ],
+      "cons": [
+        "No puede despegar de forma autónoma sin sacar el mando radiocontrol",
+        "Precio notablemente más alto y hélices expuestas más vulnerables a roces"
+      ],
+      "analysis": "El DJI Mini 4 Pro mantiene su corona como el sub-250g más completo del mercado cuando el vuelo requiere precisión cinematográfica en entornos complejos. Frente al DJI Flip, aporta tres ventajas técnicas decisivas: rotación física del cabezal para grabar en vertical 4K nativo sin perder píxeles, detección de obstáculos en los cuatro costados (no solo delante) y una aerodinámica clásica mucho más estable cuando sopla viento lateral en la costa o en montaña. Además, su sistema Waypoints permite repetir rutas GPS exactas para producciones profesionales.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mismo-sensor-diferente-gimbal",
+      "heading": "Mismo sensor de 1/1.3 pulgadas, pero distinta capacidad vertical",
+      "level": 2,
+      "paragraphs": [
+        "En vídeo horizontal 16:9, colocar un clip del DJI Flip junto a uno del DJI Mini 4 Pro resulta prácticamente indistinguible. Ambos capturan 4K hasta 60 fps en HDR, cámara lenta 4K a 100 fps y perfil D-Log M de 10 bits con idéntico sensor de 1/1.3\" f/1.7.",
+        "La diferencia crítica aparece si produces contenido vertical para Instagram Reels, TikTok o YouTube Shorts. El Mini 4 Pro rota físicamente el gimbal 90 grados y graba en 4K vertical nativo. El DJI Flip tiene un gimbal tradicional horizontal y recorta el centro del sensor, entregando vídeo vertical en resolución máxima 2.7K a 30 fps."
+      ]
+    },
+    {
+      "id": "protectores-integrados-vs-sensores-360",
+      "heading": "Filosofía de seguridad: jaula física frente a sensores 360°",
+      "level": 2,
+      "paragraphs": [
+        "Cada dron resuelve el miedo a estrellarse de forma opuesta. El DJI Flip apuesta por la protección pasiva: sus cuatro hélices están rodeadas por aros de fibra de carbono ultraligera. Si roza ligeramente una rama en un sendero o aterriza en tu mano, las aspas no se rompen ni cortan los dedos. Como apoyo activo, incluye un sensor infrarrojo 3D frontal que frena el dron hacia adelante incluso de noche.",
+        "El DJI Mini 4 Pro prescinde de protectores para ganar aerodinámica, pero monta visión binocular omnidireccional. Al volar de lado o hacia atrás en modo ActiveTrack 360°, detecta troncos o paredes y los rodea automáticamente. Eso sí, sus sensores ópticos dejan de funcionar cuando anochece por completo."
+      ],
+      "bullets": [
+        "Vuelo en interiores o cerca de gente: ventaja clara para el DJI Flip gracias a las hélices cubiertas.",
+        "Vuelo lateral o retroceso automático en bosque: ventaja clara para el Mini 4 Pro por sus sensores 360°."
+      ]
+    },
+    {
+      "id": "despegue-en-palma-y-portabilidad",
+      "heading": "Despegue en palma sin mando y portabilidad en mochila",
+      "level": 2,
+      "paragraphs": [
+        "Si viajas en grupo o haces senderismo, sacar un mando, conectar cables o esperar satélites puede romper el momento. El DJI Flip permite encenderlo, elegir el modo de seguimiento o Dronie con un botón en el lateral y lanzarlo desde la palma en menos de 10 segundos.",
+        "En cuanto al tamaño plegado, aunque ambos pesan menos de 249 gramos, el DJI Flip es algo más ancho y plano al plegar sus aros hacia abajo, mientras que el Mini 4 Pro adopta la forma alargada y compacta clásica que cabe mejor en estuches estrechos."
+      ],
+      "callout": {
+        "label": "Compatibilidad con mandos DJI",
+        "text": "Si compras el DJI Flip en pack con el mando DJI RC 2, obtienes exactamente la misma experiencia de pantalla integrada y transmisión O4 que con el Mini 4 Pro, ahorrando unos 220 euros respecto al pack equivalente del Mini 4 Pro."
+      }
+    },
+    {
+      "id": "resistencia-al-viento-y-vuelo-costero",
+      "heading": "Comportamiento ante el viento y alcance real",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos declaran resistencia al viento Nivel 5 (10,7 m/s), la física aerodinámica favorece al DJI Mini 4 Pro. Los grandes aros circulares del DJI Flip ofrecen mayor resistencia al aire lateral, obligando a los motores a inclinarse más y consumiendo batería más rápido en días ventosos en la costa o cumbres.",
+        "En alcance de señal, el Mini 4 Pro ofrece transmisión O4 completa hasta 10 km CE (20 km FCC), mientras que el Flip con mando alcanza 8 km CE (13 km FCC); en la práctica, ambos superan con holgura el límite legal de vuelo visual (VLOS)."
+      ],
+      "callout": {
+        "label": "Carga rápida en paralelo con el Flip",
+        "text": "El hub de carga paralelo del DJI Flip Fly More Combo permite cargar dos baterías a la vez en unos 70 minutos usando un cargador USB-C de 65 W, más rápido que el hub secuencial tradicional."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál comprar según tu estilo de grabación",
+    "paragraphs": [
+      "Elige el DJI Flip si buscas la mejor relación calidad-precio en imagen 4K 60 fps de 10 bits, te atrae poder despegarlo desde la palma de la mano sin sacar el mando para planos rápidos de viaje y valoras la tranquilidad de tener hélices protegidas cerca de tu familia o en espacios estrechos.",
+      "Elige el DJI Mini 4 Pro si publicas vídeos verticales en 4K nativo de forma profesional, vuelas con frecuencia en zonas de viento fuerte o te apoyas en ActiveTrack 360° y Waypoints con protección omnidireccional ante obstáculos laterales y traseros."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El DJI Flip tiene exactamente la misma cámara que el Mini 4 Pro?",
+      "answer": "Sí, ambos montan el sensor CMOS de 1/1.3 pulgadas con apertura f/1.7, 48 MP, 4K 60 fps HDR, 4K 100 fps y perfil D-Log M de 10 bits. La única diferencia física es que el gimbal del Flip no gira 90 grados para grabar en vertical nativo, sino que recorta a 2.7K."
+    },
+    {
+      "question": "¿El DJI Flip puede volar sin mando radiocontrol?",
+      "answer": "Sí. Puede despegar desde la palma de la mano usando los botones laterales para modos automáticos (Follow, Dronie, Circle, Rocket, Spotlight), o controlarse mediante Wi-Fi desde la app DJI Fly hasta 50 metros, además de aceptar mandos O4 como el RC-N3 o DJI RC 2."
+    },
+    {
+      "question": "¿Cuál es más seguro para un principiante?",
+      "answer": "Depende del tipo de riesgo: el DJI Flip es más seguro frente a roces con ramas, paredes o manos gracias a su jaula de carbono, mientras que el Mini 4 Pro es más seguro en vuelos automáticos laterales o hacia atrás gracias a sus sensores 360°."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-flip-analisis-opiniones",
+    "dji-mini-4-pro-opiniones-analisis",
+    "dji-mini-4k-analisis-opiniones",
+    "dji-neo-analisis-opiniones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "id": 157,
+  "slug": "dji-air-3-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "drones-profesionales-fotografia",
+  "title": "DJI Air 3: Análisis Completo, Teleobjetivo 70mm y 46 Min de Vuelo",
+  "metaDescription": "Análisis técnico de DJI Air 3: cámara, autonomía real, peso y comparativa frente a DJI Air 3S en Amazon España y USA/Latam.",
+  "primaryKeyword": "dji air 3 opiniones",
+  "secondaryKeywords": [
+    "dji air 3",
+    "dji air 3s",
+    "autel evo lite+",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en dji air 3 opiniones con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "DJI Air 3",
+    "DJI Air 3S",
+    "Autel EVO Lite+"
+  ],
+  "droneSpecBadge": {
+    "category": "Prosumer Doble Cámara (Clase C1)",
+    "weight": "720 g (Marcado oficial C1)",
+    "camera": "Doble CMOS 1/1,3\" (24mm f/1.7 + Tele 70mm f/2.8) | 4K60 HDR",
+    "flightTime": "46 min nominales (36–39 min reales)",
+    "regulationAlert": "Al pesar 720 g con etiqueta C1 requiere certificado A1/A3 en España/UE y registro de operador."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "wordCount": 1607,
+  "readTime": "8 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El DJI Air 3 sigue siendo uno de los drones con mejor relación autonomía-prestaciones del catálogo de DJI gracias a su sistema de doble cámara (gran angular de 24 mm y teleobjetivo medio 3x de 70 mm con idéntica colorimetría D-Log M de 10 bits), hasta 46 minutos teóricos de vuelo y sensores omnidireccionales. Frente al nuevo DJI Air 3S pierde el sensor principal de 1 pulgada y el LiDAR frontal, pero cuando se encuentra rebajado resulta una compra más rentable.",
+  "comparisonTable": {
+    "caption": "DJI Air 3 frente a DJI Air 3S y Autel EVO Lite+ en Amazon",
+    "headers": [
+      "Modelo",
+      "Cámaras / Sensor",
+      "Autonomía Real",
+      "Sensores Obstáculos",
+      "Peso / Clase"
+    ],
+    "rows": [
+      [
+        "DJI Air 3",
+        "Dual 1/1,3\" (24mm + 70mm 3x)",
+        "36–39 min",
+        "Omnidireccional 360° (APAS 5.0)",
+        "720 g (Clase C1)"
+      ],
+      [
+        "DJI Air 3S",
+        "1\" 50 MP (24mm) + 1/1,3\" (70mm)",
+        "35–38 min",
+        "Omnidireccional + LiDAR frontal",
+        "724 g (Clase C1)"
+      ],
+      [
+        "Autel EVO Lite+",
+        "1\" 20 MP (29mm, f/2.8–f/11)",
+        "32–34 min",
+        "Tridireccional (sin laterales)",
+        "835 g (Sin C1 nativo)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Air 3",
+      "badge": "Protagonista Doble Cámara",
+      "bestFor": "Creadores y fotógrafos que buscan teleobjetivo 70mm y casi 40 min reales por batería",
+      "category": "Dron Prosumer Clase C1",
+      "flightTime": "46 min nominales (36–39 min reales)",
+      "cameraSpec": "Dual CMOS 1/1,3\" 48 MP | 4K 60fps HDR / 4K 100fps",
+      "rangeSpec": "OcuSync O4 hasta 20 km FCC / 10 km CE",
+      "weightClass": "720 g (Etiqueta C1)",
+      "priceRange": "899 € – 1.299 € (según ofertas y combo)",
+      "keySpecs": [
+        "Doble cámara con idéntico tamaño de sensor (1/1,3\") para color homogéneo",
+        "Teleobjetivo 70mm (3x) ideal para compresión de perspectiva sin acercarse",
+        "Batería de 4241 mAh con hub de acumulación de energía (carga cruzada)",
+        "Transmisión O4 compatible con DJI RC 2 y DJI Goggles"
+      ],
+      "pros": [
+        "Autonomía real brutal de 36–39 minutos por batería (más de 1h 45m en Fly More)",
+        "Igualdad absoluta de color entre 24mm y 70mm en D-Log M de 10 bits",
+        "Estabilidad sobresaliente frente a rachas de viento de 43 km/h (Nivel 6)"
+      ],
+      "cons": [
+        "Sin sensor de 1 pulgada ni LiDAR nocturno como el Air 3S",
+        "No tiene rotación vertical real del gimbal (recorta a 2,7K vertical)"
+      ],
+      "analysis": "El DJI Air 3 supuso un punto de inflexión al democratizar el teleobjetivo medio de 70 mm en la gama media de DJI. Al montar dos sensores idénticos de 1/1,3 pulgadas (uno con óptica gran angular 24 mm f/1.7 y otro tele 70 mm f/2.8), consigues algo que muchas cámaras multi-lente envidian: al alternar entre planos generales y primeros planos comprimidos en un mismo vuelo, ambos archivos comparten exactamente los mismos perfiles de color (D-Log M y HLG de 10 bits) y tasas de fotogramas hasta 4K 60fps HDR o 4K 100fps en cámara lenta. Sus 720 gramos aportan un aplomo en el aire que un Mini no puede igualar cuando sopla viento fuerte en montaña o costa. Y su batería de 4.241 mAh ofrece cerca de 38 minutos reales de trabajo efectivo, apoyada por un centro de carga brillante capaz de transferir la energía sobrante de dos baterías medio vacías hacia la tercera para exprimir un último despegue.",
+      "queryES": "DJI Air 3 Fly More Combo",
+      "queryUS": "DJI Air 3 Fly More Combo"
+    },
+    {
+      "name": "DJI Air 3S",
+      "badge": "Sucesor Directo",
+      "bestFor": "Profesionales que graban mucho al anochecer y quieren sensor de 1 pulgada",
+      "category": "Dron Prosumer Avanzado C1",
+      "flightTime": "45 min nominales (35–38 min reales)",
+      "cameraSpec": "Principal 1\" 50 MP + Tele 1/1,3\" 70mm | 4K 120fps",
+      "rangeSpec": "OcuSync O4 + LiDAR frontal nocturno",
+      "weightClass": "724 g (Clase C1)",
+      "priceRange": "1.099 € – 1.599 €",
+      "keySpecs": [
+        "Sensor principal de 1 pulgada con hasta 14 pasos de rango dinámico",
+        "Sensor LiDAR frontal capaz de esquivar obstáculos en oscuridad casi total",
+        "42 GB de almacenamiento interno de serie frente a 8 GB del Air 3",
+        "Nuevo modo Panorámica Libre personalizada en cualquier ángulo"
+      ],
+      "pros": [
+        "Claramente superior en baja luz, atardeceres y alto contraste urbano",
+        "El LiDAR hace mucho más seguro el RTH nocturno sin GPS",
+        "42 GB internos te salvan si olvidas la tarjeta microSD"
+      ],
+      "cons": [
+        "Precio notablemente más alto que el Air 3 en liquidación u oferta",
+        "Misma autonomía real y mismo teleobjetivo de 70 mm que el Air 3"
+      ],
+      "analysis": "El DJI Air 3S refina la fórmula del Air 3 donde más margen de mejora existía: la cámara principal sube de 1/1,3\" a 1 pulgada completa y añade un sensor LiDAR frontal para volar y regresar seguro con poca luz. Si tu presupuesto lo permite y trabajas en eventos nocturnos o paisajes de alto rango dinámico, el Air 3S merece la inversión; si grabas principalmente de día y encuentras el Air 3 con un descuento de 200–300 euros, el Air 3 ofrece el 90% de la experiencia.",
+      "queryES": "DJI Air 3S Fly More Combo",
+      "queryUS": "DJI Air 3S Fly More Combo"
+    },
+    {
+      "name": "Autel EVO Lite+",
+      "badge": "Alternativa Sin Geovallas",
+      "bestFor": "Fotógrafos que exigen apertura variable f/2.8–f/11 sin restricciones de software",
+      "category": "Dron Prosumer 1 Pulgada",
+      "flightTime": "40 min nominales (32–34 min reales)",
+      "cameraSpec": "CMOS 1\" 20 MP f/2.8–f/11 | 5.4K 30fps / 4K 60fps",
+      "rangeSpec": "Autel SkyLink hasta 12 km FCC",
+      "weightClass": "835 g",
+      "priceRange": "999 € – 1.299 €",
+      "keySpecs": [
+        "Diafragma mecánico ajustable de f/2.8 a f/11 sin cambiar filtros",
+        "Sensor Sony de 1 pulgada con excelente rendimiento nocturno",
+        "Sin bloqueo por geovallas de software al despegar",
+        "Color naranja característico muy visible a distancia"
+      ],
+      "pros": [
+        "El diafragma variable controla la luz sin montar filtros ND constantemente",
+        "Gran rendimiento fotográfico en baja luz",
+        "Libertad de despegue en zonas complejas autorizadas"
+      ],
+      "cons": [
+        "Carece de teleobjetivo 70mm y de sensores laterales de obstáculos",
+        "Sin etiqueta de clase C1 europea (pasa a categoría A3 a 150 m de personas)"
+      ],
+      "analysis": "El Autel EVO Lite+ compite por su sensor de 1 pulgada con apertura física variable y la ausencia de geovallas. Sin embargo, para el piloto europeo actual su gran hándicap es la falta de marcado de clase C1 (pesa 835 g), lo que limita su uso en categoría abierta frente a la etiqueta C1 oficial del DJI Air 3.",
+      "queryES": "Autel EVO Lite Plus",
+      "queryUS": "Autel EVO Lite+ drone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "magia-teleobjetivo-70mm",
+      "heading": "Por qué el teleobjetivo de 70 mm cambia tu forma de grabar vídeo aéreo",
+      "level": 2,
+      "paragraphs": [
+        "Quienes solo han volado drones con cámara angular de 24 mm suelen pensar que un zoom 3x sirve únicamente para ver cosas de lejos. En cinematografía aérea, el teleobjetivo de 70 mm aporta una herramienta creativa completamente distinta: la compresión de perspectiva.",
+        "Al alejar el dron y grabar a 70 mm, las montañas del fondo parecen gigantescas detrás de un coche, un faro o un ciclista, creando un efecto paralaje espectacular al hacer órbitas laterales. Además, te permite mantener mucha mayor distancia de seguridad y respeto respecto a fauna silvestre o personas."
+      ]
+    },
+    {
+      "id": "autonomia-real-y-hub-acumulacion",
+      "heading": "Autonomía real de 38 minutos y la función secreta del hub de carga",
+      "level": 2,
+      "paragraphs": [
+        "DJI declara 46 minutos de vuelo en condiciones ideales de laboratorio sin viento. En el mundo real, grabando en 4K60 con brisa moderada y aterrizando al 15%–20% de reserva, el DJI Air 3 entrega de forma consistente entre 36 y 39 minutos efectivos en el aire.",
+        "El centro de carga del pack Fly More incluye una función genial de acumulación: manteniendo pulsado el botón de función, el hub transfiere la carga restante de varias baterías parcialmente agotadas hacia la batería que tenga mayor porcentaje, regalándote un vuelo completo adicional en medio de la montaña."
+      ],
+      "bullets": [
+        "Tiempo de carga por batería con cargador PD 100W: unos 60 minutos.",
+        "Carga secuencial inteligente: prioriza siempre la batería con mayor porcentaje restante.",
+        "Funciona también como powerbank de emergencia de hasta 82W para cargar el mando o un portátil."
+      ]
+    },
+    {
+      "id": "sensores-omnidireccionales-apas-5",
+      "heading": "Seguridad activa: sensores omnidireccionales 360° y APAS 5.0",
+      "level": 2,
+      "paragraphs": [
+        "El DJI Air 3 integra lentes ojo de pez en las cuatro esquinas superiores e inferiores para cubrir 360 grados sin puntos ciegos. Combinado con el sistema APAS 5.0, puede esquivar ramas o troncos automáticamente mientras te sigue en ActiveTrack 360°.",
+        "Eso sí, recuerda que estos sensores ópticos necesitan luz ambiental suficiente: al atardecer cerrado o frente a cables eléctricos muy finos sin contrastar, la responsabilidad sigue siendo tuya."
+      ],
+      "callout": {
+        "type": "warning",
+        "label": "Requisitos Legales Clase C1",
+        "text": "Con sus 720 g y marcado oficial C1, en España y la UE debes aprobar el examen gratuito online A1/A3 de AESA y activar el Remote ID con tu número de operador en DJI Fly antes de volar."
+      }
+    },
+    {
+      "id": "dji-air-3-vs-dji-mini-4-pro",
+      "heading": "DJI Air 3 vs DJI Mini 4 Pro: ¿merece la pena cargar con 720 gramos?",
+      "level": 2,
+      "paragraphs": [
+        "Si viajas en mochilas muy pequeñas o necesitas volar en zonas urbanas densas donde los 249 gramos del Mini 4 Pro ofrecen menos trabas psicológicas y legales, el Mini sigue siendo el rey. Pero en cuanto sales a paisajes abiertos, costa ventosa o montaña, el DJI Air 3 juega en otra liga por estabilidad en viento, alcance visual y versatilidad del 70 mm."
+      ]
+    },
+    {
+      "id": "grabacion-vertical-y-almacenamiento",
+      "heading": "Grabación vertical 2,7K y tarjetas microSD recomendadas",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del Mini 4 Pro, el gimbal del Air 3 no gira físicamente 90 grados; en su lugar recorta verticalmente el sensor 4K a una resolución de 2,7K (1512x2688 a 60fps), más que suficiente y nítida para Instagram Reels o TikTok. Utiliza siempre tarjetas microSD V30 A2 de 128 GB o 256 GB para soportar el bitrate de 150 Mbps sin cortes."
+      ],
+      "callout": {
+        "type": "tip",
+        "label": "Consejo de Compra en Amazon",
+        "text": "Elige siempre el DJI Air 3 Fly More Combo con mando DJI RC 2 frente al kit básico: las dos baterías extra, el hub acumulador y la pantalla integrada valen mucho más que comprarlos por separado después."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: ¿DJI Air 3 o esperar/subir al Air 3S?",
+    "paragraphs": [
+      "El DJI Air 3 es una compra magistral siempre que lo encuentres con una rebaja clara frente al Air 3S (habitualmente entre 200 € y 300 € de diferencia). Tendrás el mismo sistema de baterías, idéntica autonomía de casi 40 minutos reales, la misma transmisión O4 y el fantástico teleobjetivo 70 mm.",
+      "Da el salto al DJI Air 3S únicamente si grabas frecuentemente al anochecer, necesitas los 14 pasos de rango dinámico de su sensor de 1 pulgada o valoras la seguridad del LiDAR frontal en vuelos crepusculares."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las baterías del DJI Air 3 sirven para el DJI Air 3S y viceversa?",
+      "answer": "Sí, ambos modelos comparten exactamente las mismas baterías inteligentes y el mismo centro de carga bidireccional, lo que facilita ampliar tu kit o actualizar de dron en el futuro."
+    },
+    {
+      "question": "¿Qué licencia necesito en España para volar el DJI Air 3?",
+      "answer": "Al tener etiqueta de clase C1 (720 g), puedes volarlo en categoría abierta subcategoría A1 obteniendo gratuitamente el certificado online A1/A3 en la web de AESA, registrándote como operador e introduciendo tu número en el Remote ID del dron."
+    },
+    {
+      "question": "¿El DJI Air 3 es compatible con las gafas DJI Goggles 2 o Goggles 3?",
+      "answer": "Sí, tras las actualizaciones de firmware de transmisión O4, el DJI Air 3 es compatible con DJI Goggles 3 y Goggles Integra/2 (junto con el RC Motion 2 o 3) para disfrutar de una vista inmersiva espectacular."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-air-3s-analisis-opiniones",
+    "mejores-drones-camara-4k-estabilizador",
+    "mejores-drones-profesionales-fotografia-aerea",
+    "mejores-drones-autel-robotics",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

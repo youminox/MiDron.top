@@ -1,0 +1,205 @@
+{
+  "id": 320,
+  "slug": "como-guardar-descargar-registros-vuelo-flight-logs",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "helices-repuestos-seguridad",
+  "title": "Cómo Exportar y Analizar Registros de Vuelo (Flight Logs) para Auditoría o Garantía",
+  "metaDescription": "Guía práctica en español sobre exportar registros de vuelo flight logs dron: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "exportar registros de vuelo flight logs dron",
+  "secondaryKeywords": [
+    "dji rc 2",
+    "sandisk extreme microsdxc",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre exportar registros de vuelo flight logs dron para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI RC 2",
+    "SanDisk Extreme microSDXC"
+  ],
+  "droneSpecBadge": {
+    "category": "Telemetría y Caja Negra",
+    "weight": "Archivos .TXT y .DAT",
+    "camera": "Registro GPS, Sticks y Batería",
+    "flightTime": "Exportación en 3 minutos",
+    "regulationAlert": "En caso de accidente o flyaway, sincroniza los logs en la nube antes de borrar la app o formatear el mando."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "wordCount": 1422,
+  "readTime": "7 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los registros de vuelo (Flight Logs) actúan como la caja negra de tu dron, guardando segundo a segundo la posición GPS, velocidad, movimientos de palancas, voltaje de celdas y alertas de viento. Para exportarlos, activa la sincronización en DJI Fly (Perfil > Más > Sincronizar datos de vuelo) o conecta el mando/móvil por USB al ordenador para extraer los archivos .TXT de la carpeta FlightRecord y analizarlos en herramientas como Airdata UAV.",
+  "comparisonTable": {
+    "caption": "Tipos de archivos de registro de vuelo y dónde se almacenan",
+    "headers": [
+      "Tipo de archivo",
+      "Ubicación",
+      "Nivel de detalle",
+      "Uso principal"
+    ],
+    "rows": [
+      [
+        "Archivo .TXT (FlightRecord)",
+        "Móvil o mando DJI RC / RC 2",
+        "Medio-alto (10 Hz, telemetría y sticks)",
+        "Auditoría Airdata, reclamación de garantía y libro de vuelo"
+      ],
+      [
+        "Archivo .DAT (Caja negra interna)",
+        "Memoria interna del dron (cifrado)",
+        "Máximo (sensores IMU, motores, ESC)",
+        "Análisis forense exclusivo del servicio técnico DJI"
+      ],
+      [
+        "Caché de vídeo baja resolución",
+        "Mando RC / teléfono",
+        "Vídeo de lo visto en pantalla",
+        "Localizar el último punto visible tras un extravío"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI RC 2",
+      "badge": "Almacenamiento Integrado de Logs",
+      "bestFor": "Pilotos que desean sincronizar y extraer telemetría fácilmente vía Wi-Fi o USB-C",
+      "category": "Mando con Pantalla O4",
+      "flightTime": "4 horas de autonomía",
+      "cameraSpec": "Pantalla FHD 5,5\" con Android integrado",
+      "rangeSpec": "Transmisión O4 + Wi-Fi 6",
+      "weightClass": "420 g",
+      "priceRange": "369 € / 369 $",
+      "keySpecs": [
+        "32 GB de memoria interna donde se guardan automáticamente todos los registros .TXT",
+        "Puerto USB-C con transferencia directa MTP al conectar a PC o Mac",
+        "Ranura microSD para exportar copias de seguridad de registros y grabaciones de pantalla",
+        "Sincronización directa en la nube DJI con un toque mediante Wi-Fi"
+      ],
+      "pros": [
+        "Acceso directo a la carpeta de registros sin restricciones estrictas de iOS",
+        "Permite revisar la última ubicación GPS en mapa tras un incidente"
+      ],
+      "cons": [
+        "En Mac requiere aplicaciones como Android File Transfer o OpenMTP para leer carpetas",
+        "Debes conectarte a Wi-Fi tras volar para subir los logs a la nube"
+      ],
+      "analysis": "El DJI RC 2 simplifica notablemente la gestión de registros de vuelo frente a teléfonos iOS cerrados. Al funcionar sobre una base Android dedicada, guarda cada vuelo en su memoria interna de 32 GB con fecha y hora exactas. Si necesitas enviar un registro al seguro, a AESA como libro de horas de piloto o a plataformas de análisis como Airdata UAV, puedes subirlo automáticamente por Wi-Fi desde la app o copiar los archivos .TXT por cable USB-C.",
+      "queryES": "DJI RC 2",
+      "queryUS": "DJI RC 2 Remote Controller"
+    },
+    {
+      "name": "SanDisk Extreme microSDXC",
+      "badge": "Copia Segura de Datos y Vídeo",
+      "bestFor": "Respaldar grabaciones de pantalla, cachés y archivos de vuelo en mandos y drones",
+      "category": "Tarjeta microSD V30 A2",
+      "flightTime": "Uso continuo en campo",
+      "cameraSpec": "Lectura hasta 190 MB/s, escritura hasta 130 MB/s",
+      "rangeSpec": "Capacidad recomendada: 128 GB – 256 GB",
+      "weightClass": "0,5 g",
+      "priceRange": "22 € / 21 $",
+      "keySpecs": [
+        "Certificación UHS-I U3, V30 y A2 para flujo constante de vídeo 4K y escritura rápida",
+        "Resistente al agua, golpes, rayos X y temperaturas extremas (-25 °C a 85 °C)",
+        "Ideal tanto para la ranura del dron como para la expansión del mando DJI RC 2",
+        "Incluye adaptador SD para volcado rápido en portátiles"
+      ],
+      "pros": [
+        "Fiabilidad probada evitando archivos corruptos tras aterrizajes forzosos",
+        "Permite guardar copias de seguridad de telemetría y mapas offline en el mando"
+      ],
+      "cons": [
+        "Cuidado con falsificaciones en vendedores externos; comprar siempre vendido por Amazon",
+        "No incluye lector USB-C en el paquete básico"
+      ],
+      "analysis": "Contar con una tarjeta SanDisk Extreme V30 A2 tanto en el dron como en la ranura de expansión del mando DJI RC 2 es una práctica excelente de seguridad operativa. Si sufres un incidente y necesitas demostrar qué mostraba tu pantalla (grabación de pantalla OSD) o recuperar clips de telemetría, tener el almacenamiento del mando ampliado evita que el sistema sobrescriba los cachés de vídeo antiguos por falta de espacio.",
+      "queryES": "SanDisk Extreme microSDXC 128GB",
+      "queryUS": "SanDisk Extreme 128GB microSDXC"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importan-los-flight-logs",
+      "heading": "Para qué sirven los registros de vuelo en garantía y operaciones",
+      "level": 2,
+      "paragraphs": [
+        "Cada vez que despegas, el dron envía telemetría en tiempo real al mando y esta queda grabada en un archivo de registro (.TXT). En él figuran las coordenadas GPS exactas, la altitud barométrica, la velocidad del viento estimada, la posición de tus joysticks y el voltaje individual de cada celda de la batería.",
+        "Estos archivos son tu única prueba objetiva si el dron sufre un fallo de hardware en garantía o un flyaway (pérdida de control). Cuando abres un ticket de reparación o cobertura DJI Care Flyaway, los ingenieros analizan el log para comprobar si el accidente se debió a un error de piloto o a un fallo de motor, ESC o batería, caso en el que la garantía cubre la sustitución sin coste."
+      ]
+    },
+    {
+      "id": "como-exportar-en-mando-y-movil",
+      "heading": "Cómo extraer los archivos .TXT en DJI RC 2, Android e iOS",
+      "level": 2,
+      "paragraphs": [
+        "El método más sencillo es la sincronización en la nube: abre DJI Fly, ve a Perfil > Más (arriba a la derecha) > Sincronizar registros de vuelo y selecciona 'Todo'. Esto sube tus vuelos a los servidores de DJI y permite que servicios conectados los descarguen automáticamente.",
+        "Si necesitas los archivos locales en tu ordenador sin pasar por la nube, el procedimiento varía según el dispositivo:"
+      ],
+      "bullets": [
+        "DJI RC / DJI RC 2: conecta el mando al PC por USB-C, desliza la barra superior del mando para elegir 'Transferencia de archivos' y navega a Android > data > dji.go.v5 > files > FlightRecord.",
+        "iPhone / iPad (iOS): conecta el iPhone al ordenador, abre Finder (Mac) o iTunes/Dispositivos Apple (Windows), entra en la pestaña Archivos, selecciona DJI Fly y arrastra la carpeta FlightRecord a tu escritorio.",
+        "Android (con móvil): abre el gestor de archivos del teléfono o conecta por USB y busca la ruta Android/data/dji.go.v5/files/FlightRecord (en Android 13/14 puede requerir un gestor compatible como FV File Explorer)."
+      ]
+    },
+    {
+      "id": "como-analizar-logs-en-airdata",
+      "heading": "Cómo leer e interpretar tus logs con Airdata UAV o PhantomHelp",
+      "level": 2,
+      "paragraphs": [
+        "Los archivos .TXT originales están codificados en formato binario y no se pueden abrir con el Bloc de notas. Para visualizarlos en gráficas comprensibles, existen plataformas gratuitas y seguras como Airdata UAV (airdata.com) o el visor web de PhantomHelp.",
+        "Al subir un registro, verás el trazado exacto sobre mapa satelital, un reproductor con la posición de los sticks en cada segundo y pestañas críticas de diagnóstico: salud de batería (desviación de voltaje por celda bajo carga), calidad de la señal de radio (RSSI) y avisos de viento fuerte que quizás pasaste por alto durante el vuelo."
+      ],
+      "callout": {
+        "label": "Libro de vuelos automático para operadores",
+        "text": "En España y Latinoamérica, los operadores profesionales deben llevar un registro de horas de vuelo y mantenimiento. Airdata permite exportar resúmenes en PDF o CSV válidos para tus auditorías operacionales."
+      }
+    },
+    {
+      "id": "errores-comunes-al-perder-dron",
+      "heading": "Qué hacer inmediatamente si pierdes el dron en vuelo",
+      "level": 2,
+      "paragraphs": [
+        "Si el dron aterriza de emergencia en un bosque o desaparece de la vista, no apagues ni desinstales la aplicación DJI Fly y no sobrescribas los datos. Entra inmediatamente en Perfil > Buscar mi dron para consultar las últimas coordenadas GPS registradas y reproducir la caché de vídeo.",
+        "Si decides tramitar un parte de extravío con el fabricante, sincroniza primero todos los registros de vuelo en la nube mediante Wi-Fi; sin ese registro sincronizado, ningún servicio técnico aceptará una reclamación de garantía por fallo en vuelo."
+      ],
+      "callout": {
+        "label": "Precaución con la privacidad al compartir logs",
+        "text": "Un archivo FlightRecord contiene las coordenadas GPS exactas de tu casa si despegaste desde tu jardín. Si pides ayuda en foros públicos, utiliza visores que permitan ocultar las coordenadas iniciales o comparte solo capturas de las gráficas."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Herramientas útiles para gestionar tus registros de vuelo",
+    "paragraphs": [
+      "Mantén siempre una tarjeta microSD fiable en tu mando con pantalla y configura una cuenta gratuita en Airdata UAV vinculada a tu cuenta DJI; así tendrás respaldo histórico de todas tus baterías, horas de vuelo y alertas preventivas antes de que una celda falle en el aire."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto espacio ocupan los registros de vuelo?",
+      "answer": "Muy poco. Cada archivo .TXT de un vuelo de 20 minutos ocupa entre 500 KB y 2 MB. En cambio, la caché de vídeo en baja resolución que se guarda en el móvil o mando puede ocupar varios gigabytes si no configuras un límite automático de caché en los ajustes."
+    },
+    {
+      "question": "¿Se guardan los registros de vuelo si vuelo sin internet?",
+      "answer": "Sí. El mando o el teléfono graban el archivo .TXT localmente en cada vuelo aunque estés en modo avión o sin cobertura en mitad de la montaña. Cuando vuelvas a tener Wi-Fi, podrás sincronizarlos con la nube."
+    },
+    {
+      "question": "¿Puedo ver los archivos .DAT internos del dron en casa?",
+      "answer": "En los drones DJI modernos (Mini 3, Mini 4 Pro, Air 3, Mavic 3), los archivos .DAT internos del fuselaje están cifrados por el fabricante y solo pueden ser descifrados por el servicio técnico oficial. Para análisis de usuario se utilizan siempre los archivos .TXT del mando."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-imprescindibles-dron",
+    "accesorios-sunnylife-startrc-drones",
+    "mando-dji-rc-2-vs-dji-rc-n2",
+    "mejores-helices-landing-pad-protectores-dron",
+    "mejores-baterias-cargadores-hubs-drones"
+  ]
+}

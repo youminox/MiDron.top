@@ -1,0 +1,261 @@
+{
+  "id": 89,
+  "slug": "bateria-hub-triple-dji-neo",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "baterias-carga-energia",
+  "title": "Batería y Centro de Carga Bidireccional Triple DJI Neo: Análisis",
+  "metaDescription": "Análisis técnico de Batería DJI Neo: cámara, autonomía real, peso y comparativa frente a Hub Carga Triple DJI Neo en Amazon España y USA/Latam.",
+  "primaryKeyword": "bateria dji neo hub carga",
+  "secondaryKeywords": [
+    "batería dji neo",
+    "hub carga triple dji neo",
+    "anker nano ii 65w",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en bateria dji neo hub carga con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "Batería DJI Neo",
+    "Hub Carga Triple DJI Neo",
+    "Anker Nano II 65W"
+  ],
+  "droneSpecBadge": {
+    "category": "Energía y Carga para DJI Neo",
+    "weight": "45 g por batería (135 g dron completo)",
+    "camera": "Compatible con DJI Neo (4K 30fps)",
+    "flightTime": "18 min nominales (13–15 min reales)",
+    "regulationAlert": "Li-ion 2S de 10.5 Wh (apto para equipaje de mano en cabina sin restricciones especiales)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "wordCount": 1765,
+  "readTime": "9 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Ampliar la autonomía del DJI Neo exige prácticamente comprar baterías adicionales y el Centro de Carga Bidireccional Triple oficial, ya que una sola batería ofrece unos 14 minutos reales de vuelo. El hub de DJI carga tres baterías en paralelo en apenas 60 minutos usando un cargador USB-C Power Delivery de 45W a 65W (como el Anker Nano II 65W), reduciendo a un tercio el tiempo de espera frente a cargar dentro del propio dron.",
+  "comparisonTable": {
+    "caption": "Comparativa de opciones de energía y carga para DJI Neo en Amazon",
+    "headers": [
+      "Producto",
+      "Capacidad / Potencia",
+      "Tiempo de Carga (3 bat.)",
+      "Carga en Paralelo",
+      "Peso"
+    ],
+    "rows": [
+      [
+        "Batería de Vuelo Inteligente DJI Neo",
+        "1435 mAh / 10.5 Wh (7.3 V)",
+        "~50 min (dentro del dron)",
+        "No (1 a la vez en dron)",
+        "45 g"
+      ],
+      [
+        "Hub de Carga Bidireccional DJI Neo",
+        "Entrada USB-C hasta 45W (15V/3A)",
+        "~60 min (las 3 a la vez)",
+        "Sí (con cargador >=45W)",
+        "96 g"
+      ],
+      [
+        "Cargador Anker Nano II 65W GaN",
+        "65W USB-C PD 3.0 / PPS",
+        "Alimenta el Hub a máxima vel.",
+        "Compatible con Hub Triple",
+        "112 g"
+      ],
+      [
+        "Carga directa USB-C en DJI Neo",
+        "Máximo 15W (5V/3A)",
+        "~150 min (cambiando una a una)",
+        "No",
+        "N/A"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Batería DJI Neo",
+      "badge": "Repuesto Oficial Obligatorio",
+      "bestFor": "Propietarios del DJI Neo edición estándar que solo traen una batería en la caja",
+      "category": "Batería Inteligente Li-ion 2S",
+      "flightTime": "18 min nominales (13–15 min reales)",
+      "cameraSpec": "N/A (Accesorio de energía)",
+      "rangeSpec": "N/A",
+      "weightClass": "45 g",
+      "priceRange": "39–45 EUR / USD",
+      "keySpecs": [
+        "Química Li-ion 2S de 1435 mAh y 10.5 Wh (7.3 V)",
+        "Peso exacto de 45 gramos para mantener el Neo en 135 g",
+        "Autodescarga inteligente automática para proteger celdas",
+        "Encaje magnético con pestillo mecánico rápido en la base"
+      ],
+      "pros": [
+        "Ligereza extrema y montaje en un segundo sin cables",
+        "Gestión térmica y electrónica BMS oficial de DJI",
+        "Apta para viajar en cabina en cualquier aerolínea (10.5 Wh)"
+      ],
+      "cons": [
+        "Autonomía individual justa si grabas con seguimiento activo y viento",
+        "La carga dentro del propio dron está limitada a 15W"
+      ],
+      "analysis": "El DJI Neo sorprende por su portabilidad de 135 gramos, pero esa miniaturización limita su batería a 1435 mAh (10.5 Wh). En uso real, entre despegue, seguimiento AI Tracking y retorno con margen de seguridad, cada batería brinda entre 13 y 15 minutos efectivos. Quien compra la versión básica con una sola batería comprueba rápidamente que el tiempo de vuelo se agota antes de terminar una ruta o sesión de fotos. Comprar al menos una o dos baterías inteligentes oficiales adicionales es la mejora más rentable para el Neo, ya que garantiza la lectura exacta de telemetría en DJI Fly y evita fallos de compatibilidad tras actualizaciones de firmware.",
+      "queryES": "Bateria DJI Neo oficial",
+      "queryUS": "DJI Neo Intelligent Flight Battery"
+    },
+    {
+      "name": "Hub Carga Triple DJI Neo",
+      "badge": "Carga 3 en 60 Minutos",
+      "bestFor": "Quienes tienen 2 o 3 baterías y quieren cargarlas simultáneamente antes de salir a volar",
+      "category": "Centro de Carga Bidireccional",
+      "flightTime": "Carga 3 baterías en ~60 min",
+      "cameraSpec": "Función Power Bank USB-C",
+      "rangeSpec": "Entrada USB-C hasta 45W",
+      "weightClass": "96 g",
+      "priceRange": "35–42 EUR / USD",
+      "keySpecs": [
+        "Carga simultánea real de hasta 3 baterías (con fuente >=45W)",
+        "Modo bidireccional para usar las baterías como Power Bank del móvil",
+        "LEDs indicadores individuales de nivel de carga",
+        "Diseño compacto que protege los contactos en la mochila"
+      ],
+      "pros": [
+        "Carga las 3 baterías a la vez en 60 min (no secuencial como otros hubs)",
+        "Sirve de estuche protector ordenado para las tres celdas"
+      ],
+      "cons": [
+        "No incluye el adaptador de pared USB-C de 45W/65W en la caja"
+      ],
+      "analysis": "A diferencia de los hubs secuenciales de modelos anteriores, el Centro de Carga Bidireccional del DJI Neo carga las tres baterías simultáneamente en unos 60 minutos cuando se alimenta con un cargador USB-C PD de 45W o superior. Si usas un cargador convencional de 18W o 30W, el hub sigue funcionando pero prioriza la batería con mayor carga o reduce la velocidad. Además, permite almacenar de forma segura las tres celdas en la mochila y extraer energía hacia el teléfono en una emergencia. Es el complemento indispensable en cuanto sumas más de una batería.",
+      "queryES": "Centro de carga bidireccional DJI Neo",
+      "queryUS": "DJI Neo Two-Way Charging Hub"
+    },
+    {
+      "name": "Anker Nano II 65W",
+      "badge": "Fuente USB-C Recomendada",
+      "bestFor": "Exprimir la máxima velocidad de carga simultánea del Hub Triple DJI Neo",
+      "category": "Cargador de Pared GaN PD",
+      "flightTime": "Potencia máxima 65W",
+      "cameraSpec": "N/A",
+      "rangeSpec": "USB-C PD 3.0 + PPS",
+      "weightClass": "112 g",
+      "priceRange": "30–40 EUR / USD",
+      "keySpecs": [
+        "Tecnología GaN II ultracompacta que reduce el calentamiento",
+        "Entrega 65W estables (perfil 15V/3A requerido por el hub DJI)",
+        "Compatible también con mando DJI RC 2, móviles y portátiles",
+        "Protección contra sobretensión y control de temperatura"
+      ],
+      "pros": [
+        "Saca el 100% de velocidad al Centro de Carga Triple del Neo",
+        "Tamaño diminuto ideal para llevar en el mismo estuche de viaje"
+      ],
+      "cons": [
+        "Tiene un único puerto USB-C (existe versión de 3 puertos si cargas mando a la vez)"
+      ],
+      "analysis": "Tanto el hub oficial como la mayoría de accesorios modernos de DJI prescinden del transformador de pared en la caja. El Anker Nano II 65W resuelve este vacío ofreciendo entrega de potencia estable en el perfil de 15V/3A que exige el Hub Triple del DJI Neo para activar la carga simultánea en 60 minutos. Gracias a su arquitectura GaN, ocupa menos espacio que un cargador antiguo de portátil y te sirve en viaje para recargar también las gafas Goggles N3, el mando RC-N3 o tu propio teléfono.",
+      "queryES": "Anker Nano II 65W USB-C",
+      "queryUS": "Anker Nano II 65W GaN charger"
+    }
+  ],
+  "sections": [
+    {
+      "id": "autonomia-real-dji-neo",
+      "heading": "Por Qué una Sola Batería Se Queda Corta en el DJI Neo",
+      "level": 2,
+      "paragraphs": [
+        "DJI anuncia 18 minutos de vuelo para el Neo sin protectores de hélices (y 17 minutos con ellos instalados). En la práctica, el dron incorpora protectores fijos que rara vez conviene desmontar y suele volar con seguimiento automático ActiveTrack o grabando en 4K a 30 fps. En esas condiciones reales, el aviso de batería baja para el aterrizaje automático salta alrededor del minuto 13 o 14.",
+        "Si compraste el paquete básico sin mando (Standard) para ahorrar dinero, esperar 50 minutos conectado a un cable cada vez que quieres volar un cuarto de hora corta por completo la experiencia. Contar con tres baterías te da unos 40–45 minutos reales de grabación continua en cada salida."
+      ]
+    },
+    {
+      "id": "como-funciona-hub-triple",
+      "heading": "Carga Simultánea Real vs Carga en el Dron: Diferencias Clave",
+      "level": 2,
+      "paragraphs": [
+        "Cargar la batería insertada dentro del fuselaje del DJI Neo limita la potencia de entrada a 5V/3A (15W máximo), lo que tarda unos 50 minutos por unidad. Si tienes tres baterías y no dispones del hub, tardarías dos horas y media en dejarlas listas cambiando una por una.",
+        "El Centro de Carga Bidireccional Triple cambia las reglas: al conectarlo a un cargador Power Delivery de 45W o 65W (perfil 15V/3A), distribuye la energía para cargar las tres baterías en paralelo en aproximadamente 60 minutos totales. Si conectas una fuente de menor potencia (entre 15W y 30W), el sistema cambia automáticamente a carga secuencial empezando por la batería que tenga más porcentaje."
+      ],
+      "bullets": [
+        "Con cargador >= 45W PD: carga 3 baterías a la vez en ~60 min.",
+        "Con cargador 30W PD: carga 2 baterías primero y luego la tercera (~95 min).",
+        "Dentro del cuerpo del dron (máx. 15W): ~50 min por cada batería."
+      ]
+    },
+    {
+      "id": "modo-power-bank-almacenamiento",
+      "heading": "Función Bidireccional y Cuidado de Celdas Li-ion",
+      "level": 2,
+      "paragraphs": [
+        "El apellido 'bidireccional' del hub de DJI significa que puedes pulsar el botón lateral para invertir el flujo de energía y usar las baterías del Neo como batería externa (Power Bank) para cargar tu smartphone o la emisora RC-N3 en mitad del campo. Ten en cuenta que solo conviene hacerlo cuando hayas terminado de volar.",
+        "A diferencia de las LiPo tradicionales de drones grandes, las baterías del DJI Neo utilizan celdas de iones de litio (Li-ion) de 1435 mAh. Soportan mejor las descargas frecuentes, pero siguen degradándose si se guardan al 100% durante semanas bajo calor intenso. Si no vas a volar en más de diez días, descarga o vuela las baterías hasta dejarlas en torno al 50–60% (dos LEDs encendidos)."
+      ],
+      "callout": {
+        "type": "tip",
+        "label": "Ahorra Comprando el Kit o Pack",
+        "text": "Si todavía no has comprado el DJI Neo, el Fly More Combo incluye 3 baterías, el Hub Triple y la emisora RC-N3 por un precio muy inferior a adquirir cada pieza suelta en Amazon."
+      }
+    },
+    {
+      "id": "compatibilidad-cargadores-pd",
+      "heading": "Qué Cargador USB-C Necesitas (y Cuáles No Funcionan Bien)",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios conectan el hub a un cargador antiguo de teléfono de 10W o al puerto USB de un ordenador y se sorprenden de que tarde tres horas en cargar. El secreto está en el protocolo USB Power Delivery (PD) y el voltaje de 15V.",
+        "Asegúrate de que el adaptador que compres especifique en su etiqueta '15V ⎓ 3A' (45W) o '65W PD' (como el Anker Nano II 65W o el cargador oficial DJI 65W). Evita cargadores propietarios de teléfonos que solo alcanzan alta potencia con protocolos cerrados (como SuperVOOC o TurboCharge) si no certifican Power Delivery estándar."
+      ],
+      "callout": {
+        "type": "info",
+        "label": "Viajar en Avión con Baterías del Neo",
+        "text": "Cada batería del DJI Neo tiene 10.5 Wh de energía, muy por debajo del límite de 100 Wh de la IATA. Puedes llevar varias en tu equipaje de mano en cabina sin necesidad de permisos especiales."
+      }
+    },
+    {
+      "id": "errores-frecuentes-carga-neo",
+      "heading": "Errores Frecuentes al Cargar el DJI Neo con Baterías Externas",
+      "level": 2,
+      "paragraphs": [
+        "Al usar el Hub Triple en exteriores conectado a una Power Bank portátil, comprueba que la batería externa disponga de salida USB-C PD de al menos 45W (muchas Power Banks antiguas solo entregan 18W por puerto USB-A). Si conectas un cable USB-A a USB-C barato, el hub limitará la carga a una sola batería cada vez.",
+        "También es recomendable dejar enfriar la batería durante unos cinco minutos después de aterrizar antes de insertarla en el hub de carga rápida: el sistema BMS de DJI retrasa automáticamente el inicio de la carga si detecta que las celdas superan los 40 °C."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de Compra: Qué Combinación Elegir Según tu DJI Neo",
+    "paragraphs": [
+      "Si tienes el DJI Neo básico (1 batería), la compra más inteligente es añadir 2 baterías oficiales junto con el Centro de Carga Bidireccional Triple. Si ya tienes un cargador de portátil moderno USB-C de 65W, podrás aprovecharlo perfectamente con el hub; si no, suma el Anker Nano II 65W al pedido para no quedarte limitado a carga lenta.",
+      "Evita baterías genéricas de terceros sin certificación para el DJI Neo: las actualizaciones periódicas de firmware en la app DJI Fly suelen bloquear celdas no originales o impedir la lectura precisa del porcentaje restante en vuelo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tarda en cargar el Hub Triple del DJI Neo?",
+      "answer": "Con un cargador USB-C Power Delivery de 45W o 65W (perfil 15V/3A), el Centro de Carga Bidireccional carga tres baterías vacías simultáneamente en aproximadamente 60 minutos."
+    },
+    {
+      "question": "¿Puedo usar un cargador de portátil o de móvil para el Hub del DJI Neo?",
+      "answer": "Sí, siempre que sea un cargador USB-C compatible con el estándar Power Delivery (PD). Si entrega 45W o más cargará las tres baterías a la vez; si es de 20W o 30W funcionará correctamente pero tardará más tiempo."
+    },
+    {
+      "question": "¿Cuántos minutos reales dura una batería del DJI Neo?",
+      "answer": "Aunque DJI especifica hasta 18 minutos en laboratorio, en vuelos reales al aire libre grabando vídeo y con margen de aterrizaje seguro obtendrás entre 13 y 15 minutos por batería."
+    },
+    {
+      "question": "¿El Hub Triple del DJI Neo sirve para cargar la batería mientras está puesta en el dron?",
+      "answer": "No, las baterías deben extraerse del dron e insertarse en las tres ranuras del hub. Si quieres cargar sin sacar la batería, conecta el cable USB-C directamente al puerto trasero del DJI Neo (máximo 15W)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baterias-cargadores-hubs-drones",
+    "bateria-inteligente-dji-mini-4-pro-mini-3",
+    "centro-carga-bidireccional-dji-mini-4-pro",
+    "mejores-estaciones-energia-bolsas-lipo-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

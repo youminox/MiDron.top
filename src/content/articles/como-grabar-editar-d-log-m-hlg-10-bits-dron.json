@@ -1,0 +1,226 @@
+{
+  "id": 44,
+  "slug": "como-grabar-editar-d-log-m-hlg-10-bits-dron",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-optica-tarjetas-sd",
+  "title": "Cómo Exponer y Etalonar D-Log M y HLG de 10 Bits Paso a Paso (DaVinci y CapCut)",
+  "metaDescription": "Guía práctica en español sobre como usar d log m hlg dron: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "como usar d log m hlg dron",
+  "secondaryKeywords": [
+    "dji mini 4 pro",
+    "dji air 3s",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre como usar d log m hlg dron para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Mini 4 Pro",
+    "DJI Air 3S"
+  ],
+  "droneSpecBadge": {
+    "category": "Color y Postproducción 10 Bits",
+    "weight": "Profundidad: 10 bits (1,07 mil millones de colores)",
+    "camera": "Perfiles: D-Log M (plano) vs HLG (HDR)",
+    "flightTime": "Exposición: +0,3 a +0,7 EV (ETTR moderado)",
+    "regulationAlert": "Grabar en 10 bits requiere tarjetas microSD U3/V30 reales para soportar bitrates de 130–150 Mbps."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "wordCount": 1736,
+  "readTime": "9 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para grabar en D-Log M o HLG de 10 bits sin arruinar la imagen, debes exponer en modo Manual protegiendo las altas luces mediante el histograma (entre +0,3 y +0,7 EV sin recortar blancos), bloquear el balance de blancos en Kelvin y usar filtros ND para respetar la regla de 180°. En edición, aplica primero la LUT oficial Rec.709 de DJI en DaVinci Resolve o CapCut y ajusta contraste y saturación después.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre perfil Normal (8 bits), D-Log M (10 bits) y HLG (10 bits)",
+    "headers": [
+      "Perfil de color",
+      "Profundidad",
+      "Rango dinámico",
+      "Requiere LUT en edición",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Normal (Rec.709)",
+        "8 bits (16,7 M colores)",
+        "Estándar",
+        "No (listo para publicar)",
+        "Entrega rápida en redes sin edición"
+      ],
+      [
+        "D-Log M",
+        "10 bits (1,07 B colores)",
+        "Alto (curva logarítmica suave)",
+        "Sí (LUT oficial a Rec.709)",
+        "Etalonaje cinematográfico en DaVinci / Premiere"
+      ],
+      [
+        "HLG (Hybrid Log-Gamma)",
+        "10 bits (1,07 B colores)",
+        "Muy alto en luces altas",
+        "Opcional (compatible HDR/Rec.709)",
+        "Pantallas HDR, atardeceres y nieve brillante"
+      ],
+      [
+        "D-Log (Pro / Mavic 3)",
+        "10 bits (1,07 B colores)",
+        "Máximo (curva logarítmica pura)",
+        "Sí (Color Space Transform)",
+        "Producción comercial y cine profesional"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "10 Bits Sub-250g",
+      "bestFor": "Creadores que buscan grabar en D-Log M y HLG 4K/60fps en un dron ligero sin restricciones de peso",
+      "category": "Dron Ultraligero 4K 10 Bits",
+      "flightTime": "34 minutos nominales",
+      "cameraSpec": "Sensor CMOS 1/1.3\" 4K/60fps HDR y 4K/100fps",
+      "rangeSpec": "Transmisión O4 hasta 20 km (FCC) / 10 km (CE)",
+      "weightClass": "< 249 g (Clase C0)",
+      "priceRange": "799 € / 759 $",
+      "keySpecs": [
+        "Grabación interna en D-Log M y HLG de 10 bits con códec H.265 a 150 Mbps",
+        "Sensor CMOS de 1/1.3 pulgadas con doble ISO nativo para escenas nocturnas limpias",
+        "Asistente de visualización de color en pantalla (Color Display Assist) en el mando",
+        "Detección omnidireccional de obstáculos para vuelos lentos de precisión"
+      ],
+      "pros": [
+        "Permite igualar el color fácilmente con cámaras mirrorless Sony o Canon",
+        "El perfil D-Log M evita el banding en degradados de cielo azul y atardeceres"
+      ],
+      "cons": [
+        "Apertura fija f/1.7 que exige filtros ND durante el día",
+        "Algunas apps móviles básicas no previsualizan bien el archivo H.265 de 10 bits"
+      ],
+      "analysis": "El DJI Mini 4 Pro democratizó la grabación real en 10 bits por debajo de los 250 gramos. Al capturar más de mil millones de tonos cromáticos frente a los 16,7 millones de un archivo de 8 bits, permite recuperar detalles en nubes brillantes o sombras densas sin que aparezcan bandas escalonadas (banding) en el cielo. Además, incluye la opción Color Display Assist directamente en la app DJI Fly, lo que aplica una previsualización Rec.709 en el monitor mientras graba el archivo plano D-Log M en la microSD, facilitando enormemente la exposición correcta en exteriores.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    },
+    {
+      "name": "DJI Air 3S",
+      "badge": "Máximo Rango Dinámico",
+      "bestFor": "Videógrafos exigentes que necesitan 14 pasos de rango dinámico y teleobjetivo 70 mm en 10 bits",
+      "category": "Dron Semiprofesional Doble Cámara",
+      "flightTime": "45 minutos nominales",
+      "cameraSpec": "Sensor 1\" 24 mm + Tele 1/1.3\" 70 mm (4K/60fps HDR)",
+      "rangeSpec": "Transmisión O4 hasta 20 km (FCC) / 10 km (CE)",
+      "weightClass": "724 g (Clase C1)",
+      "priceRange": "1.099 € / 1.099 $",
+      "keySpecs": [
+        "Sensor principal CMOS de 1 pulgada con hasta 14 pasos de rango dinámico en D-Log M",
+        "Teleobjetivo medio de 70 mm (3x) también compatible con D-Log M y HLG de 10 bits",
+        "42 GB de almacenamiento interno de alta velocidad además de ranura microSD",
+        "Sensores LiDAR frontales para vuelos seguros en entornos con poca luz"
+      ],
+      "pros": [
+        "Consistencia de color sobresaliente entre la cámara angular de 24 mm y la tele de 70 mm",
+        "Resiste vientos de hasta 12 m/s manteniendo planos estables para etalonaje"
+      ],
+      "cons": [
+        "Peso de 724 g (Clase C1) que requiere formación A1/A3 en Europa",
+        "Los archivos H.265 4K/60fps de 10 bits requieren un ordenador moderno para editar fluido"
+      ],
+      "analysis": "Si buscas exprimir al máximo el flujo de trabajo de 10 bits, el DJI Air 3S marca la diferencia gracias a su sensor principal de 1 pulgada y a la paridad cromática con su cámara teleobjetivo de 70 mm. Sus 14 pasos de rango dinámico en D-Log M manejan contraluces extremos al amanecer o en entornos urbanos sin empastar las sombras. En DaVinci Resolve, los archivos del Air 3S toleran ajustes agresivos de temperatura de color y curvas de contraste sin romper el grano ni generar artefactos de compresión en el agua o el follaje.",
+      "queryES": "DJI Air 3S",
+      "queryUS": "DJI Air 3S"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-d-log-m-y-hlg",
+      "heading": "Diferencias reales entre D-Log M y HLG de 10 bits",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos perfiles graban a 10 bits de profundidad de color en códec H.265, su comportamiento técnico es muy distinto. D-Log M es una curva logarítmica modificada por DJI que aplana el contraste y reduce la saturación de fábrica para comprimir más información tonal en luces y sombras. El archivo original se ve lavado y grisáceo, por lo que requiere obligatoriamente aplicar una LUT o corrección de color antes de publicarlo.",
+        "HLG (Hybrid Log-Gamma), en cambio, es un estándar de alto rango dinámico (HDR) diseñado para reproducirse directamente en televisores y móviles compatibles con pantallas HDR sin necesidad de LUTs complejas. Si editas en proyectos estándar Rec.709 (YouTube, Instagram o clientes comerciales), D-Log M te ofrece mayor control creativo; si quieres archivos HDR vibrantes con menos trabajo de edición, HLG es la mejor elección."
+      ]
+    },
+    {
+      "id": "como-exponer-en-vuelo",
+      "heading": "Cómo exponer D-Log M y HLG correctamente en vuelo",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno al pasar a un perfil plano de 10 bits es confiar en el modo Automático o subexponer por miedo a quemar el cielo. Activa siempre el histograma en pantalla y el aviso de sobreexposición (cebras). En D-Log M conviene exponer ligeramente hacia la derecha (ETTR: +0,3 o +0,7 EV), manteniendo el histograma alejado del borde izquierdo para no generar ruido en las sombras, pero sin que las altas luces toquen la pared derecha.",
+        "Bloquea el balance de blancos (WB) en manual usando grados Kelvin (por ejemplo, 5500K–5800K a plena luz del día o 4500K–6500K según el atardecer). Si dejas el WB en automático mientras el dron gira, la cámara cambiará la temperatura de color a mitad del plano y arruinará la continuidad en edición."
+      ],
+      "bullets": [
+        "ISO base: mantén el ISO al mínimo nativo (100 en la mayoría de modelos DJI en D-Log M; 400 o superior si lo exige el perfil nocturno).",
+        "Velocidad de obturación: usa filtros ND (ND16, ND32, ND64) para fijar el obturador al doble de los fps (ej. 1/60 s para 30 fps).",
+        "Color Display Assist: actívalo en el mando para previsualizar contraste real mientras grabas en plano."
+      ]
+    },
+    {
+      "id": "flujo-davinci-resolve",
+      "heading": "Paso a paso para etalonar D-Log M en DaVinci Resolve",
+      "level": 2,
+      "paragraphs": [
+        "Descarga gratuitamente la LUT oficial de DJI ('D-Log M to Rec.709') desde la web oficial de soporte de tu modelo de dron e instálala en la carpeta de LUTs de DaVinci Resolve. Una vez en la pestaña Color, crea una estructura sencilla de tres nodos en serie para no perder rango dinámico antes de tiempo.",
+        "En el primer nodo, realiza la corrección primaria básica (exposición, temperatura de color y equilibrio de blancos) antes de transformar el espacio de color. En el segundo nodo, aplica la LUT oficial 'DJI D-Log M to Rec.709' con una intensidad del 80% al 100%. En el tercer nodo, afina las curvas de contraste, recupera ligeramente las altas luces si la LUT las ha comprimido en exceso y añade un toque sutil de nitidez o saturación selectiva en cielos y vegetación."
+      ],
+      "callout": {
+        "label": "Versión gratuita vs Studio de DaVinci",
+        "text": "En Windows, la versión gratuita de DaVinci Resolve puede presentar limitaciones con ciertos archivos H.265 de 10 bits 4:2:0 si no tienes instalada la extensión HEVC de Microsoft o si grabas en 4:2:2. En macOS Apple Silicon (M1/M2/M3/M4) la aceleración por hardware decodifica 10 bits de forma fluida incluso en la versión gratuita."
+      }
+    },
+    {
+      "id": "flujo-capcut-edicion-rapida",
+      "heading": "Cómo editar D-Log M y HLG rápido en CapCut (PC y móvil)",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas un ordenador de estudio para aprovechar los 10 bits en redes sociales. CapCut Desktop (y la app móvil en dispositivos compatibles) permite importar archivos .cube personalizados en el panel 'Ajustes > LUT'. Carga ahí la LUT oficial de DJI a Rec.709 y guárdala en tus favoritos para aplicarla con un solo clic.",
+        "Si editas HLG en CapCut y notas que el vídeo se ve demasiado brillante o lavado al exportarlo en estándar SDR, entra en 'Ajustes del proyecto > Espacio de color' y asegúrate de seleccionar Rec.709 (SDR) activando la conversión automática de HDR a SDR si está disponible, o reduce manualmente las luces altas (-20) y sube el contraste (+15)."
+      ]
+    },
+    {
+      "id": "errores-comunes-10-bits",
+      "heading": "Errores frecuentes que destruyen la calidad de 10 bits",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común es aplicar dos veces la transformación de color: activar la grabación en HLG, exportar en SDR y encima aplicar una LUT diseñada para D-Log M. Cada perfil posee su propia curva matemática y mezclar LUTs produce pieles anaranjadas, sombras empastadas y colores artificiales.",
+        "Otro error habitual es olvidar ajustar la nitidez y reducción de ruido en cámara. Si tu dron permite personalizar estilo en modo D-Log M, deja la nitidez en 0 o -1 para evitar halos digitales artificiales alrededor de ramas y edificios, añadiendo el enfoque fino al final de la edición."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Configuración recomendada de exportación para YouTube e Instagram",
+    "paragraphs": [
+      "Una vez completado el etalonaje en Rec.709, exporta tus vídeos en códec H.265 (HEVC) o H.264 de alta calidad. Para YouTube 4K (3840x2160), utiliza un bitrate constante o variable de entre 45 Mbps y 65 Mbps para que la compresión de la plataforma no destruya el detalle fino del agua o los bosques.",
+      "Para Instagram Reels o TikTok en formato vertical (1080x1920), exporta a 30 fps o 60 fps con un bitrate de 15–20 Mbps en espacio de color Rec.709 Gamma 2.4 o sRGB para evitar cambios bruscos de brillo al subir el archivo desde el teléfono."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre D-Log y D-Log M?",
+      "answer": "D-Log (disponible en gamas Mavic 3 Pro o Inspire) es una curva logarítmica pura con mayor rango dinámico que requiere gestión de color avanzada (Color Space Transform). D-Log M (Mini 4 Pro, Air 3, Avata 2) es una curva semi-logarítmica más fácil de etalonar con una simple LUT a Rec.709."
+    },
+    {
+      "question": "¿Necesito filtros ND obligatoriamente para grabar en D-Log M?",
+      "answer": "No son obligatorios para que funcione el perfil de color, pero sí imprescindibles para grabar cine fluido a 24 o 30 fps. Sin un filtro ND16 o ND32 a plena luz del día, la velocidad de obturación subirá a 1/1000 s y el movimiento se verá entrecortado."
+    },
+    {
+      "question": "¿Por qué mis vídeos en D-Log M tienen mucho ruido en las sombras?",
+      "answer": "Ocurre cuando subexpones el plano en vuelo. Al subir la exposición en postproducción para recuperar zonas oscuras, amplificas el ruido del sensor. Expón siempre mirando el histograma (+0,3 a +0,7 EV) y usa el ISO nativo más bajo posible."
+    },
+    {
+      "question": "¿Es mejor HLG o D-Log M si edito rápido en el móvil?",
+      "answer": "Si editas rápido en el teléfono sin querer cargar LUTs externas, HLG ofrece mayor rango dinámico que el modo Normal y se adapta bien con ajustes básicos de contraste, aunque D-Log M sigue siendo más versátil si importas la LUT oficial en CapCut o Lightroom/VN."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-nd-polarizados-drones",
+    "mejores-tarjetas-microsd-drones-4k",
+    "filtros-freewell-drones-dji",
+    "filtros-kf-concept-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

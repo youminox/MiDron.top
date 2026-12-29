@@ -1,0 +1,249 @@
+{
+  "id": 159,
+  "slug": "dji-fpv-combo-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "drones-fpv-inmersivos",
+  "title": "DJI FPV Combo: Análisis de Velocidad 140 km/h y Modo Manual Acro",
+  "metaDescription": "Análisis técnico de DJI FPV Combo: cámara, autonomía real, peso y comparativa frente a DJI Avata 2 en Amazon España y USA/Latam.",
+  "primaryKeyword": "dji fpv combo opiniones",
+  "secondaryKeywords": [
+    "dji fpv combo",
+    "dji avata 2",
+    "dji fpv remote controller 3",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en dji fpv combo opiniones con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "DJI FPV Combo",
+    "DJI Avata 2",
+    "DJI FPV Remote Controller 3"
+  ],
+  "droneSpecBadge": {
+    "category": "FPV Híbrido Alta Velocidad",
+    "weight": "795 g (Sin marcado de clase C)",
+    "camera": "CMOS 1/2,3\" 4K 60fps | Gimbal 1 eje + RockSteady",
+    "flightTime": "20 min nominales (12–15 min en vuelo rápido)",
+    "regulationAlert": "Vuelo con gafas FPV exige observador VLOS obligatorio. Sin etiqueta C, en UE vuela en A3 lejos de personas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "wordCount": 1635,
+  "readTime": "8 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El DJI FPV Combo es un dron híbrido único capaz de acelerar de 0 a 100 km/h en 2 segundos y alcanzar 140 km/h en modo Manual (Acro), manteniendo a la vez GPS, botón de freno de emergencia y retorno a casa (RTH). Aunque ha sido superado en portabilidad, calidad de cámara y resistencia a golpes por el DJI Avata 2 para interiores y planos cercanos, el DJI FPV sigue siendo más rápido en persecuciones abiertas en montaña o circuitos.",
+  "comparisonTable": {
+    "caption": "DJI FPV Combo frente a DJI Avata 2 y mando FPV moderno en Amazon",
+    "headers": [
+      "Modelo",
+      "Velocidad Máxima",
+      "Cámara / Estabilización",
+      "Resistencia a Golpes",
+      "Peso"
+    ],
+    "rows": [
+      [
+        "DJI FPV Combo",
+        "140 km/h (Modo Manual)",
+        "1/2,3\" 4K60 (RockSteady)",
+        "Brazos expuestos frágiles",
+        "795 g"
+      ],
+      [
+        "DJI Avata 2",
+        "97 km/h (Modo Manual)",
+        "1/1,3\" 4K60 HDR + D-Log M 10 bits",
+        "Conductos integrados muy robustos",
+        "377 g"
+      ],
+      [
+        "DJI FPV Remote Controller 3",
+        "N/A (Emisora Acro)",
+        "OcuSync O4 (antenas internas)",
+        "Diseño compacto para Goggles 3",
+        "240 g"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI FPV Combo",
+      "badge": "Protagonista Velocidad 140 km/h",
+      "bestFor": "Persecuciones de coches, motos o descenso de montaña en espacios abiertos",
+      "category": "Dron FPV Híbrido RTF",
+      "flightTime": "20 min nominales (12–15 min reales)",
+      "cameraSpec": "1/2,3\" 12 MP | 4K 60fps (120 Mbps) | RockSteady",
+      "rangeSpec": "OcuSync O3 (Goggles V2) hasta 10 km FCC / 6 km CE",
+      "weightClass": "795 g",
+      "priceRange": "799 € – 999 € (según stock/ofertas)",
+      "keySpecs": [
+        "Velocidad punta de 140 km/h y 0–100 km/h en 2,0 segundos",
+        "Tres modos de vuelo: Normal (GPS), Sport y Manual completo (Acro)",
+        "Botón físico de freno de emergencia y vuelo estacionario instantáneo",
+        "Incluye dron, Goggles V2, emisora estilo gamepad y batería 6S 2000 mAh"
+      ],
+      "pros": [
+        "Mucho más rápido y con mayor inercia que el DJI Avata 2 en campo abierto",
+        "El botón de freno de emergencia salva accidentes cuando pierdes orientación en Acro",
+        "Transmisión digital fluida a 810p 120fps con latencia de ~28 ms"
+      ],
+      "cons": [
+        "Chasis plástico rígido: un golpe fuerte en modo Manual suele partir un brazo",
+        "Cámara de 1/2,3\" en 8 bits superada claramente por el sensor 1/1,3\" 10 bits del Avata 2",
+        "Al pesar 795 g sin marcado C, en Europa queda relegado a categoría A3"
+      ],
+      "analysis": "El DJI FPV Combo nació como el puente definitivo entre los drones estabilizados con GPS y los drones de carreras artesanales. Su mayor atractivo sigue siendo la sensación visceral de velocidad: con sus hélices de 5,3 pulgadas y batería LiPo 6S inteligente, alcanza los 140 km/h en modo Manual con una aceleración que deja atrás a cualquier cinewhoop comercial. A diferencia de un dron de freestyle armado a mano, si te desorientas en mitad de un giro invertido basta con pulsar el botón de pausa en el mando para que el DJI FPV nivele el chasis automáticamente y se quede flotando gracias a su GPS. Sin embargo, antes de comprarlo hoy debes conocer su talón de Aquiles: sus brazos de plástico rígido con luces LED integradas no soportan impactos duros contra asfalto o rocas como un cuadro de fibra de carbono, y aunque DJI vende repuestos de carcasa y brazos inferiores, repararlo requiere tiempo. Su cámara 4K60 con RockSteady cumple bien de día, aunque sin el rango dinámico ni los 10 bits del Avata 2.",
+      "queryES": "DJI FPV Combo dron",
+      "queryUS": "DJI FPV Combo drone"
+    },
+    {
+      "name": "DJI Avata 2",
+      "badge": "Alternativa Moderna Superior",
+      "bestFor": "La mayoría de pilotos que buscan FPV seguro, mejor cámara y durabilidad",
+      "category": "Cinewhoop Digital O4",
+      "flightTime": "23 min nominales (16–18 min reales)",
+      "cameraSpec": "1/1,3\" 4K 60fps HDR + D-Log M 10 bits",
+      "rangeSpec": "OcuSync O4 hasta 13 km FCC / 10 km CE",
+      "weightClass": "377 g",
+      "priceRange": "999 € – 1.199 €",
+      "keySpecs": [
+        "Sensor grande 1/1,3 pulgadas con D-Log M de 10 bits y 155° FOV",
+        "Conductos protectores integrados resistentes a roces en árboles o paredes",
+        "Gafas Goggles 3 con pantallas Micro-OLED y cámaras frontales Real View",
+        "Modo Tortuga automático y transmisión O4 de mayor alcance y penetración"
+      ],
+      "pros": [
+        "Calidad de vídeo cinematográfica muy superior al antiguo DJI FPV",
+        "Mucho más resistente a pequeños choques y apto para interiores",
+        "Más ligero (377 g) y con mayor autonomía real por batería"
+      ],
+      "cons": [
+        "Velocidad máxima limitada a 97 km/h en modo Manual (más lento en persecuciones)",
+        "No incluye el mando de dos sticks para modo Manual en el combo estándar"
+      ],
+      "analysis": "Para el 85% de los usuarios que dudan hoy entre ambos modelos, el DJI Avata 2 es una compra más redonda, moderna y duradera. Tiene mejor sensor de cámara (10 bits), gafas Micro-OLED más ligeras, transmisión O4 superior y protectores de hélices que evitan romper el dron en el primer roce. Solo elige el DJI FPV Combo si necesitas velocidad punta por encima de los 100 km/h en espacios abiertos.",
+      "queryES": "DJI Avata 2 Fly More Combo",
+      "queryUS": "DJI Avata 2 Fly More Combo"
+    },
+    {
+      "name": "DJI FPV Remote Controller 3",
+      "badge": "Mando Acro Actualizado",
+      "bestFor": "Desbloquear el modo Manual (Acro) en Avata 2 o practicar en simulador PC",
+      "category": "Emisora FPV O4",
+      "flightTime": "10 horas de batería interna",
+      "cameraSpec": "Compatible con DJI Avata 2, Neo y O4 Air Unit",
+      "rangeSpec": "Conexión directa con Goggles 3",
+      "weightClass": "240 g",
+      "priceRange": "149 €",
+      "keySpecs": [
+        "Stick izquierdo ajustable sin muelle de retorno para control real de gas",
+        "Antena integrada dentro del cuerpo para mayor comodidad en mochila",
+        "Compatible con simuladores FPV en ordenador (Liftoff, Uncrashed) por USB-C",
+        "Botón físico de freno de emergencia y selector Normal/Sport/Manual"
+      ],
+      "pros": [
+        "Indispensable si compras el Avata 2 y quieres volar en Acro real",
+        "Ergonomía compacta tipo gamepad muy cómoda para pulgares o pinza",
+        "Autonomía sobrada para toda una semana de vuelos"
+      ],
+      "cons": [
+        "No es compatible con el antiguo DJI FPV Combo (usa el Controller 2)",
+        "Requiere usar las Goggles 3 para enlazar con el dron"
+      ],
+      "analysis": "Si finalmente optas por el Avata 2 en lugar del DJI FPV Combo clásico, necesitarás añadir el DJI FPV Remote Controller 3 para desbloquear el modo Manual (Acro) con dos sticks. Además, sirve desde el primer día conectado por cable USB-C al ordenador para entrenar en simuladores sin arriesgar el dron.",
+      "queryES": "DJI FPV Remote Controller 3",
+      "queryUS": "DJI FPV Remote Controller 3"
+    }
+  ],
+  "sections": [
+    {
+      "id": "modos-vuelo-normal-sport-manual",
+      "heading": "Los tres modos del DJI FPV: de GPS asistido a modo Manual Acro sin límites",
+      "level": 2,
+      "paragraphs": [
+        "La genialidad del DJI FPV Combo reside en su selector de tres posiciones. En modo Normal (N) se comporta casi como un Mavic: mantiene la altitud solo, frena al soltar los sticks y activa los sensores frontales hasta 54 km/h. En modo Sport (S) sube hasta 97 km/h manteniendo la nivelación automática.",
+        "Al pasar al modo Manual (M), previo ajuste de los tornillos traseros del mando para quitar el muelle central del stick izquierdo (gas), el dron libera toda la potencia hasta los 140 km/h y permite hacer flips, rolls y picados invertidos sin límites de ángulo."
+      ]
+    },
+    {
+      "id": "fragilidad-chasis-y-reparaciones",
+      "heading": "Resistencia real a choques: por qué no es un dron de freestyle de carbono",
+      "level": 2,
+      "paragraphs": [
+        "Quien viene de un dron de 5 pulgadas en fibra de carbono suele sorprenderse de la fragilidad relativa del DJI FPV frente a impactos secos. Con casi 800 gramos de peso y brazos de plástico reforzado, un golpe a 70 km/h contra el suelo suele fracturar la pata delantera o la carcasa superior.",
+        "DJI ofrece piezas reemplazables (carcasa superior, tren de aterrizaje delantero y protectores de brazo de terceros como Armattan o Sunnylife), pero es un dron pensado para volar limpio en espacios abiertos, no para chocar contra columnas de hormigón en fábricas abandonadas."
+      ],
+      "callout": {
+        "type": "warning",
+        "label": "Entrena Antes en Simulador",
+        "text": "Nunca actives el modo Manual (M) en el mundo real sin haber acumulado al menos 10 a 15 horas previas en simuladores como DJI Virtual Flight, Liftoff o Uncrashed. En modo Acro el dron no se nivela solo al soltar el stick."
+      }
+    },
+    {
+      "id": "camara-4k60-vs-gopro-encima",
+      "heading": "Calidad de imagen 4K 60fps y montaje opcional de GoPro",
+      "level": 2,
+      "paragraphs": [
+        "La cámara integrada graba en 4K hasta 60fps a 120 Mbps en 8 bits, con estabilización RockSteady activable y un gimbal de un solo eje que permite ajustar la inclinación vertical desde el mando antes de lanzarte a un picado.",
+        "En días soleados la imagen es muy nítida y agradable, aunque el rango dinámico se queda corto frente a cámaras de acción actuales. Muchos pilotos montan una GoPro ligera o DJI Action encima usando un soporte superior impreso en 3D, aunque eso reduce la autonomía de 13 minutos a unos 8–9 minutos."
+      ]
+    },
+    {
+      "id": "normativa-795g-sin-etiqueta-c",
+      "heading": "Normativa actual para el DJI FPV (795 g sin etiqueta C1)",
+      "level": 2,
+      "paragraphs": [
+        "Al haberse lanzado antes de la entrada en vigor del marcado de clase europeo, el DJI FPV de 795 gramos carece de etiqueta C1. En España y la UE esto implica que actualmente debe volar en categoría abierta A3 (lejos de zonas residenciales, comerciales o recreativas, manteniendo al menos 150 metros de distancia horizontal de edificios y personas no participantes).",
+        "Además, como en todo vuelo FPV con gafas inmersivas, la normativa exige ir acompañado de un observador visual a tu lado manteniendo el dron dentro de su línea de visión directa (VLOS)."
+      ],
+      "bullets": [
+        "Registro obligatorio de operador y examen online A1/A3.",
+        "Observador visual obligatorio junto al piloto cuando llevas las Goggles V2 puestas.",
+        "Evita volar sobre playas con gente o parques urbanos con este modelo."
+      ]
+    },
+    {
+      "id": "goggles-v2-y-compatibilidad",
+      "heading": "Las gafas DJI FPV Goggles V2 y su ecosistema",
+      "level": 2,
+      "paragraphs": [
+        "El paquete clásico incluye las DJI FPV Goggles V2, unas gafas muy queridas en la comunidad FPV porque además de enlazar con el DJI FPV original, son compatibles con sistemas digitales Caddx Vista y DJI O3 Air Unit de drones freestyle artesanales. Su batería externa por cable se guarda en el bolsillo, aligerando el peso sobre la frente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión: ¿comprar el DJI FPV Combo o el DJI Avata 2?",
+    "paragraphs": [
+      "Elige el DJI FPV Combo únicamente si lo encuentras a un precio muy atractivo de liquidación y tu prioridad absoluta es volar rápido (100–140 km/h) persiguiendo vehículos, practicando surf en dunas o descendiendo laderas abiertas de montaña.",
+      "Para todo lo demás —grabar inmuebles, eventos, bosques cerrados, mayor resistencia a golpes, mejor calidad de vídeo en 10 bits y gafas más compactas—, el DJI Avata 2 es una inversión mucho más inteligente y actual."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El DJI FPV Combo incluye todo lo necesario para volar desde el primer día?",
+      "answer": "Sí. El paquete estándar incluye el dron, una batería inteligente 6S, las gafas DJI FPV Goggles V2 con su batería, el mando DJI FPV Remote Controller 2, cargador y juegos de hélices. Solo necesitarás añadir una tarjeta microSD V30."
+    },
+    {
+      "question": "¿Cuánto dura realmente la batería del DJI FPV volando rápido?",
+      "answer": "Aunque la ficha técnica marca hasta 20 minutos en vuelo estacionario sin viento, en un vuelo dinámico normal en modo Sport o Manual la autonomía real ronda entre 11 y 15 minutos antes de aterrizar con reserva segura."
+    },
+    {
+      "question": "¿Se puede usar el DJI FPV Combo con el mando DJI RC Motion 2 o 3?",
+      "answer": "El DJI FPV original es compatible con el primer DJI Motion Controller y con el DJI Motion Controller 2 mediante actualización de firmware, pero no es compatible con el RC Motion 3 ni con las Goggles 3 del ecosistema O4."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-avata-2-analisis-opiniones",
+    "mejores-drones-fpv-listos-para-volar",
+    "mejores-drones-betafpv",
+    "mejores-gafas-mandos-fpv-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

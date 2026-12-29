@@ -1,0 +1,263 @@
+{
+  "id": 187,
+  "slug": "protector-helices-360-dji-mini-4-pro-4k",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "helices-repuestos-seguridad",
+  "title": "Protector de Hélices 360° Oficial DJI Mini 4 Pro y Mini 4K: Peso y Uso",
+  "metaDescription": "Análisis técnico de Protector Hélices 360° DJI Mini 4 Pro: cámara, autonomía real, peso y comparativa frente a Protector Hélices DJI Mini 4K en Amazon España y USA/Latam.",
+  "primaryKeyword": "protector helices 360 dji mini 4 pro",
+  "secondaryKeywords": [
+    "protector hélices 360° dji mini 4 pro",
+    "protector hélices dji mini 4k",
+    "sunnylife protector ligero",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en protector helices 360 dji mini 4 pro con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "Protector Hélices 360° DJI Mini 4 Pro",
+    "Protector Hélices DJI Mini 4K",
+    "Sunnylife Protector Ligero"
+  ],
+  "droneSpecBadge": {
+    "category": "Seguridad Pasiva en Vuelo",
+    "weight": "+84 g (Mini 4 Pro queda en ~333 g totales)",
+    "camera": "Cobertura envolvente 360° sin entrar en plano",
+    "flightTime": "Reduce autonomía en ~5–7 min (pasa a ~25–27 min)",
+    "regulationAlert": "Al instalarlo superas los 250 g: en Europa pasas de C0 a operación restringida si vuelas en exterior."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "wordCount": 1215,
+  "readTime": "6 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Protector de Hélices 360° oficial de DJI para Mini 4 Pro (y su versión equivalente para Mini 4K/Mini 2) envuelve completamente los rotores con una jaula de 84 gramos, permitiendo volar con seguridad en interiores, cerca de personas o entre ramas. Sin embargo, al sumar peso extra, el dron supera los 250 gramos reglamentarios, reduce la autonomía unos 6 minutos y pierde agilidad frente al viento.",
+  "comparisonTable": {
+    "caption": "Comparativa de protectores de hélices para la serie DJI Mini en Amazon",
+    "headers": [
+      "Modelo de protector",
+      "Compatibilidad exacta",
+      "Peso añadido",
+      "Peso final del dron",
+      "Cobertura",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Protector Hélices 360° DJI Mini 4 Pro",
+        "DJI Mini 4 Pro (exclusivo)",
+        "84 g",
+        "333 g (supera 250 g)",
+        "360° envolvente con hebillas",
+        "29 € / 25 $"
+      ],
+      [
+        "Protector Hélices 360° DJI Mini 4K / Mini 2",
+        "DJI Mini 4K, Mini 2 SE, Mini 2",
+        "46,2 g",
+        "~292 g (supera 250 g)",
+        "360° envolvente oficial",
+        "25 € / 22 $"
+      ],
+      [
+        "Sunnylife Protector Ligero (Mini 4 Pro)",
+        "DJI Mini 4 Pro",
+        "53 g",
+        "302 g (supera 250 g)",
+        "Arco lateral semicerrado",
+        "18 € / 19 $"
+      ],
+      [
+        "Sunnylife Protector Mini 4K / Mini 3",
+        "Mini 4K / Mini 3 / Mini 3 Pro",
+        "42 – 48 g",
+        "~290 g",
+        "Arco lateral desmontable",
+        "16 € / 17 $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Protector Hélices 360° DJI Mini 4 Pro",
+      "badge": "Máxima Seguridad Oficial",
+      "bestFor": "Vuelos en interiores, inmobiliaria, aprendizaje inicial y entorno cercano a personas",
+      "category": "Jaula Protectora 360° Original",
+      "flightTime": "Activa el 'Modo Carga Útil' reduciendo vuelo a ~25–27 min",
+      "cameraSpec": "Diseñado para no aparecer en las esquinas del gran angular f/1.7",
+      "rangeSpec": "Instalación rápida sin herramientas mediante hebillas en brazos",
+      "weightClass": "84 g (peso total en vuelo ~333 g)",
+      "priceRange": "29 € / 25 $",
+      "keySpecs": [
+        "Estructura de policarbonato flexible con refuerzos superiores e inferiores",
+        "Cubre el 100 % del perímetro exterior y parte inferior de las palas",
+        "Detección automática de carga útil en el firmware del Mini 4 Pro",
+        "Montaje y desmontaje en menos de 30 segundos"
+      ],
+      "pros": [
+        "Evita cortes accidentales a personas y daños en paredes o muebles",
+        "Rigidez superior a clones baratos: no vibra ni roza las hélices al flexar",
+        "No interfiere con los sensores omnidireccionales frontales ni traseros"
+      ],
+      "cons": [
+        "Hace superar los 250 gramos al Mini 4 Pro (cambia su encaje legal en exterior)",
+        "Voluminoso para transportar montado en una mochila estándar"
+      ],
+      "analysis": "El Protector de Hélices 360° oficial para el DJI Mini 4 Pro convierte un dron abierto de fotografía en una herramienta segura para espacios cerrados. Con 84 gramos de peso, su arquitectura en jaula cerrada rodea por completo los cuatro rotores, impidiendo que una pala toque una cortina, una pared de pladur o la mano de alguien al aterrizar en interior. Al detectarlo (o activar el Modo Carga Útil en DJI Fly), el controlador de vuelo ajusta los parámetros de los motores y limita ligeramente la velocidad máxima para mantener la estabilidad. Es importante entender que no es un accesorio para llevar puesto todo el día en la montaña: su volumen y resistencia aerodinámica restan unos 6 minutos de batería y reducen la resistencia al viento. Su terreno natural son las grabaciones de interiores, eventos privados o los primeros vuelos de práctica de un piloto novato.",
+      "queryES": "Protector Helices 360 DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro 360 Propeller Guard"
+    },
+    {
+      "name": "Protector Hélices DJI Mini 4K",
+      "badge": "Esencial para Principiantes Mini 4K",
+      "bestFor": "Quienes se inician con el DJI Mini 4K / Mini 2 SE sin sensores de obstáculos",
+      "category": "Protector Oficial 360°",
+      "flightTime": "Reduce la autonomía real de ~25 min a unos 18–20 min",
+      "cameraSpec": "Libre de obstrucciones en el plano 4K/30fps",
+      "rangeSpec": "Compatible con Mini 4K, Mini 2 SE, Mini 2 y Mini SE",
+      "weightClass": "46,2 g",
+      "priceRange": "25 € / 22 $",
+      "keySpecs": [
+        "Más ligero (46,2 g) al adaptarse a los brazos más cortos del Mini 4K",
+        "Imprescindible en un dron que carece de sensores anticolisión frontales",
+        "Cierre rápido sin destornillador"
+      ],
+      "pros": [
+        "Aporta la seguridad física que le falta al Mini 4K por no tener sensores",
+        "Peso contenido por debajo de 50 gramos",
+        "Muy económico en Amazon"
+      ],
+      "cons": [
+        "Con 292 g totales supera igualmente la barrera legal de 250 g",
+        "Aumenta el efecto vela con brisa moderada"
+      ],
+      "analysis": "A diferencia del Mini 4 Pro, el DJI Mini 4K no dispone de sensores anticolisión laterales ni frontales. Por ello, este protector oficial de 46,2 gramos tiene todavía más sentido para pilotos principiantes que practican en patios, jardines con árboles o interiores mientras dominan la orientación de los joysticks.",
+      "queryES": "Protector Helices DJI Mini 4K",
+      "queryUS": "DJI Mini 4K Propeller Guard"
+    },
+    {
+      "name": "Sunnylife Protector Ligero",
+      "badge": "Alternativa Económica Ligera",
+      "bestFor": "Pilotos que buscan un protector más compacto y barato para usos ocasionales",
+      "category": "Protector Semicerrado Ligero",
+      "flightTime": "Peso reducido (~53 g en Mini 4 Pro) con menor impacto en batería",
+      "cameraSpec": "Arcos abiertos en la zona frontal para no entrar en plano",
+      "rangeSpec": "Fijación por clip en los brazos delanteros y traseros",
+      "weightClass": "53 g",
+      "priceRange": "18 € / 19 $",
+      "keySpecs": [
+        "Pesa unos 30 gramos menos que la jaula 360° oficial de DJI",
+        "Diseño en piezas separadas más fácil de guardar en mochila",
+        "Material ABS flexible resistente a roces laterales"
+      ],
+      "pros": [
+        "Ocupa mucho menos espacio desmontado que el protector oficial",
+        "Ahorra batería gracias a sus 30 gramos menos de peso",
+        "Precio más accesible"
+      ],
+      "cons": [
+        "Deja la parte superior e inferior de las hélices más expuesta que la jaula 360°",
+        "Un golpe fuerte puede hacer que un clip flexe hacia la pala"
+      ],
+      "analysis": "El protector Sunnylife apuesta por reducir peso (53 g frente a 84 g) y facilitar el transporte dividiéndose en cuatro arcos compactos. Protege muy bien frente a toques laterales contra paredes o marcos de puertas, aunque no ofrece el cierre integral superior/inferior de la jaula 360° oficial de DJI.",
+      "queryES": "Sunnylife Protector Helices DJI Mini 4 Pro",
+      "queryUS": "Sunnylife Propeller Guard DJI Mini 4 Pro"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El impacto legal de superar los 250 gramos al poner el protector",
+      "level": 2,
+      "paragraphs": [
+        "Muchos pilotos compran un DJI Mini 4 Pro o Mini 4K atraídos por su etiqueta de menos de 250 gramos (clase C0), que permite volar en Europa en subcategoría A1 con requisitos mínimos. Sin embargo, en el instante en que encajas el protector de hélices oficial de 84 gramos, el peso real al despegue sube a 333 gramos.",
+        "Bajo la normativa AESA/EASA, la masa máxima al despegue (MTOM) incluye cualquier accesorio montado en la aeronave. Por tanto, en exteriores ya no estás volando por debajo de 250 g (aunque el marcado C0 técnico está pensado hasta 250 g en configuración estándar, la ley prohíbe exceder el peso certificado del fabricante). En interiores privados o naves cerradas donde no aplica el reglamento aeronáutico exterior, puedes usarlo sin problema; en exteriores, úsalo solo cuando la seguridad física lo justifique y lejos de concentraciones de personas."
+      ],
+      "callout": {
+        "type": "warning",
+        "label": "Superas el umbral de 250 g",
+        "text": "Con el protector puesto, el Mini 4 Pro pesa 333 g y el Mini 4K pesa 292 g. En espacios interiores privados no afecta la normativa aérea, pero en exteriores públicos debes respetar las restricciones de peso aplicables."
+      }
+    },
+    {
+      "heading": "Cómo afecta a la autonomía, al ruido y a la resistencia al viento",
+      "level": 2,
+      "paragraphs": [
+        "Añadir 84 gramos a un dron que pesa 249 gramos supone incrementar su masa en un 33 %. Los motores deben girar a mayores revoluciones por minuto (RPM) simplemente para mantenerse en vuelo estacionario, lo que produce un zumbido ligeramente más grave y recorta el tiempo de vuelo útil de 34 minutos nominales a unos 25–27 minutos (y alrededor de 19–20 minutos reales antes de aterrizar).",
+        "Además, los aros de plástico aumentan enormemente la superficie lateral expuesta al aire (efecto vela). Si hay viento en exterior por encima de 20–25 km/h (Nivel 4 Beaufort), el dron consumirá batería mucho más rápido y perderá precisión de frenado. Por eso el protector debe desmontarse en cuanto salgas a volar paisajes abiertos."
+      ],
+      "bullets": [
+        "Autonomía Mini 4 Pro sin protector: ~25–27 min reales",
+        "Autonomía Mini 4 Pro con protector 360°: ~19–21 min reales",
+        "Viento máximo aconsejado con protector: < 20 km/h (uso ideal en interior)"
+      ]
+    },
+    {
+      "heading": "Uso en interiores: sensores, GPS y Modo Carga Útil",
+      "level": 2,
+      "paragraphs": [
+        "Volar dentro de una casa, oficina o nave industrial con el protector de hélices 360° es uno de los escenarios más útiles para grabación inmobiliaria o tours virtuales (FPV lento). Al no haber señal GPS en interiores, el dron depende exclusivamente de sus sensores ópticos inferiores para mantener la posición.",
+        "Al montar el protector oficial en el Mini 4 Pro, activa el 'Modo Carga Útil' (Payload Mode) en la app DJI Fly si no se activa automáticamente, y configura el comportamiento ante pérdida de señal en 'Estacionario' (Hover) en lugar de 'RTH', para que el dron nunca intente ascender hacia el techo buscando satélites."
+      ],
+      "callout": {
+        "type": "tip",
+        "label": "Configuración obligatoria en interiores",
+        "text": "Antes de despegar dentro de un edificio con el protector puesto, entra en Seguridad > Pérdida de señal en DJI Fly y cambia RTH por 'Estacionario'. Si pierde enlace, se quedará flotando en vez de estrellarse contra el techo."
+      }
+    },
+    {
+      "heading": "Instalación correcta y compatibilidad entre generaciones Mini",
+      "level": 2,
+      "paragraphs": [
+        "Ten mucho cuidado al hacer tu pedido en Amazon: los protectores de la serie Mini NO son universales. El protector 360° del DJI Mini 4 Pro tiene pestañas y diámetros específicos para sus brazos y hélices, distintos a los del Mini 3 / Mini 3 Pro y totalmente incompatibles con los del Mini 4K / Mini 2.",
+        "Al colocarlo, haz coincidir las marcas L (izquierda) y R (derecha) o los iconos de brazo delantero y trasero, encaja primero la base inferior en el brazo del dron y cierra la hebilla de seguridad superior hasta escuchar un clic firme."
+      ]
+    },
+    {
+      "heading": "Cuándo NO debes llevar puesto el protector de hélices",
+      "level": 2,
+      "paragraphs": [
+        "Muchos principiantes cometen el error de dejar el protector montado de forma permanente por miedo a estrellarse en campo abierto. En playas, acantilados o montaña, el protector es contraproducente: el viento lo empuja con fuerza, reduce tu margen de retorno contra ráfagas y las propias hélices trabajan más forzadas.",
+        "Úsalo exclusivamente en interiores, en tus primeros 3 o 4 vuelos de aprendizaje en zonas sin viento, o cuando grabes planos muy cercanos a vegetación o personas en entornos controlados."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué protector de hélices comprar según tu dron",
+    "paragraphs": [
+      "Si tienes un DJI Mini 4 Pro y planeas grabar tours de interiores, eventos o practicar en espacios reducidos, el Protector de Hélices 360° oficial de DJI es la opción más segura por su rigidez y porque rodea las palas por arriba, abajo y los lados.",
+      "Si tienes un DJI Mini 4K o Mini 2 SE, el protector oficial de 46,2 g te da ese extra de tranquilidad que compensa la falta de sensores anticolisión. Y si solo quieres un resguardo ligero y desmontable para meter en la mochila de viaje, el kit Sunnylife cumple bien por menos dinero."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El protector de hélices del DJI Mini 3 Pro sirve para el DJI Mini 4 Pro?",
+      "answer": "No. Aunque los chasis son parecidos, los brazos y el ángulo de las hélices del Mini 4 Pro cambiaron ligeramente respecto al Mini 3 Pro. Debes comprar la versión etiquetada específicamente para DJI Mini 4 Pro."
+    },
+    {
+      "question": "¿Se ve el protector de hélices en la imagen de la cámara del Mini 4 Pro?",
+      "answer": "No en vuelo normal horizontal ni en vertical. El diseño oficial mantiene los arcos fuera del campo de visión del objetivo gran angular de 24 mm, aunque en aceleraciones bruscas en Modo Sport hacia adelante podrían asomar brevemente en la esquina superior."
+    },
+    {
+      "question": "¿Sigo teniendo menos de 250 gramos si pongo el protector de hélices?",
+      "answer": "No. El protector oficial del Mini 4 Pro pesa 84 gramos (llevando el total a 333 g) y el del Mini 4K pesa 46,2 gramos (llevando el total a ~292 g). Superas el límite de 250 g en ambos casos."
+    },
+    {
+      "question": "¿Puedo usar la batería Plus de 3850 mAh junto con el protector de hélices 360°?",
+      "answer": "Sí, el Mini 4 Pro soporta físicamente la batería Intelligent Flight Battery Plus junto al protector, pero el peso total superará los 370 gramos y el dron activará el Modo Carga Útil con menor velocidad máxima."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-imprescindibles-dron",
+    "accesorios-sunnylife-startrc-drones",
+    "mando-dji-rc-2-vs-dji-rc-n2",
+    "mejores-helices-landing-pad-protectores-dron",
+    "mejores-baterias-cargadores-hubs-drones"
+  ]
+}

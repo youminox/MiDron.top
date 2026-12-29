@@ -1,0 +1,210 @@
+{
+  "id": 324,
+  "slug": "grabar-vertical-nativo-vs-recorte-dron",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "drones-camara-ultraligeros",
+  "title": "Grabación Vertical Nativa (Rotación de Gimbal) vs Recorte Digital en Drones",
+  "metaDescription": "Guía práctica en español sobre grabacion vertical nativa vs recorte dron: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "grabacion vertical nativa vs recorte dron",
+  "secondaryKeywords": [
+    "dji mini 4 pro",
+    "dji mini 3",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre grabacion vertical nativa vs recorte dron para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Mini 4 Pro",
+    "DJI Mini 3"
+  ],
+  "droneSpecBadge": {
+    "category": "Formato 9:16 para Redes",
+    "weight": "Drones con Gimbal Rotatorio",
+    "camera": "4K 9:16 Nativo vs Recorte 2.7K/1080p",
+    "flightTime": "Sin pérdida de resolución óptica",
+    "regulationAlert": "Encuadrar en vertical nativo evita errores de composición al grabar edificios altos o cascadas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "wordCount": 1416,
+  "readTime": "7 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La grabación vertical nativa gira físicamente el cabezal de la cámara 90 grados para aprovechar el 100% de los píxeles del sensor en formato 9:16 (entregando 4K reales de 2160×3840 píxeles). El recorte digital, en cambio, graba en horizontal y descarta casi el 70% de la imagen lateral, reduciendo la resolución final a 1080p o 2.7K y estrechando el campo de visión.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Rotación física de gimbal frente a recorte digital 9:16",
+    "headers": [
+      "Parámetro técnico",
+      "Vertical Nativo (Giro 90°)",
+      "Recorte Digital (Crop 16:9 a 9:16)"
+    ],
+    "rows": [
+      [
+        "Resolución real en 9:16",
+        "4K completo (2160 × 3840 px)",
+        "1080p a 2.7K (1215 × 2160 px máx.)"
+      ],
+      [
+        "Superficie de sensor usada",
+        "100% del área útil 16:9",
+        "~31,6% del sensor (descarta 68%)"
+      ],
+      [
+        "Ángulo de visión vertical",
+        "Amplio (~75°–82° hacia arriba/abajo)",
+        "Estrecho (~45°), cuesta encuadrar torres"
+      ],
+      [
+        "Ruido en baja luz",
+        "Menor (más píxeles agrupados)",
+        "Mayor (se amplifica el grano al escalar)"
+      ],
+      [
+        "Flexibilidad en edición",
+        "Solo vertical (exige grabar otro clip 16:9)",
+        "Permite sacar 16:9 y 9:16 del mismo clip"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "4K 60fps Vertical Nativo",
+      "bestFor": "Creadores profesionales de Reels, TikTok y Shorts que exigen 4K 60 fps y 10 bits en vertical",
+      "category": "Dron Sub-250g C0",
+      "flightTime": "34 min nominales",
+      "cameraSpec": "1/1.3\" 48 MP, 4K 60 fps HDR vertical nativo",
+      "rangeSpec": "O4 hasta 10 km CE",
+      "weightClass": "< 249 g",
+      "priceRange": "799 € / 759 $",
+      "keySpecs": [
+        "Giro mecánico de 90° del gimbal con un solo toque en el mando DJI RC 2",
+        "Grabación vertical real en 4K hasta 60 fps y D-Log M de 10 bits",
+        "ActiveTrack 360° y sensores omnidireccionales totalmente funcionales en modo vertical",
+        "Fotografía vertical nativa de 48 MP lista para imprimir o publicar"
+      ],
+      "pros": [
+        "Máxima nitidez y fluidez vertical disponible en un dron ultraligero",
+        "Encuadre exacto en pantalla sin adivinar márgenes de recorte"
+      ],
+      "cons": [
+        "Los archivos verticales no sirven para aprovechar un vídeo horizontal en YouTube 16:9",
+        "Precio más elevado que el Mini 3"
+      ],
+      "analysis": "El DJI Mini 4 Pro perfecciona la grabación vertical nativa al combinar la rotación mecánica del gimbal de 90° con 4K a 60 fps y perfil D-Log M de 10 bits. Para agencias de marketing, creadores de viajes o fotógrafos inmobiliarios que entregan material directamente para Instagram o TikTok, poder girar la cámara desde el botón C1 del mando y capturar rascacielos o cascadas enteras sin alejarse medio kilómetro ahorra baterías y mejora drásticamente la composición.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    },
+    {
+      "name": "DJI Mini 3",
+      "badge": "Vertical Nativo Económico",
+      "bestFor": "Creadores de contenido social con presupuesto contenido que buscan 4K vertical real",
+      "category": "Dron Sub-250g C0",
+      "flightTime": "38 min nominales",
+      "cameraSpec": "1/1.3\" 48 MP, 4K 30 fps vertical nativo",
+      "rangeSpec": "O2 hasta 6 km CE",
+      "weightClass": "< 249 g",
+      "priceRange": "469 € / 419 $",
+      "keySpecs": [
+        "Gimbal rotatorio de 90° idéntico en concepto al de la gama Pro",
+        "Sensor luminoso de 1/1.3\" f/1.7 ideal para grabaciones verticales al atardecer",
+        "Hasta 38 minutos de autonomía nominal para repetir tomas en ambos formatos",
+        "Descarga rápida por Wi-Fi (QuickTransfer) directo al smartphone en 9:16"
+      ],
+      "pros": [
+        "El dron más barato del mercado con rotación física real de gimbal",
+        "Excelente calidad de foto vertical de 48 MP para portadas"
+      ],
+      "cons": [
+        "Limitado a 4K 30 fps (sin 60 fps) y sin sensores anticolisión",
+        "Transmisión O2 de menor alcance que el Mini 4 Pro"
+      ],
+      "analysis": "El DJI Mini 3 sigue siendo la puerta de entrada más rentable a la grabación vertical nativa. A diferencia del Mini 4K o del DJI Flip (que recortan digitalmente la imagen horizontal), el Mini 3 gira físicamente su lente de 1/1.3 pulgadas para entregar vídeo 4K a 30 fps y fotos de 48 MP en 9:16 aprovechando todo el sensor. Si tu objetivo son las redes sociales sin necesidad de sensores 360°, ofrece el mismo salto de calidad vertical por casi la mitad de precio.",
+      "queryES": "DJI Mini 3",
+      "queryUS": "DJI Mini 3 Drone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "matematicas-del-recorte-digital",
+      "heading": "Qué pierdes exactamente al recortar un vídeo 4K horizontal",
+      "level": 2,
+      "paragraphs": [
+        "Un vídeo 4K horizontal estándar mide 3840 píxeles de ancho por 2160 píxeles de alto. Cuando un dron sin gimbal rotatorio (como el DJI Mini 4K, el DJI Flip o el DJI Air 3S) activa su 'Modo Vertical', simplemente recorta una franja central de 2160 píxeles de alto por 1215 píxeles de ancho, descartando más del 68% de la información captada por el sensor.",
+        "El resultado es un archivo de resolución 2.7K vertical (o 1080×1920 si la plataforma reescala). Al ampliar esos píxeles para llenar la pantalla de un smartphone moderno, la nitidez cae, el ruido digital en sombras se multiplica y pierdes el gran angular vertical."
+      ]
+    },
+    {
+      "id": "ventaja-del-campo-de-vision",
+      "heading": "El problema oculto del encuadre: altura de campo de visión",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de los megapíxeles, la mayor frustración del recorte digital es el ángulo de visión. Al recortar un 16:9 horizontal, tu campo de visión vertical sigue siendo muy estrecho. Si intentas grabar un faro, una cascada o la fachada de un edificio, te verás obligado a alejar el dron mucho más atrás para que quepa entero en el encuadre.",
+        "Con el gimbal rotado 90° de forma nativa, el lado largo del sensor pasa a estar en posición vertical. Esto te permite acercarte mucho más al sujeto conservando tanto el suelo en primer plano como el cielo sobre el edificio en una sola toma espectacular."
+      ]
+    },
+    {
+      "id": "cuando-conviene-grabar-horizontal-y-recortar",
+      "heading": "Cuándo sigue teniendo sentido grabar en 16:9 y recortar después",
+      "level": 2,
+      "paragraphs": [
+        "No siempre el modo vertical nativo es la mejor opción. Si trabajas para un cliente inmobiliario o produces un documental para YouTube que además necesita tres clips cortos para Instagram, grabar todo en vertical nativo te impedirá usar esas tomas en un montaje horizontal 16:9.",
+        "En drones de alta resolución como los que graban en 5.1K o 4K con sensor grande (por ejemplo Air 3S o Mavic 3), grabar en 16:9 activando las guías de recorte 9:16 en pantalla te permite mantener una única toma maestra de la que extraer ambos formatos en edición."
+      ],
+      "bullets": [
+        "Si tu entrega es 100% redes sociales (Reels, TikTok, Shorts): usa siempre vertical nativo 9:16.",
+        "Si entregas formato mixto (YouTube + Reels) con una sola batería: graba en 4K/5.1K horizontal activando las líneas guía 9:16 en DJI Fly para centrar la acción."
+      ],
+      "callout": {
+        "label": "Activa las guías de relación de aspecto en DJI Fly",
+        "text": "En Configuración > Cámara > Cuadrícula, activa los marcadores de relación de aspecto 9:16. Así verás dos líneas verticales sobre tu plano horizontal que te aseguran que el sujeto no quedará cortado si luego recortas para redes."
+      }
+    },
+    {
+      "id": "consejos-composicion-vertical",
+      "heading": "Consejos de vuelo para planos verticales impactantes",
+      "level": 2,
+      "paragraphs": [
+        "El formato 9:16 premia los movimientos verticales y de profundidad más que los paneos horizontales rápidos. Los desplazamientos laterales veloces en vertical producen mareo visual porque el paisaje entra y sale del encuadre estrecho en décimas de segundo.",
+        "Prioriza vuelos hacia adelante (push-in) sobre carreteras o ríos que guíen la vista desde abajo hacia arriba, ascensos en grúa revelando un paisaje detrás de una montaña o planos cenitales (cámara a -90° mirando al suelo) girando suavemente sobre tu eje."
+      ],
+      "callout": {
+        "label": "Cuidado con los filtros ND en modo vertical",
+        "text": "Si usas un filtro polarizador circular (CPL o ND/PL) en un dron con gimbal rotatorio, recuerda que al girar la cámara 90° cambia el ángulo de polarización respecto al sol; tendrás que ajustar el anillo del filtro en tierra según el formato elegido."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué dron comprar si publicas mucho en vertical",
+    "paragraphs": [
+      "Si TikTok, Reels o Shorts son tu canal principal, prioriza un dron con rotación física real de gimbal como el DJI Mini 3 (opción económica) o el DJI Mini 4 Pro (opción avanzada con 4K 60 fps y sensores 360°). La diferencia en nitidez y amplitud vertical frente al recorte digital se nota desde el primer vídeo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué el DJI Air 3S o el DJI Flip no tienen rotación física de gimbal?",
+      "answer": "Por diseño estructural del cabezal de cámara. En el Air 3S, el bloque dual de cámaras de 24 mm y 70 mm es demasiado ancho y pesado para rotar 90° dentro de un gimbal compacto; en el Flip, el cabezal está protegido dentro del chasis frontal. Ambos compensan ofreciendo recorte vertical de 2.7K de buena calidad."
+    },
+    {
+      "question": "¿Las plataformas como Instagram aceptan 4K vertical o lo comprimen?",
+      "answer": "Instagram y TikTok recomiendan exportar en 1080×1920 para minimizar su compresión agresiva, pero partir de un archivo maestro grabado en 4K vertical nativo ofrece muchísima mayor nitidez, mejor rango dinámico y margen para estabilizar o reencuadrar en edición sin perder calidad."
+    },
+    {
+      "question": "¿Se puede cambiar de horizontal a vertical en pleno vuelo?",
+      "answer": "Sí. En el DJI Mini 3 y Mini 4 Pro basta con pulsar el icono de rotación en pantalla o asignar la función al botón trasero C1 del mando DJI RC / RC 2 para girar la cámara en menos de un segundo sin aterrizar."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-flip-analisis-opiniones",
+    "dji-mini-4-pro-opiniones-analisis",
+    "dji-mini-4k-analisis-opiniones",
+    "dji-neo-analisis-opiniones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

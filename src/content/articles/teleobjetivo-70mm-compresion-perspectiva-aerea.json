@@ -1,0 +1,211 @@
+{
+  "id": 314,
+  "slug": "teleobjetivo-70mm-compresion-perspectiva-aerea",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-optica-tarjetas-sd",
+  "title": "Cómo Aprovechar el Teleobjetivo 70 mm en Fotografía Aérea: Compresión y Paralaje",
+  "metaDescription": "Guía práctica en español sobre como usar teleobjetivo 70mm dron: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "como usar teleobjetivo 70mm dron",
+  "secondaryKeywords": [
+    "dji air 3s",
+    "dji mavic 3 pro",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre como usar teleobjetivo 70mm dron para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Air 3S",
+    "DJI Mavic 3 Pro"
+  ],
+  "droneSpecBadge": {
+    "category": "Óptica Aérea Teleobjetivo",
+    "weight": "Drones multicámara (C1 / C2)",
+    "camera": "Equivalente 70 mm (Zoom óptico 3x)",
+    "flightTime": "36 – 45 min nominales",
+    "regulationAlert": "El teleobjetivo permite mantener mayor distancia de seguridad horizontal frente a personas, fauna o estructuras."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "wordCount": 1467,
+  "readTime": "7 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El teleobjetivo equivalente a 70 mm (zoom óptico 3x) transforma la fotografía y el vídeo aéreo al comprimir la perspectiva: hace que las montañas o edificios del fondo parezcan gigantescos detrás del sujeto y multiplica el efecto paralaje en movimientos laterales. Además, permite encuadrar detalles arquitectónicos o fauna sin invadir distancias de seguridad ni molestar con el ruido del dron.",
+  "comparisonTable": {
+    "caption": "Diferencias visuales y prácticas entre gran angular (24 mm) y teleobjetivo medio (70 mm)",
+    "headers": [
+      "Parámetro",
+      "Gran Angular (24 mm)",
+      "Teleobjetivo Medio (70 mm / 3x)"
+    ],
+    "rows": [
+      [
+        "Campo de visión (FOV)",
+        "Amplio (~82°–84°)",
+        "Cerrado (~35°)"
+      ],
+      [
+        "Sensación de espacio",
+        "Aleja el fondo, enfatiza el primer plano",
+        "Comprime planos, acerca el fondo gigante"
+      ],
+      [
+        "Efecto paralaje lateral",
+        "Suave y progresivo",
+        "Intenso y cinematográfico"
+      ],
+      [
+        "Sensibilidad al viento/vibración",
+        "Muy baja",
+        "Media-alta (exige gimbal bien calibrado)"
+      ],
+      [
+        "Uso ideal",
+        "Paisajes vastos, inmobiliaria, interiores",
+        "Retratos aéreos, coches, fauna, picos montañosos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Air 3S",
+      "badge": "Doble Cámara Equilibrada",
+      "bestFor": "Fotógrafos y videógrafos que buscan un 70 mm luminoso en un cuerpo de 724 g",
+      "category": "Dron Multicámara C1",
+      "flightTime": "45 min nominales",
+      "cameraSpec": "Principal 1\" (24 mm) + Teleobjetivo 1/1.3\" (70 mm f/2.8)",
+      "rangeSpec": "O4: 10 km CE / 20 km FCC",
+      "weightClass": "724 g (Clase C1)",
+      "priceRange": "1.099 € / 1.099 $",
+      "keySpecs": [
+        "Teleobjetivo medio de 70 mm con sensor de 1/1.3\" y 48 MP (3x óptico)",
+        "Mismo perfil de color D-Log M de 10 bits en ambas cámaras para igualar planos",
+        "Sensor LiDAR frontal orientado a vuelos crepusculares y nocturnos",
+        "Autonomía real superior a 35 minutos por batería"
+      ],
+      "pros": [
+        "Excelente coherencia cromática entre el 24 mm y el 70 mm",
+        "Apertura f/2.8 muy limpia en el teleobjetivo incluso al atardecer"
+      ],
+      "cons": [
+        "Requiere certificado de piloto A1/A3 en Europa por superar los 250 g (C1)",
+        "No incluye zoom óptico 7x adicional como la serie Mavic Pro"
+      ],
+      "analysis": "El DJI Air 3S democratiza el teleobjetivo de 70 mm con un sensor de 1/1.3 pulgadas que comparte exactamente las mismas capacidades de color (D-Log M 10 bits, 4K 60 fps HDR y 4K 120 fps) que su cámara principal de 1 pulgada. Para el piloto creativo, esto significa poder grabar un plano general a 24 mm y cortar inmediatamente a un plano detalle a 70 mm con idéntica textura y rango dinámico, sin que se note un salto de calidad en montaje.",
+      "queryES": "DJI Air 3S",
+      "queryUS": "DJI Air 3S Drone"
+    },
+    {
+      "name": "DJI Mavic 3 Pro",
+      "badge": "Triple Óptica Profesional",
+      "bestFor": "Producciones cinematográficas que necesitan 24 mm Hasselblad, 70 mm y 166 mm",
+      "category": "Dron Triple Cámara C2",
+      "flightTime": "43 min nominales",
+      "cameraSpec": "4/3\" Hasselblad (24 mm) + 1/1.3\" (70 mm) + 1/2\" (166 mm)",
+      "rangeSpec": "O3+: 8 km CE / 15 km FCC",
+      "weightClass": "958 g (Clase C2)",
+      "priceRange": "2.099 € / 2.199 $",
+      "keySpecs": [
+        "Sistema triple cámara con focales nativas de 24 mm, 70 mm y 166 mm",
+        "Teleobjetivo 70 mm con sensor de 1/1.3\" y apertura f/2.8",
+        "Compatibilidad con perfil D-Log y Apple ProRes en versión Cine",
+        "Detección omnidireccional de obstáculos de gran precisión"
+      ],
+      "pros": [
+        "Versatilidad absoluta sin aterrizar ni cambiar lentes",
+        "Calidad cinematográfica de referencia en la cámara principal Hasselblad"
+      ],
+      "cons": [
+        "Peso de 958 g (Clase C2), exige mayor distancia a personas no participantes",
+        "Precio elevado orientado a uso profesional"
+      ],
+      "analysis": "El DJI Mavic 3 Pro fue el modelo que popularizó el teleobjetivo de 70 mm como estándar de la industria aérea. Su lente 3x con sensor de 1/1.3 pulgadas permite capturar sujetos aislados, carreteras serpenteantes y arquitectura monumental con una compresión óptica imposible de lograr recortando una imagen de gran angular. Aunque su hermano menor el Air 3S ya iguala esta focal de 70 mm, el Mavic 3 Pro mantiene la ventaja de añadir un tercer teleobjetivo de 166 mm para inspecciones y planos extremos.",
+      "queryES": "DJI Mavic 3 Pro",
+      "queryUS": "DJI Mavic 3 Pro"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-compresion-perspectiva",
+      "heading": "Qué es la compresión de perspectiva y por qué cambia tus planos",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de los drones económicos montan una lente fija gran angular de unos 24 mm equivalentes. Esa focal es excelente para mostrar la inmensidad de un valle, pero tiene un defecto narrativo: empequeñece todo lo que está al fondo. Una montaña imponente situada a dos kilómetros del sujeto parece una colina discreta en un plano de 24 mm.",
+        "Al cambiar al teleobjetivo de 70 mm (3x) y alejar el dron físicamente del sujeto para mantener el mismo encuadre, el ángulo de visión se estrecha de 84° a unos 35°. Esto provoca que el fondo ocupe mucho más espacio en el fotograma, generando la ilusión visual de que las montañas, edificios o la luna se alzan pegados justo detrás del protagonista."
+      ]
+    },
+    {
+      "id": "paralaje-y-movimientos-cinematograficos",
+      "heading": "Cómo dominar el efecto paralaje con el 70 mm",
+      "level": 2,
+      "paragraphs": [
+        "El paralaje es el desplazamiento aparente de los objetos cercanos frente al fondo lejano cuando la cámara se mueve lateralmente. Con una lente gran angular debes volar muy rápido o muy cerca de los obstáculos para notar un paralaje marcado. Con el 70 mm, incluso un desplazamiento lateral lento a 15 km/h crea una sensación tridimensional espectacular.",
+        "Para aprovecharlo al máximo, coloca un elemento en primer plano (como copas de árboles, un faro o la arista de un edificio) entre el dron y el sujeto principal, y ejecuta una traslación lateral suave o una órbita amplia."
+      ],
+      "bullets": [
+        "Modo Cine / Tripode obligatorio: reduce la sensibilidad de los sticks (EXP y velocidad angular) porque cualquier giro brusco se multiplica por tres en pantalla.",
+        "Órbita amplia (POI): vuela a 50–80 metros de distancia del objetivo en lugar de orbitar a 15 metros; el fondo girará a gran velocidad detrás del sujeto.",
+        "Vuelo en retroceso ascendente: ideal para revelar un castillo o un coche circulando mientras el horizonte se eleva detrás."
+      ]
+    },
+    {
+      "id": "ventajas-seguridad-y-normativa",
+      "heading": "Ventajas de seguridad, privacidad y fauna",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de la estética, el teleobjetivo de 70 mm es una herramienta de seguridad operativa. Te permite obtener el mismo tamaño de plano en pantalla volando al triple de distancia física frente a tejados, acantilados con turbulencias o zonas donde no conviene acercar las hélices.",
+        "En grabación de fauna salvaje o eventos deportivos al aire libre, mantener el dron a 60–90 metros de distancia evita el estrés acústico sobre los animales y respeta las distancias horizontales exigidas por normativas C1/C2 respecto a personas no participantes."
+      ],
+      "callout": {
+        "label": "Cuidado con los obstáculos laterales fuera de plano",
+        "text": "Al mirar la pantalla con un campo de visión cerrado de 70 mm pierdes la percepción periférica del entorno del dron. Antes de volar lateralmente o hacia atrás con teleobjetivo, verifica visualmente el espacio libre alrededor de la aeronave."
+      }
+    },
+    {
+      "id": "ajustes-exposicion-y-filtros",
+      "heading": "Ajustes de cámara, velocidad de obturación y filtros ND",
+      "level": 2,
+      "paragraphs": [
+        "Como el teleobjetivo de 70 mm magnifica cualquier vibración del viento o trepidación del gimbal, conviene vigilar la velocidad de obturación. En fotografía fija, dispara por encima de 1/120 s para asegurar nitidez absoluta; en vídeo a 24/25/30 fps, respeta la regla de los 180 grados (1/50 s o 1/60 s) utilizando el filtro ND específico para el módulo teleobjetivo.",
+        "Recuerda que en drones como el Air 3S o Mavic 3 Pro los filtros ND suelen cubrir ambas lentes en una sola pieza, aunque la apertura de cada cámara sea distinta (por ejemplo f/1.8 en el angular y f/2.8 en el 70 mm), por lo que deberás reajustar el ISO o la obturación al cambiar de lente en pleno vuelo."
+      ],
+      "callout": {
+        "label": "Usa el zoom 3x antes de recortar en edición",
+        "text": "Recortar un vídeo 4K de la cámara gran angular al 300% en posproducción reduce la resolución real a menos de 720p. Cambiar al módulo óptico nativo de 70 mm conserva el 4K completo con nitidez real."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué dron elegir si buscas grabar con 70 mm",
+    "paragraphs": [
+      "Si quieres iniciarte en la fotografía aérea con teleobjetivo sin superar los 1.200 €, el DJI Air 3S ofrece hoy la mejor combinación de sensor luminoso de 1/1.3\", perfil de 10 bits y autonomía de 45 minutos. Si tu actividad exige además un tercer nivel de aumento (166 mm) y sensor Hasselblad 4/3\", el DJI Mavic 3 Pro sigue siendo la referencia."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El zoom 3x de 70 mm es óptico o digital?",
+      "answer": "En drones multicámara como el DJI Air 3S, Air 3 o Mavic 3 Pro, el 70 mm (3x) es una lente óptica independiente con su propio sensor CMOS físico detrás, no un recorte digital. Por eso mantiene la máxima resolución 4K y 48 MP sin pérdida de detalle."
+    },
+    {
+      "question": "¿Por qué mis vídeos en 70 mm se ven más temblorosos que en 24 mm?",
+      "answer": "Al multiplicar por tres la distancia focal, cualquier movimiento angular de los joysticks o vibración por rachas de viento se amplifica tres veces en el encuadre. Activa el modo Cine (C), suaviza las curvas EXP de rotación en los ajustes y evita volar cerca de suelos irregulares con aire turbulento."
+    },
+    {
+      "question": "¿Puedo usar filtros ND normales en un dron con teleobjetivo 70 mm?",
+      "answer": "Sí, pero debes comprar el juego de filtros ND diseñado específicamente para ese modelo (Air 3S o Mavic 3 Pro), ya que el marco cubre simultáneamente las dos o tres lentes frontales del cabezal del gimbal con la densidad óptica calibrada para ambas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-nd-polarizados-drones",
+    "mejores-tarjetas-microsd-drones-4k",
+    "filtros-freewell-drones-dji",
+    "filtros-kf-concept-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

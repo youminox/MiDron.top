@@ -1,0 +1,257 @@
+{
+  "id": 134,
+  "slug": "normativa-drones-peru-dgac-mtc-licencia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "drones-profesionales-fotografia",
+  "title": "Normativa de Drones en Perú (DGAC / MTC): Registro, Acreditación y Zonas Restringidas",
+  "metaDescription": "Guía práctica en español sobre normativa drones peru dgac mtc: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "normativa drones peru dgac mtc",
+  "secondaryKeywords": [
+    "dji mini 4 pro",
+    "dji air 3s",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre normativa drones peru dgac mtc para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Mini 4 Pro",
+    "DJI Air 3S"
+  ],
+  "droneSpecBadge": {
+    "category": "Regulación Aeronáutica Perú (NTC 001-2015)",
+    "weight": "Exención recreativa < 2 kg (con límites)",
+    "camera": "Uso recreativo vs operaciones comerciales/urbanas",
+    "flightTime": "Límite visual VLOS y máx. 500 pies (152 m)",
+    "regulationAlert": "En Perú todo dron de uso comercial o superior a 2 kg requiere registro ante la DGAC del MTC y piloto acreditado."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "wordCount": 1405,
+  "readTime": "7 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Perú, los vuelos con drones están regulados por la DGAC del Ministerio de Transportes y Comunicaciones (MTC) bajo la Norma Técnica Complementaria NTC 001-2015-MTC/12. Si vuelas de forma recreativa un dron de menos de 2 kg en espacios abiertos no poblados, no necesitas acreditación de piloto ni registro, siempre que respetes el límite de 500 pies (152 m), vuelo diurno a la vista y 4 km de aeropuertos. Para cualquier uso comercial o vuelos en zonas urbanas sí es obligatorio registrar el dron, acreditarte como operador y solicitar permisos de sobrevuelo.",
+  "comparisonTable": {
+    "caption": "Requisitos legales de la DGAC / MTC en Perú según tipo de uso y peso del dron",
+    "headers": [
+      "Categoría de operación",
+      "Registro de dron (Tarjeta)",
+      "Acreditación de piloto",
+      "Límite altura / distancia",
+      "Permiso urbano"
+    ],
+    "rows": [
+      [
+        "Recreativo < 2 kg (campo abierto)",
+        "No obligatorio (recomendado)",
+        "No obligatoria",
+        "Máx. 500 pies (152 m) · VLOS",
+        "No aplica (prohibido en ciudad)"
+      ],
+      [
+        "Recreativo > 2 kg",
+        "Obligatorio en DGAC",
+        "Obligatoria (examen teórico)",
+        "Máx. 500 pies (152 m) · VLOS",
+        "Requiere autorización especial"
+      ],
+      [
+        "Uso Comercial / Profesional (cualquier peso)",
+        "Obligatorio (Tarjeta de Registro)",
+        "Obligatoria (Acreditación RPAS)",
+        "Máx. 500 pies · Solo diurno",
+        "Obligatorio solicitar permiso DGAC"
+      ],
+      [
+        "Zonas de Aeropuertos / Sitios Arqueológicos",
+        "Obligatorio",
+        "Obligatoria",
+        "Prohibido a < 4 km de aeródromos",
+        "Permiso expreso DGAC + Ministerio de Cultura"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "Ideal para Viajeros y Registro Ágil",
+      "bestFor": "Pilotos recreativos y profesionales que buscan portabilidad extrema y sensores 360° en Perú",
+      "category": "Ultraligero 249 g",
+      "flightTime": "34 min nominales (25–27 min reales)",
+      "cameraSpec": "CMOS 1/1.3\" · 4K/60fps HDR · D-Log M 10-bit · Vertical real",
+      "rangeSpec": "OcuSync O4: hasta 20 km FCC (estándar en Perú)",
+      "weightClass": "249 g",
+      "priceRange": "799 € – 1.129 €",
+      "keySpecs": [
+        "Muy por debajo del umbral de 2 kg de la NTC 001-2015",
+        "Detección omnidireccional útil en zonas de sierra y vegetación",
+        "Frecuencia FCC activa en Perú con enlace muy estable"
+      ],
+      "pros": [
+        "Discreto y fácil de transportar en caminatas de alta montaña como Cusco o Huaraz",
+        "Cumple con holgura la franja ligera sin sacrificar calidad 4K/60fps",
+        "Batería Plus opcional disponible fuera de la UE para mayor autonomía"
+      ],
+      "cons": [
+        "En altura (>3.500 m s. n. m.) la autonomía cae un 15–20% por menor densidad del aire",
+        "Requiere igualmente permiso del Ministerio de Cultura en zonas arqueológicas"
+      ],
+      "analysis": "Para recorrer Perú o realizar producciones ágiles, el DJI Mini 4 Pro destaca por combinar un peso de apenas 249 gramos con transmisión FCC y sensores omnidireccionales. Aunque la norma peruana sitúa el corte recreativo en 2 kg, llevar un dron tan compacto reduce enormemente las molestias al viajar y mantiene un rendimiento excelente siempre que tengas en cuenta que por encima de los 3.000 metros en los Andes los motores giran más rápido y consumen más batería.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    },
+    {
+      "name": "DJI Air 3S",
+      "badge": "Estándar Comercial y Viento Andino",
+      "bestFor": "Operadores acreditados ante la DGAC que graban publicidad, minería o paisajes con viento fuerte",
+      "category": "Doble Cámara Pro",
+      "flightTime": "45 min nominales (34–37 min reales)",
+      "cameraSpec": "Principal 1\" 50 MP + Tele 70 mm 48 MP · 4K/60fps HDR 10-bit",
+      "rangeSpec": "OcuSync O4: hasta 20 km FCC",
+      "weightClass": "724 g",
+      "priceRange": "1.099 € – 1.599 €",
+      "keySpecs": [
+        "Doble focal (24 mm + 70 mm) ideal para mantener distancia de seguridad",
+        "LiDAR frontal para detección de obstáculos con poca luz",
+        "Resistencia al viento de 12 m/s (43 km/h)"
+      ],
+      "pros": [
+        "Su teleobjetivo 3x permite grabar estructuras o fauna sin acercarse",
+        "Estabilidad muy superior al Mini en valles andinos y acantilados de la Costa Verde",
+        "Autonomía real sobresaliente incluso a gran altitud"
+      ],
+      "cons": [
+        "Su uso comercial exige registro y acreditación DGAC sin excepciones",
+        "Mayor volumen y peso en mochila de trekking"
+      ],
+      "analysis": "Cuando ya cuentas con tu acreditación de piloto RPAS ante la DGAC y realizas trabajos remunerados en Perú, el DJI Air 3S es una herramienta mucho más capaz frente a las ráfagas habituales de la sierra o la costa del Pacífico. Su teleobjetivo de 70 mm resulta clave para cumplir distancias de seguridad horizontales sobre personas o infraestructuras sin renunciar a planos cerrados de gran nitidez.",
+      "queryES": "DJI Air 3S",
+      "queryUS": "DJI Air 3S"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Marco legal actual: la NTC 001-2015-MTC/12 y Ley 30740",
+      "level": 2,
+      "paragraphs": [
+        "En el Perú, la autoridad competente es la Dirección General de Aeronáutica Civil (DGAC), dependiente del Ministerio de Transportes y Comunicaciones (MTC). El marco vigente se apoya en la Ley N.º 30740 y la Norma Técnica Complementaria NTC 001-2015-MTC/12, que regulan los Sistemas de Aeronaves Pilotadas a Distancia (RPAS).",
+        "A diferencia de Europa o Estados Unidos, donde la frontera principal está en 250 gramos, la normativa peruana utiliza el umbral de 2 kilogramos para distinguir operaciones recreativas ligeras de equipos pesados. Sin embargo, el criterio decisivo en Perú es la finalidad del vuelo y el entorno: volar en ciudad o con fines comerciales activa todas las obligaciones sin importar que tu dron pese 249 gramos."
+      ],
+      "bullets": [
+        "Uso estrictamente recreativo < 2 kg en zona no poblada: exento de registro y acreditación.",
+        "Uso comercial (inmobiliaria, bodas, publicidad, inspección): obligatorio registro y licencia sin importar el peso.",
+        "Vuelo en zonas urbanas (como Miraflores o Barranco en Lima): requiere autorización expresa de la DGAC."
+      ]
+    },
+    {
+      "heading": "Cómo registrar tu dron y obtener la acreditación de piloto RPAS",
+      "level": 2,
+      "paragraphs": [
+        "El trámite se realiza a través de la Mesa de Partes Virtual o presencial del MTC/DGAC. Para registrar el equipo debes presentar el formato de solicitud con el número de serie del dron, copia del comprobante de compra o declaración jurada de propiedad y fotografías del equipo.",
+        "Para obtener la acreditación transitoria de operador/piloto RPAS debes ser mayor de 18 años, aprobar una evaluación teórica presencial en la sede de la DGAC sobre regulación aérea, meteorología y seguridad operacional (con un mínimo de 75% de aciertos), y abonar el derecho de trámite correspondiente en el Banco de la Nación o plataforma Págalo.pe."
+      ],
+      "callout": {
+        "type": "info",
+        "label": "Seguro de Responsabilidad Civil",
+        "text": "Para operaciones comerciales y para obtener permisos de sobrevuelo en áreas urbanas, la DGAC exige contar con una póliza de seguro de responsabilidad civil frente a terceros vigente."
+      }
+    },
+    {
+      "heading": "Zonas prohibidas críticas en Perú: Machu Picchu, Lima y aeropuertos",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más graves entre turistas y creadores de contenido es despegar en complejos arqueológicos o en el centro de Lima desconociendo las restricciones concurrentes. En Perú no solo interviene la DGAC, sino también el Ministerio de Cultura y el SERNANP (Áreas Naturales Protegidas).",
+        "Está estrictamente prohibido volar drones en Machu Picchu, Sacsayhuamán, Ollantaytambo, Choquequirao, las Líneas de Nasca o Chan Chan sin un permiso previo de filmación emitido por el Ministerio de Cultura, el cual suele tardar semanas y conlleva tasas elevadas. En Lima, gran parte de la ciudad está bajo el espacio aéreo del Aeropuerto Internacional Jorge Chávez y la Base Aérea Las Palmas."
+      ],
+      "table": {
+        "caption": "Restricciones específicas en destinos populares de Perú",
+        "headers": [
+          "Lugar / Zona",
+          "Autoridad adicional",
+          "Situación habitual"
+        ],
+        "rows": [
+          [
+            "Machu Picchu y Valle Sagrado (ruinas)",
+            "Ministerio de Cultura",
+            "Prohibido sin permiso especial; decomiso en control"
+          ],
+          [
+            "Aeropuerto Jorge Chávez y 4 km alrededor",
+            "CORPAC / DGAC",
+            "Zona estrictamente prohibida (CTR)"
+          ],
+          [
+            "Centro Histórico de Lima / Palacio",
+            "Seguridad del Estado / DGAC",
+            "Prohibido sin autorización previa de sobrevuelo"
+          ],
+          [
+            "Parques Nacionales (Huascarán, Paracas)",
+            "SERNANP",
+            "Requiere autorización de la jefatura de la reserva"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Reglas operacionales obligatorias durante cualquier vuelo",
+      "level": 2,
+      "paragraphs": [
+        "Incluso cuando vueles de forma recreativa con un dron ligero en una playa desierta o en el campo, debes cumplir las reglas básicas de seguridad de la NTC 001-2015: altura máxima de 500 pies (152 metros sobre el nivel del terreno), vuelo únicamente diurno en condiciones meteorológicas visuales (VMC) y contacto visual directo constante con la aeronave (VLOS).",
+        "También está prohibido volar sobre aglomeraciones de personas, cerca de instalaciones militares o policiales, líneas de alta tensión o desde vehículos en movimiento."
+      ],
+      "callout": {
+        "type": "warning",
+        "label": "Multas y retención de equipos",
+        "text": "Volar sin permiso en zonas arqueológicas protegidas o invadir el cono de aproximación de un aeropuerto puede derivar en la retención del dron por la Policía Nacional del Perú y sanciones administrativas severas de la DGAC."
+      }
+    },
+    {
+      "heading": "Consejos técnicos para volar en altura en los Andes peruanos",
+      "level": 2,
+      "paragraphs": [
+        "Si viajas a Cusco (3.400 m), Puno (3.800 m) o Huaraz (3.050 m) con permiso vigente en zonas permitidas, la menor densidad del aire reduce la sustentación de las hélices. Los motores giran a mayores RPM para mantener el estacionario, reduciendo la autonomía entre un 15% y un 25%.",
+        "Despega siempre con baterías completamente cargadas y mantenlas templadas antes del vuelo, ya que el frío andino cae bruscamente por la tarde y puede provocar caídas de voltaje repentinas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Recomendaciones prácticas antes de viajar a Perú con tu dron",
+    "paragraphs": [
+      "Si ingresas a Perú como turista con un dron personal de uso recreativo, puedes llevarlo en tu equipaje de mano (con las baterías LiPo debidamente protegidas) declarando que es de uso personal si superas el valor de franquicia, aunque equipos compactos de uso turístico como un DJI Mini suelen pasar sin aranceles como equipo fotográfico personal.",
+      "Antes de encender los motores, verifica en tu app de vuelo si estás dentro del radio de 4 kilómetros de algún aeródromo regional (como el de Cusco, Arequipa o Iquitos) y consulta localmente si el terreno pertenece a una comunidad o área natural protegida."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito licencia de la DGAC para volar un DJI Mini 4 Pro en Perú?",
+      "answer": "Si lo usas de forma estrictamente recreativa en zonas abiertas no pobladas, no necesitas acreditación ni registro porque pesa 249 g (menos de 2 kg). Sin embargo, si cobras por los vídeos o vuelas dentro de una ciudad, sí es obligatorio registrar el dron y obtener la acreditación."
+    },
+    {
+      "question": "¿Puedo volar mi dron en Machu Picchu o la Montaña de 7 Colores?",
+      "answer": "En Machu Picchu y cualquier monumento arqueológico está estrictamente prohibido volar drones sin permiso previo del Ministerio de Cultura; los guardaparques impiden el acceso con drones en mochila. En zonas naturales abiertas fuera de áreas arqueológicas debes verificar las normas locales de SERNANP o de la comunidad."
+    },
+    {
+      "question": "¿Cuál es la altura máxima permitida para drones en Perú?",
+      "answer": "La norma NTC 001-2015 fija un techo máximo de 500 pies (aproximadamente 152 metros) sobre el terreno, aunque la mayoría de pilotos mantiene un límite prudencial de 120 metros para evitar tráfico de helicópteros."
+    },
+    {
+      "question": "¿Se puede volar un dron en la Costa Verde de Lima?",
+      "answer": "La Costa Verde atraviesa distritos urbanos (Miraflores, Barranco, Magdalena) y está cerca de corredores de helicópteros y áreas pobladas. Aunque es un punto habitual, legalmente los vuelos sobre áreas urbanas requieren autorización de la DGAC y respeto absoluto a personas y propiedad privada."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-air-3s-analisis-opiniones",
+    "mejores-drones-camara-4k-estabilizador",
+    "mejores-drones-profesionales-fotografia-aerea",
+    "mejores-drones-autel-robotics",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "id": 196,
+  "slug": "que-incluye-fly-more-combo-cuando-compensa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "drones-camara-ultraligeros",
+  "title": "Qué Incluye un Pack Fly More Combo y Cuándo Merece la Pena Comprarlo",
+  "metaDescription": "Guía práctica en español sobre que incluye fly more combo dji: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "que incluye fly more combo dji",
+  "secondaryKeywords": [
+    "dji mini 4 pro fly more combo",
+    "dji mini 4k fly more",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre que incluye fly more combo dji para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Mini 4 Pro Fly More Combo",
+    "DJI Mini 4K Fly More"
+  ],
+  "droneSpecBadge": {
+    "category": "Guía de Compra y Ahorro",
+    "weight": "Ahorro real del 25 % al 35 %",
+    "camera": "3 Baterías + Hub + Bolsa + Hélices",
+    "flightTime": "Triplica el tiempo de vuelo por sesión",
+    "regulationAlert": "Comprueba siempre si el combo incluye mando con pantalla (RC 2) o mando estándar (RC-N2/N1C) antes de pagar."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-24",
+  "publishedAt": "2027-02-24",
+  "updatedAt": "2027-02-24",
+  "wordCount": 985,
+  "readTime": "5 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un pack Fly More Combo incluye el dron y el mando junto con dos baterías adicionales (tres en total), un centro de carga múltiple bidireccional, bolsa de transporte y juegos extra de hélices. Compensa prácticamente siempre que vayas a volar fuera de casa o viajar, ya que comprar esos accesorios sueltos después cuesta entre un 25 % y un 35 % más caro.",
+  "comparisonTable": {
+    "caption": "Desglose de ahorro real: Pack Estándar + Accesorios sueltos vs Fly More Combo",
+    "headers": [
+      "Elemento incluido",
+      "Pack Estándar",
+      "Fly More Combo",
+      "Valor por separado aprox."
+    ],
+    "rows": [
+      [
+        "Aeronave + Mando + 1 Batería",
+        "Incluido",
+        "Incluido",
+        "Precio base del dron"
+      ],
+      [
+        "2 Baterías Inteligentes extra",
+        "No incluidas",
+        "Incluidas (3 en total)",
+        "110 € – 318 € según modelo"
+      ],
+      [
+        "Hub de carga múltiple bidireccional",
+        "No (carga solo en el dron)",
+        "Incluido (carga 3 en serie)",
+        "45 € – 65 €"
+      ],
+      [
+        "Bolsa bandolera acolchada",
+        "No incluida",
+        "Incluida",
+        "40 € – 55 €"
+      ],
+      [
+        "Hélices de repuesto adicionales",
+        "1 par básico",
+        "3 pares completos + tornillos",
+        "20 € – 30 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4 Pro Fly More Combo",
+      "badge": "Combo Más Completo con RC 2",
+      "bestFor": "Pilotos exigentes que quieren 75+ min de vuelo y mando con pantalla integrada",
+      "category": "Pack Profesional C0",
+      "flightTime": "3 baterías (hasta 78 min reales acumulados)",
+      "cameraSpec": "1/1.3\" CMOS · 4K/60fps HDR · D-Log M 10-bit",
+      "rangeSpec": "OcuSync O4 + mando DJI RC 2 (700 nits)",
+      "weightClass": "249 g (Clase C0)",
+      "priceRange": "1.129 € / 1.099 $",
+      "keySpecs": [
+        "3 Baterías Inteligentes de 34 min nominales cada una",
+        "Centro de carga bidireccional para 3 baterías (también sirve como powerbank)",
+        "Mando DJI RC 2 con pantalla táctil integrada de 5,5 pulgadas",
+        "Bolsa de hombro oficial y 3 pares de hélices de repuesto"
+      ],
+      "pros": [
+        "Ahorro superior a 140 euros frente a comprar todo por separado",
+        "El hub permite cargar las tres baterías en secuencia sin enchufar el dron",
+        "Listo para volar en cualquier viaje sin depender de la batería del móvil"
+      ],
+      "cons": [
+        "Desembolso inicial elevado respecto al kit básico con RC-N2",
+        "No incluye tarjeta microSD (hay que añadirla aparte)"
+      ],
+      "analysis": "El DJI Mini 4 Pro Fly More Combo con mando RC 2 es el ejemplo perfecto de por qué estos packs dominan las ventas en Amazon. Con una sola batería tienes unos 25 minutos reales de vuelo útil, lo que en una excursión se agota en cuanto buscas el primer encuadre. Con las tres baterías del combo y el hub bidireccional dispones de más de una hora y cuarto de grabación continua y una bolsa pensada al milímetro.",
+      "queryES": "DJI Mini 4 Pro Fly More Combo",
+      "queryUS": "DJI Mini 4 Pro Fly More Combo"
+    },
+    {
+      "name": "DJI Mini 4K Fly More",
+      "badge": "Mejor Combo Económico",
+      "bestFor": "Principiantes que buscan el mayor tiempo de vuelo posible por debajo de 450 €",
+      "category": "Pack Iniciación 4K",
+      "flightTime": "3 baterías (hasta 72 min reales acumulados)",
+      "cameraSpec": "1/2.3\" CMOS · 4K/30fps · Gimbal 3 ejes",
+      "rangeSpec": "OcuSync O2 (6 km CE / 10 km FCC)",
+      "weightClass": "246 g (Clase C0)",
+      "priceRange": "439 € / 449 $",
+      "keySpecs": [
+        "3 baterías de 2250 mAh + centro de carga de 3 bahías",
+        "Mando RC-N1C compatible con iOS y Android",
+        "Sujeción de hélices incluida para transportar sin dañar las palas"
+      ],
+      "pros": [
+        "Apenas cuesta 140 euros más que la versión estándar y triplica la autonomía",
+        "La bolsa incluida protege perfectamente el dron y las tres pilas",
+        "Fácil de revender en el mercado de segunda mano manteniendo su valor"
+      ],
+      "cons": [
+        "No incluye cargador de pared USB-C en la caja (solo cable)",
+        "Sin sensores de obstáculos laterales ni frontales"
+      ],
+      "analysis": "En gamas de entrada como el DJI Mini 4K, el salto al Fly More Combo es aún más rentable en porcentaje. Comprar dos baterías sueltas y el hub más adelante te costaría casi lo mismo que pagar la diferencia del combo completo, quedándote además sin la bolsa de transporte ni las hélices adicionales.",
+      "queryES": "DJI Mini 4K Fly More Combo",
+      "queryUS": "DJI Mini 4K Fly More Combo"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-trae-exactamente-un-fly-more",
+      "heading": "Desglose exacto de lo que incluye un Fly More Combo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la denominación 'Fly More Combo' nació con DJI, hoy marcas como Potensic (Expand Kit), Autel (Rugged Bundle) o FIMI ofrecen packs equivalentes. El núcleo del paquete consiste en multiplicar por tres la capacidad de vuelo pasando de una batería a tres, sumando un cargador secuencial capaz de rellenarlas todas conectando un único cable.",
+        "Además, incluye una bolsa bandolera compartimentada (o maletín rígido en gamas altas como Mavic o Air), varios juegos de hélices de repuesto con tornillería y, en modelos sin jaula, un protector de goma o cinta para sujetar las palas plegadas durante el transporte."
+      ],
+      "bullets": [
+        "Tres baterías inteligentes en total (1 incluida en el dron + 2 adicionales).",
+        "Centro de carga múltiple (hub) con carga secuencial inteligente.",
+        "Bolsa de transporte oficial adaptada al tamaño exacto del mando y dron.",
+        "Dos o tres juegos completos de hélices de repuesto + destornillador."
+      ]
+    },
+    {
+      "id": "la-gran-ventaja-oculta-del-hub-de-carga",
+      "heading": "Por qué el centro de carga vale casi tanto como las baterías",
+      "level": 2,
+      "paragraphs": [
+        "Quien compra el pack estándar se encuentra con un problema logístico inmediato: sin el hub, la única forma de cargar una batería es meterla dentro del propio dron y enchufar un cable USB-C al fuselaje. Si compras una segunda batería suelta más tarde, tendrás que esperar a que cargue una dentro del dron, sacarla y meter la otra.",
+        "El hub del Fly More Combo carga las tres baterías automáticamente de mayor a menor nivel (para que tengas una lista lo antes posible) y en modelos recientes permite pulsar un botón para transferir la energía sobrante de dos pilas casi vacías hacia la que tenga más carga."
+      ]
+    },
+    {
+      "id": "cuando-si-compensa-comprarlo",
+      "heading": "Cuándo compensa el Fly More Combo sin dudarlo",
+      "level": 2,
+      "paragraphs": [
+        "En el 85 % de los casos, comprar el Fly More Combo compensa desde el primer día. Una sola batería ofrece entre 22 y 28 minutos reales de vuelo descontando el margen de seguridad del 20 % para aterrizar. En un viaje, una ruta de senderismo o una sesión de vídeo al atardecer, 25 minutos pasan volando mientras ajustas la exposición y repites dos planos.",
+        "Además, si algún día decides vender tu dron para actualizar a un modelo superior, los packs Fly More Combo tienen mucha mejor salida y conservan mejor su valor de reventa que las unidades básicas con una sola pila."
+      ],
+      "callout": {
+        "label": "Ojo con el cargador de pared y la microSD",
+        "text": "En los últimos lanzamientos (Mini 4 Pro, Mini 4K, Flip), DJI ha dejado de incluir el adaptador de enchufe de pared y la tarjeta microSD dentro del Fly More Combo. Asegúrate de tener un cargador USB-C PD de al menos 30 W (65 W para Air 3S) y una tarjeta V30."
+      }
+    },
+    {
+      "id": "cuando-no-merece-la-pena",
+      "heading": "Casos concretos donde es mejor comprar el pack básico",
+      "level": 2,
+      "paragraphs": [
+        "Existen tres situaciones donde el paquete estándar tiene más sentido. La primera es si tienes un presupuesto muy cerrado y prefieres invertir la diferencia en un dron de gama superior (por ejemplo, comprar un DJI Mini 4 Pro básico en lugar de un Mini 3 Fly More Combo).",
+        "La segunda es si ya posees baterías compatibles de un modelo anterior (por ejemplo, si actualizas de un DJI Mini 3 a un Mini 4 Pro o de un Air 3 a un Air 3S). La tercera es si solo haces vuelos esporádicos de diez minutos cerca de casa o del coche, donde puedes recargar entre tomas con un powerbank."
+      ]
+    },
+    {
+      "id": "cuidado-con-fly-more-plus",
+      "heading": "Diferencia entre Fly More Combo normal y Fly More Combo Plus",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon Estados Unidos y Latinoamérica verás con frecuencia la etiqueta 'Fly More Combo Plus'. Esa palabra 'Plus' indica que las baterías incluidas son de mayor capacidad y autonomía (45 minutos en lugar de 34 min en la serie Mini), pero también son más pesadas y elevan el dron por encima de los 250 gramos.",
+        "En Europa las baterías Plus no se comercializan oficialmente porque anulan el certificado Clase C0 del dron. Si compras desde España, verifica que el título indique el pack estándar C0."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido para decidir tu compra en 10 segundos",
+    "paragraphs": [
+      "Si es tu primer dron o viajas con frecuencia, elige el Fly More Combo directamente: ahorrarás dinero desde el minuto uno y evitarás quedarte sin batería justo en el mejor momento de luz.",
+      "Si ya tienes baterías compatibles de una generación anterior o tu presupuesto no puede subir más, compra el pack estándar y añade más adelante una batería suelta y un cargador USB-C PD."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Fly More Combo incluye tarjeta microSD de memoria?",
+      "answer": "No. Ningún pack Fly More Combo de DJI incluye tarjeta microSD en la caja. Tendrás que comprar aparte una tarjeta microSDXC con certificación U3 y V30 (como SanDisk Extreme o Samsung PRO Plus) de 128 GB o 256 GB."
+    },
+    {
+      "question": "¿Las tres baterías del hub se cargan a la vez o una detrás de otra?",
+      "answer": "En la mayoría de hubs de DJI (Mini 4K, Mini 4 Pro, Flip) se cargan secuencialmente de una en una, empezando por la que tiene mayor porcentaje para darte una batería llena lo más rápido posible. Algunos hubs avanzados como el del Air 3S permiten acumulación de energía."
+    },
+    {
+      "question": "¿Se puede llevar el Fly More Combo en la cabina del avión?",
+      "answer": "Sí. Las tres baterías de drones ultraligeros o medianos tienen entre 18 Wh y 62 Wh cada una, muy por debajo del límite internacional de 100 Wh por batería. Eso sí, deben viajar siempre en tu equipaje de mano, nunca facturadas en bodega."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-flip-analisis-opiniones",
+    "dji-mini-4-pro-opiniones-analisis",
+    "dji-mini-4k-analisis-opiniones",
+    "dji-neo-analisis-opiniones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

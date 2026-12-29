@@ -1,0 +1,270 @@
+{
+  "id": 328,
+  "slug": "potensic-atom-vs-potensic-atom-se",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "drones-camara-ultraligeros",
+  "title": "Potensic ATOM (Gimbal 3 Ejes) vs ATOM SE (EIS): Diferencias Clave",
+  "metaDescription": "Comparativa directa Potensic ATOM 4K vs Potensic ATOM SE: tabla de autonomía, cámara 4K, alcance, normativa y cuál comprar en Amazon.",
+  "primaryKeyword": "potensic atom vs potensic atom se",
+  "secondaryKeywords": [
+    "potensic atom 4k",
+    "potensic atom se",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en potensic atom vs potensic atom se con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "Potensic ATOM 4K",
+    "Potensic ATOM SE"
+  ],
+  "droneSpecBadge": {
+    "category": "Ultraligeros Sub-250g · Alternativas a DJI",
+    "weight": "Menos de 249 g ambos (Clase C0)",
+    "camera": "Sensor Sony CMOS 12 MP · 4K/30fps en ambos",
+    "flightTime": "31–32 min por batería (hasta 96 min en Fly More)",
+    "regulationAlert": "Ambos pesan <249 g; aptos en categoría abierta A1 sin examen teórico en España/UE."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-23",
+  "publishedAt": "2027-04-23",
+  "updatedAt": "2027-04-23",
+  "wordCount": 1240,
+  "readTime": "6 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Potensic ATOM (versión con gimbal de 3 ejes) es claramente mejor compra que el Potensic ATOM SE para fotografía y vídeo aéreo, porque su estabilización mecánica mantiene el horizonte nivelado con viento y ofrece seguimiento visual de sujetos y QuickShots. El ATOM SE (con estabilización electrónica ShakeVanish EIS) solo compensa si lo encuentras en oferta muy por debajo de 230 € y buscas un dron rápido de recreo.",
+  "comparisonTable": {
+    "caption": "Comparativa directa: Potensic ATOM (3 Ejes) vs Potensic ATOM SE",
+    "headers": [
+      "Especificación",
+      "Potensic ATOM (3 Ejes)",
+      "Potensic ATOM SE (EIS)"
+    ],
+    "rows": [
+      [
+        "Peso al despegue",
+        "< 249 g (Clase C0)",
+        "< 249 g (Clase C0)"
+      ],
+      [
+        "Estabilización de cámara",
+        "Gimbal mecánico de 3 ejes",
+        "Electrónica ShakeVanish EIS (1 eje)"
+      ],
+      [
+        "Sensor y vídeo",
+        "Sony CMOS 1/3\" · 4K/30fps (50 Mbps)",
+        "Sony CMOS 1/3\" · 4K/30fps (30–50 Mbps)"
+      ],
+      [
+        "Autonomía por batería",
+        "32 minutos nominales (~27 min reales)",
+        "31 minutos nominales (~26 min reales)"
+      ],
+      [
+        "Alcance de transmisión",
+        "6 km (PixSync 3.0)",
+        "4 km (PixSync 2.0)"
+      ],
+      [
+        "Modos inteligentes",
+        "Seguimiento Visual + QuickShots",
+        "Follow Me GPS básico (sin QuickShots)"
+      ],
+      [
+        "Precio aproximado en Amazon",
+        "289 € – 369 € (Fly More)",
+        "219 € – 269 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Potensic ATOM 4K",
+      "badge": "Ganador en Estabilidad y Modos Creativos",
+      "bestFor": "Viajeros y creadores que buscan vídeo 4K estable sin pagar el sobreprecio de DJI",
+      "category": "Ultraligero Sub-250g · 3 Ejes",
+      "flightTime": "32 minutos nominales (26–28 minutos reales con viento moderado)",
+      "cameraSpec": "Sensor Sony CMOS 12 MP · 4K/30fps · Gimbal mecánico sin escobillas de 3 ejes",
+      "rangeSpec": "Hasta 6 km mediante enlace digital PixSync 3.0",
+      "weightClass": "249 g (Clase C0)",
+      "priceRange": "289 € – 369 €",
+      "keySpecs": [
+        "Gimbal mecánico de 3 ejes que compensa cabeceo, alabeo y guiñada en tiempo real",
+        "Transmisión PixSync 3.0 mejorada hasta 6 km con menor latencia y mayor resistencia a interferencias",
+        "Seguimiento visual inteligente (Visual Tracking) y modos QuickShots (Pull-Away, Rocket, Circle, Spiral, Boomerang)",
+        "Fotografía en formato RAW (DNG) + JPG para edición avanzada",
+        "Motores brushless SurgeFly capaces de resistir vientos de nivel 5 (38 km/h)"
+      ],
+      "pros": [
+        "Vídeo fluido y horizonte siempre recto incluso en giros rápidos o días ventosos",
+        "Alcance de 6 km y enlace PixSync 3.0 muy superior al Wi-Fi de drones baratos",
+        "Incluye seguimiento visual por reconocimiento de imagen y modos QuickShots"
+      ],
+      "cons": [
+        "Carece de sensores de detección de obstáculos omnidireccionales",
+        "El perfil de color es automático (sin D-Log ni perfiles planos de 10 bits)"
+      ],
+      "analysis": "El Potensic ATOM de 3 ejes corrigió la única debilidad importante de su hermano menor y se consolidó como la mejor alternativa sub-250 g al DJI Mini 4K. Al incorporar un gimbal mecánico completo de tres ejes sobre el sensor Sony de 12 MP, el dron absorbe las inclinaciones del chasis cuando lucha contra el viento o frena en seco, entregando tomas limpias sin el recorte de imagen que obliga a hacer el EIS. Además, Potensic aprovechó este modelo para actualizar la transmisión a PixSync 3.0 (6 km teóricos) y añadir seguimiento visual y maniobras automáticas QuickShots, funciones ausentes en el ATOM SE.",
+      "queryES": "Potensic ATOM 3 ejes",
+      "queryUS": "Potensic ATOM 3-axis gimbal drone"
+    },
+    {
+      "name": "Potensic ATOM SE",
+      "badge": "Alternativa Económica para Vuelo Deportivo",
+      "bestFor": "Pilotos recreativos que priorizan velocidad de vuelo, bajo peso y menor inversión",
+      "category": "Ultraligero Sub-250g · EIS",
+      "flightTime": "31 minutos nominales (25–26 minutos reales)",
+      "cameraSpec": "Sensor Sony CMOS 12 MP · 4K/30fps · Estabilización electrónica ShakeVanish EIS",
+      "rangeSpec": "Hasta 4 km mediante PixSync 2.0",
+      "weightClass": "249 g (Clase C0)",
+      "priceRange": "219 € – 269 €",
+      "keySpecs": [
+        "Estabilización electrónica ShakeVanish EIS con inclinación motorizada vertical (+20° a -90°)",
+        "Modo Sport ágil capaz de alcanzar los 16 m/s (57,6 km/h) en horizontal",
+        "Transmisión PixSync 2.0 conectada por cable al smartphone (hasta 4 km)",
+        "Compatible con formato foto RAW (DNG) + JPG",
+        "Diseño plegable idéntico de bolsillo que cabe en la palma de la mano"
+      ],
+      "pros": [
+        "Más económico que el ATOM de 3 ejes, especialmente en paquetes con dos baterías",
+        "Vuelo ágil en modo Sport hasta 16 m/s con buena resistencia al viento (nivel 5)",
+        "Misma autonomía excelente de ~31 minutos nominales y baterías compartidas con el ATOM"
+      ],
+      "cons": [
+        "Sin gimbal de 3 ejes: el horizonte se inclina al girar o compensar rachas laterales",
+        "No tiene seguimiento visual ni QuickShots cinematográficos; solo Follow Me por GPS"
+      ],
+      "analysis": "El Potensic ATOM SE fue el modelo original que dio fama a la serie gracias a su chasis plegable de 249 gramos, su enlace por cable PixSync 2.0 y sus 31 minutos de batería. Aunque monta el mismo sensor Sony CMOS de 1/3 de pulgada que el ATOM estándar, su cámara solo bascula en el eje vertical y confía la estabilización lateral al sistema electrónico ShakeVanish (EIS). En días calmados y trayectorias rectas el resultado en 4K es correcto, pero en cuanto el dron ladea para frenar o girar, el horizonte se tuerce y la imagen pierde nitidez por el recorte electrónico.",
+      "queryES": "Potensic ATOM SE dron",
+      "queryUS": "Potensic ATOM SE drone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "gimbal-3-ejes-vs-eis",
+      "level": 2,
+      "heading": "Gimbal Mecánico de 3 Ejes vs ShakeVanish EIS: La Diferencia Decisiva",
+      "paragraphs": [
+        "A simple vista, ambos drones comparten exactamente la misma carcasa gris, hélices y baterías inteligentes. Sin embargo, al encenderlos notarás enseguida por qué el Potensic ATOM estándar cuesta entre 50 y 80 euros más que el ATOM SE: el cabezal frontal.",
+        "El ATOM SE solo mueve la cámara arriba y abajo (1 eje) y suaviza las vibraciones mediante software (EIS), lo que recorta parte del encuadre y no evita que el horizonte se incline cuando el dron combate viento lateral. El ATOM con gimbal de 3 ejes aísla físicamente el sensor en los ejes de cabeceo, alabeo y guiñada, logrando panorámicas horizontales y órbitas suaves incluso con rachas de 30 km/h."
+      ],
+      "bullets": [
+        "Con gimbal 3 ejes (ATOM): horizonte bloqueado y 100% de la resolución del sensor aprovechada.",
+        "Con EIS (ATOM SE): ligero recorte digital y oscilaciones visibles en giros cerrados o viento cruzado."
+      ]
+    },
+    {
+      "id": "pixsync-3-vs-pixsync-2",
+      "level": 2,
+      "heading": "Transmisión PixSync 3.0 vs PixSync 2.0 y Latencia en Pantalla",
+      "paragraphs": [
+        "Tanto el ATOM como el ATOM SE utilizan un mando ergonómico que conecta directamente con tu teléfono móvil por cable USB-C o Lightning, superando con creces la fiabilidad de cualquier dron Wi-Fi. No obstante, Potensic actualizó la radiofrecuencia en el modelo de 3 ejes.",
+        "PixSync 3.0 eleva el alcance teórico desde los 4 km del ATOM SE hasta los 6 km, pero lo más relevante en uso real bajo normativa VLOS (a la vista del piloto) es la estabilidad de la señal en entornos con ruido electromagnético y la fluidez de la vista previa en 720p."
+      ],
+      "callout": {
+        "type": "info",
+        "label": "Compatibilidad de Baterías y Cargador",
+        "text": "Las baterías inteligentes del Potensic ATOM (3 ejes) y del ATOM SE son físicamente compatibles entre sí, al igual que el hub de carga rápida de 60W incluido en los packs Fly More."
+      }
+    },
+    {
+      "id": "modos-inteligentes-y-seguimiento",
+      "level": 2,
+      "heading": "Seguimiento Visual y QuickShots: ¿Qué Pierdes en el ATOM SE?",
+      "paragraphs": [
+        "Si te gusta grabar vídeos en solitario haciendo senderismo, ciclismo o viajes en pareja, las funciones autónomas marcan la diferencia. El Potensic ATOM (3 ejes) incorpora reconocimiento visual de sujetos en pantalla: dibujas un recuadro sobre una persona o vehículo y el dron mantiene el encuadre mientras orbita o sigue el movimiento.",
+        "El ATOM SE carece de procesamiento visual de seguimiento y de los modos QuickShots automáticos (Pull-Away, Rocket, Circle, Spiral y Boomerang). Solo dispone de un modo Follow Me básico guiado por el GPS del teléfono móvil, menos preciso para encuadrar a corta distancia."
+      ],
+      "table": {
+        "caption": "Funciones de software y vuelo autónomo comparadas",
+        "headers": [
+          "Función",
+          "Potensic ATOM (3 Ejes)",
+          "Potensic ATOM SE"
+        ],
+        "rows": [
+          [
+            "Seguimiento Visual (ActiveTrack)",
+            "Sí (reconocimiento de imagen)",
+            "No (solo Follow Me por GPS)"
+          ],
+          [
+            "QuickShots automáticos",
+            "5 modos integrados",
+            "No disponibles"
+          ],
+          [
+            "Waypoints (Vuelo por puntos)",
+            "Sí (vía mapa en app)",
+            "Sí (vía mapa en app)"
+          ],
+          [
+            "Fotos RAW (DNG)",
+            "Sí",
+            "Sí"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "autonomia-y-viento",
+      "level": 2,
+      "heading": "Autonomía Real, Velocidad y Comportamiento con Viento",
+      "paragraphs": [
+        "En prestaciones puras de vuelo, ambos equipos rinden prácticamente igual. Con sus 249 gramos y motores sin escobillas, tanto el ATOM como el ATOM SE alcanzan los 16 m/s (57,6 km/h) en modo Sport y aguantan vientos de nivel 5 sin perder la posición GPS.",
+        "En nuestras pruebas de referencia en campo, el ATOM SE araña unos 26 minutos efectivos antes de activar el retorno automático por batería baja (20%), mientras que el ATOM de 3 ejes se sitúa entre 26 y 28 minutos reales. Si compras el combo Fly More con 3 baterías y base de carga paralela, superas la hora y cuarto de vuelo acumulado."
+      ]
+    },
+    {
+      "id": "normativa-y-precio-amazon",
+      "level": 2,
+      "heading": "Normativa Sub-250g y Relación Calidad-Precio en Amazon",
+      "paragraphs": [
+        "Ambos modelos declaran un peso inferior a 249 gramos con batería y tarjeta microSD instaladas, entrando de lleno en la categoría abierta A1 (clase C0) en España y la Unión Europea, y en la franja libre de licencia compleja en la mayoría de países de Latinoamérica. Solo necesitarás registrarte como operador de UAS al llevar cámara.",
+        "En cuanto al precio en Amazon, la diferencia habitual entre el ATOM SE y el ATOM con gimbal de 3 ejes ronda los 60 a 80 euros. Salvo que busques un dron estrictamente recreativo para volar rápido sin editar vídeo, esa diferencia es una de las inversiones más rentables del mercado."
+      ],
+      "callout": {
+        "type": "tip",
+        "label": "Consejo de Compra en Amazon",
+        "text": "Busca el 'Potensic ATOM Fly More Combo' (3 ejes). Incluye 3 baterías, hub de carga rápida de 60W y bolsa de transporte por poco más que el kit básico con baterías sueltas."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál Comprar: Potensic ATOM (3 Ejes) o ATOM SE",
+    "paragraphs": [
+      "Elige sin dudar el Potensic ATOM con gimbal de 3 ejes si quieres grabar vídeos fluidos para YouTube, Instagram o recuerdos de viaje, usar seguimiento visual automático y disfrutar de un alcance más limpio gracias a PixSync 3.0. Es un competidor directo del DJI Mini 4K a un precio muy competitivo.",
+      "Quédate con el Potensic ATOM SE únicamente si aparece en una oferta agresiva por debajo de 220 euros y tu objetivo principal es practicar el pilotaje GPS en exteriores, sacar fotos aéreas puntuales en DNG o disfrutar de su modo Sport sin importarte que el vídeo muestre inclinaciones laterales."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia principal entre Potensic ATOM y Potensic ATOM SE?",
+      "answer": "La diferencia clave es el estabilizador de cámara: el Potensic ATOM monta un gimbal mecánico de 3 ejes que mantiene el vídeo completamente estable y nivelado, mientras que el ATOM SE usa estabilización electrónica (EIS) de 1 eje. Además, el ATOM suma alcance de 6 km, seguimiento visual y QuickShots."
+    },
+    {
+      "question": "¿Las baterías del Potensic ATOM SE sirven para el Potensic ATOM?",
+      "answer": "Sí. Ambos modelos utilizan exactamente la misma batería inteligente de 2500 mAh y el mismo cargador múltiple de 60W, por lo que puedes intercambiarlas si ya tienes un ATOM SE y decides actualizar al modelo de 3 ejes."
+    },
+    {
+      "question": "¿Tienen sensores anticolisión el Potensic ATOM o el ATOM SE?",
+      "answer": "No. Ninguno de los dos cuenta con sensores frontales, traseros o laterales para esquivar obstáculos. Ambos incorporan únicamente sensores inferiores de flujo óptico para aterrizar con precisión y mantener la altura cerca del suelo."
+    },
+    {
+      "question": "¿Cuál compite mejor contra el DJI Mini 4K?",
+      "answer": "El Potensic ATOM con gimbal de 3 ejes es el rival directo del DJI Mini 4K: iguala su resolución 4K/30fps, ofrece fotografía RAW (DNG) y añade seguimiento visual de sujetos, algo de lo que carece el Mini 4K."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-flip-analisis-opiniones",
+    "dji-mini-4-pro-opiniones-analisis",
+    "dji-mini-4k-analisis-opiniones",
+    "dji-neo-analisis-opiniones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

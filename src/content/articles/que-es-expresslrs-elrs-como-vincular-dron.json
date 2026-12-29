@@ -1,0 +1,216 @@
+{
+  "id": 72,
+  "slug": "que-es-expresslrs-elrs-como-vincular-dron",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "drones-fpv-inmersivos",
+  "title": "Qué Es ExpressLRS (ELRS 2.4GHz) y Cómo Vincular (Bindear) tu Dron y Emisora",
+  "metaDescription": "Guía práctica en español sobre que es elrs expresslrs como bindear: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "que es elrs expresslrs como bindear",
+  "secondaryKeywords": [
+    "radiomaster pocket elrs",
+    "betafpv meteor75 pro",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre que es elrs expresslrs como bindear para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "RadioMaster Pocket ELRS",
+    "BetaFPV Meteor75 Pro"
+  ],
+  "droneSpecBadge": {
+    "category": "Protocolo Radio FPV Open-Source",
+    "weight": "Frecuencia: 2.4 GHz (ISM) / 868–915 MHz",
+    "camera": "Latencia mínima: hasta 500 Hz (2 ms)",
+    "flightTime": "Modulación LoRa SX1280 de largo alcance",
+    "regulationAlert": "En España/UE la potencia máxima legal en 2.4 GHz es de 100 mW (20 dBm) bajo normativa LBT."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "wordCount": 985,
+  "readTime": "5 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "ExpressLRS (ELRS) es el estándar de radioenlace de código abierto dominante en drones FPV por combinar latencia ultrabaja (hasta 500 Hz) y alcances de varios kilómetros usando chips LoRa en 2.4 GHz o 900 MHz. Para vincular (bindear) tu emisora y tu dron tienes dos métodos principales: configurar una Frase de Vinculación (Binding Phrase) idéntica vía Wi-Fi en ambos dispositivos, o usar el ciclo rápido de tres desconexiones de batería en el receptor.",
+  "comparisonTable": {
+    "caption": "Comparativa de modos de vinculación y tasas de refresco en ExpressLRS 2.4 GHz",
+    "headers": [
+      "Parámetro / Método",
+      "Detalle Técnico",
+      "Ventaja Principal",
+      "Cuándo Usarlo"
+    ],
+    "rows": [
+      [
+        "Binding Phrase (Frase)",
+        "Clave de texto convertida en UID único vía WebUI Wi-Fi",
+        "Auto-vincula cualquier dron futuro sin pulsar botones",
+        "Recomendado siempre como método principal"
+      ],
+      [
+        "Ciclo de 3 baterías",
+        "Enchufar y desenchufar LiPo 3 veces en menos de 2 s",
+        "No requiere PC ni entrar en modo Wi-Fi",
+        "En campo con receptores recién comprados"
+      ],
+      [
+        "Tasa 250 Hz / 500 Hz",
+        "250–500 paquetes por segundo (LoRa)",
+        "Respuesta instantánea en freestyle y carreras",
+        "Vuelo cercano a medio alcance (hasta 3 km)"
+      ],
+      [
+        "Tasa 50 Hz / 100 Hz Full",
+        "Mayor sensibilidad de receptor (-115 dBm)",
+        "Máxima penetración y alcance extremo",
+        "Long Range en montaña o entornos con árboles"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "RadioMaster Pocket ELRS",
+      "badge": "Emisora Portátil de Referencia",
+      "bestFor": "Pilotos FPV que buscan una emisora compacta con ELRS 2.4 GHz nativo y EdgeTX",
+      "category": "Emisora FPV",
+      "flightTime": "Baterías 18650 intercambiables (horas de uso)",
+      "cameraSpec": "Gimbals Hall Effect plegables + pantalla LCD",
+      "rangeSpec": "ELRS 2.4 GHz integrado hasta 250 mW",
+      "weightClass": "288 g",
+      "priceRange": "79 € / 75 $",
+      "keySpecs": [
+        "Módulo interno ExpressLRS 2.4 GHz preinstalado listo para actualizar por Wi-Fi",
+        "Sistema operativo EdgeTX con script Lua de ExpressLRS integrado",
+        "Potencia ajustable de 10 mW a 250 mW (respetando 100 mW LBT en UE)",
+        "Puerto USB-C para simuladores en PC (Velocidrone, Liftoff, TrypFPV)"
+      ],
+      "pros": [
+        "Relación prestaciones-tamaño imbatible para viajar con drones tinywhoop o 5 pulgadas",
+        "Incluye de serie el script Lua para cambiar Packet Rate y activar Bind"
+      ],
+      "cons": [
+        "No incluye las dos baterías Li-ion 18650 en la caja",
+        "Gimbals algo más pequeños que en una RadioMaster Boxer"
+      ],
+      "analysis": "La RadioMaster Pocket en versión ELRS 2.4 GHz se ha convertido en la puerta de entrada estándar al ecosistema ExpressLRS. Al llevar el transmisor integrado en placa y ejecutar EdgeTX, te permite abrir el script Lua de ExpressLRS directamente desde el botón SYS para ajustar la tasa de paquetes (250 Hz es el punto ideal para empezar), activar la potencia dinámica y lanzar el modo Wi-Fi o Bind sin hardware adicional. Además, funciona como mando USB-C directo para entrenar en simuladores antes de volar en real.",
+      "queryES": "RadioMaster Pocket ELRS",
+      "queryUS": "RadioMaster Pocket ELRS"
+    },
+    {
+      "name": "BetaFPV Meteor75 Pro",
+      "badge": "TinyWhoop ELRS Ideal para Aprender",
+      "bestFor": "Practicar vuelos en interiores y parques con receptor ELRS 2.4 GHz integrado",
+      "category": "Dron TinyWhoop FPV",
+      "flightTime": "5–6 min con LiPo 1S 550 mAh",
+      "cameraSpec": "Cámara C03 FPV + VTX 25–350 mW",
+      "rangeSpec": "Receptor Serial/SPI ELRS 2.4 GHz integrado",
+      "weightClass": "31,3 g (sin batería)",
+      "priceRange": "139 € / 129 $",
+      "keySpecs": [
+        "Controladora F4 1S 5A con receptor ELRS 2.4 GHz integrado",
+        "Hélices de 45 mm que aportan mayor empuje en exteriores suaves",
+        "Chasis resistente con protectores integrados apto para golpes"
+      ],
+      "pros": [
+        "Listo para vincular en segundos con cualquier emisora ELRS 3.x",
+        "Muy seguro para entrenar en casa o jardines sin riesgo de daños"
+      ],
+      "cons": [
+        "Las baterías 1S BT2.0 ofrecen unos 5 minutos de vuelo por unidad",
+        "Sufre con viento superior a 12 km/h"
+      ],
+      "analysis": "El BetaFPV Meteor75 Pro en versión ELRS 2.4 GHz es el compañero perfecto para comprobar tu primer enlace ExpressLRS sin soldaduras. Viene con firmware ELRS 3.x de fábrica y permite vincular tanto mediante frase de seguridad en su punto de acceso Wi-Fi como usando el clásico ciclo de tres enchufes de batería.",
+      "queryES": "BetaFPV Meteor75 Pro ELRS",
+      "queryUS": "BetaFPV Meteor75 Pro ELRS"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-expresslrs-y-por-que-domina",
+      "heading": "Qué Es ExpressLRS (ELRS) y Por Qué Sustituyó a FrSky y Crossfire",
+      "level": 2,
+      "paragraphs": [
+        "ExpressLRS es un proyecto de código abierto diseñado para enlaces de radiocontrol de alto rendimiento. A diferencia de los protocolos propietarios antiguos (como FrSky ACCST/ACCESS o FlySky AFHDS 2A), ELRS utiliza chips transceptores Semtech LoRa (SX1280 en 2.4 GHz y SX1276 en 868/915 MHz) capaces de recuperar señal muy por debajo del umbral de ruido.",
+        "Esto resuelve el dilema clásico del piloto FPV: antes debías elegir entre baja latencia para freestyle o largo alcance para montaña. Con ELRS 2.4 GHz puedes volar a 250 Hz o 500 Hz con latencias de entre 2 y 4 milisegundos y, al mismo tiempo, superar fácilmente los 3 o 4 kilómetros de alcance con solo 100 mW de potencia."
+      ],
+      "bullets": [
+        "Ecosistema multimarca: una emisora RadioMaster vincula con receptores BetaFPV, HappyModel, GEPRC o Matek.",
+        "Telemetría integrada hacia Betaflight (RSSI dBm, Link Quality LQ y voltaje de batería).",
+        "Actualizaciones y configuración completas mediante Wi-Fi desde el navegador del móvil."
+      ]
+    },
+    {
+      "id": "requisito-previo-version-mayor-y-lbt",
+      "heading": "Regla de Oro Antes de Vincular: Versión Mayor y Normativa LBT",
+      "level": 2,
+      "paragraphs": [
+        "Antes de intentar cualquier vinculación, verifica dos detalles críticos que causan el 90% de los fallos en principiantes. Primero, el número de versión principal debe coincidir entre emisora y receptor: un módulo con ELRS 3.x jamás vinculará con un receptor en ELRS 2.x (las versiones menores como 3.3 y 3.5 sí son compatibles entre sí).",
+        "Segundo, si compras en Europa o España, asegúrate de que tanto el transmisor como el receptor usen la misma compilación regional: FCC (estándar internacional) o EU LBT (Listen Before Talk, limitado a 100 mW). Un dispositivo FCC y uno LBT no enlazarán aunque tengan la misma contraseña."
+      ],
+      "callout": {
+        "type": "warning",
+        "label": "Receptores SPI en TinyWhoops",
+        "text": "Si tu microdron lleva receptor ELRS SPI integrado en la placa de vuelo (no conectado por puerto UART), su versión de ELRS depende directamente de la versión de Betaflight: Betaflight 4.4+ incluye ELRS 3.x nativo."
+      }
+    },
+    {
+      "id": "metodo-1-binding-phrase-wifi",
+      "heading": "Método 1 (Recomendado): Vincular con Binding Phrase por Wi-Fi",
+      "level": 2,
+      "paragraphs": [
+        "El sistema más cómodo de ExpressLRS elimina para siempre los botones de enlace. Consiste en asignar una misma 'Binding Phrase' (frase secreta) a tu emisora y a todos tus drones.",
+        "Para hacerlo sin cables, enciende el dron y espera 60 segundos sin encender la emisora; el LED del receptor empezará a parpadear muy rápido indicando que ha abierto su red Wi-Fi ('ExpressLRS RX'). Conéctate desde tu móvil con la contraseña 'expresslrs', entra en http://10.0.0.1, escribe tu frase personalizada y pulsa Save & Reboot. Repite el proceso en tu emisora activando 'WiFi Connectivity' dentro del script Lua de ExpressLRS."
+      ]
+    },
+    {
+      "id": "metodo-2-tres-ciclos-y-betaflight",
+      "heading": "Método 2: Ciclo de 3 Baterías y Botón Bind en Betaflight",
+      "level": 2,
+      "paragraphs": [
+        "Si estás en el campo de vuelo y no quieres usar frases Wi-Fi, puedes usar la vinculación tradicional. Enciende el dron, desconecta la batería en cuanto el LED se ilumine, vuelve a conectarla y desconéctala una segunda vez, y al conectarla por tercera vez déjala puesta: el receptor hará un doble parpadeo rápido indicando modo Bind.",
+        "Acto seguido, abre el script Lua de ExpressLRS en tu emisora y pulsa 'Bind'. En cuanto el LED del receptor quede fijo, el enlace estará completado. Si el receptor es SPI integrado en placa, también puedes pulsar el botón 'Bind Receiver' en la pestaña Receiver de Betaflight Configurator."
+      ]
+    },
+    {
+      "id": "configuracion-basica-betaflight-y-switches",
+      "heading": "Ajustes Esenciales en Betaflight Tras la Vinculación",
+      "level": 2,
+      "paragraphs": [
+        "Una vez el LED del receptor quede fijo y veas las barras de señal en la pantalla de tu emisora, conecta el dron al PC con Betaflight Configurator. En la pestaña Ports activa 'Serial RX' en el UART soldado al receptor, y en la pestaña Receiver selecciona 'Serial (via UART)' y protocolo 'CRSF' (ELRS utiliza el protocolo serie Crossfire para comunicarse con la controladora).",
+        "Recuerda que ExpressLRS reserva el canal 5 (AUX1) exclusivamente para el interruptor de armado (ARM). Configura siempre tu switch de armado en AUX1 para que el transmisor sepa cuándo estás volando y gestione correctamente la potencia dinámica y el enlace."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist Rápido de Primer Vuelo con ExpressLRS",
+    "paragraphs": [
+      "Antes de despegar con tu nuevo equipo ELRS, quita las hélices, comprueba en Betaflight que los cuatro sticks se mueven en la dirección correcta (AETR1234) y configura el Failsafe en 'Drop' para que los motores se detengan si pierdes señal."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué el LED de mi receptor ELRS parpadea lento y no vincula?",
+      "answer": "Un parpadeo lento indica que está esperando señal de una emisora con la misma versión mayor (ej. 3.x) y misma frase o región (FCC vs LBT). Si tras 60 segundos pasa a parpadeo rápido, ha entrado en modo Wi-Fi para que puedas revisar su configuración en 10.0.0.1."
+    },
+    {
+      "question": "¿Es mejor ELRS 2.4 GHz o ELRS 868/915 MHz?",
+      "answer": "Para el 95% de pilotos de freestyle, cinewhoop y largo alcance medio, ELRS 2.4 GHz es mejor por tener antenas diminutas, tasas de hasta 500 Hz y banda libre de interferencias de telefonía móvil. El 868/915 MHz solo se reserva para vuelos de montaña extremos de más de 10 km."
+    },
+    {
+      "question": "¿Qué significa Model Match en el script Lua de ExpressLRS?",
+      "answer": "Model Match asigna un ID numérico a cada perfil de la emisora para evitar volar un dron con los ajustes de otro. Si activas Model Match por error con ID distinto al del receptor, vinculará pero no enviará canales a Betaflight; déjalo en 'Off' si estás empezando."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-avata-2-analisis-opiniones",
+    "mejores-drones-fpv-listos-para-volar",
+    "mejores-drones-betafpv",
+    "mejores-gafas-mandos-fpv-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

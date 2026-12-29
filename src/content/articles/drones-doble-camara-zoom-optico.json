@@ -1,0 +1,276 @@
+{
+  "id": 261,
+  "slug": "drones-doble-camara-zoom-optico",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "drones-profesionales-fotografia",
+  "title": "Mejores Drones con Doble Cámara y Teleobjetivo Óptico (70mm y 166mm)",
+  "metaDescription": "Guía de drones doble camara teleobjetivo: comparamos DJI Air 3S y DJI Air 3 y los mejores modelos reales en Amazon España y USA/Latam con pros, contras y precios.",
+  "primaryKeyword": "drones doble camara teleobjetivo",
+  "secondaryKeywords": [
+    "dji air 3s",
+    "dji air 3",
+    "dji mavic 3 pro",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en drones doble camara teleobjetivo con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "DJI Air 3S",
+    "DJI Air 3",
+    "DJI Mavic 3 Pro"
+  ],
+  "droneSpecBadge": {
+    "category": "Óptica Multicámara · Compresión de Planos",
+    "weight": "720 g (C1) a 958 g (C2)",
+    "camera": "Gran angular 24 mm + Teleobjetivo medio 70 mm (3x) y 166 mm (7x)",
+    "flightTime": "43 – 46 min teóricos por batería",
+    "regulationAlert": "El teleobjetivo óptico permite grabar sujetos desde mayor distancia física, facilitando el cumplimiento de márgenes de seguridad."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "wordCount": 1340,
+  "readTime": "7 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor dron con doble cámara y teleobjetivo óptico en relación calidad-precio es el DJI Air 3S, que combina un sensor principal de 1 pulgada (24 mm) con un teleobjetivo medio de 70 mm (3x) y sensor de 1/1.3\" capaz de igualar perfiles D-Log M de 10 bits. Si necesitas una tercera lente de largo alcance (166 mm / 7x) y sensor Hasselblad 4/3\" para cine o inspecciones a gran distancia, el DJI Mavic 3 Pro sigue siendo el rey indiscutible.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores drones con doble o triple cámara óptica en Amazon",
+    "headers": [
+      "Modelo",
+      "Cámaras integradas",
+      "Zoom óptico nativo",
+      "Peso / Clase",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "DJI Air 3S",
+        "24 mm (1\") + 70 mm (1/1.3\")",
+        "3x óptico (70 mm)",
+        "724 g (C1)",
+        "1.099 € – 1.599 €"
+      ],
+      [
+        "DJI Air 3",
+        "24 mm (1/1.3\") + 70 mm (1/1.3\")",
+        "3x óptico (70 mm)",
+        "720 g (C1)",
+        "949 € – 1.349 €"
+      ],
+      [
+        "DJI Mavic 3 Pro",
+        "24 mm (4/3\") + 70 mm + 166 mm",
+        "3x (70 mm) y 7x (166 mm)",
+        "958 g (C2)",
+        "1.999 € – 2.799 €"
+      ],
+      [
+        "DJI Mini 4 Pro (referencia)",
+        "Solo 24 mm (1/1.3\")",
+        "No (solo digital 2x en 4K)",
+        "249 g (C0)",
+        "759 € – 999 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Air 3S",
+      "badge": "Mejor Doble Cámara Global",
+      "bestFor": "Creadores exigentes y fotógrafos de paisajes que buscan compresión de planos 70 mm y sensor de 1 pulgada",
+      "category": "Dron Doble Cámara C1",
+      "flightTime": "45 min teóricos (35–38 min reales)",
+      "cameraSpec": "Principal 1\" 50 MP (24 mm f/1.8) + Tele 1/1.3\" 48 MP (70 mm f/2.8), 4K/60fps HDR",
+      "rangeSpec": "OcuSync O4 hasta 20 km FCC / 10 km CE",
+      "weightClass": "724 g (Clase C1)",
+      "priceRange": "1.099 € – 1.599 €",
+      "keySpecs": [
+        "Teleobjetivo medio de 70 mm (3x) con apertura f/2.8 y mismo perfil D-Log M / HLG que la lente principal",
+        "Sensor principal de 1 pulgada con 14 pasos de rango dinámico en vídeo",
+        "Grabación 4K hasta 120 fps en cámara lenta en ambas lentes",
+        "Panorámicas libres (Free Panorama) disponibles tanto en 24 mm como en 70 mm",
+        "Sensor LiDAR frontal + visión omnidireccional 360° para vuelos nocturnos seguros"
+      ],
+      "pros": [
+        "El teleobjetivo de 70 mm ofrece compresión cinematográfica real con mínima pérdida de luz",
+        "Gradación de color casi idéntica al intercalar clips de 24 mm y 70 mm en edición",
+        "Autonomía líder y gran estabilidad frente a rachas de viento"
+      ],
+      "cons": [
+        "Sin tercera lente de 166 mm para inspecciones muy lejanas como el Mavic 3 Pro",
+        "Pesa 724 g (requiere examen gratuito A1/A3 y registro en Europa)"
+      ],
+      "analysis": "El DJI Air 3S perfecciona la fórmula de doble cámara inaugurada por su predecesor al combinar un gran sensor de 1 pulgada en el angular de 24 mm con un teleobjetivo medio de 70 mm (equivalente 3x) basado en un sensor de 1/1.3 pulgadas. Esta focal de 70 mm cambia por completo el lenguaje visual de un dron: en lugar de ver paisajes planos y lejanos con un angular extremo, comprime montañas, carreteras sinuosas o edificios contra el fondo con un aspecto cinematográfico propio de una cámara de cine sobre helicóptero. Además, ambas lentes comparten 4K/60fps HDR, 4K/120fps y perfil D-Log M de 10 bits para montar secuencias coherentes.",
+      "queryES": "DJI Air 3S dron doble camara",
+      "queryUS": "DJI Air 3S dual camera drone"
+    },
+    {
+      "name": "DJI Air 3",
+      "badge": "Mejor Teleobjetivo Económico",
+      "bestFor": "Quienes quieren la versatilidad del teleobjetivo de 70 mm ahorrando frente al Air 3S",
+      "category": "Dron Doble Cámara C1",
+      "flightTime": "46 min teóricos (36–39 min reales)",
+      "cameraSpec": "Doble sensor 1/1.3\" (24 mm f/1.7 y 70 mm f/2.8), 4K/60fps HDR",
+      "rangeSpec": "OcuSync O4 hasta 20 km FCC / 10 km CE",
+      "weightClass": "720 g (Clase C1)",
+      "priceRange": "949 € – 1.349 €",
+      "keySpecs": [
+        "Mismo módulo teleobjetivo de 70 mm (3x) con sensor de 1/1.3\" que el Air 3S",
+        "Doble sensor idéntico que garantiza cero saltos de exposición entre focales de día",
+        "Baterías de larga duración con hub de transferencia de energía",
+        "Transmisión O4 compatible con DJI RC 2",
+        "Detección de obstáculos omnidireccional diurna"
+      ],
+      "pros": [
+        "Calidad idéntica en la lente teleobjetivo de 70 mm frente al Air 3S",
+        "Descuentos muy atractivos en Amazon que lo sitúan cerca de los 950 €",
+        "Excelente autonomía real superior a 35 minutos"
+      ],
+      "cons": [
+        "La cámara principal de 24 mm tiene sensor de 1/1.3\" (menos rango dinámico nocturno que el 1\" del Air 3S)",
+        "Sin LiDAR frontal para vuelos al anochecer"
+      ],
+      "analysis": "Si tu motivación principal para comprar un dron de doble cámara es disfrutar de la óptica teleobjetivo de 70 mm a pleno día y exprimir la compresión de perspectiva en viajes, el DJI Air 3 ofrece exactamente el mismo módulo teleobjetivo de 1/1.3\" que el Air 3S. Al haber bajado de precio tras el lanzamiento de su sucesor, se ha convertido en una ganga técnica para fotógrafos diurnos que valoran la autonomía de 46 minutos teóricos y la transmisión OcuSync O4.",
+      "queryES": "DJI Air 3 dron doble camara",
+      "queryUS": "DJI Air 3 dual camera drone"
+    },
+    {
+      "name": "DJI Mavic 3 Pro",
+      "badge": "Triple Cámara Profesional (70 mm + 166 mm)",
+      "bestFor": "Productoras, documentales de fauna y trabajos de inspección que requieren zoom óptico 7x real",
+      "category": "Dron Triple Cámara C2",
+      "flightTime": "43 min teóricos (34–36 min reales)",
+      "cameraSpec": "Hasselblad 4/3\" (24 mm) + Tele 70 mm (3x) + Tele 166 mm (7x)",
+      "rangeSpec": "OcuSync O3+ hasta 15 km FCC / 8 km CE",
+      "weightClass": "958 g (Clase C2)",
+      "priceRange": "1.999 € – 2.799 €",
+      "keySpecs": [
+        "Único dron de consumo con tres cámaras ópticas reales en un solo gimbal",
+        "Teleobjetivo largo de 166 mm (zoom óptico 7x y hasta 28x híbrido)",
+        "Cámara principal Hasselblad 4/3\" de 20 MP con apertura variable f/2.8–f/11",
+        "Versión Cine con 1 TB SSD interno y Apple ProRes 422 HQ en las tres lentes",
+        "Estabilidad superior frente a vientos fuertes para mantener estable el plano a 166 mm"
+      ],
+      "pros": [
+        "Permite grabar fauna, surfistas o aerogeneradores sin acercarse físicamente",
+        "Apertura mecánica variable en el sensor principal para controlar exposición sin cambiar filtros cada minuto",
+        "Versatilidad narrativa sin igual en un solo vuelo"
+      ],
+      "cons": [
+        "Precio muy elevado y clasificación C2 más restrictiva cerca de personas en Europa",
+        "La lente de 166 mm (sensor 1/2\") tiene apertura fija f/3.4 y rinde peor con poca luz"
+      ],
+      "analysis": "El DJI Mavic 3 Pro juega en la liga cinematográfica al añadir una tercera cámara de 166 mm (equivalente 7x) sobre la base del 24 mm Hasselblad 4/3\" y el 70 mm medio. Esa tercera focal te permite obtener primeros planos cerrados de un castillo, un faro o una manada de animales manteniéndote a cientos de metros de distancia, sin molestar ni invadir zonas sensibles. Eso sí, requiere un gimbal impecable y vuelos suaves porque a 166 mm cualquier movimiento brusco de guiñada se amplifica siete veces en pantalla.",
+      "queryES": "DJI Mavic 3 Pro dron",
+      "queryUS": "DJI Mavic 3 Pro drone"
+    },
+    {
+      "name": "DJI Mini 4 Pro (referencia)",
+      "badge": "Alternativa Ultraligera <250 g",
+      "bestFor": "Viajeros que no quieren cargar 720 gramos y se conforman con zoom digital 2x en 4K",
+      "category": "Dron Monocámara C0",
+      "flightTime": "34 min",
+      "cameraSpec": "Sensor único 1/1.3\" (24 mm f/1.7), zoom digital 2x en 4K",
+      "rangeSpec": "OcuSync O4",
+      "weightClass": "249 g (Clase C0)",
+      "priceRange": "759 € – 999 €",
+      "keySpecs": [
+        "No tiene teleobjetivo óptico físico, sino recorte digital 2x en modo 4K",
+        "Pesa tres veces menos que el Air 3S (249 g frente a 724 g)",
+        "Incluye rotación física del gimbal para vídeo vertical real 9:16",
+        "Sensores anticolisión 360° en cuerpo ultraligero"
+      ],
+      "pros": [
+        "Ventajas legales máximas de la Clase C0 (<250 g)",
+        "Muy fácil de transportar en caminatas largas"
+      ],
+      "cons": [
+        "El zoom digital 2x recorta el sensor y pierde nitidez en sombras frente a un 70 mm óptico",
+        "No produce compresión óptica real de perspectiva"
+      ],
+      "analysis": "Incluimos el DJI Mini 4 Pro como punto de referencia honesto: hoy no existe ningún dron de menos de 250 gramos con doble cámara óptica real por limitaciones físicas de peso en el gimbal. Si necesitas un teleobjetivo de 70 mm para comprimir paisajes, tendrás que aceptar los 720 gramos de la serie Air; si priorizas viajar con 249 gramos, el zoom digital 2x del Mini 4 Pro sirve como recurso puntual en redes sociales.",
+      "queryES": "DJI Mini 4 Pro dron",
+      "queryUS": "DJI Mini 4 Pro drone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-teleobjetivo-cambia-tus-planos",
+      "heading": "Por qué un teleobjetivo de 70 mm transforma la fotografía aérea",
+      "level": 2,
+      "paragraphs": [
+        "Durante una década, casi todos los drones de consumo montaron una única lente gran angular de 24 mm. El gran angular es fantástico para mostrar la inmensidad de un valle, pero aplana el relieve: las montañas del fondo parecen diminutas y para que un coche o un edificio destaque tienes que acercarte peligrosamente.",
+        "Un teleobjetivo óptico de 70 mm (3x) o 166 mm (7x) estrecha el ángulo de visión y comprime los planos espaciales. Una montaña situada a tres kilómetros detrás de una ermita aparece gigantesca justo detrás del tejado, creando una sensación de escala dramática imposible de replicar recortando una foto de 24 mm."
+      ],
+      "bullets": [
+        "Efecto parallax más marcado al hacer órbitas o desplazamientos laterales (truck).",
+        "Mayor distancia de seguridad física frente a líneas eléctricas, personas o fauna.",
+        "Posibilidad de capturar detalles arquitectónicos sin invadir propiedad privada."
+      ]
+    },
+    {
+      "id": "zoom-optico-vs-zoom-digital",
+      "heading": "Zoom óptico real (doble cámara) vs zoom digital por recorte",
+      "level": 2,
+      "paragraphs": [
+        "No confundas el zoom digital de un dron monocámara con un teleobjetivo físico. Cuando aplicas zoom digital 2x o 4x en un Mini 4K o Mini 4 Pro, la cámara simplemente recorta el centro del mismo sensor de 24 mm y amplía los píxeles. El resultado pierde nitidez, aumenta el ruido y mantiene exactamente la misma distorsión de perspectiva angular.",
+        "En un dron multicámara como el DJI Air 3S o Mavic 3 Pro, al pulsar 3x el dron conmuta físicamente a una segunda lente independiente con mayor distancia focal y su propio sensor completo, conservando toda la resolución 4K nativa."
+      ]
+    },
+    {
+      "id": "filtros-nd-en-doble-camara",
+      "heading": "El reto de los filtros ND en drones de doble cámara",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle práctico importante al comprar un dron de doble o triple cámara es que las lentes tienen distinta apertura máxima: por ejemplo, en el Air 3S la principal es f/1.8 y el teleobjetivo de 70 mm es f/2.8. Esto significa que entra un paso menos de luz en el teleobjetivo.",
+        "Las marcas como Freewell o K&F Concept diseñan filtros específicos Split ND (densidad neutra dividida) calibrados con distinta densidad en cada ventana para que al cambiar de 24 mm a 70 mm en pleno vuelo no tengas que aterrizar a cambiar el filtro."
+      ],
+      "callout": {
+        "label": "Consejo al grabar en 70 mm",
+        "text": "Al volar con la lente de 70 mm o 166 mm, baja la sensibilidad de giro (Expo de guiñada) en los ajustes del mando. Un giro de palanca que parece suave en 24 mm resulta tres veces más rápido y brusco en 70 mm."
+      }
+    },
+    {
+      "id": "normativa-peso-c1-vs-c2",
+      "heading": "Implicaciones legales: por qué no hay drones de doble cámara por debajo de 250 g",
+      "level": 2,
+      "paragraphs": [
+        "Alojar dos sensores, dos conjuntos de lentes de cristal y un gimbal capaz de estabilizar un teleobjetivo con viento hace inviable bajar de los 250 gramos. Por eso todos los drones con teleobjetivo óptico real superan los 700 gramos (Clase C1 en Air 3/3S y Clase C2 en Mavic 3 Pro). En España y Europa, operar un C1 en categoría A1 sigue siendo sencillo con el examen online gratuito A1/A3, manteniendo las distancias de seguridad reglamentarias."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál comprar según tu nivel de exigencia",
+    "paragraphs": [
+      "El DJI Air 3S es el punto dulce actual del mercado: combina un sensor principal de 1 pulgada con un teleobjetivo de 70 mm de gran calidad, LiDAR nocturno y clasificación C1 fácil de operar por unos 1.100–1.500 €.",
+      "Solo da el salto al DJI Mavic 3 Pro (más de 2.000 €) si trabajas en producciones comerciales que exijan Apple ProRes, sensor Hasselblad 4/3\" o inspecciones de largo alcance con el teleobjetivo de 166 mm."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El teleobjetivo de 70 mm del DJI Air 3S funciona también en modo vertical?",
+      "answer": "Sí, aunque a diferencia del Mini 4 Pro que gira físicamente el gimbal, el Air 3S realiza un recorte vertical 2.7K desde el sensor de 48 MP del teleobjetivo, con una nitidez excelente para redes sociales."
+    },
+    {
+      "question": "¿Puedo hacer seguimiento automático (ActiveTrack) usando la cámara de 70 mm?",
+      "answer": "Sí. Tanto el DJI Air 3S como el Air 3 permiten activar ActiveTrack 360° utilizando la lente de 70 mm para mantener al sujeto en primer plano mientras el dron vuela a mayor distancia y altura segura."
+    },
+    {
+      "question": "¿Por qué el vídeo tiembla más si uso la cámara de 166 mm con viento?",
+      "answer": "Porque cualquier microvibración angular del dron se multiplica por siete en un teleobjetivo de 166 mm. Con rachas fuertes, conviene volar en modo Cine (velocidad suave) y no forzar giros rápidos de guiñada."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-air-3s-analisis-opiniones",
+    "mejores-drones-camara-4k-estabilizador",
+    "mejores-drones-profesionales-fotografia-aerea",
+    "mejores-drones-autel-robotics",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

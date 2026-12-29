@@ -1,0 +1,215 @@
+{
+  "id": 274,
+  "slug": "seguro-viaje-robo-dano-accidental-dron-extranjero",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maletines-mochilas-transporte",
+  "title": "Cómo Proteger tu Dron ante Robo o Daños Accidentales en Viajes Internacionales",
+  "metaDescription": "Guía práctica en español sobre asegurar dron robo viaje extranjero: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "asegurar dron robo viaje extranjero",
+  "secondaryKeywords": [
+    "dji mini 4 pro",
+    "lykus titan mm410",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre asegurar dron robo viaje extranjero para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Mini 4 Pro",
+    "Lykus Titan MM410"
+  ],
+  "droneSpecBadge": {
+    "category": "Seguros y Seguridad en Viajes",
+    "weight": "Responsabilidad Civil + Todo Riesgo / Robo",
+    "camera": "DJI Care Refresh vs Póliza de Viaje / Hogar",
+    "flightTime": "Cobertura mundial sujeta a uso legal",
+    "regulationAlert": "El seguro obligatorio de responsabilidad civil cubre daños a terceros, NO el robo ni la rotura de tu propio dron."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "wordCount": 1246,
+  "readTime": "6 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para proteger tu dron frente a robo y accidentes en el extranjero debes combinar dos capas: una póliza de daños propios (como DJI Care Refresh para roturas y extravío Flyaway, válida en la región de compra o mediante cobertura internacional específica) y un seguro de equipaje o equipo fotográfico que cubra robo con fuerza en hoteles o vehículos. Además, lleva siempre el dron en equipaje de cabina, nunca facturado.",
+  "comparisonTable": {
+    "caption": "Qué cubre cada tipo de protección al viajar con un dron al extranjero",
+    "headers": [
+      "Tipo de cobertura",
+      "Daños a terceros (RC)",
+      "Accidente / Choque propio",
+      "Pérdida en vuelo (Flyaway)",
+      "Robo en hotel o calle"
+    ],
+    "rows": [
+      [
+        "Seguro RC Drones (Obligatorio/Recreativo)",
+        "Sí (hasta 300.000 €+)",
+        "No",
+        "No",
+        "No"
+      ],
+      [
+        "DJI Care Refresh (1 o 2 años)",
+        "No",
+        "Sí (con franquicia baja)",
+        "Sí (requiere vinculación)",
+        "No"
+      ],
+      [
+        "Seguro de Viaje estándar",
+        "Raramente (excluye aeronaves)",
+        "No",
+        "No",
+        "Limitado (tope 300–500 €)"
+      ],
+      [
+        "Seguro Equipo Fotográfico / Todo Riesgo",
+        "Opcional en póliza pro",
+        "Sí (según póliza)",
+        "Raramente",
+        "Sí (valor declarado con factura)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "Elegible DJI Care Flyaway",
+      "bestFor": "Viajeros frecuentes que necesitan un dron ligero de cabina con protección oficial ante caídas al agua",
+      "category": "Dron Ultraligero C0",
+      "flightTime": "34 minutos",
+      "cameraSpec": "CMOS 1/1.3\" 4K/60 fps",
+      "rangeSpec": "O4 (20 km FCC / 10 km CE)",
+      "weightClass": "249 g",
+      "priceRange": "799 € / 759 $",
+      "keySpecs": [
+        "Compatible con DJI Care Refresh (1 o 2 años) con reemplazo por pérdida Flyaway",
+        "Cabe en cualquier mochila de cabina junto a documentación y pasaporte",
+        "Sensores omnidireccionales que reducen drásticamente el riesgo de choque"
+      ],
+      "pros": [
+        "Menor probabilidad de retención en aduanas frente a drones grandes",
+        "Reemplazo rápido si sufre inmersión en mar o río durante el viaje",
+        "Registro vinculado a cuenta DJI que dificulta su reventa en caso de robo"
+      ],
+      "cons": [
+        "DJI Care Refresh no cubre robo en tierra ni hurto al descuido",
+        "La cobertura estándar de DJI Care suele estar vinculada a la región de compra"
+      ],
+      "analysis": "Al viajar fuera de tu país, el DJI Mini 4 Pro minimiza dos riesgos a la vez: pasa desapercibido en mochilas de cabina discretas reduciendo el atractivo para los ladrones, y permite activar DJI Care Refresh para cubrir accidentes contra acantilados o caídas al agua mediante el reemplazo Flyaway si vinculaste tu cuenta y mando.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    },
+    {
+      "name": "Lykus Titan MM410",
+      "badge": "Maletín con Candados",
+      "bestFor": "Asegurar físicamente el dron y baterías en habitaciones de hotel o traslados en furgoneta",
+      "category": "Maletín Rígido IP67",
+      "flightTime": "Aloja dron, mando y hasta 7 baterías",
+      "cameraSpec": "Orificios reforzados para dos candados TSA",
+      "rangeSpec": "Sellado impermeable IP67",
+      "weightClass": "1,7 kg",
+      "priceRange": "79 € / 79 $",
+      "keySpecs": [
+        "Dos ojales metálicos compatibles con candados de combinación TSA",
+        "Espuma interior CNC que oculta y protege un AirTag o rastreador GPS",
+        "Resistencia a aplastamiento en portaequipajes llenos"
+      ],
+      "pros": [
+        "Disuade robos rápidos en habitaciones o taquillas",
+        "Protege el equipo si un traslado en barco o 4x4 golpea el equipaje",
+        "Permite anclar el maletín con un cable de acero a la estructura de la cama"
+      ],
+      "cons": [
+        "Su aspecto técnico llama más la atención que una mochila urbana normal"
+      ],
+      "analysis": "Las pólizas contra robo exigen casi siempre demostrar que hubo fuerza en las cosas (cerradura forzada o caja fuerte rota) y no un simple descuido. Guardar el equipo en un maletín rígido Lykus Titan MM410 cerrado con candados TSA o dentro de la caja fuerte del hotel aporta tanto seguridad física como respaldo ante la aseguradora.",
+      "queryES": "Lykus Titan MM410",
+      "queryUS": "Lykus Titan MM410"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La diferencia crítica entre Responsabilidad Civil, DJI Care y Robo",
+      "level": 2,
+      "paragraphs": [
+        "Muchos pilotos viajan tranquilos creyendo que su seguro obligatorio de Responsabilidad Civil (RC) o la tarjeta de crédito cubren el dron si se estrella o lo roban. En realidad, el seguro de RC cubre exclusivamente los daños personales o materiales que causes a terceros, nunca la pérdida de tu propia aeronave.",
+        "Por su parte, DJI Care Refresh cubre daños accidentales por choque, agua y extravío en vuelo (Flyaway), pero excluye explícitamente el robo en tierra. Para cubrir el hurto o robo con violencia necesitas una póliza específica de equipo electrónico/fotográfico o una extensión de tu seguro de hogar."
+      ]
+    },
+    {
+      "heading": "Cómo funciona DJI Care Refresh cuando estás en otro país",
+      "level": 2,
+      "paragraphs": [
+        "El servicio DJI Care Refresh estándar tiene validez regional vinculada al país o área económica donde se adquirió el dron (por ejemplo, Unión Europea o Estados Unidos). Si sufres un accidente en otro continente, deberás tramitar la reparación o reemplazo a tu regreso a la región de origen, salvo que el modelo cuente con Garantía Internacional.",
+        "Asegúrate antes de salir de viaje de que tanto tu dron como el mando están vinculados en la app DJI Fly en el apartado Gestión de Dispositivos; sin esa vinculación previa no podrás reclamar un reemplazo por pérdida Flyaway."
+      ],
+      "callout": {
+        "label": "Regla de oro en aeropuertos",
+        "text": "Lleva siempre el dron y todas las baterías LiPo en tu equipaje de mano en cabina. Las aerolíneas prohíben facturar baterías de litio en bodega y el equipaje facturado sufre la mayoría de robos y roturas."
+      }
+    },
+    {
+      "heading": "Cláusulas ocultas en los seguros de viaje y tarjetas de crédito",
+      "level": 2,
+      "paragraphs": [
+        "Si revisas la letra pequeña de los seguros médicos y de equipaje convencionales, casi todos limitan el reembolso de dispositivos electrónicos a 300 € o 500 € totales y excluyen expresamente vehículos aéreos no tripulados.",
+        "Si viajas con un equipo valorado en más de 1.000 € (como un DJI Air 3S o Mavic 3), busca aseguradoras especializadas en fotografía (por ejemplo, extensiones de objetos de valor en el hogar o pólizas específicas de drones) y declara el número de serie junto a la factura de compra."
+      ],
+      "bullets": [
+        "Guarda copia digital de la factura con el número de serie en la nube.",
+        "Fotografía el equipo completo antes de embarcar para acreditar su estado.",
+        "En caso de robo en el extranjero, presenta denuncia policial local antes de 24 horas."
+      ]
+    },
+    {
+      "heading": "Medidas físicas antirrobo en hoteles, coches y vuelos",
+      "level": 2,
+      "paragraphs": [
+        "Nunca dejes la mochila del dron a la vista en el asiento trasero de un coche de alquiler; en zonas turísticas los robos exprés rompen la ventanilla en segundos. Si tienes que dejar el equipo en el vehículo, guárdalo en el maletero antes de llegar al aparcamiento.",
+        "En alojamientos sin caja fuerte amplia, introduce un rastreador tipo Apple AirTag o Tile oculto bajo la espuma del maletín y utiliza una mochila de aspecto discreto que no lleve logotipos grandes de marcas de drones."
+      ]
+    },
+    {
+      "heading": "Qué ocurre con el dron en aduanas de países restrictivos",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar billetes a destinos como Marruecos, Egipto, Cuba, Nicaragua o ciertos parques nacionales, comprueba si la entrada con drones está prohibida sin permiso previo. En estos países no te lo roban, pero pueden confiscarlo en la aduana hasta tu salida (o definitivamente) sin que ningún seguro cubra la incautación gubernamental."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist de protección antes de cruzar fronteras",
+    "paragraphs": [
+      "Combina DJI Care Refresh activo y vinculado con una mochila discreta de cabina y, si tu equipo supera los 1.000 €, añade cobertura específica de robo con fuerza en tu seguro de hogar o de material audiovisual.",
+      "Lleva impresos el certificado de operador de drones, la póliza de Responsabilidad Civil en inglés y la factura de compra para agilizar cualquier control aduanero o denuncia."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El seguro de hogar cubre el robo de mi dron durante un viaje al extranjero?",
+      "answer": "Depende de la póliza. Algunos seguros de hogar con cobertura de 'Atraco fuera del domicilio' cubren equipos electrónicos hasta un límite (habitualmente 600–1.500 €) si hay violencia o intimidación, pero excluyen el hurto al descuido y el uso profesional."
+    },
+    {
+      "question": "¿Si me roban el dron, puede el ladrón usarlo o venderlo fácilmente?",
+      "answer": "En drones DJI modernos vinculados a tu cuenta, el dron queda bloqueado en los servidores de DJI tras reportar el robo con denuncia policial al soporte técnico, impidiendo vincularlo a otra cuenta o mando nuevo."
+    },
+    {
+      "question": "¿Cubre DJI Care Refresh si mi dron cae al mar en otro país?",
+      "answer": "Sí cubre la pérdida en el agua (si recuperas el dron o si tramitas el reemplazo Flyaway en caso de hundimiento), pero la gestión del envío y recepción del reemplazo suele realizarse dentro de la región donde compraste el plan."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maletines-rigidos-estuches-drones",
+    "mejores-mochilas-transporte-dron-camara",
+    "accesorios-pgytech-drones",
+    "maletines-lykus-titan-lekufee-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

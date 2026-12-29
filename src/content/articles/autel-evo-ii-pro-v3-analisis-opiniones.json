@@ -1,0 +1,257 @@
+{
+  "id": 189,
+  "slug": "autel-evo-ii-pro-v3-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "drones-profesionales-fotografia",
+  "title": "Autel EVO II Pro V3: Análisis 6K Profesional para Inspección y Cine",
+  "metaDescription": "Análisis técnico de Autel EVO II Pro V3: cámara, autonomía real, peso y comparativa frente a DJI Mavic 3 Pro en Amazon España y USA/Latam.",
+  "primaryKeyword": "autel evo ii pro v3 opiniones",
+  "secondaryKeywords": [
+    "autel evo ii pro v3",
+    "dji mavic 3 pro",
+    "autel evo lite+",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en autel evo ii pro v3 opiniones con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "Autel EVO II Pro V3",
+    "DJI Mavic 3 Pro",
+    "Autel EVO Lite+"
+  ],
+  "droneSpecBadge": {
+    "category": "Dron Industrial / Cine 6K 1\"",
+    "weight": "1.191 g (categoría profesional / A3 sin C2)",
+    "camera": "Sensor Sony CMOS 1\" 20 MP · Vídeo 6K/30fps · f/2.8–f/11",
+    "flightTime": "40 min nominales (32–35 min reales)",
+    "regulationAlert": "Pesa 1.191 g: exige licencia A1/A3 (o A2/STS en entornos específicos) y registro obligatorio de operador."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "wordCount": 1275,
+  "readTime": "7 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Autel EVO II Pro V3 es una plataforma profesional de 1.191 gramos orientada a topografía, inspección técnica y cine independiente que requiere cero bloqueos de geofencing. Su sensor Sony de 1 pulgada con algoritmo Moonlight 2.0 graba vídeo 6K/30fps y ofrece apertura variable f/2.8–f/11, transmisión SkyLink 2.0 de hasta 15 km y el mando Smart Controller SE con pantalla integrada de 800 nits, aunque en versatilidad cinematográfica queda detrás del DJI Mavic 3 Pro.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de Autel EVO II Pro V3 frente a DJI Mavic 3 Pro y Autel EVO Lite+",
+    "headers": [
+      "Modelo",
+      "Sensor y resolución",
+      "Apertura / Zoom",
+      "Autonomía real / nominal",
+      "Mando y pantalla",
+      "Peso y precio aprox."
+    ],
+    "rows": [
+      [
+        "Autel EVO II Pro V3",
+        "1\" Sony 20 MP (6K/30fps)",
+        "f/2.8 – f/11 / Zoom digital 16x",
+        "33 min / 40 min",
+        "Smart Controller SE (6,4\" 800 nits)",
+        "1.191 g / 2.099 €"
+      ],
+      [
+        "DJI Mavic 3 Pro",
+        "Triple cámara (4/3\" Hasselblad + 70 mm + 166 mm)",
+        "f/2.8 – f/11 en principal / Óptico 3x y 7x",
+        "35 min / 43 min",
+        "DJI RC / DJI RC Pro",
+        "958 g / 2.099 €"
+      ],
+      [
+        "Autel EVO Lite+",
+        "1\" CMOS 20 MP (5.4K/30fps)",
+        "f/2.8 – f/11 / Digital",
+        "32 min / 40 min",
+        "Sin pantalla (usa smartphone)",
+        "835 g / 1.199 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Autel EVO II Pro V3",
+      "badge": "Estándar Profesional Sin Geofencing",
+      "bestFor": "Topografía, fotogrametría, inspección técnica y pilotos que trabajan en zonas autorizadas sin bloqueos",
+      "category": "Dron Profesional 6K 1 Pulgada",
+      "flightTime": "40 min nominales (~33 min reales con viento moderado)",
+      "cameraSpec": "Sensor Sony 1\" 20 MP, 6K/30fps, 4K/60fps, apertura f/2.8–f/11, ISO hasta 44000 (Moonlight 2.0)",
+      "rangeSpec": "Autel SkyLink 2.0 triple banda hasta 15 km (FCC) / 8 km (CE)",
+      "weightClass": "1.191 g (chasis reforzado naranja de alta visibilidad)",
+      "priceRange": "1.999 € – 2.299 € / 2.099 $",
+      "keySpecs": [
+        "Incluye mando Autel Smart Controller SE con pantalla táctil de 6,4\" (800 nits) y Android abierto",
+        "Algoritmo Moonlight 2.0 con reducción de ruido sobresaliente de noche",
+        "Sensores omnidireccionales (12 sensores visuales en 6 direcciones)",
+        "Compatible con misiones de fotogrametría en rejilla (Grid / Oblique) nativas",
+        "Sin bloqueos de software No-Fly Zone (Geofencing)"
+      ],
+      "pros": [
+        "Mando Smart Controller SE incluido con Android abierto para instalar apps de terceros",
+        "Cero bloqueos de despegue en zonas con permiso aeronáutico urgente",
+        "Excelente rendimiento en fotogrametría 2D/3D y misiones de inspección repetibles"
+      ],
+      "cons": [
+        "No tiene teleobjetivos ópticos dedicados como el DJI Mavic 3 Pro",
+        "Peso de 1.191 g y ausencia de clase C2 en muchas unidades comerciales"
+      ],
+      "analysis": "El Autel EVO II Pro V3 no compite por ser el dron más pequeño ni el más barato, sino por ser una herramienta de trabajo fiable cuando necesitas operar sin fricciones de software. Frente a versiones anteriores (V1/V2), la generación V3 actualiza el sensor a un CMOS Sony de 1 pulgada con algoritmo Moonlight 2.0 que sube hasta ISO 44000 manteniendo detalle utilizable en inspecciones crepusculares. La otra gran mejora es la transmisión SkyLink 2.0 en triple banda y la inclusión de serie del mando Autel Smart Controller SE de 6,4 pulgadas, que corre sobre Android abierto permitiendo usar software profesional de mapeo sin depender de servidores externos. Su apertura física f/2.8–f/11 y su chasis robusto naranja capaz de resistir vientos de 12 m/s lo convierten en un caballo de batalla para fotogrametría, agricultura y vídeo 6K, siempre que tengas presente su peso de 1.191 gramos.",
+      "queryES": "Autel EVO II Pro V3",
+      "queryUS": "Autel EVO II Pro V3"
+    },
+    {
+      "name": "DJI Mavic 3 Pro",
+      "badge": "Referencia Cinematográfica Triple Lente",
+      "bestFor": "Productoras audiovisuales que exigen sensor 4/3 Hasselblad y dos teleobjetivos ópticos",
+      "category": "Dron Cine Triple Cámara C2",
+      "flightTime": "43 min nominales (~35 min reales)",
+      "cameraSpec": "Hasselblad 4/3\" 20 MP (5.1K/50fps) + Tele 70 mm + Tele 166 mm",
+      "rangeSpec": "OcuSync O3+ hasta 15 km (FCC) / 8 km (CE)",
+      "weightClass": "958 g (Clase C2 europea)",
+      "priceRange": "2.099 € / 2.199 $",
+      "keySpecs": [
+        "Tres focales ópticas reales (24 mm, 70 mm y 166 mm)",
+        "Sensor principal 4/3\" con 12,8 pasos de rango dinámico y D-Log 10-bit",
+        "Marcado de clase C2 europeo para operaciones legales en subcategoría A2",
+        "APAS 5.0 omnidireccional muy fluido en seguimiento"
+      ],
+      "pros": [
+        "Calidad de imagen cinematográfica y versatilidad focal muy superiores",
+        "Más ligero (958 g) y certificado con clase C2 en Europa",
+        "Ecosistema de accesorios y repuestos mucho más amplio"
+      ],
+      "cons": [
+        "Sistema Geo-Zone de DJI exige tramitar desbloqueos cerca de aeropuertos",
+        "No incluye misiones de mapeo fotogramétrico nativas en la app estándar"
+      ],
+      "analysis": "Por prácticamente el mismo precio que el Autel EVO II Pro V3, el DJI Mavic 3 Pro es claramente superior si tu trabajo principal es la producción audiovisual y el cine aéreo. Su sensor 4/3\" Hasselblad ofrece mayor rango dinámico, sus dos teleobjetivos ópticos de 70 mm y 166 mm abren posibilidades creativas imposibles con zoom digital, y su etiqueta C2 facilita la legalidad en Europa.",
+      "queryES": "DJI Mavic 3 Pro",
+      "queryUS": "DJI Mavic 3 Pro"
+    },
+    {
+      "name": "Autel EVO Lite+",
+      "badge": "Alternativa Compacta Autel",
+      "bestFor": "Fotógrafos que quieren sensor 1\" y f/2.8–f/11 en un formato más ligero y barato",
+      "category": "Dron 5.4K Sensor 1 Pulgada",
+      "flightTime": "40 min nominales (~32 min reales)",
+      "cameraSpec": "CMOS 1\" 20 MP, 5.4K/30fps, apertura f/2.8–f/11",
+      "rangeSpec": "Autel SkyLink hasta 12 km",
+      "weightClass": "835 g",
+      "priceRange": "1.149 € / 1.199 $",
+      "keySpecs": [
+        "Comparte la filosofía sin geofencing y apertura variable f/2.8–f/11",
+        "Cuesta casi la mitad que el EVO II Pro V3",
+        "Pesa 356 gramos menos en la mochila"
+      ],
+      "pros": [
+        "Excelente relación calidad-precio dentro del catálogo Autel",
+        "Más fácil de transportar en viajes",
+        "Misma autonomía nominal de 40 minutos"
+      ],
+      "cons": [
+        "Sin sensores laterales ni superiores de obstáculos",
+        "No incluye mando con pantalla integrada ni funciones de fotogrametría"
+      ],
+      "analysis": "Si no necesitas hacer fotogrametría ni requieres la robustez industrial del chasis EVO II ni el mando con pantalla Smart Controller SE, el Autel EVO Lite+ te da un sensor de 1 pulgada con apertura f/2.8–f/11 y cero geofencing por casi la mitad de presupuesto.",
+      "queryES": "Autel EVO Lite Plus",
+      "queryUS": "Autel EVO Lite Plus"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cámara 6K Sony de 1 pulgada y algoritmo nocturno Moonlight 2.0",
+      "level": 2,
+      "paragraphs": [
+        "El corazón del Autel EVO II Pro V3 es un sensor Sony CMOS de 1 pulgada y 20 megapíxeles montado sobre un gimbal de 3 ejes de alta rigidez. Graba vídeo hasta en 6K (5472 × 3076) a 30 fps y 4K a 60 fps en 10 bits (perfil A-Log), manteniendo un diafragma mecánico ajustable de f/2.8 a f/11.",
+        "La gran evolución del modelo V3 respecto al V2 anterior es el procesamiento Moonlight 2.0. Al elevar la sensibilidad ISO hasta 44000 en inspecciones nocturnas, vigilancia o grabación urbana tras la puesta de sol, el procesador de imagen limpia el ruido cromático preservando contornos definidos sin empastar la textura."
+      ],
+      "bullets": [
+        "Resolución máxima de vídeo: 6K (5472 × 3076) @ 30 fps / 4K @ 60 fps",
+        "Bitrate máximo: 120 Mbps en H.264 / H.265",
+        "Zoom digital 16x (hasta 3x sin pérdida apreciable en 4K desde 6K)"
+      ]
+    },
+    {
+      "heading": "Autel Smart Controller SE: ventaja real en operaciones de campo",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los puntos que justifican el precio del paquete Autel EVO II Pro V3 es que incluye de serie el mando Autel Smart Controller SE con pantalla táctil de 6,4 pulgadas y 800 nits de brillo. No necesitas gastar un euro adicional en un controlador profesional como ocurre en gamas básicas.",
+        "Al ejecutar un sistema Android abierto de 8 núcleos, puedes instalar aplicaciones de terceros directamente en el mando y conectar monitores externos vía puerto HDMI para que un cliente o técnico supervise la inspección en directo. Sus baterías externas intercambiables permiten trabajar jornadas enteras sin detenerse a cargar el controlador."
+      ],
+      "callout": {
+        "type": "tip",
+        "label": "Baterías intercambiables en el mando",
+        "text": "El Smart Controller SE utiliza baterías extraíbles de 1900 mAh que se cambian en segundos en campo y además se recarga por USB-C rápido."
+      }
+    },
+    {
+      "heading": "Misiones autónomas, fotogrametría y ausencia de Geofencing",
+      "level": 2,
+      "paragraphs": [
+        "Mientras los drones de consumo de DJI limitan sus funciones autónomas a Waypoints de vídeo, el EVO II Pro V3 integra herramientas de mapeo profesional en la app Autel Explorer: misiones poligonales, cuadrículas rectangulares (Grid) y vuelos oblicuos para generar ortomosaicos y modelos 3D en software como Pix4D o Agisoft Metashape.",
+        "A esto se suma la filosofía histórica de Autel: no bloquea los motores por GPS en zonas restringidas. Para empresas de ingeniería, peritajes de aseguradoras o emergencias que cuentan con permisos de vuelo coordinados con torre de control, poder despegar de inmediato sin esperar códigos de desbloqueo de servidor es una ventaja operativa decisiva."
+      ]
+    },
+    {
+      "heading": "Peso de 1.191 g y encaje legal en España (AESA) y Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "Con 1.191 gramos de peso al despegue y baterías LiPo 3S de gran capacidad (7100 mAh / 82 Wh), el Autel EVO II Pro V3 entra de lleno en el segmento de drones medianos-pesados. En Europa (normativa AESA/EASA), al superar los 900 gramos y carecer de etiqueta C2 en la mayoría de lotes comerciales, su uso en categoría Abierta queda restringido a la subcategoría A3 (a mínimo 150 metros de zonas urbanas y lejos de personas).",
+        "Para operar en entornos urbanos o cerca de edificaciones en España con esta aeronave, el operador debe tramitar operación en Categoría Específica (escenarios estándar STS-01/STS-02 o autorización operacional). En países de Latinoamérica como México (AFAC), Colombia (Aerocivil) o Chile (DGAC), requiere registro obligatorio de aeronave y licencia de piloto según categoría comercial."
+      ],
+      "callout": {
+        "type": "warning",
+        "label": "Verifica el marcado de clase antes de uso urbano",
+        "text": "Si tu trabajo exige volar legalmente en ciudad dentro de la categoría Abierta A2 en Europa sin pasar a Categoría Específica, el DJI Mavic 3 Pro (con marcado C2 oficial) te facilitará mucho los trámites."
+      }
+    },
+    {
+      "heading": "Veredicto técnico: cuándo elegir EVO II Pro V3 frente a Mavic 3 Pro",
+      "level": 2,
+      "paragraphs": [
+        "Si te dedicas a la realización audiovisual pura, publicidad o bodas, el DJI Mavic 3 Pro es mejor inversión al mismo precio: su sensor 4/3\" Hasselblad, sus dos teleobjetivos ópticos y su certificación C2 superan al Autel.",
+        "El Autel EVO II Pro V3 brilla cuando tu prioridad es la fotogrametría, inspección de infraestructuras, vigilancia nocturna (Moonlight 2.0), o cuando operas en sectores donde la ausencia de geofencing y el mando Android abierto con salida HDMI son requisitos indispensables."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué kit y repuestos considerar al comprar el EVO II Pro V3",
+    "paragraphs": [
+      "El paquete estándar del Autel EVO II Pro V3 ya incluye el maletín rígido de transporte, el mando Smart Controller SE y cargador rápido, pero suele traer una sola batería. Para jornadas reales de inspección o mapeo, busca el Rugged Bundle con 2 o 3 baterías incluidas o añade un par de baterías extra junto a un juego de hélices silenciosas originales.",
+      "Antes de comprar en Amazon, confirma siempre que el anuncio especifica la versión 'V3' (que integra SkyLink 2.0 y sensor Sony Moonlight 2.0) y no restos de inventario de la antigua generación V2, cuyas baterías y mandos no son compatibles entre sí."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las baterías y mandos del Autel EVO II V2 sirven para el EVO II Pro V3?",
+      "answer": "Las baterías del EVO II V2 y V3 mantienen compatibilidad física en muchos casos, pero los mandos y la transmisión de radio NO son compatibles: el V3 utiliza el nuevo protocolo SkyLink 2.0 y requiere el Smart Controller SE o Smart Controller V3."
+    },
+    {
+      "question": "¿El Autel EVO II Pro V3 tiene obturador mecánico para fotogrametría?",
+      "answer": "No, utiliza obturador electrónico (rolling shutter) con velocidades de hasta 1/8000 s. Aun así, al tener un sensor grande de 1 pulgada y permitir volar a velocidad controlada en misiones de cuadrícula, ofrece resultados muy buenos en topografía básica y modelado 3D."
+    },
+    {
+      "question": "¿Puedo instalar aplicaciones de terceros en el mando del EVO II Pro V3?",
+      "answer": "Sí. El Autel Smart Controller SE funciona con Android abierto, lo que permite instalar aplicaciones de planificación de vuelo compatibles, visores de mapas offline o herramientas de transmisión en directo."
+    },
+    {
+      "question": "¿Qué distancia real alcanza el enlace SkyLink 2.0?",
+      "answer": "En campo abierto libre de interferencias alcanza hasta 15 km bajo norma FCC (América) y unos 8 km bajo norma CE (Europa). En entornos con edificios o líneas eléctricas, mantiene una señal sólida y limpia dentro de los límites legales VLOS."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-air-3s-analisis-opiniones",
+    "mejores-drones-camara-4k-estabilizador",
+    "mejores-drones-profesionales-fotografia-aerea",
+    "mejores-drones-autel-robotics",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

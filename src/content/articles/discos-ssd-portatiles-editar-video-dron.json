@@ -1,0 +1,277 @@
+{
+  "id": 257,
+  "slug": "discos-ssd-portatiles-editar-video-dron",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "filtros-optica-tarjetas-sd",
+  "title": "Mejores Discos SSD Externos Portátiles para Copiar y Editar Vídeo 4K de Dron",
+  "metaDescription": "Guía de discos ssd portatiles video 4k dron: comparamos SanDisk Extreme Portable SSD 1TB y Samsung T7 Shield 2TB y los mejores modelos reales en Amazon España y USA/Latam con pros, contras y precios.",
+  "primaryKeyword": "discos ssd portatiles video 4k dron",
+  "secondaryKeywords": [
+    "sandisk extreme portable ssd 1tb",
+    "samsung t7 shield 2tb",
+    "crucial x9 pro ssd",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en discos ssd portatiles video 4k dron con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "SanDisk Extreme Portable SSD 1TB",
+    "Samsung T7 Shield 2TB",
+    "Crucial X9 Pro SSD"
+  ],
+  "droneSpecBadge": {
+    "category": "Flujo de Trabajo 4K/10-bit · Almacenamiento Externo",
+    "weight": "42 g – 98 g (resistencia IP65 / IP55 en campo)",
+    "camera": "USB 3.2 Gen 2 (1.050 MB/s) para editar D-Log M y ProRes directo desde disco",
+    "flightTime": "Transferencia de 128 GB de microSD en menos de 3 minutos",
+    "regulationAlert": "Haz siempre doble copia de seguridad en campo antes de formatear las tarjetas microSD de tus vuelos comerciales."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "wordCount": 1300,
+  "readTime": "7 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor disco SSD portátil para volcar y editar vídeo 4K de dron directamente desde el portátil o iPad es el Samsung T7 Shield (1 TB o 2 TB), gracias a su velocidad sostenida sin caídas térmicas y su carcasa IP65 resistente al polvo y lluvia. Si buscas un formato aún más compacto y ligero para viajes con dron ultraligero, el Crucial X9 Pro destaca por su chasis metálico minúsculo y excelente precio por gigabyte.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores SSD externos portátiles para vídeo 4K de dron",
+    "headers": [
+      "Modelo",
+      "Velocidad lectura",
+      "Protección campo",
+      "Peso aprox.",
+      "Precio aprox. (1–2 TB)"
+    ],
+    "rows": [
+      [
+        "Samsung T7 Shield",
+        "1.050 MB/s (USB 3.2 Gen 2)",
+        "IP65 + goma antigolpes 3 m",
+        "98 g",
+        "110 € – 195 €"
+      ],
+      [
+        "SanDisk Extreme Portable SSD",
+        "1.050 MB/s (USB 3.2 Gen 2)",
+        "IP65 + mosquetón",
+        "52 g",
+        "105 € – 185 €"
+      ],
+      [
+        "Crucial X9 Pro SSD",
+        "1.050 MB/s (USB 3.2 Gen 2)",
+        "IP55 aluminio anodizado",
+        "38 g",
+        "95 € – 165 €"
+      ],
+      [
+        "Lexar SL500 Portable",
+        "2.000 MB/s (USB 3.2 Gen 2x2)",
+        "IP54 aluminio fino",
+        "43 g",
+        "115 € – 190 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samsung T7 Shield 2TB",
+      "badge": "Más Fiable en Edición Sostenida",
+      "bestFor": "Pilotos profesionales y editores que graban mucho material 4K 10-bit o ProRes y editan en ruta",
+      "category": "SSD Externo USB 3.2 Gen 2",
+      "flightTime": "Edición fluida multicámara 4K directamente sin copiar al disco interno",
+      "cameraSpec": "Hasta 1.050 MB/s lectura y 1.000 MB/s escritura sostenida",
+      "rangeSpec": "Compatible con Mac, Windows, iPad USB-C, iPhone 15/16 Pro y lectores DJI",
+      "weightClass": "98 g",
+      "priceRange": "175 € – 210 € (2 TB)",
+      "keySpecs": [
+        "Certificación IP65 contra chorros de agua y polvo fino en exteriores",
+        "Recubrimiento de elastómero que absorbe caídas de hasta 3 metros",
+        "Control térmico Dynamic Thermal Guard que evita estrangulamiento en transferencias largas",
+        "Incluye cables USB-C a USB-C y USB-C a USB-A en la caja",
+        "Cifrado por hardware AES de 256 bits opcional"
+      ],
+      "pros": [
+        "Mantiene velocidades de escritura estables incluso al copiar 300 GB seguidos",
+        "Acabado rugoso que no resbala en mesas de hotel ni capós de coche",
+        "Fiabilidad contrastada sin fallos de firmware conocidos"
+      ],
+      "cons": [
+        "Algo más voluminoso y pesado (98 g) que el Crucial X9 Pro",
+        "La goma exterior tiende a atrapar algo de polvo o pelusa en bolsillos"
+      ],
+      "analysis": "El Samsung T7 Shield es la referencia indiscutible entre videógrafos de drones y operadores de cámara. Su gran virtud frente a unidades ultradelgadas no es la cifra pico de la caja, sino su estabilidad térmica: cuando vuelcas cuatro tarjetas microSD de 128 GB llenas de archivos 4K a 60 fps en D-Log M o Apple ProRes, muchos SSD baratos se calientan y caen a 150 MB/s. El T7 Shield sostiene tasas cercanas a 900 MB/s de principio a fin, y su blindaje IP65 soporta polvo del desierto o lluvia ligera mientras descargas material en el campo.",
+      "queryES": "Samsung T7 Shield 2TB SSD portátil",
+      "queryUS": "Samsung T7 Shield 2TB portable SSD"
+    },
+    {
+      "name": "SanDisk Extreme Portable SSD 1TB",
+      "badge": "Más Popular para Viajes",
+      "bestFor": "Viajeros con mochila pequeña que valoran el lazo de mosquetón y un cuerpo muy ligero",
+      "category": "SSD Externo Compacto",
+      "flightTime": "Vuelco rápido de 128 GB en unos 2–3 minutos",
+      "cameraSpec": "Hasta 1.050 MB/s lectura y 1.000 MB/s escritura (NVMe)",
+      "rangeSpec": "USB-C 3.2 Gen 2 compatible con ordenadores y tablets",
+      "weightClass": "52 g",
+      "priceRange": "99 € – 125 € (1 TB)",
+      "keySpecs": [
+        "Carcasa compacta con anilla integrada para colgar con mosquetón",
+        "Protección IP65 frente a agua y polvo y resistencia a caídas de hasta 3 metros",
+        "Cuerpo de silicona suave de solo 52 gramos",
+        "Incluye cable USB-C corto y adaptador a USB-A",
+        "Cifrado por contraseña AES de 256 bits"
+      ],
+      "pros": [
+        "Muy ligero y delgado para llevar dentro del estuche del dron",
+        "Resistencia probada frente a salpicaduras en costa o montaña",
+        "Fácil de encontrar en oferta en Amazon España y USA"
+      ],
+      "cons": [
+        "Se calienta más que el T7 Shield en copias continuas de más de 400 GB",
+        "Conviene actualizar siempre su firmware con la app oficial de SanDisk/WD al estrenarlo"
+      ],
+      "analysis": "El SanDisk Extreme Portable SSD de 1 TB es el disco que más aparece en mochilas de pilotos viajeros por su equilibrio entre tamaño mínimo (52 g), resistencia IP65 y velocidad USB 3.2 Gen 2. Su ranura naranja permite engancharlo en el interior de una mochila fotográfica para no perderlo entre baterías y filtros ND. Aunque el Samsung T7 Shield le supera en disipación térmica durante sesiones de copia masiva, para la mayoría de escapadas de fin de semana con un DJI Mini 4 Pro o Air 3S ofrece fluidez de sobra en DaVinci Resolve y Premiere.",
+      "queryES": "SanDisk Extreme Portable SSD 1TB",
+      "queryUS": "SanDisk Extreme 1TB Portable SSD"
+    },
+    {
+      "name": "Crucial X9 Pro SSD",
+      "badge": "Mejor Calidad-Precio y Tamaño",
+      "bestFor": "Editores con presupuesto ajustado que buscan máximo rendimiento en el tamaño de una tarjeta",
+      "category": "SSD Externo Ultracompacto",
+      "flightTime": "Edición directa 4K H.265/H.264 sin tirones",
+      "cameraSpec": "1.050 MB/s lectura y escritura (tecnología Micron TLC NAND)",
+      "rangeSpec": "USB-C 3.2 Gen 2 plug-and-play en exFAT",
+      "weightClass": "38 g",
+      "priceRange": "90 € – 115 € (1 TB)",
+      "keySpecs": [
+        "Dimensiones diminutas (65 x 50 mm) y solo 38 gramos de peso",
+        "Chasis de aluminio anodizado con base engomada",
+        "Resistencia IP55 frente a polvo y salpicaduras + caídas de 2 metros",
+        "Memoria NAND Micron TLC sin caché falsa que se agote rápido",
+        "Orificio para cordón con LED de actividad integrado"
+      ],
+      "pros": [
+        "Cabe literalmente en el bolsillo de un filtro ND o en la funda del mando",
+        "Excelente velocidad sostenida gracias a su arquitectura TLC de Micron",
+        "Suele costar entre 10 y 25 euros menos que sus rivales directos"
+      ],
+      "cons": [
+        "Solo incluye cable USB-C a USB-C (sin adaptador USB-A en la mayoría de packs)",
+        "IP55 es algo inferior al sellado IP65 del T7 Shield frente a lluvia fuerte"
+      ],
+      "analysis": "El Crucial X9 Pro es la sorpresa más agradable en almacenamiento portátil para drones. En un bloque de aluminio de apenas 65 por 50 milímetros y 38 gramos ofrece los mismos 1.050 MB/s reales que unidades mucho más caras. Al utilizar memoria TLC de Micron en lugar de QLC económica, no sufre desplomes bruscos de velocidad cuando copias tarjetas grandes, permitiéndote editar proyectos 4K directamente desde el disco conectado a un MacBook Air o iPad Pro con total suavidad.",
+      "queryES": "Crucial X9 Pro 1TB SSD portátil",
+      "queryUS": "Crucial X9 Pro 1TB Portable SSD"
+    },
+    {
+      "name": "Lexar SL500 Portable",
+      "badge": "Máxima Velocidad (2.000 MB/s)",
+      "bestFor": "Usuarios de Windows con puertos USB 3.2 Gen 2x2 o grabación ProRes de alto bitrate",
+      "category": "SSD Externo Alta Velocidad",
+      "flightTime": "Transferencias ultrarrápidas en puertos compatibles 20 Gbps",
+      "cameraSpec": "Hasta 2.000 MB/s lectura y 1.800 MB/s escritura",
+      "rangeSpec": "USB-C 3.2 Gen 2x2 (retrocompatible con Mac a 1.050 MB/s)",
+      "weightClass": "43 g",
+      "priceRange": "110 € – 189 €",
+      "keySpecs": [
+        "Controlador nativo USB 3.2 Gen 2x2 de 20 Gbps sin puente intermedio",
+        "Cuerpo ultrafino de aluminio de 4,8 mm de grosor",
+        "Protección IP54 frente a polvo y salpicaduras ligeras",
+        "Compatible con grabación directa Apple ProRes desde iPhone Pro",
+        "Incluye software Lexar DataShield de cifrado 256 bits"
+      ],
+      "pros": [
+        "Duplica la velocidad en ordenadores Windows o placas base con USB 20 Gbps",
+        "Diseño extremadamente fino que ocupa cero espacio en maletines",
+        "Muy bajo consumo energético al conectarlo a tablets o móviles"
+      ],
+      "cons": [
+        "En ordenadores Mac (que no soportan USB 2x2) trabaja a ~1.000 MB/s como los demás",
+        "Su acabado metálico liso se raya si roza con llaves"
+      ],
+      "analysis": "Si editas en un portátil o sobremesa Windows moderno con puerto USB-C 3.2 Gen 2x2 (20 Gbps), el Lexar SL500 te permite volcar tarjetas de drones a casi el doble de velocidad que un disco de 10 Gbps convencional. Incluso si trabajas en Mac —donde los puertos USB-C limitan este estándar a unos 1.000 MB/s—, sigue siendo una unidad diminuta, fresca y muy bien construida.",
+      "queryES": "Lexar SL500 Portable SSD 1TB",
+      "queryUS": "Lexar SL500 1TB Portable SSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-necesitas-ssd-para-dron",
+      "heading": "Por qué un disco duro mecánico (HDD) ya no sirve para editar 4K",
+      "level": 2,
+      "paragraphs": [
+        "Un dron moderno como el DJI Mini 4 Pro o el Air 3S graba vídeo 4K a 60 fps en 10 bits a tasas de entre 130 y 150 Mbps, lo que supone alrededor de 1 GB por cada minuto de grabación. Si intentas reproducir o editar varias pistas a la vez desde un disco duro mecánico tradicional de 120 MB/s, la línea de tiempo de Premiere o DaVinci Resolve sufrirá tirones constantes.",
+        "Además, los discos mecánicos tienen platos giratorios y cabezales extremadamente frágiles frente a golpes en la mochila. Un SSD NVMe externo carece de piezas móviles, resiste caídas de 2 a 3 metros y multiplica por ocho la velocidad de lectura."
+      ],
+      "bullets": [
+        "1.050 MB/s (USB 3.2 Gen 2): estándar ideal para editar 4K H.265/H.264 fluido en cualquier portátil.",
+        "Sin piezas móviles: inmune a vibraciones en coche, tren o rutas de montaña.",
+        "Formato exFAT de fábrica: permite leer y escribir tanto en Windows como en macOS sin reformatear."
+      ]
+    },
+    {
+      "id": "capacidad-recomendada-1tb-vs-2tb",
+      "heading": "¿1 TB o 2 TB? Cómo calcular el espacio que consume tu dron",
+      "level": 2,
+      "paragraphs": [
+        "Si vuelas de forma recreativa en vacaciones y guardas solo los mejores planos tras hacer selección, un SSD de 1 TB te durará varios viajes largos sin problema. En cambio, si grabas trabajos comerciales, haces fotogrametría o conservas todos los brutos sin borrar, los archivos 4K a 150 Mbps llenan 1 TB en apenas 12 a 15 horas de metraje acumulado.",
+        "Por la diferencia de precio actual en Amazon, dar el salto a 2 TB suele ofrecer un coste por gigabyte más bajo y evita tener que llevar varios discos sueltos."
+      ],
+      "callout": {
+        "label": "Regla de copia 3-2-1 en viajes",
+        "text": "Cuando viajes con tu dron, vuelca las tarjetas microSD al SSD portátil cada noche, pero NO formatees las tarjetas hasta regresar a casa o tener una segunda copia en la nube o en otro disco."
+      }
+    },
+    {
+      "id": "cables-y-lectores-cuello-botella",
+      "heading": "El cuello de botella oculto: cables USB-C y lectores UHS-II",
+      "level": 2,
+      "paragraphs": [
+        "De nada sirve comprar un SSD de 1.050 MB/s si utilizas el cable blanco de carga del teléfono móvil (que solo transmite a velocidad USB 2.0 de 40 MB/s) o un lector microSD barato. Usa siempre el cable corto y grueso incluido con el SSD y combínalo con un lector de tarjetas microSD USB 3.2 de marca fiable (como SanDisk, Lexar o PGYTECH) para aprovechar la velocidad real de tus tarjetas V30."
+      ]
+    },
+    {
+      "id": "conectar-ssd-al-mando-o-ipad",
+      "heading": "Cómo volcar tus vuelos sin ordenador usando iPad o móvil USB-C",
+      "level": 2,
+      "paragraphs": [
+        "Si viajas ligero sin portátil, puedes conectar un hub USB-C económico a tu iPad o smartphone Android/iPhone 15-16 para enchufar simultáneamente el lector microSD y el SSD portátil. Desde la app Archivos podrás copiar carpetas enteras del dron al SSD en pocos minutos y liberar espacio para el día siguiente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué SSD portátil comprar según tu flujo de edición",
+    "paragraphs": [
+      "Si buscas máxima tranquilidad térmica y resistencia física para trabajar en exteriores con viento, polvo o lluvia ligera, el Samsung T7 Shield de 2 TB es la apuesta más sólida de todo el catálogo de Amazon.",
+      "Si prefieres gastar lo mínimo posible sin sacrificar velocidad real de 1.050 MB/s y quieres que el disco desaparezca en cualquier bolsillo del estuche del dron, el Crucial X9 Pro de 1 TB ofrece la mejor relación tamaño-precio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo editar vídeos 4K directamente desde el SSD externo sin copiarlos al ordenador?",
+      "answer": "Sí. Con velocidades de 1.000 MB/s mediante puerto USB 3.2 Gen 2, el SSD externo es más rápido que el flujo de vídeo 4K de cualquier dron DJI (que ronda los 18 MB/s). Solo asegúrate de conectarlo a un puerto USB-C rápido del ordenador y no a un hub USB 2.0."
+    },
+    {
+      "question": "¿Necesito formatear el SSD antes de usarlo en Mac y Windows?",
+      "answer": "La mayoría vienen formateados en exFAT, que funciona nativamente en ambos sistemas. Si solo trabajas en Mac y editas en Final Cut Pro, formatear en APFS mejora ligeramente la gestión de librerías, aunque perderás compatibilidad directa con Windows."
+    },
+    {
+      "question": "¿El SSD Lexar de 2.000 MB/s irá el doble de rápido en mi MacBook?",
+      "answer": "No. Los ordenadores Apple con puertos USB-C / Thunderbolt no soportan el estándar USB 3.2 Gen 2x2 de 20 Gbps, por lo que cualquier disco Gen 2x2 funcionará a un máximo cercano a 1.000 MB/s en Mac, igual que un Samsung T7 Shield."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-nd-polarizados-drones",
+    "mejores-tarjetas-microsd-drones-4k",
+    "filtros-freewell-drones-dji",
+    "filtros-kf-concept-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

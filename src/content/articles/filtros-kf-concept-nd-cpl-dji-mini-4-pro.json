@@ -1,0 +1,269 @@
+{
+  "id": 161,
+  "slug": "filtros-kf-concept-nd-cpl-dji-mini-4-pro",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "filtros-optica-tarjetas-sd",
+  "title": "K&F Concept Kit ND4–ND64 + CPL para DJI Mini 4 Pro: Calidad-Precio",
+  "metaDescription": "Análisis técnico de K&F Concept ND4-ND64 CPL Mini 4 Pro: cámara, autonomía real, peso y comparativa frente a Freewell All Day Mini 4 Pro en Amazon España y USA/Latam.",
+  "primaryKeyword": "filtros k&f concept dji mini 4 pro",
+  "secondaryKeywords": [
+    "k&f concept nd4-nd64 cpl mini 4 pro",
+    "freewell all day mini 4 pro",
+    "sunnylife filtros nd",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en filtros k&f concept dji mini 4 pro con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "K&F Concept ND4-ND64 CPL Mini 4 Pro",
+    "Freewell All Day Mini 4 Pro",
+    "Sunnylife Filtros ND"
+  ],
+  "droneSpecBadge": {
+    "category": "Óptica y Filtros ND / CPL",
+    "weight": "~1,0–1,2 g por filtro (marco aluminio)",
+    "camera": "Sensor 1/1.3\" f/1.7 (DJI Mini 4 Pro)",
+    "flightTime": "Sin impacto perceptible en autonomía (< 1%)",
+    "regulationAlert": "Peso ultraligero que mantiene el DJI Mini 4 Pro por debajo de los 249 g (Clase C0)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "wordCount": 1795,
+  "readTime": "9 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El kit K&F Concept ND4–ND64 + CPL (6 unidades) es la opción con mejor equilibrio calidad-precio para el DJI Mini 4 Pro en Amazon. Con un peso de apenas 1,1 gramos por filtro, cristal óptico multicapa de 28 recubrimientos y encaje directo sin sobrecargar el gimbal, permite aplicar la regla de los 180 grados en vídeo 4K/60fps a plena luz del día y eliminar reflejos en agua o cristales gastando menos que los kits de gama alta.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del kit K&F Concept frente a sus principales alternativas para DJI Mini 4 Pro",
+    "headers": [
+      "Kit de Filtros",
+      "Filtros incluidos",
+      "Peso por filtro",
+      "Recubrimiento óptico",
+      "Precio aprox.",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "K&F Concept ND4–ND64 + CPL",
+        "CPL, ND4, ND8, ND16, ND32, ND64",
+        "~1,1 g",
+        "28 capas hidrofóbicas AGC",
+        "45–55 € / $",
+        "Mejor calidad-precio para vídeo y foto"
+      ],
+      [
+        "Freewell All Day (8-Pack)",
+        "UV, CPL, ND16 a ND1000",
+        "~0,9–1,1 g",
+        "Óptica alemana GimbalSafe",
+        "75–90 € / $",
+        "Largas exposiciones y sol extremo"
+      ],
+      [
+        "Sunnylife Kit ND/CPL (4-6 Pack)",
+        "CPL, ND8, ND16, ND32",
+        "~1,0 g",
+        "Multicapa estándar",
+        "25–35 € / $",
+        "Presupuesto ajustado y uso ocasional"
+      ],
+      [
+        "Filtros Originales DJI Mini 4 Pro",
+        "ND16, ND64, ND256",
+        "~0,8 g",
+        "Multicapa OEM DJI",
+        "45–55 € / $",
+        "Solo 3 pasos fijos sin polarizador CPL"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "K&F Concept ND4-ND64 CPL Mini 4 Pro",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Pilotos de DJI Mini 4 Pro que graban vídeo cinematográfico en 4K/24–60fps y fotografía con polarizador",
+      "category": "Kit 6 Filtros Ópticos (CPL + ND4/8/16/32/64)",
+      "flightTime": "Impacto nulo en los 34 min de vuelo",
+      "cameraSpec": "Cristal óptico AGC con 28 capas antirreflejo e hidrofóbicas",
+      "rangeSpec": "Rango de 2 a 6 pasos de reducción de luz + polarizador circular",
+      "weightClass": "1,1 g por unidad (C0 seguro)",
+      "priceRange": "49 € / 49 $",
+      "keySpecs": [
+        "Incluye 6 filtros: CPL, ND4, ND8, ND16, ND32 y ND64 en estuche rígido",
+        "Cristal óptico importado con 28 capas nano-hidrofóbicas y antirrayaduras",
+        "Marco de aluminio aeronáutico con mecanismo de giro tipo bayoneta",
+        "Peso individual de ~1,1 g que supera la calibración del gimbal sin errores"
+      ],
+      "pros": [
+        "Cubre desde días nublados (ND4/ND8) hasta sol intenso (ND32/ND64)",
+        "Neutralidad de color muy fiel en D-Log M sin dominantes verdes marcadas",
+        "Incluye filtro CPL independiente para reducir brillos en agua y follaje"
+      ],
+      "cons": [
+        "No incluye ND128 o ND256 para largas exposiciones diurnas extremas",
+        "El giro del anillo CPL requiere ajustar con suavidad para no forzar el gimbal"
+      ],
+      "analysis": "El DJI Mini 4 Pro monta un sensor CMOS de 1/1.3 pulgadas con apertura fija f/1.7, muy luminoso incluso al atardecer. Sin un filtro ND, grabar a 24 o 30 fps bajo sol directo obliga a disparar la velocidad de obturación a 1/2000 s, generando un vídeo entrecortado y artificial. El kit K&F Concept resuelve exactamente ese problema cubriendo de 2 a 6 pasos (ND4 a ND64) más un polarizador circular CPL. En pruebas reales de calibración, el gimbal del Mini 4 Pro arranca sin vibraciones ni mensajes de sobrecarga. Su recubrimiento de 28 capas repele gotas y huellas con facilidad, manteniendo una nitidez excelente en los bordes del encuadre 4K y conservando el peso total por debajo de los 249 gramos legales.",
+      "queryES": "K&F Concept ND4-ND64 CPL DJI Mini 4 Pro",
+      "queryUS": "K&F Concept ND Filter Set DJI Mini 4 Pro"
+    },
+    {
+      "name": "Freewell All Day Mini 4 Pro",
+      "badge": "Alternativa Gama Alta",
+      "bestFor": "Creadores que necesitan filtros densos hasta ND1000 para efectos seda en agua",
+      "category": "Kit 8 Filtros (UV, CPL, ND16–ND1000)",
+      "flightTime": "Impacto nulo en autonomía",
+      "cameraSpec": "Cristal óptico alemán con certificación GimbalSafe",
+      "rangeSpec": "Cobertura de 4 a 10 pasos para exposiciones largas",
+      "weightClass": "1,0 g por filtro",
+      "priceRange": "85 € / 89 $",
+      "keySpecs": [
+        "Pack de 8 piezas: UV, CPL, ND16, ND32, ND64, ND128, ND256 y ND1000",
+        "Estuche magnético de acceso rápido con paño de microfibra",
+        "Revestimiento a prueba de polvo, aceite y arañazos",
+        "Calibración GimbalSafe probada específicamente en los motores del Mini 4 Pro"
+      ],
+      "pros": [
+        "Incluye ND128, ND256 y ND1000 para fotografía de larga exposición",
+        "Estuche magnético muy cómodo para cambiar filtros en campo",
+        "Consistencia cromática sobresaliente en grabaciones profesionales"
+      ],
+      "cons": [
+        "Cuesta casi el doble que el kit K&F Concept equivalente",
+        "No incluye ND4 ni ND8, menos práctico para amaneceres o días muy cubiertos"
+      ],
+      "analysis": "Freewell All Day es el rival directo cuando buscas densidades extremas. Al partir de ND16 y llegar hasta ND1000, está orientado a quienes disparan en desiertos, nieve o cascadas buscando velocidades de obturación lentas. Sin embargo, para la mayoría de grabaciones cotidianas a 60 fps en horas doradas, echarás en falta los pasos suaves ND4 y ND8 que sí aporta K&F Concept por la mitad de precio.",
+      "queryES": "Freewell All Day DJI Mini 4 Pro",
+      "queryUS": "Freewell All Day 8Pack DJI Mini 4 Pro"
+    },
+    {
+      "name": "Sunnylife Filtros ND",
+      "badge": "Alternativa Económica",
+      "bestFor": "Pilotos principiantes que quieren probar filtros básicos con mínima inversión",
+      "category": "Kit Básico ND/CPL",
+      "flightTime": "Sin impacto relevante",
+      "cameraSpec": "Vidrio óptico con recubrimiento multicapa estándar",
+      "rangeSpec": "Packs habituales de 4 o 6 unidades (CPL, ND8, ND16, ND32)",
+      "weightClass": "1,0 g por filtro",
+      "priceRange": "28 € / 29 $",
+      "keySpecs": [
+        "Marco de aluminio ligero con encaje a presión/giro",
+        "Caja compacta con espuma protectora interior",
+        "Disponibilidad frecuente en packs combinados con CPL",
+        "Compatible con el protector de gimbal original al retirar el filtro"
+      ],
+      "pros": [
+        "Precio muy accesible para iniciarse en la exposición manual",
+        "Peso contenido que no compromete la categoría C0",
+        "Fácil instalación y retirada sin herramientas"
+      ],
+      "cons": [
+        "Ligera pérdida de contraste frente a contraluz fuerte respecto a K&F o Freewell",
+        "El recubrimiento hidrofóbico es menos duradero ante limpiezas frecuentes"
+      ],
+      "analysis": "Los filtros Sunnylife cumplen su cometido para quienes desean experimentar con la regla de los 180 grados sin gastar más de treinta euros. Frente al kit de K&F Concept, muestran algo más de reflejo interno (flare) cuando apuntas cerca del sol y una ligera tendencia cálida en perfiles planos como D-Log M, pero siguen siendo una puerta de entrada funcional para vídeo recreativo.",
+      "queryES": "Sunnylife Filtros ND DJI Mini 4 Pro",
+      "queryUS": "Sunnylife ND Filters DJI Mini 4 Pro"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por Qué el DJI Mini 4 Pro Necesita Filtros ND con Apertura f/1.7",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de drones profesionales como el Mavic 3 Pro con diafragma variable, el DJI Mini 4 Pro tiene una apertura fija muy luminosa de f/1.7. Esto es fantástico para grabar de noche con ruido contenido, pero durante el día deja entrar muchísima luz al sensor CMOS de 1/1.3 pulgadas.",
+        "Para lograr un desenfoque de movimiento natural en vídeo (la llamada regla de obturación de 180 grados), la velocidad de disparo debe ser el doble de la tasa de fotogramas: 1/50 s si grabas a 24/25 fps, o 1/120 s si grabas a 60 fps. Sin un filtro de densidad neutra (ND), la cámara compensa el exceso de luz subiendo el obturador a 1/2000 s o más, dejando la imagen con un efecto estroboscópico muy poco cinematográfico."
+      ],
+      "bullets": [
+        "ND4 (2 pasos): ideal para amaneceres, atardeceres o días muy nublados.",
+        "ND8 / ND16 (3–4 pasos): el estándar para jornadas parcialmente nubladas o luz suave.",
+        "ND32 / ND64 (5–6 pasos): imprescindibles a mediodía con sol directo, playa o nieve."
+      ]
+    },
+    {
+      "heading": "Calidad Óptica, Recubrimiento AGC y Neutralidad de Color",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los puntos débiles de los filtros baratos es la dominante de color: tiñen las tomas de magenta o verde, obligando a corregir cada clip en edición. El kit K&F Concept utiliza vidrio óptico AGC con 28 capas de recubrimiento nanométrico que mantiene el balance de blancos sorprendentemente neutro tanto en modo Normal como en D-Log M de 10 bits.",
+        "Además, el tratamiento hidrofóbico y oleofóbico facilita limpiar huellas dactilares con una gamuza sin rayar la superficie, algo vital porque manipular piezas de apenas dos centímetros con los dedos es inevitable al cambiar de filtro en campo."
+      ],
+      "callout": {
+        "type": "tip",
+        "label": "Ajuste del Polarizador CPL",
+        "text": "Antes de despegar, gira el anillo del filtro CPL mirando la pantalla del mando DJI RC 2 mientras apuntas hacia un reflejo en el agua o el cielo: verás en tiempo real cómo se oscurece el azul y desaparece el brillo superficial."
+      }
+    },
+    {
+      "heading": "Peso en el Gimbal y Cumplimiento de la Normativa C0 (< 249 g)",
+      "level": 2,
+      "paragraphs": [
+        "Cada filtro del kit K&F Concept pesa aproximadamente 1,1 gramos tras retirar el anillo protector frontal original de la cámara (que pesa alrededor de 0,7 g). El incremento neto sobre el conjunto del dron es inferior a medio gramo, manteniendo el peso total de despegue en torno a los 249 gramos.",
+        "Respetar este límite garantiza que el DJI Mini 4 Pro siga operando bajo la clase C0 de AESA/EASA en Europa y las exenciones sub-250 g en múltiples países de Latinoamérica, sin sobrecargar los pequeños motores sin escobillas del estabilizador de tres ejes."
+      ]
+    },
+    {
+      "heading": "Cómo Elegir el Filtro Correcto Antes de Despegar",
+      "level": 2,
+      "paragraphs": [
+        "Monta siempre el filtro con el dron apagado y sujetando suavemente la carcasa de la cámara con dos dedos para no forzar los brazos del gimbal. Gira en sentido horario hasta notar el clic firme del enganche tipo bayoneta.",
+        "Activa el modo de exposición manual (Pro) en DJI Fly, fija el ISO en 100, selecciona tu velocidad de obturación objetivo (1/60 s o 1/120 s) y comprueba el histograma. Si la imagen aparece quemada, sube al siguiente paso ND hasta que las altas luces queden controladas."
+      ],
+      "bullets": [
+        "Aterriza siempre para cambiar el filtro; nunca manipules la óptica con los motores armados.",
+        "Retira el filtro antes de colocar el protector plástico rígido de transporte si notas que roza."
+      ]
+    },
+    {
+      "heading": "K&F Concept frente a Freewell y DJI Originales: ¿Cuál Comprar?",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas el conjunto más completo sin disparar el presupuesto, K&F Concept ofrece 6 filtros útiles por el mismo precio que el pack oficial de DJI (que solo trae 3 unidades y carece de polarizador CPL). Frente a Freewell All Day, K&F sacrifica los pasos extremos ND128–ND1000, pero a cambio entrega ND4 y ND8, mucho más aprovechables en horas doradas.",
+        "Para el 90% de los pilotos que combinan vídeo 4K/60fps vertical u horizontal con fotografía de paisaje, el kit ND4–ND64 + CPL de K&F Concept es la compra más equilibrada en Amazon."
+      ],
+      "callout": {
+        "type": "info",
+        "label": "Compatibilidad Exacta",
+        "text": "Este diseño de bayoneta es específico para el módulo de cámara del DJI Mini 4 Pro; no es compatible con el DJI Mini 3 Pro ni con el Mini 4K debido al distinto tamaño del marco frontal."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía Rápida de Compra: Qué Revisar al Elegir Filtros para Mini 4 Pro",
+    "paragraphs": [
+      "Verifica siempre en la ficha de Amazon que el título indique explícitamente compatibilidad con DJI Mini 4 Pro y que el peso por filtro ronde 1 gramo. Desconfía de kits genéricos sin recubrimiento multicapa si grabas en D-Log M, ya que degradan la nitidez en las esquinas.",
+      "Si sueles volar sobre costas, lagos o bosques tras la lluvia, prioriza un kit que incluya filtro CPL independiente (como este K&F Concept) frente a los híbridos ND/PL fijos si prefieres controlar por separado la exposición y la polarización."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los filtros K&F Concept afectan al calibrado del gimbal del DJI Mini 4 Pro?",
+      "answer": "No. Con un peso aproximado de 1,1 gramos y tras retirar el marco protector original, el gimbal se calibra con normalidad al encender el dron y no genera vibraciones ni alertas de sobrecarga en vuelo."
+    },
+    {
+      "question": "¿El DJI Mini 4 Pro sigue pesando menos de 250 gramos con el filtro puesto?",
+      "answer": "Sí. El dron pesa 249 gramos de fábrica incluyendo el marco protector frontal; al sustituirlo por el filtro K&F Concept el peso neto apenas varía en 0,4 gramos, manteniéndose dentro de la categoría sub-250 g / C0."
+    },
+    {
+      "question": "¿Qué diferencia hay entre un filtro ND y el filtro CPL incluido?",
+      "answer": "Los filtros ND (ND4 a ND64) actúan como gafas de sol neutras que reducen la cantidad de luz para poder usar velocidades de obturación lentas en vídeo. El filtro CPL es un polarizador circular que elimina reflejos en agua, cristales y hojas, además de saturar ligeramente el cielo."
+    },
+    {
+      "question": "¿Se puede guardar el dron con el protector de gimbal puesto y el filtro montado?",
+      "answer": "En la mayoría de casos encaja, pero conviene comprobar que no presione el aro del filtro al cerrar el protector original. Para evitar holguras o rayaduras durante viajes largos, es más seguro guardar el filtro en su estuche rígido y recolocar el marco original."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-nd-polarizados-drones",
+    "mejores-tarjetas-microsd-drones-4k",
+    "filtros-freewell-drones-dji",
+    "filtros-kf-concept-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

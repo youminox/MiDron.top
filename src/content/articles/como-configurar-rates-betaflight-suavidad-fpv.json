@@ -1,0 +1,257 @@
+{
+  "id": 144,
+  "slug": "como-configurar-rates-betaflight-suavidad-fpv",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "drones-fpv-inmersivos",
+  "title": "Cómo Configurar Rates en Betaflight para Pasar de Vuelo Nervioso a Fluidez Cine",
+  "metaDescription": "Guía práctica en español sobre como configurar rates betaflight fpv: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "como configurar rates betaflight fpv",
+  "secondaryKeywords": [
+    "betafpv meteor75 pro",
+    "radiomaster pocket elrs",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre como configurar rates betaflight fpv para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "BetaFPV Meteor75 Pro",
+    "RadioMaster Pocket ELRS"
+  ],
+  "droneSpecBadge": {
+    "category": "Ajuste de Vuelo FPV (Betaflight)",
+    "weight": "Aplica a Tinywhoops, Cinewhoops y 5\"",
+    "camera": "Curva Actual Rates (Center Sensitivity, Max Rate, Expo)",
+    "flightTime": "Sin impacto en batería; mejora enorme en control",
+    "regulationAlert": "Quita siempre las hélices antes de conectar el dron por USB a Betaflight Configurator para evitar accidentes."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "wordCount": 1511,
+  "readTime": "8 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para pasar de un vuelo nervioso a una fluidez cinematográfica en Betaflight, cambia el tipo de curva a 'Actual Rates' en la pestaña PID Tuning > Rateprofile Settings y reduce la sensibilidad central (Center Sensitivity) a 70–110 grados/segundo, fija la velocidad máxima (Max Rate) entre 450 y 670 °/s según hagas cinewhoop o freestyle suave, y ajusta el Expo entre 0,45 y 0,60. Así conseguirás microcorrecciones suaves en el centro del stick sin perder capacidad de giro al fondo.",
+  "comparisonTable": {
+    "caption": "Perfiles recomendados de Actual Rates en Betaflight según estilo de vuelo FPV",
+    "headers": [
+      "Estilo de vuelo",
+      "Center Sensitivity (Roll/Pitch)",
+      "Max Rate",
+      "Expo",
+      "Sensación en los sticks"
+    ],
+    "rows": [
+      [
+        "Cinematic / Cinewhoop lento",
+        "70 – 90 °/s",
+        "400 – 500 °/s",
+        "0,50 – 0,60",
+        "Muy suave alrededor del centro; ideal interiores"
+      ],
+      [
+        "Freestyle fluido (Cinematográfico)",
+        "100 – 140 °/s",
+        "670 – 750 °/s",
+        "0,50 – 0,55",
+        "Preciso en el centro con rolls rápidos al final"
+      ],
+      [
+        "Tinywhoop en casa (Modo Acro)",
+        "80 – 110 °/s",
+        "500 – 600 °/s",
+        "0,45 – 0,55",
+        "Evita rebotes nerviosos al pasar por puertas"
+      ],
+      [
+        "Freestyle agresivo / Bando",
+        "180 – 220 °/s",
+        "850 – 1000 °/s",
+        "0,40 – 0,50",
+        "Respuesta instantánea al mínimo toque"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BetaFPV Meteor75 Pro",
+      "badge": "Banco de Pruebas Ideal",
+      "bestFor": "Practicar ajustes de Rates en Betaflight dentro y fuera de casa sin riesgo",
+      "category": "Tinywhoop 1S ELRS",
+      "flightTime": "5–6 min reales con batería 1S 550 mAh",
+      "cameraSpec": "Cámara C03 FPV + soporte Betaflight completo por USB",
+      "rangeSpec": "ExpressLRS 2.4 GHz integrado",
+      "weightClass": "31,3 g",
+      "priceRange": "119 € – 139 €",
+      "keySpecs": [
+        "Controladora F4 1S compatible al 100% con Betaflight Configurator",
+        "Hélices de 45 mm que aportan vuelo suave para probar perfiles cine",
+        "Chasis resistente con protecciones para practicar en interiores"
+      ],
+      "pros": [
+        "Permite guardar hasta 3 perfiles de Rates distintos y cambiarlos en vuelo",
+        "Muy tolerante a golpes mientras afinas tu curva de sensibilidad",
+        "Enlace ELRS de baja latencia de serie"
+      ],
+      "cons": [
+        "Requiere gafas FPV y emisora ELRS aparte (no es kit RTF)",
+        "Sensible al viento fuerte en exteriores por su peso pluma"
+      ],
+      "analysis": "El BetaFPV Meteor75 Pro viene de fábrica con unos Rates orientados a agilidad rápida que a menudo resultan demasiado nerviosos para quien empieza a volar en modo Acro dentro de casa. Conectándolo al ordenador con Betaflight Configurator y aplicando un perfil 'Actual Rates' suave en la pestaña Rateprofile Settings, la diferencia es inmediata: el whoop deja de dar tirones al pasar por debajo de una silla y responde con precisión milimétrica.",
+      "queryES": "BetaFPV Meteor75 Pro ELRS",
+      "queryUS": "BetaFPV Meteor75 Pro ELRS"
+    },
+    {
+      "name": "RadioMaster Pocket ELRS",
+      "badge": "Emisora Precisa y Portátil",
+      "bestFor": "Pilotos FPV que quieren gimbals Hall suaves para aprovechar Rates bajos en cinewhoop",
+      "category": "Emisora FPV ELRS",
+      "flightTime": "Autonomía larga con 2 baterías 18650",
+      "cameraSpec": "Gimbals con sensores Hall de alta precisión + EdgeTX",
+      "rangeSpec": "ExpressLRS 2.4 GHz interno hasta 250 mW",
+      "weightClass": "288 g",
+      "priceRange": "69 € – 85 €",
+      "keySpecs": [
+        "Gimbals con sensores magnéticos Hall sin desgaste de potenciómetros",
+        "Antena plegable y tamaño compacto ideal para mochila",
+        "Compatible con simuladores FPV en PC por USB-C"
+      ],
+      "pros": [
+        "Excelente suavidad mecánica en los sticks para volar fluido",
+        "Muy económica frente a emisoras grandes con idéntico protocolo ELRS",
+        "Permite ajustar la tensión de los muelles desde la parte trasera"
+      ],
+      "cons": [
+        "Sticks ligeramente más cortos que una Boxer o TX16S (pueden cambiarse)",
+        "Baterías 18650 no incluidas en la mayoría de paquetes"
+      ],
+      "analysis": "De nada sirve configurar unos Rates suaves en Betaflight si tu emisora tiene potenciómetros sucios o gimbals que se enganchan en el centro. La RadioMaster Pocket ELRS ofrece sensores de efecto Hall muy lineales por menos de 80 €, permitiendo ejecutar microajustes de 1 o 2 milímetros en el centro del stick con total suavidad tanto en el simulador como en drones reales.",
+      "queryES": "RadioMaster Pocket ELRS",
+      "queryUS": "RadioMaster Pocket ELRS"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué son exactamente los Rates y por qué los de serie suelen ser nerviosos",
+      "level": 2,
+      "paragraphs": [
+        "En un dron FPV, los 'Rates' determinan cuántos grados por segundo (deg/s) gira el dron alrededor de sus ejes (Roll, Pitch y Yaw) según cuánto muevas las palancas de tu emisora. No cambian la estabilidad interna del dron (eso lo hacen los PID), sino la traducción directa entre tu pulgar y la velocidad de rotación.",
+        "Betaflight viene de fábrica con un perfil estándar pensado para freestyle medio (alrededor de 670 °/s máximos y una respuesta central bastante viva). Para un piloto nuevo o para grabar planos cinematográficos lentos con un cinewhoop, esa sensibilidad central hace que el mínimo temblor del dedo se traduzca en sacudidas constantes en la imagen."
+      ],
+      "bullets": [
+        "Center Sensitivity: controla qué tan lento o rápido gira el dron en los primeros milímetros desde el centro.",
+        "Max Rate: velocidad máxima de giro cuando llevas el stick al tope físico (360° = 1 vuelta completa por segundo).",
+        "Expo: suaviza la transición curva entre el centro y el extremo del recorrido."
+      ]
+    },
+    {
+      "heading": "Por qué usar 'Actual Rates' frente a Betaflight Rates clásico",
+      "level": 2,
+      "paragraphs": [
+        "Históricamente Betaflight usaba tres parámetros confusos (RC Rate, Super Rate y Expo) donde modificar uno alteraba los otros dos sin querer. Desde Betaflight 4.2 existe el sistema 'Actual Rates', que hoy es el estándar recomendado por su claridad absoluta.",
+        "En Actual Rates, los números que escribes son directamente grados por segundo reales. Si pones 80 en Center Sensitivity y 500 en Max Rate, sabes exactamente que cerca del centro el dron girará muy despacio (80 °/s) y al llevar el stick al límite girará a 500 °/s (casi una vuelta y media por segundo)."
+      ],
+      "callout": {
+        "type": "info",
+        "label": "No olvides el eje Yaw (giro horizontal)",
+        "text": "En vuelos cinematográficos, el eje Yaw suele configurarse ligeramente más lento en Max Rate (por ejemplo 350–450 °/s) que Roll y Pitch para hacer giros panorámicos limpios sin derrapes visuales."
+      }
+    },
+    {
+      "heading": "Cómo ajustar tus Rates paso a paso en Betaflight Configurator",
+      "level": 2,
+      "paragraphs": [
+        "Conecta tu dron al ordenador con un cable USB de datos (sin batería o con hélices quitadas), abre Betaflight Configurator y ve a la pestaña 'PID Tuning' > subpestaña 'Rateprofile Settings'. En el desplegable 'Rates Type', selecciona 'Actual'.",
+        "Introduce unos valores iniciales suaves (por ejemplo: Roll/Pitch Center 90, Max 520, Expo 0.50; Yaw Center 90, Max 420, Expo 0.50) y pulsa 'Save'. Prueba la gráfica en tiempo real moviendo los sticks con la emisora encendida: verás una curva plana cerca del origen que solo se empina en el último tercio."
+      ],
+      "table": {
+        "caption": "Guía de ajuste rápido según el problema que sientas en vuelo",
+        "headers": [
+          "Sensación del piloto",
+          "Parámetro a modificar",
+          "Ajuste recomendado"
+        ],
+        "rows": [
+          [
+            "El dron tiembla al intentar ir recto",
+            "Center Sensitivity",
+            "Bajar de 15–20 °/s (ej. de 110 a 90)"
+          ],
+          [
+            "Tarda demasiado en completar un flip",
+            "Max Rate",
+            "Subir 100 °/s (ej. de 500 a 600)"
+          ],
+          [
+            "Salto brusco a mitad de recorrido",
+            "Expo",
+            "Reducir Expo ligeramente (ej. de 0.65 a 0.50)"
+          ],
+          [
+            "Se siente desconectado o lento al inicio",
+            "Center Sensitivity",
+            "Subir 20 °/s o bajar Expo"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Throttle Mid y Throttle Expo para clavar la altura en interiores",
+      "level": 2,
+      "paragraphs": [
+        "La suavidad cinematográfica no depende solo de Roll, Pitch y Yaw; el control del acelerador (Throttle) es igual de importante para no pegar cabezazos contra el techo al pasar por pasillos.",
+        "Justo debajo de los Rates en Betaflight encontrarás 'Throttle Mid' y 'Throttle Expo'. Si tu dron hace estacionario al 35% de gas, pon Throttle Mid en 0.35 y Throttle Expo en 0.30–0.40. Eso aplana la curva del acelerador justo alrededor del punto de flotación, dándote mucho más margen de movimiento en el stick izquierdo para mantener la altura clavada."
+      ]
+    },
+    {
+      "heading": "Aprovecha los 3 Rateprofiles para cambiar en pleno vuelo",
+      "level": 2,
+      "paragraphs": [
+        "Betaflight permite guardar varios perfiles de Rates distintos (Rateprofile 1, 2 y 3) y asignarlos a un interruptor de tres posiciones de tu emisora desde la pestaña 'Adjustments' o cambiarlos desde el menú OSD de las gafas.",
+        "De este modo puedes llevar el Perfil 1 configurado ultra suave para planos inmobiliarios en interiores, y el Perfil 2 con Max Rate más alto para hacer freestyle fluido en exteriores sin volver a enchufar el ordenador."
+      ],
+      "callout": {
+        "type": "tip",
+        "label": "Entrena tus Rates primero en simulador",
+        "text": "Simuladores como Liftoff, Tryp FPV o Uncrashed utilizan exactamente la misma fórmula Actual Rates de Betaflight. Copia tus números en el simulador durante 15 minutos antes de volar el dron real."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos finales para consolidar tu memoria muscular FPV",
+    "paragraphs": [
+      "El error más común entre principiantes es cambiar los Rates cada dos baterías buscando una configuración mágica. Una vez que encuentres unos valores cómodos con Center Sensitivity entre 80 y 120 °/s y Max Rate entre 500 y 670 °/s, mantenlos fijos durante al menos dos semanas.",
+      "Tu cerebro y tus pulgares necesitan consistencia para memorizar cuánto inclinarse en cada curva sin mirar la posición de las palancas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los Rates de Betaflight afectan a la estabilidad del Modo Angle (autonivelado)?",
+      "answer": "En Modo Angle o Horizon, los Rates no controlan la velocidad de giro en grados por segundo, sino el ángulo máximo de inclinación permitido (Angle Limit). Los Rates que configuras en Rateprofile Settings gobiernan principalmente el vuelo en Modo Acro."
+    },
+    {
+      "question": "¿Puedo usar exactamente los mismos Rates en un Tinywhoop y en un dron de 5 pulgadas?",
+      "answer": "Sí, esa es la gran ventaja de Betaflight. Aunque un 5 pulgadas tiene mucha más inercia y potencia, configurar los mismos grados por segundo te permite mantener idéntica respuesta en los sticks al pasar de un dron pequeño a uno grande."
+    },
+    {
+      "question": "¿Es mejor tener mucho Expo (0.70) y Center Sensitivity alto?",
+      "answer": "No suele ser buena idea. Un Expo excesivamente alto por encima de 0,65 hace que el dron esté muy muerto en el centro y de repente se dispare de golpe al pasar del 60% del stick. Es más predecible bajar el Center Sensitivity y mantener el Expo entre 0,40 y 0,55."
+    },
+    {
+      "question": "¿Qué pasa si pongo 0 en Max Rate o Center Sensitivity por error?",
+      "answer": "Si dejas los Rates en 0 el dron no responderá a tus giros en Modo Acro. Comprueba siempre la vista previa gráfica de la derecha antes de pulsar Guardar y despegar."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-avata-2-analisis-opiniones",
+    "mejores-drones-fpv-listos-para-volar",
+    "mejores-drones-betafpv",
+    "mejores-gafas-mandos-fpv-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

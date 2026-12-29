@@ -1,0 +1,251 @@
+{
+  "id": 59,
+  "slug": "marcado-clase-c0-c1-c2-drones-explicado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "drones-camara-ultraligeros",
+  "title": "Qué Significa el Marcado de Clase C0, C1, C2 y C3 en Drones (EASA/AESA)",
+  "metaDescription": "Guía práctica en español sobre marcado de clase c0 c1 c2 drones: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "marcado de clase c0 c1 c2 drones",
+  "secondaryKeywords": [
+    "dji mini 4 pro",
+    "dji air 3s",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre marcado de clase c0 c1 c2 drones para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Mini 4 Pro",
+    "DJI Air 3S"
+  ],
+  "droneSpecBadge": {
+    "category": "Homologación Europea UAS",
+    "weight": "C0 (<250 g) | C1 (<900 g) | C2 (<4 kg) | C3 (<25 kg)",
+    "camera": "Reglamento Delegado (UE) 2019/945",
+    "flightTime": "Exige sello CE + etiqueta Cx oficial",
+    "regulationAlert": "Desde 2024 es obligatorio adquirir drones con etiqueta de clase C0, C1, C2 o C3 para volar en A1 o A2."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "wordCount": 1736,
+  "readTime": "9 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El marcado de clase (C0, C1, C2, C3 y C4) es la certificación técnica oficial de la Unión Europea que garantiza que un dron cumple requisitos de peso, energía de impacto, limitación de altura, ruido y emisión de identificación remota (Remote ID). Este distintivo físico impreso en el fuselaje determina automáticamente en qué subcategoría de la Categoría Abierta (A1, A2 o A3) puedes volar legalmente.",
+  "comparisonTable": {
+    "caption": "Requisitos técnicos obligatorios de las clases C0, C1, C2 y C3 según EASA",
+    "headers": [
+      "Clase",
+      "Masa máxima (MTOM)",
+      "Identificación Remota (DRI)",
+      "Límite altura / velocidad",
+      "Subcategoría de vuelo"
+    ],
+    "rows": [
+      [
+        "C0",
+        "< 250 gramos",
+        "No obligatoria",
+        "120 m altura / 19 m/s máx.",
+        "A1 (cerca de personas)"
+      ],
+      [
+        "C1",
+        "< 900 gramos (o < 80 J)",
+        "Sí, obligatoria de serie",
+        "120 m altura / 19 m/s máx.",
+        "A1 (evitando sobrevuelo)"
+      ],
+      [
+        "C2",
+        "< 4 kilogramos",
+        "Sí, obligatoria de serie",
+        "Modo baja velocidad <= 3 m/s",
+        "A2 (30 m o 5 m) y A3"
+      ],
+      [
+        "C3",
+        "< 25 kilogramos",
+        "Sí, obligatoria de serie",
+        "Geoconsciencia obligatoria",
+        "A3 (150 m de zonas urbanas)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4 Pro (Etiqueta de Clase C0)",
+      "badge": "Referencia ultraligera con marcado C0",
+      "bestFor": "Volar en subcategoría A1 sin necesidad de examen teórico",
+      "flightTime": "34 min máximos (batería estándar)",
+      "cameraSpec": "Sensor CMOS 1/1.3\" 48 MP, vídeo 4K/60fps HDR vertical real",
+      "rangeSpec": "Transmisión O4 hasta 10 km CE / 20 km FCC",
+      "weightClass": "249 g — Marcado oficial C0",
+      "priceRange": "799 € – 1.129 € / $759 – $1.099 USD",
+      "keySpecs": [
+        "Etiqueta C0 certificada de fábrica con límite de altura a 120 m AGL",
+        "Detección de obstáculos omnidireccional con cuatro sensores gran angular",
+        "Compatible con solicitud de cambio a C1 si usas baterías Plus (en países permitidos)",
+        "Nivel de ruido reducido gracias a hélices optimizadas"
+      ],
+      "pros": [
+        "No requiere examen teórico A1/A3 ni emisión de Remote ID en Europa",
+        "Evita obstáculos en todas direcciones incluso en vuelos laterales",
+        "Formato plegable de 249 g que cabe en cualquier bolsillo de chaqueta"
+      ],
+      "cons": [
+        "La etiqueta C0 bloquea el ascenso por encima de 120 m sobre el punto de despegue",
+        "Cualquier accesorio pesado (ej. protectores) que supere los 250 g invalida la clase C0"
+      ],
+      "analysis": "El DJI Mini 4 Pro es el ejemplo más completo de cómo un fabricante adapta un dron profesional al estricto marco de la clase C0. Con sus 249 gramos exactos al despegue y el límite de altura de 120 metros integrado en el firmware, cumple al milímetro el Reglamento (UE) 2019/945 sin sacrificar detección omnidireccional de obstáculos ni grabación 4K en 10 bits. Conviene recordar que si añades protectores de hélices o una batería de alta capacidad que eleve el peso por encima de 250 gramos, perderías las condiciones técnicas de la clase C0.",
+      "queryES": "DJI Mini 4 Pro RC 2",
+      "queryUS": "DJI Mini 4 Pro Drone"
+    },
+    {
+      "name": "DJI Air 3S (Etiqueta de Clase C1)",
+      "badge": "Equilibrio técnico en clase C1",
+      "bestFor": "Operar en A1 con mayor resistencia al viento y doble cámara",
+      "flightTime": "45 min máximos",
+      "cameraSpec": "Sensor 1\" 50 MP + Tele 70 mm 48 MP",
+      "rangeSpec": "Transmisión O4 hasta 10 km CE",
+      "weightClass": "724 g — Marcado oficial C1",
+      "priceRange": "1.099 € – 1.599 € / $1.099 – $1.599 USD",
+      "keySpecs": [
+        "Marcado de clase C1 con módulo Remote ID integrado en el firmware",
+        "Sistema de geoconsciencia actualizado mediante la app DJI Fly",
+        "Luces auxiliares inferiores y LED de estado visibles de noche",
+        "Hélices flexibles diseñadas para minimizar lesiones por impacto"
+      ],
+      "pros": [
+        "Permite volar en zonas urbanas bajo A1 con el sencillo examen gratuito A1/A3",
+        "Doble focal óptica y sensor de 1 pulgada muy superior a cualquier C0",
+        "Gran estabilidad frente a vientos costeros o de alta montaña"
+      ],
+      "cons": [
+        "Exige introducir el número de operador UAS en la app para emitir Remote ID",
+        "Requiere examen online A1/A3 antes del primer vuelo legal"
+      ],
+      "analysis": "El DJI Air 3S demuestra por qué la clase C1 se ha convertido en la favorita de los pilotos avanzados y fotógrafos freelance. Al situarse en 724 gramos, queda muy por debajo del tope de 900 gramos de la clase C1, integrando de serie la identificación remota directa (DRI) y las luces verdes intermitentes nocturnas exigidas por EASA. Su certificación permite volar en subcategoría A1 sin la restricción de 30 metros de distancia lateral que afecta a los drones de clase C2.",
+      "queryES": "DJI Air 3S",
+      "queryUS": "DJI Air 3S"
+    }
+  ],
+  "sections": [
+    {
+      "level": 2,
+      "heading": "Por qué se creó el marcado de clase europeo",
+      "paragraphs": [
+        "Hasta finales de 2023 convivió un periodo transitorio en el que la normativa únicamente miraba el peso del dron en la báscula. Sin embargo, el Reglamento Delegado (UE) 2019/945 introdujo un estándar industrial obligatorio: el marcado de clase Cx. Desde el 1 de enero de 2024, cualquier dron comercial nuevo que pretenda volar cerca de personas o zonas urbanas en Europa debe haber superado ensayos de seguridad, ruido, energía de impacto y compatibilidad electromagnética.",
+        "La etiqueta Cx (una circunferencia negra con la letra C y el número de clase) no es una pegatina decorativa que pueda comprar el usuario por su cuenta: certifica que el fabricante ha incorporado requisitos de hardware y software específicos en esa aeronave."
+      ],
+      "callout": {
+        "label": "Atención al comprar",
+        "text": "Antes de comprar un dron de segunda mano o en oferta, comprueba si lleva el sello físico C0, C1 o C2 en el brazo o en el fuselaje; los modelos antiguos sin etiqueta de más de 250 g solo pueden volar en campo abierto (A3)."
+      }
+    },
+    {
+      "level": 2,
+      "heading": "Desglose técnico de cada clase: C0, C1, C2 y C3",
+      "paragraphs": [
+        "La clase C0 abarca drones de menos de 250 gramos (incluyendo baterías y accesorios). No exige identificación remota ni examen teórico, pero limita la velocidad horizontal máxima a 19 m/s y el techo de altura a 120 metros desde el punto de despegue. La clase C1 sube el techo de peso hasta los 900 gramos (o energía cinética inferior a 80 julios en impacto), añade la obligatoriedad de emitir Remote ID y exige geoconsciencia activa y hélices seguras.",
+        "La clase C2 llega hasta los 4 kilogramos y obliga al fabricante a incluir un interruptor o modo de baja velocidad que limite el vuelo a 3 m/s, permitiendo así reducir la distancia de seguridad en A2 de 30 metros a 5 metros. Finalmente, la clase C3 cubre aeronaves de hasta 25 kilogramos con envergadura inferior a 3 metros, destinadas exclusivamente a zonas despejadas (A3), mientras que C4 agrupa aeromodelos sin automatización."
+      ],
+      "bullets": [
+        "Todas las clases desde C1 hasta C3 deben emitir el número de operador por radiofrecuencia (Remote ID).",
+        "Los drones C1, C2 y C3 deben incorporar una luz verde intermitente para vuelos nocturnos.",
+        "El manual de instrucciones oficial debe incluir la declaración de conformidad UE."
+      ]
+    },
+    {
+      "level": 2,
+      "heading": "Qué ocurre con los drones sin marcado de clase (legados)",
+      "paragraphs": [
+        "Los drones comercializados antes del 1 de enero de 2024 sin etiqueta Cx se denominan drones legados (legacy drones). Si pesan menos de 250 gramos (como un DJI Mini 2 o Mini 3 original), conservan el derecho adquirido de seguir volando en subcategoría A1 sin necesidad de obtener retroactivamente la etiqueta C0, lo que incluso les permite mantener el límite de altura configurable hasta 500 metros en ciertas situaciones.",
+        "Por el contrario, cualquier dron legado que supere los 250 gramos (como un DJI Mavic Air 2 o Phantom 4) queda confinado de forma permanente a la subcategoría A3, a 150 metros de cualquier zona urbana o recreativa y sin personas en la zona de operación."
+      ],
+      "table": {
+        "caption": "Diferencias prácticas entre un dron C0 actual y un dron legado <250 g",
+        "headers": [
+          "Característica",
+          "Dron con etiqueta C0 (ej. Mini 4 Pro)",
+          "Dron legado <250 g (ej. Mini 2)"
+        ],
+        "rows": [
+          [
+            "Subcategoría de vuelo",
+            "A1 (cerca de personas)",
+            "A1 (cerca de personas)"
+          ],
+          [
+            "Límite de altura sobre despegue",
+            "120 m fijos por firmware",
+            "Configurable (máx. legal 120 m AGL)"
+          ],
+          [
+            "Accesorios permitidos",
+            "No debe superar 250 g en vuelo",
+            "No debe superar 250 g en vuelo"
+          ],
+          [
+            "Examen obligatorio AESA",
+            "No requerido (sí registro si tiene cámara)",
+            "No requerido (sí registro si tiene cámara)"
+          ]
+        ]
+      }
+    },
+    {
+      "level": 2,
+      "heading": "Cómo funciona la Identificación Remota Directa (Remote ID)",
+      "paragraphs": [
+        "A partir de la clase C1, el dron transmite de forma continua una señal abierta por Wi-Fi o Bluetooth mientras los motores están en marcha. Esta baliza digital difunde el número de registro del operador UAS, la posición geográfica del dron, su altura, su velocidad y la ubicación del punto de despegue o del piloto.",
+        "Configurarla toma menos de dos minutos: solo debes introducir tu número de operador emitido por AESA (formato ESPxxxxxxxxxxxx) dentro del menú de seguridad de la aplicación de vuelo antes del primer despegue. Cualquier autoridad con un receptor compatible en tierra puede verificar al instante que la aeronave está identificada."
+      ]
+    },
+    {
+      "level": 2,
+      "heading": "¿Se puede cambiar de clase C0 a C1 en algunos modelos?",
+      "paragraphs": [
+        "Algunos modelos como el DJI Mini 4 Pro salieron al mercado permitiendo al usuario solicitar el cambio de etiqueta de C0 a C1 ante el fabricante si deseaban utilizar baterías de alta capacidad (Intelligent Flight Battery Plus) o protectores de hélices que elevan el peso por encima de 250 gramos, o para desbloquear el límite de 120 metros sobre el punto de despegue en vuelos de montaña.",
+        "Este cambio es irreversible una vez aplicado mediante actualización de firmware y retirada física de la pegatina C0 para colocar la C1. Antes de solicitarlo, ten en cuenta que pasar a C1 te obliga de inmediato a sacarte el certificado online A1/A3 y a emitir Remote ID en cada vuelo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué clase elegir según tu perfil de piloto",
+    "paragraphs": [
+      "Para un usuario recreativo, viajero o creador de redes sociales, la clase C0 es la opción más cómoda: pesa menos de 250 gramos, cabe en cualquier mochila y te ahorra exámenes y balizas Remote ID en toda Europa.",
+      "Si realizas trabajos remunerados o fotografías en costa y montaña donde el viento exige un chasis más sólido, apunta a un dron de clase C1 por debajo de 900 gramos. Obtendrás mejor calidad óptica manteniendo la agilidad legal de volar en subcategoría A1."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo ponerle una pegatina C0 comprada por internet a mi dron antiguo?",
+      "answer": "No. Colocar una etiqueta de clase sin que el fabricante haya homologado ese número de serie bajo el Reglamento (UE) 2019/945 es ilegal y no otorga ningún derecho operativo. Algunos fabricantes como DJI solo habilitaron la recertificación oficial en modelos concretos de transición mediante firmware y documentación verificada."
+    },
+    {
+      "question": "¿Qué pasa si le pongo filtros ND o protectores a un dron C0 y pasa de 250 g?",
+      "answer": "Un filtro ND apenas pesa 1 o 2 gramos y normalmente no supera el margen, pero unos protectores de hélices completos o un rastreador GPS sí elevan el peso por encima de 250 gramos. Si superas esa cifra, dejas de cumplir las especificaciones de la clase C0 y no puedes volar en A1 como tal."
+    },
+    {
+      "question": "¿Los drones de clase C0 necesitan Remote ID en España?",
+      "answer": "No. La normativa europea exime expresamente a los drones con marcado de clase C0 (y a los legados menores de 250 gramos) de emitir identificación remota directa, aunque siguen estando obligados a llevar el número de registro de operador en una etiqueta visible si incorporan cámara."
+    },
+    {
+      "question": "¿Esta clasificación C0, C1 y C2 aplica en Latinoamérica?",
+      "answer": "No directamente. El marcado Cx es exclusivo de la normativa europea (EASA). Países como México (AFAC), Colombia (Aerocivil), Chile (DGAC) o Argentina (ANAC) siguen regulando principalmente por tramos de peso en gramos (habitualmente 250 g o 500 g) sin exigir la etiqueta europea C0/C1."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-flip-analisis-opiniones",
+    "dji-mini-4-pro-opiniones-analisis",
+    "dji-mini-4k-analisis-opiniones",
+    "dji-neo-analisis-opiniones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

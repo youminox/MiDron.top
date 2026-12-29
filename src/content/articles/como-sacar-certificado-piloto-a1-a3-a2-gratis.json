@@ -1,0 +1,212 @@
+{
+  "id": 276,
+  "slug": "como-sacar-certificado-piloto-a1-a3-a2-gratis",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "drones-profesionales-fotografia",
+  "title": "Cómo Obtener Gratis el Certificado de Piloto de Drones A1/A3 en AESA Paso a Paso",
+  "metaDescription": "Guía práctica en español sobre como sacar licencia piloto drones a1 a3 gratis: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "como sacar licencia piloto drones a1 a3 gratis",
+  "secondaryKeywords": [
+    "dji air 3s",
+    "dji mavic 3 classic",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre como sacar licencia piloto drones a1 a3 gratis para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Air 3S",
+    "DJI Mavic 3 Classic"
+  ],
+  "droneSpecBadge": {
+    "category": "Normativa EASA / AESA",
+    "weight": "Obligatorio para drones C1, C2, C3, C4 (> 250 g)",
+    "camera": "Coste oficial en AESA: 0 € (100 % gratuito)",
+    "flightTime": "Validez de 5 años en toda la Unión Europea",
+    "regulationAlert": "No pagues a academias por el título A1/A3; la formación y el examen oficial online en AESA son totalmente gratuitos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "wordCount": 1243,
+  "readTime": "6 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para sacar gratis el certificado oficial de piloto de drones A1/A3 en España, regístrate en la sede electrónica de AESA (Agencia Estatal de Seguridad Aérea) con Cl@ve o certificado digital, date de alta como operador de UAS, accede al campus virtual gratuito para estudiar el temario y aprueba el examen online de 40 preguntas tipo test (mínimo 75 % de aciertos). El título tiene validez de 5 años en toda la UE.",
+  "comparisonTable": {
+    "caption": "Requisitos de formación según la categoría de tu dron en Europa (AESA/EASA)",
+    "headers": [
+      "Etiqueta de clase / Peso",
+      "Subcategoría operativa",
+      "Certificado exigido",
+      "Coste en AESA"
+    ],
+    "rows": [
+      [
+        "C0 (< 250 g, ej. Mini 4 Pro)",
+        "A1 (cerca de personas, no aglomeraciones)",
+        "Registro operador + leer manual (A1/A3 recomendado)",
+        "0 €"
+      ],
+      [
+        "C1 (< 900 g, ej. Air 3S / Mavic 3 Classic)",
+        "A1 (vuelo sin sobrevolar ajenos)",
+        "Registro operador + Certificado A1/A3 obligatorio",
+        "0 €"
+      ],
+      [
+        "C2 (< 4 kg, ej. Mavic 3 Pro)",
+        "A2 (hasta 30 m de personas, 5 m modo baja vel.)",
+        "A1/A3 + Autoprática + Examen presencial/online A2",
+        "0 €"
+      ],
+      [
+        "Sin etiqueta > 250 g (pre-2024)",
+        "A3 (lejos de zonas urbanas, mín. 150 m)",
+        "Registro operador + Certificado A1/A3 obligatorio",
+        "0 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Air 3S",
+      "badge": "Dron Clase C1 Ideal",
+      "bestFor": "Pilotos con certificado A1/A3 gratuito que quieren sensor de 1\" y vuelo en subcategoría A1",
+      "category": "Dron Clase C1 (724 g)",
+      "flightTime": "45 minutos",
+      "cameraSpec": "CMOS 1\" 50 MP + Tele 70 mm 1/1.3\"",
+      "rangeSpec": "O4 (10 km CE / 20 km FCC)",
+      "weightClass": "724 g (Etiqueta C1)",
+      "priceRange": "1.099 € / 1.099 $",
+      "keySpecs": [
+        "Homologación oficial europea C1 de fábrica",
+        "Identificación a distancia directa (Remote ID) integrada",
+        "Modo de vuelo seguro con detección omnidireccional y LiDAR"
+      ],
+      "pros": [
+        "Solo necesitas el certificado gratuito A1/A3 para volarlo en subcategoría A1",
+        "Evita las restricciones de 150 m de distancia urbana de la categoría A3",
+        "Listo para cumplir Remote ID obligatorio en la UE"
+      ],
+      "cons": [
+        "Obliga a tener el examen A1/A3 aprobado antes del primer vuelo",
+        "Requiere seguro de RC si así lo exige la normativa nacional aplicable"
+      ],
+      "analysis": "Sacarte el certificado gratuito A1/A3 te abre la puerta a volar drones de categoría C1 como el DJI Air 3S con total tranquilidad legal en Europa. Gracias a su etiqueta C1 y Remote ID integrado, puedes operar en subcategoría A1 respetando las zonas de ENAIRE sin necesidad de hacer el examen A2.",
+      "queryES": "DJI Air 3S",
+      "queryUS": "DJI Air 3S"
+    },
+    {
+      "name": "DJI Mavic 3 Classic",
+      "badge": "Sensor 4/3\" en Clase C1",
+      "bestFor": "Fotógrafos que buscan la máxima calidad Hasselblad 4/3\" manteniendo los requisitos del título A1/A3",
+      "category": "Dron Profesional C1 (895 g)",
+      "flightTime": "46 minutos",
+      "cameraSpec": "Hasselblad CMOS 4/3\" 20 MP f/2.8–f/11",
+      "rangeSpec": "O3+ (8 km CE / 15 km FCC)",
+      "weightClass": "895 g (Etiqueta C1)",
+      "priceRange": "1.499 € / 1.469 $",
+      "keySpecs": [
+        "Etiqueta C1 de 895 g (justo por debajo del límite de 900 g)",
+        "Sistema Remote ID activable desde la app DJI Fly",
+        "Autonomía líder de 46 minutos"
+      ],
+      "pros": [
+        "Calidad de imagen profesional sin necesidad de sacar el certificado A2",
+        "Gran resistencia al viento de 12 m/s",
+        "Ahorro notable frente al Mavic 3 Pro"
+      ],
+      "cons": [
+        "No incluye teleobjetivos secundarios",
+        "Su tamaño impone más respeto en entornos con gente cerca"
+      ],
+      "analysis": "Con 895 gramos de peso, el DJI Mavic 3 Classic se sitúa justo debajo del umbral de 900 gramos de la clase C1. Esto significa que con el examen online gratuito A1/A3 puedes pilotar un sensor Cuatro Tercios profesional en subcategoría A1 sin pasar por el examen A2.",
+      "queryES": "DJI Mavic 3 Classic",
+      "queryUS": "DJI Mavic 3 Classic"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diferencia entre registrarse como operador y obtener el certificado de piloto",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al empezar es confundir ambos trámites. El registro como operador de UAS te asigna un código único (formato ESPxxxxxxxxxxxx) que debes pegar físicamente en tu dron y cargar en el sistema Remote ID si tu dron es C1/C2/C3; es obligatorio incluso para drones de menos de 250 gramos con cámara.",
+        "El certificado de piloto A1/A3, en cambio, acredita que conoces las reglas del aire, la meteorología básica y los límites operativos. Es obligatorio para cualquier dron de 250 gramos o más (clases C1, C2, C3, C4) y muy recomendable aunque vueles un Mini de 249 g."
+      ]
+    },
+    {
+      "heading": "Paso 1 y 2: Acceso a la sede de AESA y alta como operador de UAS",
+      "level": 2,
+      "paragraphs": [
+        "Accede a la web oficial de AESA (seguridadaerea.gob.es), entra en el apartado 'Drones (UAS)' y pulsa en 'Registro de operadores y formación de pilotos'. Necesitarás identificarte mediante Certificado Digital, DNI electrónico o sistema Cl@ve.",
+        "Una vez dentro, completa primero el formulario de alta como operador de UAS (persona física si vuelas por tu cuenta o jurídica si es una empresa). El sistema genera tu número de operador al instante y te permite descargar el certificado en PDF."
+      ],
+      "bullets": [
+        "Edad mínima en España para registrarse como operador y examinarse en A1/A3: 16 años (o supervisión de tutor legal en casos específicos).",
+        "El número de operador debe ir visible en el fuselaje o compartimento de batería del dron.",
+        "No compartas los últimos 3 dígitos secretos de tu código de operador al publicar fotos."
+      ]
+    },
+    {
+      "heading": "Paso 3 y 4: Curso online gratuito y examen de 40 preguntas (A1/A3)",
+      "level": 2,
+      "paragraphs": [
+        "Desde el mismo portal accederás al campus virtual de formación de AESA. El temario oficial consta de módulos breves sobre seguridad aérea, restricciones del espacio aéreo, normativa EASA, limitaciones humanas y procedimientos operacionales.",
+        "Cuando termines de repasar los módulos, habilitas el examen oficial A1/A3: son 40 preguntas tipo test de opción múltiple sin límite estricto de tiempo abusivo y necesitas al menos 30 aciertos (75 %) para aprobar. Si suspendes, puedes repetirlo gratis tras un breve periodo de espera."
+      ],
+      "callout": {
+        "label": "Evita estafas comerciales",
+        "text": "Ninguna escuela privada puede cobrarte por expedir el certificado oficial A1/A3 ni el A2; las tasas de AESA son 0 €. Solo paga a una academia si deseas clases prácticas o apuntes resumidos opcionales."
+      }
+    },
+    {
+      "heading": "Cómo dar el salto al certificado A2 gratis en AESA",
+      "level": 2,
+      "paragraphs": [
+        "Si pilotas un dron de clase C2 de entre 900 g y 4 kg (como el DJI Mavic 3 Pro de 958 g) y quieres acercarte hasta 30 metros de personas no participantes (o 5 metros en modo baja velocidad), necesitas el certificado A2.",
+        "Para obtenerlo gratis en AESA debes tener primero el A1/A3 aprobado, realizar una autodeclaración de haber completado prácticas de vuelo en zona segura A3 y superar un examen teórico adicional de 30 preguntas centrado en meteorología, rendimiento de vuelo de UAS y mitigación de riesgos en tierra."
+      ]
+    },
+    {
+      "heading": "Validez internacional en Europa y equivalencia en Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "El certificado A1/A3 y el A2 emitidos por AESA son válidos automáticamente en todos los países miembros de EASA (Francia, Portugal, Italia, Alemania, Suiza, Noruega, etc.) durante 5 años.",
+        "Si resides en Latinoamérica (México, Colombia, Argentina, Chile) y viajas a Europa, puedes sacar este certificado en cualquier autoridad nacional europea (como AESA en España o la IAA/AlphaTango si no tienes DNI español). A la inversa, el título europeo no sustituye las licencias locales de AFAC, Aerocivil o ANAC."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué hacer justo después de descargar tu certificado A1/A3",
+    "paragraphs": [
+      "Imprime una copia en PDF o guárdala en tu móvil junto a tu número de operador y el justificante del seguro de Responsabilidad Civil. Antes de cada despegue, consulta siempre el mapa oficial ENAIRE Drones para comprobar si estás en zona urbana (ZRVF), parque natural o espacio aéreo controlado (CTR).",
+      "Si vas a comprar tu primer dron C1 como el DJI Air 3S o Mavic 3 Classic, introduce tu número de operador en el apartado Remote ID de la app DJI Fly antes de despegar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto cuesta realmente sacar el título de piloto de drones A1/A3 y A2 en España?",
+      "answer": "Es 100 % gratuito en la sede electrónica oficial de AESA. Tanto el alta como operador, el curso de formación online, los exámenes A1/A3 y A2 y la emisión de los certificados en PDF tienen tasa cero."
+    },
+    {
+      "question": "¿Necesito el certificado A1/A3 para volar un DJI Mini 4 Pro o Mini 4K de 249 gramos?",
+      "answer": "Legalmente en categoría abierta A1 para drones C0 (< 250 g) no es obligatorio aprobar el examen A1/A3, aunque sí es obligatorio registrarse como operador en AESA si el dron lleva cámara. Aun así, hacer el curso gratuito A1/A3 es muy recomendable para no cometer infracciones."
+    },
+    {
+      "question": "¿Puedo sacar el certificado A1/A3 en España si soy extranjero sin DNI español?",
+      "answer": "Para usar la sede de AESA necesitas identificación digital española (Cl@ve o certificado FNMT). Si eres extranjero no residente, puedes obtener el mismo certificado europeo válido en España de forma gratuita a través de portales oficiales de otros países EASA (como Francia en AlphaTango o Luxemburgo en Eurocontrol)."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-air-3s-analisis-opiniones",
+    "mejores-drones-camara-4k-estabilizador",
+    "mejores-drones-profesionales-fotografia-aerea",
+    "mejores-drones-autel-robotics",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

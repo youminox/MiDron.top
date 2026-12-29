@@ -1,0 +1,228 @@
+{
+  "id": 182,
+  "slug": "como-programar-rutas-waypoints-dron",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "drones-principiantes-iniciacion",
+  "title": "Cómo Programar Rutas Autónomas con Waypoints para Repetir el Mismo Plano Aéreo",
+  "metaDescription": "Guía práctica en español sobre como crear rutas waypoints dron: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "como crear rutas waypoints dron",
+  "secondaryKeywords": [
+    "dji mini 4 pro",
+    "dji air 3s",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre como crear rutas waypoints dron para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Mini 4 Pro",
+    "DJI Air 3S"
+  ],
+  "droneSpecBadge": {
+    "category": "Vuelo Autónomo y Cinemática",
+    "weight": "Precisión GPS/GNSS: ±0,5 m vertical / ±1,5 m horizontal",
+    "camera": "Interpolación de rumbo, gimbal y zoom por punto",
+    "flightTime": "Ideal para Hyperlapses día-noche y seguimiento de obras",
+    "regulationAlert": "En vuelo por Waypoints debes mantener siempre el dron a la vista (VLOS) y listo para tomar el control manual."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "wordCount": 990,
+  "readTime": "5 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Programar una ruta con Waypoints consiste en definir una serie de puntos GPS en el espacio (con altura, velocidad, ángulo de gimbal y orientación de cámara) para que el dron los recorra de forma autónoma y fluida. Puedes crearlos en casa sobre el mapa en la app DJI Fly o volando manualmente y guardando cada punto con el botón C1, permitiendo repetir exactamente el mismo plano en distintas estaciones o momentos del día.",
+  "comparisonTable": {
+    "caption": "Comparativa de modos de creación de Waypoints y aplicaciones prácticas",
+    "headers": [
+      "Método de creación",
+      "Cómo se configura",
+      "Precisión de obstáculos",
+      "Mejor uso audiovisual",
+      "Nivel recomendado"
+    ],
+    "rows": [
+      [
+        "En vuelo real (botón C1)",
+        "Vuelas al punto exacto, encuadras y pulsas C1",
+        "Máxima (ves la altura real frente a árboles)",
+        "Planos complejos entre arquitectura o bosque",
+        "Todos los niveles"
+      ],
+      [
+        "Planificación offline en mapa",
+        "Marcas puntos sobre el mapa satélite en DJI Fly",
+        "Baja (requiere margen alto de altitud)",
+        "Recorridos largos y diseño previo en casa",
+        "Intermedio / Avanzado"
+      ],
+      [
+        "Waypoint Hyperlapse",
+        "Guardas 2–5 puntos y el dron dispara cada 2 s",
+        "Media (velocidad muy lenta)",
+        "Transiciones atardecer-noche en movimiento",
+        "Intermedio"
+      ],
+      [
+        "Repetición de misión guardada",
+        "Cargas ruta previa semanas o meses después",
+        "Alta si no han crecido árboles ni grúas",
+        "Seguimiento de obras y cambio de estaciones",
+        "Profesional / Creadores"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "Waypoints en Sub-250 g",
+      "bestFor": "Creadores que quieren rutas autónomas profesionales y transiciones día/noche en menos de 249 g",
+      "category": "Dron Ultraligero con Waypoints Nativos",
+      "flightTime": "34 min nominales",
+      "cameraSpec": "4K/60fps HDR + Waypoints nativos en DJI Fly",
+      "rangeSpec": "Transmisión O4 + detección omnidireccional",
+      "weightClass": "< 249 g (C0)",
+      "priceRange": "799 € / 759 $",
+      "keySpecs": [
+        "Primer dron de la serie Mini con soporte nativo de Waypoints en DJI Fly",
+        "Permite guardar misiones, definir Puntos de Interés (POI) y velocidad por tramo",
+        "Sensores omnidireccionales activos durante el recorrido autónomo",
+        "Compatible con mando DJI RC 2 con pantalla integrada"
+      ],
+      "pros": [
+        "Movimientos de cámara imposibles de ejecutar manualmente con dos sticks",
+        "Permite repetir la toma exacta meses después para vídeos comparativos",
+        "Ligero y legal en categoría C0"
+      ],
+      "cons": [
+        "La precisión GPS horizontal (~1,5 m) exige dejar margen junto a objetos cercanos",
+        "No permite importar archivos KML topográficos complejos sin apps externas"
+      ],
+      "analysis": "Hasta la llegada del DJI Mini 4 Pro, los Waypoints nativos estaban reservados a drones de gama media y alta como el Mavic 3. Poder programar rutas completas de vuelo en un dron de 249 gramos abre un abanico enorme: desde transiciones de verano a invierno exactamente en el mismo encuadre hasta movimientos cinemáticos donde el dron asciende, gira y cambia el ángulo del gimbal de forma interpolada mientras tú supervisas el entorno.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    },
+    {
+      "name": "DJI Air 3S",
+      "badge": "Waypoints + LiDAR Nocturno",
+      "bestFor": "Rutas complejas al amanecer/atardecer y seguimiento de proyectos con doble cámara",
+      "category": "Dron Doble Cámara C1",
+      "flightTime": "45 min nominales",
+      "cameraSpec": "24 mm 1\" + Tele 70 mm (Waypoints con cambio de zoom)",
+      "rangeSpec": "O4 + LiDAR frontal para evitar obstáculos con poca luz",
+      "weightClass": "724 g (C1)",
+      "priceRange": "1.099 € / 1.099 $",
+      "keySpecs": [
+        "Autonomía de 45 min para completar misiones largas sin cambiar batería",
+        "Admite programar acción de cámara (foto, vídeo, zoom) en cada waypoint",
+        "LiDAR frontal que protege el dron si repites la ruta de noche o al alba"
+      ],
+      "pros": [
+        "Ideal para Hyperlapses día-noche gracias a su batería de larga duración",
+        "Permite alternar entre el angular de 24 mm y el tele de 70 mm en la ruta",
+        "Gran estabilidad de trayectoria frente al viento"
+      ],
+      "cons": [
+        "Mayor tamaño y peso que el Mini 4 Pro",
+        "Requiere licencia A1/A3 en Europa"
+      ],
+      "analysis": "El DJI Air 3S lleva las rutas de Waypoints un paso más allá al sumar 45 minutos de batería y sensores LiDAR capaces de detectar cables o ramas en penumbra. Esto lo convierte en el dron más seguro para ejecutar misiones repetidas al amanecer o durante la hora azul, momentos donde los sensores ópticos tradicionales pierden eficacia.",
+      "queryES": "DJI Air 3S",
+      "queryUS": "DJI Air 3S"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Para qué sirven los Waypoints en fotografía y vídeo aéreo",
+      "level": 2,
+      "paragraphs": [
+        "Un movimiento de cámara verdaderamente cinematográfico requiere coordinar cuatro ejes a la vez: avance, desplazamiento lateral, ascenso, giro del dron (yaw) e inclinación del gimbal (pitch). Hacerlo manualmente con dos pulgares manteniendo una velocidad constante es difícil incluso para pilotos veteranos.",
+        "Al usar Waypoints, delegas la trayectoria matemática al controlador de vuelo. El dron interpola curvas suaves entre un punto y otro, gira progresivamente hacia el Punto de Interés (POI) que le indiques y repite la misma ruta exactamente igual meses después. Es la técnica estándar para mostrar el avance de una obra de construcción, comparar las cuatro estaciones sobre un bosque o unir dos tomas (día y noche) mediante un fundido perfecto en edición."
+      ],
+      "bullets": [
+        "Transiciones temporales perfectas (día/noche o verano/invierno)",
+        "Travellings complejos con giro y cambio de inclinación simultáneos",
+        "Seguimiento periódico de obras, cultivos o proyectos inmobiliarios"
+      ]
+    },
+    {
+      "heading": "Paso a paso para crear una ruta en DJI Fly (Mini 4 Pro, Air 3S y Mavic 3)",
+      "level": 2,
+      "paragraphs": [
+        "En la aplicación DJI Fly, toca el icono de Waypoints en el lateral izquierdo de la vista de cámara (el símbolo de una línea curva con puntos). Para máxima seguridad en tu primera ruta, utiliza el método de grabación en vuelo real: despega manualmente, lleva el dron hasta el punto inicial, ajusta la altura y el ángulo del gimbal mirando en pantalla, y pulsa el botón C1 en la parte trasera del mando (o el icono '+' en pantalla) para fijar el Waypoint 1.",
+        "Vuela manualmente hasta el segundo punto, vuelve a encuadrar y pulsa C1 para añadir el Waypoint 2. Repite el proceso con tantos puntos como necesites (el sistema permite decenas de puntos por misión). Una vez termines, revisa los ajustes globales: velocidad de crucero (entre 2 y 5 m/s queda muy cinematográfico), acción al finalizar la ruta (estacionario o RTH) y guarda la misión con un nombre descriptivo antes de pulsar 'Ir'."
+      ],
+      "callout": {
+        "type": "tip",
+        "label": "Usa Puntos de Interés (POI) para giros suaves",
+        "text": "Si quieres que la cámara mire siempre a un edificio o montaña mientras el dron pasa por delante, marca un Punto de Interés (POI) en el mapa y vincula los Waypoints a ese POI. La app calculará automáticamente el giro y la inclinación del gimbal."
+      }
+    },
+    {
+      "heading": "Errores críticos al planificar rutas sobre el mapa en casa",
+      "level": 2,
+      "paragraphs": [
+        "Aunque DJI Fly permite diseñar rutas en el sofá tocando el mapa satélite, hacerlo sin conocer la orografía real conlleva riesgos. La altitud de cada Waypoint se mide respecto al punto de despegue (Home Point), no sobre el nivel del mar ni sobre el terreno que sobrevuela en ese momento.",
+        "Si marcas el punto 1 a 30 metros de altura en un valle y el punto 2 a 30 metros sobre una colina que sube 40 metros, el dron se estrellará contra la ladera si no tiene sensores activos o si vuelas de noche. Además, los árboles, antenas y grúas de obra pueden haber crecido o cambiado desde la última foto satélite de Google/Mapbox."
+      ],
+      "callout": {
+        "type": "warning",
+        "label": "Cuidado con el margen de error del GPS",
+        "text": "El GPS civil tiene un margen de error de ±1,5 metros en horizontal y ±0,5 metros en vertical. Cuando repitas una ruta meses después, deja siempre al menos 5 metros de margen libre respecto a edificios, árboles o cables."
+      }
+    },
+    {
+      "heading": "Cómo conseguir la máxima precisión al repetir un plano meses después",
+      "level": 2,
+      "paragraphs": [
+        "Para que un plano repetido en primavera y otoño encaje al píxel en tu editor de vídeo, no basta con cargar la misión guardada. Debes despegar exactamente desde el mismo punto físico de origen (usa una referencia fija en el suelo como una esquina de baldosa o marca GPS) para que la altura barométrica relativa de '0 metros' coincida.",
+        "También es fundamental anotar en una nota del móvil la configuración manual de cámara usada el primer día: distancia focal (si usas Air 3S con 24 mm o 70 mm), relación de aspecto (16:9), resolución y fotogramas por segundo. Si el dron cambia de perfil de color o recorta por usar estabilización distinta, los planos no coincidirán al superponerlos."
+      ]
+    },
+    {
+      "heading": "Seguridad y normativa durante vuelos autónomos",
+      "level": 2,
+      "paragraphs": [
+        "Que el dron siga una ruta autónoma por Waypoints no te convierte en un espectador pasivo. Tanto AESA en España como las autoridades aeronáuticas de Latinoamérica exigen que el piloto mantenga el contacto visual directo (VLOS) con la aeronave durante toda la misión y conserve la capacidad de anular la trayectoria al instante.",
+        "Si ves acercarse un ave, un helicóptero o cambia el viento, basta con pulsar el botón de Pausa en el mando o mover el selector de modo de vuelo a Sport y volver a Normal para recuperar el control manual inmediato."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué dron elegir si los Waypoints son clave en tu flujo de trabajo",
+    "paragraphs": [
+      "Si buscas la puerta de entrada más económica y ligera con Waypoints nativos de fábrica y sensores en los 360 grados, el DJI Mini 4 Pro es el estándar actual por debajo de 250 gramos.",
+      "Para proyectos profesionales de seguimiento de obra, Hyperlapses largos al anochecer o producciones que exijan alternar entre gran angular y teleobjetivo en una misma ruta autónoma, el DJI Air 3S justifica la diferencia por su batería de 45 minutos y su LiDAR frontal."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El DJI Mini 4K o el DJI Mini 3 tienen función de Waypoints?",
+      "answer": "No de forma nativa en la aplicación DJI Fly. Dentro de la gama ultraligera actual de DJI, los Waypoints integrados comenzaron en el DJI Mini 4 Pro. Modelos anteriores como el Mini 2 o Mini 3 solo admiten rutas mediante aplicaciones de terceros como Litchi (cuando el SDK está disponible)."
+    },
+    {
+      "question": "¿El dron sigue grabando la ruta de Waypoints si pierde la señal con el mando?",
+      "answer": "Puedes configurarlo en los ajustes de seguridad de la misión: por defecto, si pierde la señal de radio, el dron inicia el Retorno al Punto de Origen (RTH), aunque existe la opción de indicarle que continúe la ruta hasta el final. Por seguridad legal VLOS, mantén siempre el enlace y la vista directa."
+    },
+    {
+      "question": "¿Puedo cambiar la velocidad y la altura entre un Waypoint y otro?",
+      "answer": "Sí. En cada Waypoint individual puedes especificar una altitud diferente, una velocidad de desplazamiento hacia el siguiente punto, el ángulo de inclinación del gimbal e incluso una acción automática como tomar una foto o iniciar/detener vídeo."
+    },
+    {
+      "question": "¿Cómo detengo una ruta de Waypoints en caso de emergencia?",
+      "answer": "Pulsa una sola vez el botón físico de Pausa de Vuelo / RTH en el mando a distancia (o el botón de parada en la pantalla). El dron frenará en seco y quedará en vuelo estacionario esperando tus órdenes manuales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-drones-baratos-buenos-amazon",
+    "mejores-drones-para-principiantes",
+    "mejores-drones-deerc-snaptain-syma",
+    "mejores-drones-holy-stone",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

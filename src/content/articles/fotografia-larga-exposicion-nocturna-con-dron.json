@@ -1,0 +1,248 @@
+{
+  "id": 106,
+  "slug": "fotografia-larga-exposicion-nocturna-con-dron",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-optica-tarjetas-sd",
+  "title": "Fotografía Nocturna y Larga Exposición con Dron: Estelas de Luz y Control de Ruido",
+  "metaDescription": "Guía práctica en español sobre fotografia nocturna larga exposicion dron: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "fotografia nocturna larga exposicion dron",
+  "secondaryKeywords": [
+    "dji air 3s",
+    "dji mavic 3 pro",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre fotografia nocturna larga exposicion dron para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Air 3S",
+    "DJI Mavic 3 Pro"
+  ],
+  "droneSpecBadge": {
+    "category": "Fotografía Aérea Nocturna",
+    "weight": "Obturación recomendada: 0,5 s a 4 s",
+    "camera": "Disparo obligatorio en RAW (DNG) + ISO 100–400",
+    "flightTime": "Viento máximo ideal: < 12 km/h (Nivel 2–3)",
+    "regulationAlert": "Volar de noche exige luz estroboscópica verde intermitente y cumplir las reglas de tu autoridad aérea."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "wordCount": 1900,
+  "readTime": "10 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr fotografías nocturnas de larga exposición nítidas con un dron sin que salgan trepidadas, dispara siempre en formato RAW (DNG) con modo Manual, fija el ISO entre 100 y 400, y ajusta la velocidad de obturación entre 1 y 2 segundos (máximo 4 segundos en noches sin viento). Desactiva los LEDs frontales del dron para evitar reflejos rojos en el encuadre, usa modo Cine/Tripod para estabilizar el gimbal y realiza ráfagas de 3 a 5 tomas para quedarte con la más nítida.",
+  "comparisonTable": {
+    "caption": "Parámetros base recomendados para fotografía nocturna según escena y viento",
+    "headers": [
+      "Escena nocturna",
+      "Velocidad de obturación",
+      "ISO recomendado",
+      "Apertura (si es variable)",
+      "Consejo clave"
+    ],
+    "rows": [
+      [
+        "Estelas de tráfico en autopista",
+        "1,5 s – 3 s",
+        "ISO 100 – 200",
+        "f/2.8 – f/4",
+        "Volar solo con viento < 10 km/h"
+      ],
+      [
+        "Skyline urbano / hora azul",
+        "0,5 s – 1,3 s",
+        "ISO 100 – 400",
+        "f/1.7 – f/2.8",
+        "Aprovechar últimos 20 min tras puesta de sol"
+      ],
+      [
+        "Costa o puerto iluminado",
+        "1 s – 2 s",
+        "ISO 200 – 400",
+        "f/1.7 – f/2.8",
+        "Usar temporizador de 2 s para evitar vibración"
+      ],
+      [
+        "Noche cerrada con brisa (>15 km/h)",
+        "1/4 s – 0,5 s",
+        "ISO 800 – 1600",
+        "Máxima apertura (f/1.7)",
+        "Priorizar nitidez y limpiar ruido en Lightroom"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Air 3S",
+      "badge": "Sensores LiDAR Nocturnos",
+      "bestFor": "Fotografía nocturna segura gracias a su sensor 1\" y detección de obstáculos en baja luz",
+      "category": "Dron Semiprofesional Doble Cámara",
+      "flightTime": "45 min nominales (34–38 min reales)",
+      "cameraSpec": "Principal CMOS 1\" 50 MP f/1.8 + Tele 70 mm 1/1.3\"",
+      "rangeSpec": "Transmisión O4 hasta 10 km CE / 20 km FCC",
+      "weightClass": "724 g (Clase C1)",
+      "priceRange": "1.099 € / 1.099 $",
+      "keySpecs": [
+        "Sensor principal de 1 pulgada con excelente rendimiento dinámico en sombras nocturnas",
+        "Sensor LiDAR frontal capaz de detectar cables y edificios casi en oscuridad total",
+        "Modo de fotografía de 12 MP (Pixel Binning) para capturar máxima luz con mínimo ruido",
+        "RTH de nueva generación sin necesidad de señal GPS al memorizar el entorno visual"
+      ],
+      "pros": [
+        "El LiDAR frontal aporta una seguridad sin precedentes al volar de noche o en hora azul",
+        "Archivos DNG muy limpios hasta ISO 1600 gracias al tamaño de fotocélula"
+      ],
+      "cons": [
+        "Apertura fija f/1.8 en la cámara principal (no permite cerrar diafragma para estrellas de luz)",
+        "Peso de 724 g requiere licencia A1/A3 y luz verde anticolisión de noche"
+      ],
+      "analysis": "El DJI Air 3S es probablemente la plataforma más segura y capaz del mercado actual para fotografía nocturna aérea. Su sensor principal de 1 pulgada con apertura f/1.8 recoge una gran cantidad de luz manteniendo un ruido muy contenido entre ISO 100 y 800, mientras que su teleobjetivo de 70 mm permite aislar intersecciones iluminadas y crear estelas de coches con una compresión de perspectiva espectacular. Su elemento diferenciador para vuelos tras el ocaso es el sensor LiDAR frontal, que sigue viendo obstáculos cuando los sensores ópticos de otros drones quedan ciegos por falta de luz.",
+      "queryES": "DJI Air 3S",
+      "queryUS": "DJI Air 3S"
+    },
+    {
+      "name": "DJI Mavic 3 Pro",
+      "badge": "Apertura Variable Hasselblad",
+      "bestFor": "Control total de profundidad y exposiciones largas con diafragma f/2.8 a f/11",
+      "category": "Dron Profesional Triple Cámara",
+      "flightTime": "43 min nominales (33–36 min reales)",
+      "cameraSpec": "Hasselblad 4/3\" CMOS 20 MP · Apertura f/2.8 – f/11",
+      "rangeSpec": "Transmisión O3+ hasta 8 km CE / 15 km FCC",
+      "weightClass": "958 g (Clase C2)",
+      "priceRange": "2.099 € / 2.199 $",
+      "keySpecs": [
+        "Sensor Micro Cuatro Tercios (4/3\") de 20 MP con rango dinámico de 12,8 pasos",
+        "Diafragma mecánico regulable de f/2.8 a f/11 para alargar la obturación sin filtros",
+        "Estabilidad sobresaliente en aire gracias a sus casi 960 gramos de masa",
+        "Triple óptica (24 mm, 70 mm y 166 mm) para encuadres nocturnos variados"
+      ],
+      "pros": [
+        "Cerrar el diafragma a f/5.6 o f/8 genera destellos en estrella muy estéticos en farolas",
+        "Su peso y tamaño resisten mejor las rachas de viento durante exposiciones de 2–4 segundos"
+      ],
+      "cons": [
+        "Carece de LiDAR frontal; sus sensores de visión se desactivan en oscuridad intensa",
+        "Certificación C2 exige examen específico A2 para acercarse a zonas urbanas"
+      ],
+      "analysis": "Para fotógrafos exigentes que buscan la máxima calidad de archivo en larga exposición aérea, el DJI Mavic 3 Pro sigue siendo la referencia. Su gran sensor Micro Cuatro Tercios y, sobre todo, su diafragma variable mecánico de f/2.8 a f/11 marcan la diferencia frente a sensores de apertura fija: puedes cerrar a f/5.6 para extender el tiempo de obturación hasta 3 o 4 segundos en hora azul sin quemar la imagen y obteniendo farolas con picos de luz definidos. Además, sus 958 gramos de peso ofrecen una inercia mucho mayor frente a pequeñas corrientes de aire.",
+      "queryES": "DJI Mavic 3 Pro",
+      "queryUS": "DJI Mavic 3 Pro"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El reto físico: mantener un trípode flotante a 100 metros de altura",
+      "level": 2,
+      "paragraphs": [
+        "Hacer una foto de larga exposición con un dron equivale a disparar con una cámara colocada sobre un trípode que flota en el aire sostenido por cuatro motores girando a miles de revoluciones por minuto. Incluso en una noche aparentemente en calma, la aeronave realiza microcorrecciones constantes mediante el GPS, el barómetro y los sensores inferiores para no derivar.",
+        "El gimbal mecánico de 3 ejes absorbe casi por completo esas vibraciones de alta frecuencia y el cabeceo leve, pero no puede compensar un desplazamiento horizontal brusco provocado por una racha de viento. Por eso, el límite práctico de obturación nítida en la mayoría de drones modernos se sitúa entre 1 y 2 segundos; superar los 4 segundos exige calma chicha absoluta y disparar varias tomas seguidas para salvar al menos una perfectamente congelada."
+      ],
+      "bullets": [
+        "Activa siempre el modo Cine (o Tripod) en el mando antes de encuadrar para suavizar los movimientos.",
+        "Suelta por completo ambos sticks del radiocontrol y espera 3 segundos a que el dron se estabilice antes de pulsar el obturador.",
+        "Evita hacer exposiciones largas por debajo de 10 metros si hay corrientes térmicas sobre asfalto caliente."
+      ]
+    },
+    {
+      "heading": "Configuración manual paso a paso para noches nítidas sin ruido",
+      "level": 2,
+      "paragraphs": [
+        "El modo automático de la cámara del dron es el peor enemigo de la fotografía nocturna: para evitar que la imagen salga movida, el algoritmo sube el ISO a 3200 o 6400 y dispara a velocidades rápidas, generando un archivo lleno de grano digital y colores lavados. Debes cambiar inmediatamente a exposición Manual (M) y seleccionar formato de archivo RAW (DNG) o RAW+JPEG.",
+        "Fija el ISO en su valor nativo más bajo posible (ISO 100 o ISO 200; como mucho ISO 400 en sensores pequeños de 1/1.3\"). A continuación, ajusta la velocidad de obturación (Shutter Speed) mirando el histograma hasta que las luces de las farolas o edificios no toquen el borde derecho (sobreexposición). En fotografía nocturna es preferible subexponer ligeramente (-0,7 EV) para conservar detalle en los letreros luminosos y levantar luego las sombras en edición."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Desactiva los LEDs delanteros rojos de los brazos del dron en los ajustes de seguridad de la app. En exposiciones de 2 segundos, la luz roja de los brazos tiñe el cielo o las esquinas de la lente si hay bruma."
+      }
+    },
+    {
+      "heading": "La hora azul: el secreto profesional de las mejores fotos nocturnas",
+      "level": 2,
+      "paragraphs": [
+        "Las fotografías aéreas nocturnas más espectaculares rara vez se toman a medianoche bajo un cielo negro absoluto. El momento óptimo es la 'hora azul', la ventana de 20 a 30 minutos que ocurre justo después de la puesta de sol (o justo antes del amanecer). Durante ese intervalo, el cielo conserva un tono azul cobalto profundo con textura en las nubes mientras el alumbrado público y los faros de los coches ya están encendidos.",
+        "Además de ofrecer un contraste cromático muy superior entre el azul frío del cielo y el ámbar cálido de la ciudad, la hora azul aporta luz ambiental suficiente para que el sistema de enfoque automático del dron clave la nitidez al instante y te permite operar con tiempos de obturación más cortos (0,5 s a 1 s), multiplicando el porcentaje de fotos nítidas."
+      ]
+    },
+    {
+      "heading": "Estelas de luz, enfoque manual y técnica de apilado",
+      "level": 2,
+      "paragraphs": [
+        "Para capturar estelas continuas de coches en autopistas o rotondas, necesitas al menos 2 segundos de exposición continua. Un truco infalible consiste en activar el disparo a intervalos (Interval / Timed Shot) cada 3 segundos mientras el dron flota quieto sobre la escena durante 30 segundos. No solo te aseguras de elegir la foto con menor trepidación por viento, sino que luego puedes fusionar 4 o 5 tomas en Photoshop (modo de fusión 'Aclarar') para crear estelas de tráfico mucho más largas y densas sin arriesgarte a una sola exposición de 8 segundos.",
+        "Presta también atención al enfoque: de noche, el autofoco puede fallar sobre zonas oscuras. Toca en la pantalla sobre un edificio iluminado lejano para enfocar o cambia a enfoque manual (MF) activando el Focus Peaking y ajusta al infinito."
+      ],
+      "table": {
+        "caption": "Lista de verificación técnica antes de disparar de noche",
+        "headers": [
+          "Ajuste en App",
+          "Valor recomendado",
+          "Motivo técnico"
+        ],
+        "rows": [
+          [
+            "Formato de foto",
+            "RAW (DNG)",
+            "Permite recuperar altas luces y reducir ruido cromático"
+          ],
+          [
+            "Balance de blancos",
+            "Manual (3600K – 4200K)",
+            "Evita dominantes naranjas artificiales en alumbrado"
+          ],
+          [
+            "LEDs frontales",
+            "Apagados (Auto/Off)",
+            "Elimina reflejos parásitos rojos en el objetivo"
+          ],
+          [
+            "Resolución (sensores Quad Bayer)",
+            "12 MP (no 48/50 MP)",
+            "El Pixel Binning 4-en-1 reduce drásticamente el ruido nocturno"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Normativa legal y seguridad en vuelos nocturnos",
+      "level": 2,
+      "paragraphs": [
+        "Volar un dron tras la puesta de sol exige precauciones legales y operativas adicionales. En España y la Unión Europea (reglamento EASA/AESA), los vuelos nocturnos están permitidos en Categoría Abierta siempre que el dron equipe una luz verde intermitente visible desde el suelo para distinguirlo de aeronaves tripuladas (que usan luces rojas, verdes fijas y blancas). Nunca desactives las luces traseras o inferiores verdes.",
+        "Ten en cuenta que los sensores anticolisión basados en cámaras ópticas dejan de funcionar en la oscuridad (salvo modelos con LiDAR como el DJI Air 3S). Por tanto, realiza siempre un reconocimiento de la zona de día o antes del atardecer para localizar cables eléctricos, grúas o árboles altos, y programa la altura de Retorno a Casa (RTH) con amplio margen de seguridad."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "En países como México (AFAC NOM-107), los vuelos nocturnos recreativos están prohibidos salvo autorización especial. Consulta siempre la regulación vigente en tu país antes de despegar tras el ocaso."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito filtros ND para hacer fotografía nocturna de larga exposición con dron?",
+      "answer": "No, de noche nunca debes usar filtros ND porque restan luz y te obligarían a subir el ISO o alargar demasiado la exposición con riesgo de foto movida. Los filtros ND solo sirven de día. Para noche únicamente podrías usar un filtro 'Light Pollution' (anti contaminación lumínica) si buscas tonos más fríos."
+    },
+    {
+      "question": "¿Cuál es la velocidad de obturación máxima recomendable para que la foto no salga movida?",
+      "answer": "Con viento en calma (< 10 km/h), la mayoría de drones con gimbal de 3 ejes entregan fotos nítidas entre 1 y 2 segundos. En noches de calma absoluta y drones pesados como el Mavic 3 Pro puedes apurar hasta 4 segundos disparando varias tomas."
+    },
+    {
+      "question": "¿Es mejor disparar a 12 MP o a 48/50 MP por la noche?",
+      "answer": "Es muchísimo mejor disparar a 12 MP. Los sensores Quad Bayer de 48 o 50 MP agrupan 4 píxeles en 1 en el modo de 12 MP (Pixel Binning), captando mucha más luz por píxel equivalente y reduciendo drásticamente el ruido digital en las sombras."
+    },
+    {
+      "question": "¿Qué luz debe llevar el dron para volar de noche legalmente en España?",
+      "answer": "La normativa europea exige una luz verde intermitente encendida en la aeronave durante todo el vuelo nocturno. Si tu dron solo tiene LEDs fijos o rojos/verdes poco visibles desde abajo, debes acoplarle un pequeño estrobo ligero homologado de luz verde en la parte superior o inferior sin tapar sensores."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-nd-polarizados-drones",
+    "mejores-tarjetas-microsd-drones-4k",
+    "filtros-freewell-drones-dji",
+    "filtros-kf-concept-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

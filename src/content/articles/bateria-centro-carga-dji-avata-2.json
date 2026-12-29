@@ -1,0 +1,277 @@
+{
+  "id": 81,
+  "slug": "bateria-centro-carga-dji-avata-2",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "baterias-carga-energia",
+  "title": "Batería Inteligente y Centro de Carga DJI Avata 2: Autonomía Real",
+  "metaDescription": "Análisis técnico de Batería DJI Avata 2: cámara, autonomía real, peso y comparativa frente a Hub Bidireccional Avata 2 en Amazon España y USA/Latam.",
+  "primaryKeyword": "bateria dji avata 2",
+  "secondaryKeywords": [
+    "batería dji avata 2",
+    "hub bidireccional avata 2",
+    "anker 65w gan",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en bateria dji avata 2 con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "Batería DJI Avata 2",
+    "Hub Bidireccional Avata 2",
+    "Anker 65W GaN"
+  ],
+  "droneSpecBadge": {
+    "category": "Energía FPV Li-ion 4S (2150 mAh)",
+    "weight": "145 g (31,7 Wh)",
+    "camera": "Exclusiva para DJI Avata 2 (no compatible con Avata 1)",
+    "flightTime": "23 min nominales (15–18 min reales FPV)",
+    "regulationAlert": "Con 31,7 Wh cumple sobradamente la normativa IATA (<100 Wh) para equipaje de mano."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "wordCount": 1195,
+  "readTime": "6 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Batería de Vuelo Inteligente del DJI Avata 2 (2150 mAh, 31,7 Wh) ofrece entre 15 y 18 minutos de vuelo FPV real, una cifra excelente frente a los 5 minutos de un cinewhoop tradicional. Combinada con el Centro de Carga Bidireccional oficial y un cargador USB-C PD de 65W (como el Anker 65W GaN), recargas cada unidad en apenas 45 minutos y puedes acumular la energía sobrante de varias baterías en una sola.",
+  "comparisonTable": {
+    "caption": "Especificaciones del sistema de energía y carga para DJI Avata 2",
+    "headers": [
+      "Producto",
+      "Capacidad / Potencia",
+      "Peso",
+      "Tiempo de Carga (1 bat.)",
+      "Función Principal"
+    ],
+    "rows": [
+      [
+        "Batería Inteligente DJI Avata 2",
+        "2150 mAh · 31,7 Wh (14,76 V)",
+        "145 g",
+        "45 min (en Hub 65W) / 88 min (en dron 30W)",
+        "Li-ion 4S integrada con pestillo rápido"
+      ],
+      [
+        "Hub Bidireccional DJI Avata 2",
+        "3 bahías · Entrada 65W PD",
+        "110 g",
+        "45 min/bat. (~2h 15m las 3)",
+        "Acumulación de energía + Powerbank"
+      ],
+      [
+        "Anker 65W GaN (Nano II / Prime)",
+        "65 W USB-C Power Delivery",
+        "112 g",
+        "45 min por batería en Hub",
+        "Alimenta el Hub a máxima velocidad"
+      ],
+      [
+        "Batería DJI Avata 1 (Generación anterior)",
+        "2420 mAh · 35,7 Wh",
+        "162 g",
+        "No compatible con Avata 2",
+        "Incompatibilidad física y eléctrica"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Batería DJI Avata 2",
+      "badge": "Repuesto Oficial Obligatorio FPV",
+      "bestFor": "Pilotos del Avata 2 con kit de 1 batería que necesitan alargar sus sesiones de vuelo",
+      "category": "Batería Li-ion 4S",
+      "flightTime": "23 min nominales (15–18 min reales según estilo de vuelo)",
+      "cameraSpec": "Compatible exclusivamente con DJI Avata 2",
+      "rangeSpec": "31,7 Wh (apta para transporte aéreo en cabina)",
+      "weightClass": "145 g",
+      "priceRange": "119 € / 119 $",
+      "keySpecs": [
+        "Química Li-ion 4S de 2150 mAh y 14,76 V con descarga optimizada para vuelos FPV",
+        "Peso contenido de 145 gramos que mejora la agilidad frente al Avata original",
+        "Sistema de anclaje trasero integrado que evita cables colgando en acrobacias",
+        "Gestión inteligente BMS con autodescarga automática tras varios días sin uso"
+      ],
+      "pros": [
+        "Triplica la autonomía real respecto a cinewhoops FPV convencionales de 4S/6S",
+        "Carga ultrarrápida en 45 minutos usando el Hub bidireccional a 65W",
+        "Resistente a desconexiones accidentales en aterrizajes duros o modo Tortuga"
+      ],
+      "cons": [
+        "Incompatible con el DJI Avata de primera generación",
+        "En vuelo Manual (Acro) agresivo la autonomía real baja hacia los 13–14 minutos"
+      ],
+      "analysis": "A diferencia de los drones FPV montados por piezas que requieren soldar conectores XT60 y vigilar el voltaje de cada celda LiPo con un cargador de sobremesa, la batería inteligente del DJI Avata 2 aporta comodidad total. Su diseño integrado de 145 gramos se inserta con un clic firme en la parte trasera del chasis, protegiendo las celdas en pequeños choques y eliminando el riesgo de que una batería salga despedida. En vuelo tranquilo en modo Normal o Sport con el Motion Controller 3, entrega entre 16 y 18 minutos reales; si desbloqueas el modo Manual con el FPV Remote Controller 3 y vuelas a alta velocidad, ofrece entre 13 y 15 minutos muy aprovechables.",
+      "queryES": "Bateria DJI Avata 2",
+      "queryUS": "DJI Avata 2 Intelligent Flight Battery"
+    },
+    {
+      "name": "Hub Bidireccional Avata 2",
+      "badge": "Carga 2x Más Rápida y Acumulación",
+      "bestFor": "Quienes tienen 2 o más baterías y no quieren esperar 90 minutos cargando dentro del dron",
+      "category": "Centro de Carga 3 Bahías",
+      "flightTime": "Carga 3 baterías en secuencia en ~2h 15m",
+      "cameraSpec": "Entrada USB-C PD hasta 65W (20V/3,25A)",
+      "rangeSpec": "Función acumulación de energía + salida Powerbank",
+      "weightClass": "110 g",
+      "priceRange": "59 € / 59 $",
+      "keySpecs": [
+        "Duplica la velocidad de carga (65W frente a los 30W del puerto USB-C del dron)",
+        "Función de acumulación: transfiere la carga sobrante de baterías bajas a la más llena",
+        "Sirve como batería externa (powerbank) para recargar las DJI Goggles 3 o el móvil"
+      ],
+      "pros": [
+        "Reduce el tiempo de carga por batería de 88 minutos a solo 45 minutos",
+        "Compacto y ligero para llevar las 3 baterías ordenadas en la mochila"
+      ],
+      "cons": [
+        "No incluye adaptador de corriente de 65W en la caja",
+        "Carga las baterías una tras otra de forma secuencial, no en paralelo"
+      ],
+      "analysis": "Si compraste el DJI Avata 2 en el pack básico de una batería, el Hub Bidireccional es el primer accesorio que debes adquirir junto a una segunda batería. Cargar directamente a través del dron limita la entrada a 30W (casi hora y media por carga), mientras que el Hub acepta 65W completos y deja lista cada batería en 45 minutos. Además, su modo de acumulación resulta utilísimo en sesiones FPV lejos de casa para reunir los restos del 20% de varias baterías en un último vuelo.",
+      "queryES": "Centro de carga DJI Avata 2",
+      "queryUS": "DJI Avata 2 Two-Way Charging Hub"
+    },
+    {
+      "name": "Anker 65W GaN",
+      "badge": "Mejor Cargador GaN 65W Compacto",
+      "bestFor": "Alimentar el Hub del Avata 2 a máxima potencia de 65W ocupando mínimo espacio",
+      "category": "Cargador USB-C PD",
+      "flightTime": "45 min por batería del Avata 2",
+      "cameraSpec": "65W Power Delivery en formato ultracompacto",
+      "rangeSpec": "Protección térmica ActiveShield 2.0",
+      "weightClass": "112 g",
+      "priceRange": "35 € / 35 $",
+      "keySpecs": [
+        "Entrega 65W reales estables mediante perfil USB-C PD 20V/3,25A",
+        "Tecnología GaN que reduce tamaño y calentamiento en cargas largas de 3 baterías",
+        "Compatible con DJI Goggles 3, mando RC Motion 3, portátiles y móviles"
+      ],
+      "pros": [
+        "Mucho más pequeño y ligero que el ladrillo de un cargador de portátil",
+        "Precio muy ajustado frente al cargador oficial DJI de 65W"
+      ],
+      "cons": [
+        "La versión Nano II de un solo puerto requiere cargar las gafas aparte después del hub"
+      ],
+      "analysis": "Para que el Hub Bidireccional del Avata 2 alcance sus 45 minutos por batería necesitas un adaptador USB-C PD de 65W reales. El Anker 65W GaN cabe en cualquier bolsillo lateral de la funda del dron y entrega corriente estable durante las más de dos horas que tarda un ciclo completo de tres baterías.",
+      "queryES": "Anker 65W GaN USB-C",
+      "queryUS": "Anker 65W GaN Charger"
+    }
+  ],
+  "sections": [
+    {
+      "id": "autonomia-real-normal-sport-manual",
+      "heading": "Autonomía Real del DJI Avata 2 Según el Modo de Vuelo",
+      "level": 2,
+      "paragraphs": [
+        "DJI homologa 23 minutos de vuelo en condiciones ideales de laboratorio para el Avata 2. En sesiones reales de FPV, la duración depende directamente del modo de vuelo y del uso del acelerador.",
+        "En modo Normal o Sport grabando en 4K/60fps con el RC Motion 3, aterrizarás al 15–20% tras unos 16 a 18 minutos efectivos. Si vuelas en modo Manual (Acro) con el FPV Remote Controller 3 realizando inmersiones en montaña o freestyle rápido, los motores consumen más amperios y la autonomía real se sitúa entre 13 y 15 minutos, cifra que sigue triplicando la de cualquier dron FPV artesanal."
+      ]
+    },
+    {
+      "id": "carga-en-dron-vs-hub-65w",
+      "heading": "Cargar Directo en el Dron (30W) vs Centro de Carga (65W)",
+      "level": 2,
+      "paragraphs": [
+        "Una diferencia enorme frente a otros drones DJI es la velocidad de carga según dónde enchufes el cable. Si conectas el cargador directamente al puerto USB-C del chasis del Avata 2, la electrónica interna limita la potencia a 30W, tardando unos 88 minutos en llenar una sola batería.",
+        "En cambio, si insertas la batería en el Centro de Carga Bidireccional y conectas un cargador GaN de 65W, la potencia se duplica y la carga completa del 0% al 100% cae a unos impresionantes 45 minutos."
+      ],
+      "table": {
+        "caption": "Comparativa de tiempos de carga del DJI Avata 2",
+        "headers": [
+          "Escenario de Carga",
+          "Potencia",
+          "1 Batería (0–100%)",
+          "3 Baterías (0–100%)"
+        ],
+        "rows": [
+          [
+            "Hub Bidireccional + Cargador 65W GaN",
+            "65 W",
+            "45 minutos",
+            "2 h 15 min"
+          ],
+          [
+            "Hub Bidireccional + Cargador 30W",
+            "30 W",
+            "85 minutos",
+            "4 h 15 min"
+          ],
+          [
+            "Cable directo al dron Avata 2",
+            "30 W (límite chasis)",
+            "88 minutos",
+            "No aplica"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "acumulacion-energia-y-powerbank",
+      "heading": "Acumulación de Energía y Carga de las DJI Goggles 3",
+      "level": 2,
+      "paragraphs": [
+        "El Hub del Avata 2 hereda la útil función de acumulación de energía de la serie Mavic/Air. Si terminas tus vuelos con tres baterías al 20–25%, mantén pulsado el botón de función del hub (desenchufado) y transferirá la carga de las dos más bajas hacia la que tenga mayor porcentaje para exprimir un último vuelo.",
+        "Adicionalmente, su puerto USB-C es bidireccional: si tus DJI Goggles 3 o tu smartphone se quedan sin batería en el campo, puedes enchufarlos al hub para recargarlos usando una batería del dron."
+      ],
+      "callout": {
+        "type": "tip",
+        "label": "Enfriamiento tras vuelo FPV",
+        "text": "Los vuelos FPV rápidos calientan bastante la batería. Espera 10 minutos tras aterrizar antes de meterla en el hub o iniciar la carga; si supera los 40 °C internos, el BMS pausará la carga hasta que se enfríe."
+      }
+    },
+    {
+      "id": "incompatibilidad-con-avata-1",
+      "heading": "Por Qué No Sirven las Baterías del Primer DJI Avata",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos drones comparten filosofía cinewhoop, las baterías del DJI Avata original (2420 mAh, 162 g) y las del Avata 2 (2150 mAh, 145 g) son totalmente incompatibles. Cambian tanto la forma del chasis y el sistema de pestillos traseros como la disposición de los pines de comunicación."
+      ],
+      "bullets": [
+        "Revisa siempre que el anuncio indique explícitamente 'DJI Avata 2' antes de comprar repuestos.",
+        "Las baterías del Avata 2 incluyen autodescarga inteligente automática al ~60% tras 9 días de reposo."
+      ]
+    },
+    {
+      "id": "transporte-aereo-y-cuidado-celdas",
+      "heading": "Viajar en Avión y Cuidado de las Celdas Li-ion",
+      "level": 2,
+      "paragraphs": [
+        "Con 31,7 Wh de capacidad energética, cada batería del Avata 2 está muy por debajo del umbral de 100 Wh permitido por las aerolíneas internacionales. Llévalas siempre en tu mochila de cabina con los conectores protegidos y preferiblemente por debajo del 50% de carga."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de Compra: El Kit Ideal para Volar el Avata 2 sin Esperas",
+    "paragraphs": [
+      "Una sola batería de 16 minutos sabe a muy poco cuando te pones las gafas FPV. El punto óptimo para cualquier piloto del Avata 2 es contar con 3 baterías, el Hub Bidireccional oficial y un cargador GaN de 65W como el Anker para rotar baterías cada 45 minutos.",
+      "Si ya compraste el Fly More Combo de 3 baterías, añadir simplemente el cargador Anker 65W GaN completará tu equipo por menos de 35 euros."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo cargar la batería del DJI Avata 2 con un cargador de 100W?",
+      "answer": "Sí, es totalmente seguro usar un cargador de 100W, pero el Hub Bidireccional del Avata 2 limitará la entrada a su máximo de diseño de 65W (tardando igualmente 45 minutos por batería)."
+    },
+    {
+      "question": "¿Cuánto dura realmente una batería del DJI Avata 2?",
+      "answer": "En vuelo real recreativo en modo Normal o Sport dura entre 15 y 18 minutos aterrizando con reserva segura del 15–20%. En modo Manual acrobático a máxima potencia dura entre 13 y 15 minutos."
+    },
+    {
+      "question": "¿Sirven las baterías del DJI Avata 1 en el Avata 2?",
+      "answer": "No. Tienen distinto tamaño, anclaje, peso y conector electrónico; no son compatibles en absoluto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baterias-cargadores-hubs-drones",
+    "bateria-inteligente-dji-mini-4-pro-mini-3",
+    "centro-carga-bidireccional-dji-mini-4-pro",
+    "mejores-estaciones-energia-bolsas-lipo-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

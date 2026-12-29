@@ -1,0 +1,219 @@
+{
+  "id": 118,
+  "slug": "normativa-drones-argentina-anac-registro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "drones-profesionales-fotografia",
+  "title": "Normativa de Drones en Argentina (ANAC): Clases de Peso, Registro y Vuelo Seguro",
+  "metaDescription": "Guía práctica en español sobre normativa drones argentina anac: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "normativa drones argentina anac",
+  "secondaryKeywords": [
+    "dji mini 4k",
+    "dji air 3s",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre normativa drones argentina anac para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Mini 4K",
+    "DJI Air 3S"
+  ],
+  "droneSpecBadge": {
+    "category": "Regulación Aeronáutica · ANAC Argentina",
+    "weight": "Clase A (menos de 500 g) hasta Clase E (más de 150 kg)",
+    "camera": "Altura máxima: 122 metros (400 pies) AGL",
+    "flightTime": "Vuelo diurno y en alcance visual directo (VLOS)",
+    "regulationAlert": "Los VANT de más de 500 g o de uso comercial requieren registro en el Registro Nacional de Aeronaves."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "wordCount": 1560,
+  "readTime": "8 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La normativa de drones en Argentina está regulada por la ANAC (Administración Nacional de Aviación Civil) bajo el reglamento VANT/SVANT (Resolución 880/2019 y actualizaciones). Divide las aeronaves en cinco clases según su peso: los drones recreativos de hasta 500 gramos (Clase A) no requieren registro ni licencia de piloto si vuelan en zonas permitidas por debajo de 122 metros, mientras que cualquier uso comercial o dron superior a 500 g exige matriculación, CEVANT y seguro obligatorio.",
+  "comparisonTable": {
+    "caption": "Clasificación oficial de VANT por peso según la normativa ANAC en Argentina",
+    "headers": [
+      "Clase ANAC",
+      "Peso máximo de despegue",
+      "Registro en RNA (uso recreativo)",
+      "Licencia / CEVANT",
+      "Ejemplos habituales"
+    ],
+    "rows": [
+      [
+        "Clase A",
+        "Hasta 500 gramos",
+        "No requerido (solo recreativo)",
+        "No (solo recreativo)",
+        "DJI Mini 4K, Mini 4 Pro, Neo"
+      ],
+      [
+        "Clase B",
+        "Más de 500 g hasta 5 kg",
+        "Obligatorio",
+        "Obligatorio (CEVANT)",
+        "DJI Air 3S, Mavic 3 Pro, Avata 2"
+      ],
+      [
+        "Clase C",
+        "Más de 5 kg hasta 25 kg",
+        "Obligatorio",
+        "Obligatorio + apto médico",
+        "Drones agrícolas / cine pesado"
+      ],
+      [
+        "Clase D y E",
+        "Más de 25 kg / más de 150 kg",
+        "Obligatorio",
+        "Habilitación especial ANAC",
+        "Fumigación industrial / carga"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4K",
+      "badge": "Ideal Clase A Recreativa (menos de 500 g)",
+      "bestFor": "Pilotos recreativos en Argentina que desean volar dentro de la Clase A con la menor burocracia posible",
+      "category": "Dron Ultraligero 246 g",
+      "flightTime": "31 min nominales",
+      "cameraSpec": "4K/30fps · Gimbal mecánico 3 ejes",
+      "rangeSpec": "OcuSync O2 hasta 10 km (FCC)",
+      "weightClass": "246 g (Clase A ANAC)",
+      "priceRange": "299 $",
+      "keySpecs": [
+        "Peso de 246 gramos: muy por debajo del umbral de 500 g de la Clase A",
+        "Estabilización de 3 ejes apta para fotografía de paisajes y viajes",
+        "Geovallas integradas que alertan sobre aeropuertos argentinos",
+        "Batería inteligente con autodescarga y telemetría de altura en metros"
+      ],
+      "pros": [
+        "Exento de matriculación en el Registro Nacional de Aeronaves para uso puramente recreativo",
+        "Compacto y fácil de transportar en equipaje de mano en vuelos de cabotaje"
+      ],
+      "cons": [
+        "Si se utiliza para trabajos remunerados, pierde la exención y requiere trámites completos",
+        "Sin sensores de obstáculos laterales ni frontales"
+      ],
+      "analysis": "Con sus 246 gramos de peso al despegue, el DJI Mini 4K encaja holgadamente dentro de la Clase A de la ANAC (hasta 500 gramos). Esto lo convierte en la herramienta preferida para aficionados y viajeros que recorren la Patagonia, Mendoza o las Cataratas (siempre fuera de Parques Nacionales donde esté restringido) sin tener que tramitar matrícula ni Certificado de Competencia de Piloto Remoto para vuelos puramente deportivos.",
+      "queryES": "DJI Mini 4K",
+      "queryUS": "DJI Mini 4K"
+    },
+    {
+      "name": "DJI Air 3S",
+      "badge": "Referencia Clase B Comercial",
+      "bestFor": "Operadores profesionales y productoras en Argentina que tramitan CEVANT y seguro comercial",
+      "category": "Dron Doble Cámara 724 g",
+      "flightTime": "45 min nominales",
+      "cameraSpec": "Sensor 1\" gran angular + teleobjetivo 70 mm · 4K/60fps HDR",
+      "rangeSpec": "OcuSync O4 hasta 20 km",
+      "weightClass": "724 g (Clase B ANAC)",
+      "priceRange": "1.099 $",
+      "keySpecs": [
+        "Peso de 724 gramos: clasificado en Clase B (500 g a 5 kg)",
+        "Sensor LiDAR frontal y visión omnidireccional nocturna",
+        "Doble cámara para trabajos audiovisuales, inspección y arquitectura",
+        "Hasta 45 minutos de autonomía por batería"
+      ],
+      "pros": [
+        "Calidad cinematográfica en 10 bits D-Log M para producciones profesionales",
+        "Excelente estabilidad frente al viento en zonas abiertas"
+      ],
+      "cons": [
+        "Supera los 500 g: requiere obligatoriamente registro, CEVANT y seguro de responsabilidad civil",
+        "Mayor coste de inversión y póliza anual"
+      ],
+      "analysis": "El DJI Air 3S pesa 724 gramos, por lo que en Argentina pertenece obligatoriamente a la Clase B de la ANAC incluso si se vuela por hobby. Para fotógrafos comerciales, inmobiliarias o productoras que ya cuentan con su Certificado de Explotador de VANT (CEVANT), licencia de piloto remoto y póliza de seguro aeronáutico, ofrece un salto enorme en rango dinámico gracias a su sensor principal de una pulgada y teleobjetivo medio de 70 mm.",
+      "queryES": "DJI Air 3S",
+      "queryUS": "DJI Air 3S"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Marco Legal de la ANAC y Clases de Peso (VANT)",
+      "level": 2,
+      "paragraphs": [
+        "En la República Argentina, la autoridad encargada de regular los Vehículos Aéreos No Tripulados (VANT) es la Administración Nacional de Aviación Civil (ANAC). La normativa distingue claramente entre el uso recreativo o deportivo (sin fines de lucro) y el uso comercial, científico o de seguridad.",
+        "La clasificación por peso máximo de despegue (MTOW) establece cinco escalones: Clase A (hasta 500 g), Clase B (de 500 g a 5 kg), Clase C (de 5 a 25 kg), Clase D (de 25 a 150 kg) y Clase E (más de 150 kg). Un detalle fundamental es que el límite recreativo exento en Argentina es de 500 gramos, más amplio que los 250 g de Europa o Estados Unidos, pero se pierde automáticamente si facturas o monetizas el vuelo."
+      ],
+      "bullets": [
+        "Uso recreativo con Clase A (menos de 500 g): no exige registro de aeronave ni certificado de piloto.",
+        "Uso recreativo con Clase B (más de 500 g): sí exige registro en el RNA y habilitación de piloto.",
+        "Uso comercial (cualquier peso, incluso menos de 250 g): exige CEVANT, registro, manual de operaciones y seguro."
+      ]
+    },
+    {
+      "heading": "Altura Máxima, Distancias de Seguridad y Zonas Prohibidas",
+      "level": 2,
+      "paragraphs": [
+        "Independientemente del peso del dron, existen reglas operativas universales en todo el territorio argentino para evitar incidentes con la aviación tripulada y las personas en tierra. La altura máxima permitida es de 122 metros (400 pies) sobre el nivel del terreno (AGL) y siempre debes mantener el dron a la vista directa (VLOS) sin depender exclusivamente de la pantalla o gafas FPV.",
+        "Está estrictamente prohibido volar en un radio inferior a 5 kilómetros alrededor de aeropuertos, aeródromos y helipuertos sin autorización expresa de la torre de control o EANA. Asimismo, en áreas densamente pobladas o sobre aglomeraciones de personas no está permitido operar con drones recreativos."
+      ],
+      "callout": {
+        "label": "Restricciones en Parques Nacionales y Ciudad de Buenos Aires",
+        "text": "La Administración de Parques Nacionales (APN) prohíbe el vuelo recreativo de drones en parques como Iguazú, Nahuel Huapi o Los Glaciares para proteger la fauna y a los visitantes, salvo permiso audiovisual específico. En CABA y grandes ciudades, las zonas de aeroparque (Aeroparque Jorge Newbery) cubren casi todo el corredor norte con exclusión aérea."
+      }
+    },
+    {
+      "heading": "Cómo Registrar un Dron y Obtener la Licencia de Piloto en Argentina",
+      "level": 2,
+      "paragraphs": [
+        "Si tu equipo supera los 500 gramos (como un DJI Air 3S o Mavic 3) o planeas ofrecer servicios comerciales, debes realizar tres pasos clave ante la ANAC mediante la plataforma Trámites a Distancia (TAD). En primer lugar, la inscripción del equipo en el Registro Nacional de Aeronaves (RNA) presentando factura de compra o declaración de propiedad para obtener la placa identificatoria.",
+        "En segundo lugar, el piloto debe contar con Certificado de Aptitud Psicofisiológica (CMA) vigente y aprobar el examen teórico-práctico en un Centro de Instrucción de Aeronáutica Civil (CIAC) habilitado para obtener el Certificado de Competencia de Piloto a Distancia. Finalmente, para trabajos remunerados es indispensable contratar un seguro de responsabilidad civil aeronáutica y tramitar el CEVANT."
+      ],
+      "bullets": [
+        "Edad mínima para operar VANT de forma autónoma: 18 años (entre 16 y 18 años con autorización de tutor).",
+        "El seguro de responsabilidad civil cubre daños a terceros en tierra o bienes materiales.",
+        "Vuelos nocturnos o más allá del alcance visual (BVLOS) requieren autorización especial de ANAC."
+      ]
+    },
+    {
+      "heading": "Errores Frecuentes que Derivan en Multas o Secuestro del Equipo",
+      "level": 2,
+      "paragraphs": [
+        "Muchos turistas y pilotos locales cometen el error de asumir que un dron de menos de 250 gramos puede volar en cualquier lugar. Aunque esté exento de registro para uso recreativo, sigue sujeto a las prohibiciones del espacio aéreo: despegar frente al Obelisco, cerca de la Casa Rosada, estadios de fútbol con público o dentro del cono de aproximación de Aeroparque o Ezeiza puede acarrear la intervención policial y actas ante ANAC.",
+        "Otro fallo habitual es publicar trabajos comerciales en redes sociales (bodas, seguimiento inmobiliario o eventos) grabados con un dron Clase A sin contar con CEVANT ni seguro, exponiéndose a sanciones administrativas si ocurre un accidente."
+      ]
+    },
+    {
+      "heading": "Recomendaciones Prácticas para Viajar con Dron por Argentina",
+      "level": 2,
+      "paragraphs": [
+        "Si viajas en vuelos domésticos con Aerolíneas Argentinas, Flybondi o JetSMART, lleva siempre el dron y todas las baterías LiPo en tu equipaje de mano dentro de bolsas ignífugas y con los terminales protegidos. Nunca despaches baterías de litio en la bodega.",
+        "Antes de despegar en destinos turísticos, consulta el visor oficial de espacio aéreo o apps de seguridad aeronáutica y verifica los vientos en superficie, especialmente en la Patagonia donde las rachas superan con facilidad los 50 km/h."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito permiso para volar un DJI Mini 4K o Mini 4 Pro recreativamente en Argentina?",
+      "answer": "Al pesar menos de 500 gramos (Clase A) y usarse de forma puramente recreativa sin fines comerciales, no necesitas registrar el dron en el RNA ni tramitar licencia de piloto ante la ANAC. Sin embargo, debes respetar las alturas máximas (122 m), la distancia de 5 km a aeropuertos y las prohibiciones de Parques Nacionales."
+    },
+    {
+      "question": "¿Es obligatorio contratar un seguro para drones en Argentina?",
+      "answer": "Para uso recreativo en Clase A (hasta 500 g) no es obligatorio por normativa, aunque sí recomendable. Para cualquier dron superior a 500 gramos (Clase B o superior) o para cualquier operación comercial sin importar el peso, la póliza de seguro de responsabilidad civil aeronáutica es obligatoria."
+    },
+    {
+      "question": "¿Puedo volar mi dron dentro de Parques Nacionales como Iguazú o Bariloche?",
+      "answer": "No para uso recreativo. La Administración de Parques Nacionales prohíbe el uso de drones privados en áreas protegidas para evitar el estrés en la fauna autóctona y preservar la seguridad de los senderistas, salvo autorizaciones previas para documentales o investigación."
+    },
+    {
+      "question": "¿Cuál es la altura máxima y distancia permitida por ANAC?",
+      "answer": "La altura máxima autorizada es de 122 metros (400 pies) sobre el terreno y el vuelo debe realizarse siempre de día, en condiciones meteorológicas visuales y manteniendo contacto visual directo (VLOS) con la aeronave sin ayuda de prismáticos."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-air-3s-analisis-opiniones",
+    "mejores-drones-camara-4k-estabilizador",
+    "mejores-drones-profesionales-fotografia-aerea",
+    "mejores-drones-autel-robotics",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "id": 128,
+  "slug": "como-ajustar-tension-sticks-acelerador-fpv",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "drones-fpv-inmersivos",
+  "title": "Cómo Ajustar la Tensión del Stick de Acelerador (Throttle) en Mandos FPV",
+  "metaDescription": "Guía práctica en español sobre ajustar tension palancas mando fpv: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "ajustar tension palancas mando fpv",
+  "secondaryKeywords": [
+    "dji fpv remote controller 3",
+    "radiomaster pocket elrs",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre ajustar tension palancas mando fpv para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI FPV Remote Controller 3",
+    "RadioMaster Pocket ELRS"
+  ],
+  "droneSpecBadge": {
+    "category": "Configuración FPV · Gimbals de Emisora",
+    "weight": "Modo 2 (Acelerador izquierdo sin retorno al centro)",
+    "camera": "Ajustes clave: Fricción lisa (sin muelle), Carraca (ratchet) y Dureza",
+    "flightTime": "Tiempo de ajuste: 5 minutos con llave Allen / destornillador 1,5 mm",
+    "regulationAlert": "Volar FPV en modo Acro con el acelerador centrado por muelle dificulta mantener la altura."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "wordCount": 1506,
+  "readTime": "8 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ajustar la tensión del stick de acelerador (throttle) en un mando FPV en Modo 2, primero debes anular el muelle de autocentrado vertical (si viene activado de fábrica para modo Normal) apretando el tornillo correspondiente en la parte trasera o interior del gimbal. Después, ajusta el tornillo de fricción lisa para que el stick se quede exactamente donde lo dejes y ofrezca la resistencia justa a tu pulgar o dedos en pinza sin rebotar.",
+  "comparisonTable": {
+    "caption": "Guía de ajuste de los tornillos de gimbal en mandos FPV populares",
+    "headers": [
+      "Ajuste del gimbal",
+      "Función mecánica",
+      "Sensación recomendada (Freestyle / Cinewhoop)",
+      "Efecto si te pasas apretando"
+    ],
+    "rows": [
+      [
+        "Tornillo de centrado (Self-centering)",
+        "Activa o desactiva el muelle vertical del throttle",
+        "Desactivado (stick libre en vertical)",
+        "El stick vuelve al 50% y pierdes control manual"
+      ],
+      [
+        "Tornillo de fricción lisa (Smooth)",
+        "Frena suavemente el recorrido con una banda metálica",
+        "Media-suave: firme al soltar pero fluido",
+        "Movimiento a tirones (stiction) en microajustes"
+      ],
+      [
+        "Tornillo de carraca (Ratchet)",
+        "Añade pequeños clics escalonados en el recorrido",
+        "Desactivado (0%) para FPV moderno",
+        "Saltos bruscos de altitud entre muescas"
+      ],
+      [
+        "Tensión de muelles (Pitch/Roll/Yaw)",
+        "Dureza de retorno al centro en ejes restantes",
+        "Blanda si vuelas con pulgares; media en pinza",
+        "Fatiga en los dedos durante sesiones largas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI FPV Remote Controller 3",
+      "badge": "Ajuste Rápido Sin Desmontar",
+      "bestFor": "Pilotos de DJI Avata 2 o DJI O3/O4 Air Unit que pasan del modo Normal al modo Manual (Acro)",
+      "category": "Emisora FPV OcuSync O4",
+      "flightTime": "Hasta 10 horas de autonomía",
+      "cameraSpec": "Ajuste externo trasero sin abrir la carcasa",
+      "rangeSpec": "Compatible con DJI Avata 2, Neo y O4 Air Unit Pro",
+      "weightClass": "240 g",
+      "priceRange": "149 € / 149 $",
+      "keySpecs": [
+        "Orificios de acceso rápido tras la goma trasera para ajustar centrado y fricción",
+        "Llave hexagonal incluida de serie en la caja",
+        "Diseño ergonómico ligero ideal para volar con pulgares (thumber)",
+        "Compatible con simuladores FPV en PC por cable USB-C"
+      ],
+      "pros": [
+        "No requiere abrir el mando ni perder garantía para quitar el muelle del acelerador",
+        "Batería interna de larga duración con carga USB-C"
+      ],
+      "cons": [
+        "Gimbals más pequeños que en emisoras de tamaño completo tipo RadioMaster Boxer",
+        "Solo funciona dentro del ecosistema DJI O4"
+      ],
+      "analysis": "El DJI FPV Remote Controller 3 viene de fábrica con el stick izquierdo (acelerador) centrado al 50% mediante muelle para facilitar los modos Normal y Sport en el DJI Avata 2. Sin embargo, para volar en modo Manual (Acro) o practicar en simuladores como Liftoff o Uncrashed, es obligatorio retirar la tapa de goma trasera y apretar el tornillo F1 para liberar el acelerador y el F2 para regular la fricción a tu gusto en menos de dos minutos.",
+      "queryES": "DJI FPV Remote Controller 3",
+      "queryUS": "DJI FPV Remote Controller 3"
+    },
+    {
+      "name": "RadioMaster Pocket ELRS",
+      "badge": "Mejor Emisora Compacta OpenTX/EdgeTX",
+      "bestFor": "Pilotos de drones FPV BetaFPV, iFlight o construcciones propias con receptor ExpressLRS 2.4 GHz",
+      "category": "Emisora ELRS Compacta",
+      "flightTime": "2 baterías 18650 (no incluidas)",
+      "cameraSpec": "Gimbals de efecto Hall con ajuste externo frontal",
+      "rangeSpec": "Módulo interno ExpressLRS 250 mW hasta varios km",
+      "weightClass": "288 g",
+      "priceRange": "69 € – 79 €",
+      "keySpecs": [
+        "Gimbals de sensores Hall sin potenciómetros de desgaste",
+        "Tornillos de ajuste de tensión accesibles desde el exterior sin abrir la carcasa",
+        "Sistema EdgeTX totalmente personalizable con curvas y telemetría",
+        "Sticks desmontables y antena plegable para llevar en cualquier bolsillo"
+      ],
+      "pros": [
+        "Relación prestaciones-precio imbatible para iniciarse en FPV real y simuladores",
+        "Calibración precisa y latencia mínima gracias al protocolo ExpressLRS"
+      ],
+      "cons": [
+        "Requiere comprar aparte dos baterías Li-ion 18650 de cabeza plana",
+        "Recorrido de stick algo más corto que una emisora grande (Boxer/TX16S)"
+      ],
+      "analysis": "La RadioMaster Pocket ELRS se ha convertido en la emisora de referencia para principiantes e intermedios en FPV gracias a sus gimbals de efecto Hall y su firmware EdgeTX. Viene configurada de fábrica en Modo 2 con el acelerador ya libre (sin retorno al centro) y permite afinar tanto la fricción del throttle como la dureza de los muelles de alabeo y cabeceo mediante orificios externos.",
+      "queryES": "RadioMaster Pocket ELRS",
+      "queryUS": "RadioMaster Pocket ELRS"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por Qué el Acelerador FPV No Debe Volver al Centro",
+      "level": 2,
+      "paragraphs": [
+        "En drones estabilizados como un DJI Mini 4 Pro, cuando sueltas el stick izquierdo el dron mantiene la altura automáticamente mediante GPS y barómetro, por lo que tiene sentido que la palanca vuelva al centro (50%). En un dron FPV volando en modo Acro o Manual, no existe control automático de altitud: la posición física del stick equivale directamente al porcentaje de empuje de los motores.",
+        "Si mantienes el muelle de autocentrado activado en FPV, cada vez que relajes la presión del dedo la palanca saltará al 50% de potencia, haciendo que el dron salga disparado hacia arriba o caiga de golpe si intentabas hacer un vuelo rasante estable."
+      ],
+      "bullets": [
+        "0% (abajo del todo): motores al mínimo o desarmados.",
+        "25% – 40%: vuelo estacionario o crucero suave en drones con buena relación empuje-peso.",
+        "80% – 100%: trepadas verticales rápidas o recuperación tras un dive."
+      ]
+    },
+    {
+      "heading": "Fricción Lisa vs Carraca (Ratchet): Qué Elegir",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de los gimbals de emisoras FPV incorporan dos láminas metálicas internas que rozan contra un tambor plástico en el eje del acelerador: una lámina es completamente lisa y la otra tiene pequeñas muescas (carraca o ratchet) heredadas de los antiguos aeromodelos de ala fija.",
+        "Para volar drones multirrotor FPV modernos (especialmente cinewhoops en interiores o freestyle), la recomendación unánime es usar únicamente fricción lisa y dejar la carraca completamente suelta. La carraca introduce saltos discretos que impiden realizar microajustes suaves de altura al pasar por huecos estrechos."
+      ],
+      "callout": {
+        "label": "La prueba del golpe en la mesa",
+        "text": "Una vez ajustada la fricción lisa del acelerador, coloca el stick al 50% y da un ligero golpecito con la mano al lateral del mando. Si el stick se desliza hacia abajo por su propio peso, falta tensión; si al moverlo con el dedo notas que se pega al iniciar el movimiento, te has pasado apretando."
+      }
+    },
+    {
+      "heading": "Cómo Ajustar el DJI FPV Remote Controller 3 Paso a Paso",
+      "level": 2,
+      "paragraphs": [
+        "Si acabas de comprar el DJI FPV Remote Controller 3 para volar tu Avata 2 en modo Manual, no necesitas destornilladores complejos ni abrir la carcasa. Levanta con cuidado la pestaña de goma situada en la parte trasera izquierda (detrás del stick de acelerador) y verás dos pequeños tornillos marcados como F1 y F2.",
+        "Con la llave hexagonal incluida en la caja, gira el tornillo F1 en sentido horario hasta notar un tope suave: esto comprime y bloquea el muelle de autocentrado vertical. Acto seguido, gira el tornillo F2 progresivamente mientras mueves la palanca arriba y abajo hasta lograr la resistencia deseada."
+      ],
+      "bullets": [
+        "F1 apretado a fondo: stick de acelerador libre sin retorno al centro (Modo Manual/Acro).",
+        "F1 aflojado: stick con retorno automático al centro (Modo Normal/Sport).",
+        "F2: regula la fricción de frenado para que la palanca no caiga por gravedad."
+      ]
+    },
+    {
+      "heading": "Ajuste de Tensión Según Tu Estilo de Agarre (Pulgares vs Pinza)",
+      "level": 2,
+      "paragraphs": [
+        "La dureza ideal de los muelles en los ejes de dirección (Yaw, Pitch y Roll) depende directamente de cómo sujetas las palancas. Si vuelas con los pulgares apoyados encima de los sticks (estilo mando de consola o thumber), necesitarás muelles más blandos para no cansar el tendón del pulgar en giros rápidos.",
+        "Si vuelas sujetando cada palanca entre el pulgar y el índice (estilo pinza o pinch), tienes mucha más fuerza mecánica y control fino, por lo que una tensión media o ligeramente firme te ayudará a evitar movimientos involuntarios en un eje cuando mueves el otro."
+      ]
+    },
+    {
+      "heading": "Calibración Posterior en Software y Simulador",
+      "level": 2,
+      "paragraphs": [
+        "Cada vez que modifiques mecánicamente los tornillos de centrado o los extremos de un gimbal, es buena práctica ejecutar una calibración de sticks en tu emisora (menú Hardware > Calibration en EdgeTX o dentro de las Goggles en DJI) para confirmar que el mínimo marca 0% y el centro de los demás ejes marca exactamente 1500 µs sin deriva.",
+        "Dedica después 15 minutos en un simulador de PC (Liftoff, Velocidrone o Tryp FPV) antes de despegar en el mundo real para que tu memoria muscular se adapte a la nueva resistencia."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo dañar el mando si aprieto demasiado el tornillo de fricción?",
+      "answer": "Sí. Apretar en exceso el tornillo de fricción puede doblar la lámina metálica interna o provocar un desgaste prematuro en el tambor de plástico del gimbal, haciendo que el stick avance a trompicones. Aprieta siempre de cuarto de vuelta en cuarto de vuelta probando el tacto."
+    },
+    {
+      "question": "¿Cómo vuelvo a dejar el DJI FPV Remote Controller 3 como venía de fábrica?",
+      "answer": "Basta con levantar la tapa de goma trasera y aflojar el tornillo F1 en sentido antihorario hasta que el stick vuelva a regresar al centro por sí solo, y aflojar F2 si no deseas fricción adicional."
+    },
+    {
+      "question": "¿Sirve el mismo ajuste si uso el mando en Modo 1 en lugar de Modo 2?",
+      "answer": "El principio mecánico es idéntico, pero en Modo 1 el acelerador está en el stick derecho, por lo que deberás ajustar el gimbal del lado derecho en lugar del izquierdo. En España y Latinoamérica el estándar casi universal en FPV es el Modo 2 (acelerador a la izquierda)."
+    },
+    {
+      "question": "¿Es normal que el stick del acelerador no tenga ningún clic al moverlo?",
+      "answer": "Sí, es lo deseable en drones FPV modernos. Que el recorrido sea completamente liso y continuo te permite modular la altura con precisión milimétrica sin saltos bruscos entre posiciones."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-avata-2-analisis-opiniones",
+    "mejores-drones-fpv-listos-para-volar",
+    "mejores-drones-betafpv",
+    "mejores-gafas-mandos-fpv-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

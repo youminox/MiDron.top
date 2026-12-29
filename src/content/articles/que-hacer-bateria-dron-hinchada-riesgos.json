@@ -1,0 +1,242 @@
+{
+  "id": 67,
+  "slug": "que-hacer-bateria-dron-hinchada-riesgos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "baterias-carga-energia",
+  "title": "Batería de Dron Hinchada: Causas Químicas, Riesgo de Incendio y Cómo Reciclarla",
+  "metaDescription": "Guía práctica en español sobre bateria dron hinchada que hacer: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "bateria dron hinchada que hacer",
+  "secondaryKeywords": [
+    "zeee lipo safe bag",
+    "batería inteligente dji mini 4 pro",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre bateria dron hinchada que hacer para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "Zeee LiPo Safe Bag",
+    "Batería Inteligente DJI Mini 4 Pro"
+  ],
+  "droneSpecBadge": {
+    "category": "Seguridad Química LiPo / Li-ion",
+    "weight": "Acumulación de gas por descomposición del electrolito",
+    "camera": "Riesgo de fuga térmica (Thermal Runaway)",
+    "flightTime": "Nunca volar ni recargar una celda deformada",
+    "regulationAlert": "NUNCA pinches, aplastes ni tires una batería hinchada a la basura doméstica: puede arder espontáneamente."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "wordCount": 1587,
+  "readTime": "8 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si una batería de dron está hinchada, deja de usarla y de cargarla de inmediato. La hinchazón indica descomposición química del electrolito con acumulación de gases inflamables internos. Colócala en una bolsa ignífuga o recipiente metálico con arena lejos de materiales inflamables, descárgala lentamente de forma segura hasta un voltaje bajo si no está caliente y entrégala en un punto limpio de reciclaje de baterías.",
+  "comparisonTable": {
+    "caption": "Protocolo de actuación según el estado físico de la batería del dron",
+    "headers": [
+      "Estado observado",
+      "Nivel de riesgo",
+      "¿Se puede volar?",
+      "Acción inmediata obligatoria"
+    ],
+    "rows": [
+      [
+        "Hinchazón leve (carcasa abombada)",
+        "Alto",
+        "NO (puede desconectarse en vuelo)",
+        "Aislar en bolsa ignífuga, descargar lento y reciclar"
+      ],
+      [
+        "Hinchazón severa o batería caliente",
+        "Crítico (incendio)",
+        "NO",
+        "Sacar al exterior en cubo metálico con arena"
+      ],
+      [
+        "Golpe con perforación u olor dulce",
+        "Crítico (fuga tóxica)",
+        "NO",
+        "No tocar sin guantes; aislar al aire libre y vigilar"
+      ],
+      [
+        "Desequilibrio de celdas sin abombamiento",
+        "Medio",
+        "NO hasta revisar",
+        "Verificar voltajes en cargador; si persiste, retirar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bolsa Ignífuga Zeee LiPo Safe Bag (Gran Capacidad)",
+      "badge": "Protección esencial contra incendios LiPo",
+      "bestFor": "Almacenar, transportar en avión y aislar baterías sospechosas",
+      "flightTime": "Soporta temperaturas de hasta 537 °C (1000 °F)",
+      "cameraSpec": "Tejido interior de fibra de vidrio ignífuga + silicona exterior",
+      "rangeSpec": "Capacidad para 4–6 baterías de dron o packs FPV",
+      "weightClass": "220 g — Asa reforzada y doble cremallera",
+      "priceRange": "15 € – 22 € / $14 – $20 USD",
+      "keySpecs": [
+        "Triple capa retardante de llama diseñada para baterías de polímero de litio",
+        "Cierre de cremallera sellado que limita el oxígeno en caso de ignición",
+        "Tamaño compacto ideal para guardar en mochila o maletero",
+        "Apta para transporte en cabina de avión conforme a buenas prácticas IATA"
+      ],
+      "pros": [
+        "Contiene chispas, llamas y proyecciones si una celda falla en casa",
+        "Precio mínimo frente al daño potencial de un incendio doméstico",
+        "Sirve tanto para almacenar baterías sanas al 50% como para aislar una dañada"
+      ],
+      "cons": [
+        "No filtra el humo denso si una batería entra en combustión (debe ventilarse)",
+        "No sustituye al reciclaje: una batería hinchada debe desecharse cuanto antes"
+      ],
+      "analysis": "Toda batería LiPo almacena una enorme cantidad de energía química en un envoltorio blando. Guardar las baterías del dron —y especialmente aislar temporalmente una unidad que empieza a hincharse— dentro de una bolsa ignífuga como la Zeee LiPo Safe Bag reduce drásticamente el riesgo de propagación de un incendio hacia cortinas, muebles o estanterías. Su tejido de fibra de vidrio soporta temperaturas extremas y limita el aporte de oxígeno, dándote margen de reacción seguro mientras trasladas la batería dañada a un punto limpio.",
+      "queryES": "Zeee LiPo Safe Bag bolsa ignifuga",
+      "queryUS": "Zeee Lipo Safe Bag Fireproof"
+    },
+    {
+      "name": "Batería de Vuelo Inteligente DJI Mini 4 Pro / Mini 3 (Original)",
+      "badge": "Repuesto seguro con autodescarga integrada",
+      "bestFor": "Sustituir baterías degradadas con gestión BMS certificada",
+      "flightTime": "34 min máximos",
+      "cameraSpec": "Li-ion 2590 mAh / 18,96 Wh (7,32 V)",
+      "rangeSpec": "Sistema BMS con autodescarga automática al 60%",
+      "weightClass": "77,9 g",
+      "priceRange": "59 € – 69 € / $65 – $69 USD",
+      "keySpecs": [
+        "Circuito BMS inteligente que inicia autodescarga tras 3–9 días sin uso",
+        "Protección térmica contra sobrecarga, cortocircuito y carga bajo 0 °C",
+        "Equilibrado automático de celdas integrado en la propia batería",
+        "Mantiene el peso oficial del dron por debajo de 250 gramos"
+      ],
+      "pros": [
+        "Reduce enormemente la probabilidad de hinchazón frente a baterías genéricas",
+        "Telemetría precisa de ciclos y voltaje por celda en la app DJI Fly",
+        "Peso ligero certificado para la clase C0"
+      ],
+      "cons": [
+        "Precio superior al de baterías compatibles no originales",
+        "Si se deja descargada al 0% varios meses también puede bloquearse"
+      ],
+      "analysis": "Cuando una batería se hincha, la única solución segura es reemplazarla por una unidad original con electrónica de gestión (BMS) fiable. La Batería Inteligente de DJI incorpora sensores de temperatura y un algoritmo de autodescarga que reduce automáticamente la carga al 60% si olvidas guardarla cargada al 100% durante varios días. Este detalle químico evita el envejecimiento prematuro y la formación de gas que sí sufren con frecuencia las baterías clónicas baratas sin control de equilibrado.",
+      "queryES": "Bateria Inteligente DJI Mini 4 Pro original",
+      "queryUS": "DJI Mini 4 Pro Intelligent Flight Battery"
+    }
+  ],
+  "sections": [
+    {
+      "level": 2,
+      "heading": "Por qué se hincha una batería de dron: la química detrás del problema",
+      "paragraphs": [
+        "Las baterías de drones utilizan tecnología de polímero de litio (LiPo) o iones de litio (Li-ion) de alta descarga. En su interior hay láminas de ánodo, cátodo y un electrolito líquido o en gel. Cuando la batería sufre estrés térmico, sobrecarga o envejecimiento, ese electrolito comienza a oxidarse y descomponerse, liberando gases inflamables (principalmente dióxido de carbono, monóxido de carbono e hidrocarburos ligeros).",
+        "Como las celdas LiPo van selladas en bolsas flexibles de aluminio laminado (en lugar de cilindros metálicos rígidos), el gas atrapado infla la celda como un cojín. En baterías inteligentes con carcasa de plástico (como las de DJI), notarás que la tapa se abomba, las pestañas de cierre ya no encajan suavemente en el dron o la batería se siente esponjosa al presionarla suavemente."
+      ],
+      "callout": {
+        "label": "Peligro invisible",
+        "text": "Una batería hinchada tiene una resistencia interna altísima: en pleno vuelo puede caer su voltaje de golpe bajo demanda de viento y provocar que el dron se apague en el aire."
+      }
+    },
+    {
+      "level": 2,
+      "heading": "Las cuatro causas más frecuentes de hinchazón en drones",
+      "paragraphs": [
+        "La causa número uno en drones fotográficos es dejar las baterías cargadas al 100% durante semanas o dentro del coche al sol. Mantener las celdas a 4,20 V o más de forma prolongada y a temperaturas superiores a 35 °C acelera la degradación del electrolito a pasos agigantados.",
+        "La segunda causa habitual es la sobredescarga: volar hasta que el dron aterriza de emergencia al 0% y guardar la batería vacía durante meses, haciendo que el voltaje caiga por debajo de 3,0 V por celda. En drones FPV, también influye exigir corrientes de descarga superiores a las que soporta la tasa C de la batería o sufrir golpes físicos en un aterrizaje."
+      ],
+      "bullets": [
+        "Almacenamiento prolongado al 100% sin autodescarga activa.",
+        "Exposición al calor intenso (maleteros, salpicaderos o carga inmediata tras aterrizar caliente).",
+        "Descarga profunda por debajo de 3,0 V por celda.",
+        "Uso de cargadores no originales sin equilibrado de celdas."
+      ]
+    },
+    {
+      "level": 2,
+      "heading": "Qué NO debes hacer jamás con una batería hinchada",
+      "paragraphs": [
+        "Existe un mito peligroso en internet que sugiere pinchar la bolsa con una aguja para sacar el gas y seguir usando la batería. Es una barbaridad técnica: al perforar el envoltorio, el litio y los vapores del electrolito entran en contacto con la humedad del aire y pueden provocar una reacción exotérmica inmediata con llamas de más de 600 °C.",
+        "Tampoco intentes apretarla con cinta aislante para que vuelva a caber en el dron, ni la metas en el congelador (la condensación de agua al sacarla puede causar un cortocircuito interno), ni la arrojes jamás al contenedor de basura orgánica o plástico donde los camiones compactadores podrían aplastarla."
+      ]
+    },
+    {
+      "level": 2,
+      "heading": "Paso a paso: cómo neutralizarla y reciclarla de forma segura",
+      "paragraphs": [
+        "Paso 1: Retírala del dron con cuidado y colócala dentro de una bolsa ignífuga LiPo o sobre una superficie incombustible (como un suelo de cerámica o un cubo metálico con arena seca en el exterior) durante unas horas para asegurarte de que no está aumentando de temperatura.",
+        "Paso 2: Si es una batería FPV con conector XT30/XT60 y no está caliente ni perforada, puedes descargarla lentamente hasta 0 V usando una bombilla halógena de 12 V o un descargador específico LiPo (nunca la metas en agua con sal: el método antiguo del agua salada corroe los terminales antes de descargar las celdas y genera gases tóxicos). En baterías inteligentes DJI con carcasa cerrada, simplemente mantenla aislada en la bolsa ignífuga y llévala directamente al punto limpio."
+      ],
+      "table": {
+        "caption": "Dónde depositar una batería de dron hinchada según tu país",
+        "headers": [
+          "País",
+          "Lugar autorizado",
+          "Cómo entregarla"
+        ],
+        "rows": [
+          [
+            "España",
+            "Punto Limpio municipal o contenedores Ecopilas",
+            "Con cinta aislante cubriendo los pines metálicos"
+          ],
+          [
+            "México",
+            "Centros de acopio SEMARNAT o puntos de reciclaje electrónico",
+            "Aislada en bolsa individual y bornes protegidos"
+          ],
+          [
+            "Colombia / Chile / Argentina",
+            "Puntos limpios municipales o programas de RAEE / pilas",
+            "Entregar en mano al operario indicando que es LiPo dañada"
+          ]
+        ]
+      }
+    },
+    {
+      "level": 2,
+      "heading": "Cómo prevenir que le ocurra a tus baterías nuevas",
+      "paragraphs": [
+        "La regla más efectiva es almacenar siempre tus baterías entre el 40% y el 60% de carga (aproximadamente 3,80–3,85 V por celda) en un lugar fresco y seco entre 15 °C y 25 °C. Si vuelas un dron FPV sin BMS, usa la función Storage de tu cargador inteligente nada más llegar a casa.",
+        "Además, deja reposar las baterías entre 15 y 20 minutos después de aterrizar antes de ponerlas a cargar: enchufarlas mientras el núcleo aún está a 45 °C reduce drásticamente el número de ciclos útiles antes de que empiecen a hincharse."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo jubilar una batería antes de que sea tarde",
+    "paragraphs": [
+      "No esperes a que la batería parezca un globo para retirarla. Si notas que entra más apretada de lo normal en la bahía del dron, que el tiempo de vuelo ha caído más de un 25% o que la app muestra diferencias superiores a 0,15 V entre celdas tras la carga, ha llegado el momento de reemplazarla.",
+      "Invierte siempre en una bolsa ignífuga LiPo de menos de 20 euros y compra únicamente baterías de repuesto originales o de marcas contrastadas para proteger tanto tu dron en el aire como tu vivienda."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede volar un dron con la batería un poco hinchada si aún carga al 100%?",
+      "answer": "No es seguro en absoluto. La hinchazón significa que la química interna está dañada y la resistencia interna ha subido. En el aire, ante una ráfaga de viento, el voltaje puede desplomarse repentinamente y apagar los motores provocando la caída libre del dron."
+    },
+    {
+      "question": "¿Sirve el truco de meter la batería hinchada en agua con sal?",
+      "answer": "Actualmente está desaconsejado por expertos en seguridad LiPo. El agua salada provoca electrólisis que corroe los cables y pestañas metálicas rápidamente, dejando las celdas internas aún cargadas mientras libera gas hidrógeno y cloro."
+    },
+    {
+      "question": "¿Una batería hinchada se deshincha si la guardo al 50%?",
+      "answer": "No. El gas generado por la descomposición del electrolito es irreversible: aunque descargues la batería, la bolsa o carcasa no volverá a su estado plano original y la celda seguirá siendo inestable."
+    },
+    {
+      "question": "¿Puedo tirar la batería hinchada al contenedor de pilas del supermercado?",
+      "answer": "Solo si es pequeña, no está caliente y proteges los bornes con cinta aislante; sin embargo, para baterías de dron dañadas o abombadas es mucho más seguro entregarlas directamente en un Punto Limpio municipal donde las gestionan por separado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baterias-cargadores-hubs-drones",
+    "bateria-inteligente-dji-mini-4-pro-mini-3",
+    "centro-carga-bidireccional-dji-mini-4-pro",
+    "mejores-estaciones-energia-bolsas-lipo-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

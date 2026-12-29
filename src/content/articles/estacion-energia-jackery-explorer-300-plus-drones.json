@@ -1,0 +1,285 @@
+{
+  "id": 121,
+  "slug": "estacion-energia-jackery-explorer-300-plus-drones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "baterias-carga-energia",
+  "title": "Jackery Explorer 300 Plus: Análisis para Recargar Baterías de Dron en Campo",
+  "metaDescription": "Análisis técnico de Jackery Explorer 300 Plus: cámara, autonomía real, peso y comparativa frente a EcoFlow RIVER 2 en Amazon España y USA/Latam.",
+  "primaryKeyword": "jackery explorer 300 plus drones",
+  "secondaryKeywords": [
+    "jackery explorer 300 plus",
+    "ecoflow river 2",
+    "anker solix c300",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en jackery explorer 300 plus drones con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "Jackery Explorer 300 Plus",
+    "EcoFlow RIVER 2",
+    "Anker Solix C300"
+  ],
+  "droneSpecBadge": {
+    "category": "Estación Energía Portátil LiFePO4",
+    "weight": "3,75 kg (formato compacto con asa plegable)",
+    "camera": "Capacidad: 288 Wh · Salida AC 300W + Doble USB-C 100W PD",
+    "flightTime": "Recarga aprox. 10–11 baterías Mini 4 Pro o 4–5 de Air 3S",
+    "regulationAlert": "Batería LiFePO4 de 288 Wh: supera el límite de 100/160 Wh para aviones comerciales (solo transporte terrestre)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "wordCount": 2033,
+  "readTime": "10 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Jackery Explorer 300 Plus es una estación de energía portátil de 288 Wh con química LiFePO4 (3.000 ciclos) y 3,75 kg de peso, optimizada para recargar hubs de drones, emisoras y portátiles en rodajes de campo. Gracias a sus dos puertos USB-C PD de hasta 100W, carga baterías de DJI Mini 4 Pro o Air 3S en corriente continua sin pérdidas del inversor AC, superando en silencio y ligereza a estaciones más voluminosas frente a la EcoFlow RIVER 2.",
+  "comparisonTable": {
+    "caption": "Comparativa de la Jackery Explorer 300 Plus frente a estaciones portátiles rivales para drones",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Química",
+      "Potencia AC / USB-C",
+      "Peso",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Jackery Explorer 300 Plus",
+        "288 Wh",
+        "LiFePO4 (3.000 ciclos)",
+        "300W AC / 2× USB-C 100W",
+        "3,75 kg",
+        "269 € – 329 €"
+      ],
+      [
+        "EcoFlow RIVER 2",
+        "256 Wh",
+        "LiFePO4 (3.000 ciclos)",
+        "300W AC / 1× USB-C 60W",
+        "3,50 kg",
+        "229 € – 269 €"
+      ],
+      [
+        "Anker SOLIX C300",
+        "288 Wh",
+        "LiFePO4 (3.000 ciclos)",
+        "300W AC / 2× USB-C 140W",
+        "4,10 kg",
+        "279 € – 319 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Jackery Explorer 300 Plus",
+      "badge": "Más Equilibrada para Rodajes de Campo",
+      "bestFor": "Pilotos que operan desde coche o furgoneta y necesitan cargar dos hubs USB-C a 100W en silencio",
+      "category": "Estación Portátil 288 Wh",
+      "flightTime": "Recarga 10–11 baterías DJI Mini (~18 Wh) o 4–5 Mavic/Air (~62 Wh)",
+      "cameraSpec": "Doble puerto USB-C Power Delivery hasta 100W + 1 toma AC 230V/110V",
+      "rangeSpec": "Carga completa en 2 horas por enchufe o 2,8 h con panel solar 100W",
+      "weightClass": "3,75 kg",
+      "priceRange": "269 € – 329 €",
+      "keySpecs": [
+        "Celdas LiFePO4 con más de 3.000 ciclos al 80% de vida útil (unos 10 años de uso)",
+        "Dos puertos USB-C bidireccionales de hasta 100W cada uno (máx. combinado 100W)",
+        "Inversor de onda sinusoidal pura de 300W (picos de 600W) sin ruido eléctrico",
+        "Sistema ChargeShield con 52 protecciones térmicas y de sobrecarga",
+        "Control y monitorización de consumo en tiempo real desde app Wi-Fi/Bluetooth"
+      ],
+      "pros": [
+        "Ventilador muy silencioso en cargas USB-C directas y asa plegable que facilita guardarla en mochila",
+        "Química LiFePO4 segura frente a altas temperaturas dentro del maletero en verano",
+        "Carga rápida en pared en 2 horas sin ladrillo transformador externo"
+      ],
+      "cons": [
+        "Solo incluye un enchufe de corriente alterna (AC), frente a dos en modelos superiores",
+        "Con 288 Wh no se puede subir a aviones comerciales (límite IATA de 100/160 Wh)"
+      ],
+      "analysis": "La Jackery Explorer 300 Plus resuelve con solvencia el principal cuello de botella de las jornadas largas de grabación con drones: quedarse sin baterías a mitad de la tarde lejos de cualquier enchufe. Su actualización a química LiFePO4 (fosfato de hierro y litio) frente a las antiguas NMC aporta una estabilidad térmica muy superior si la estación pasa horas en el maletero del coche en verano. Con 288 Wh reales (unos 240 Wh útiles tras eficiencia de conversión), ofrece energía suficiente para recargar diez baterías de DJI Mini 4 Pro o hasta cuatro de un DJI Mavic 3 Pro. Su gran acierto para pilotos de drones es incorporar puertos USB-C PD de 100W capaces de alimentar directamente los centros de carga bidireccionales de DJI mediante cable USB-C a USB-C, evitando encender el inversor AC y ahorrando así entre un 15% y un 20% de energía perdida en conversión.",
+      "queryES": "Jackery Explorer 300 Plus",
+      "queryUS": "Jackery Explorer 300 Plus"
+    },
+    {
+      "name": "EcoFlow RIVER 2",
+      "badge": "Alternativa Más Económica y Rápida en Pared",
+      "bestFor": "Quienes buscan el menor precio y recarga ultra rápida en casa en solo 60 minutos",
+      "category": "Estación Portátil 256 Wh",
+      "flightTime": "Recarga 8–9 baterías Mini (~18 Wh) o 3–4 de Air 3S",
+      "cameraSpec": "1× USB-C 60W + 1× AC 300W (X-Boost 600W)",
+      "rangeSpec": "Carga de 0 a 100% en 60 minutos en toma doméstica",
+      "weightClass": "3,50 kg",
+      "priceRange": "229 € – 269 €",
+      "keySpecs": [
+        "Carga X-Stream de 0% a 100% en apenas 1 hora",
+        "Peso ligero de 3,5 kg con asa trasera integrada",
+        "Batería LiFePO4 con 3.000 ciclos garantizados",
+        "App EcoFlow muy completa con control de límites de carga"
+      ],
+      "pros": [
+        "Suele costar entre 40 € y 60 € menos que la Jackery 300 Plus",
+        "Se recarga completa en solo una hora antes de salir de viaje"
+      ],
+      "cons": [
+        "Su puerto USB-C está limitado a 60W (frente a 100W en Jackery), cargando más lento hubs grandes como Mavic 3",
+        "Ventilador algo más ruidoso durante la carga rápida AC"
+      ],
+      "analysis": "La EcoFlow RIVER 2 es la competidora más agresiva en precio dentro del segmento sub-300 Wh. Pesa 250 gramos menos que la Jackery y se recarga en apenas una hora en un enchufe doméstico gracias a su tecnología X-Stream. Sin embargo, para pilotos de drones tiene una limitación importante: su único puerto USB-C entrega un máximo de 60W. Esto basta para un hub de DJI Mini 4 Pro, pero ralentiza la carga rápida de hubs de 100W como los del DJI Air 3S o Mavic 3, obligando a usar el inversor AC con menor eficiencia.",
+      "queryES": "EcoFlow RIVER 2 256Wh",
+      "queryUS": "EcoFlow RIVER 2"
+    },
+    {
+      "name": "Anker SOLIX C300",
+      "badge": "Alternativa de Alta Potencia USB-C",
+      "bestFor": "Equipos de vídeo que cargan simultáneamente hub DJI de 100W y MacBook Pro",
+      "category": "Estación Portátil 288 Wh",
+      "flightTime": "Recarga 10–11 baterías Mini o 4–5 de Air 3S",
+      "cameraSpec": "Doble USB-C de 140W + 1× USB-C 15W + toma AC 300W",
+      "rangeSpec": "Formato vertical compacto con correa de hombro opcional",
+      "weightClass": "4,10 kg",
+      "priceRange": "279 € – 319 €",
+      "keySpecs": [
+        "Dos puertos USB-C PD 3.1 de hasta 140W cada uno",
+        "Luz LED ambiental retráctil integrada en la parte superior",
+        "Batería LiFePO4 de 3.000 ciclos y recarga en 68 minutos",
+        "Diseño vertical que ocupa menos superficie en el maletero"
+      ],
+      "pros": [
+        "Potencia USB-C superior (140W) para portátiles de edición y hubs rápidos",
+        "Excelente construcción y pantalla frontal muy legible bajo el sol"
+      ],
+      "cons": [
+        "Pesa 350 gramos más que la Jackery Explorer 300 Plus (4,1 kg)",
+        "Su formato vertical es menos estable sobre terreno irregular"
+      ],
+      "analysis": "La Anker SOLIX C300 iguala los 288 Wh de capacidad de la Jackery Explorer 300 Plus pero sube la apuesta en puertos de corriente continua con dos salidas USB-C de 140W. Si además de recargar baterías de dron en el campo necesitas alimentar un ordenador portátil exigente para hacer copias de seguridad y editar sobre la marcha, la Anker ofrece mayor margen de potencia USB-C a cambio de unos 350 gramos adicionales de peso.",
+      "queryES": "Anker SOLIX C300",
+      "queryUS": "Anker SOLIX C300"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cuántas Baterías de Dron Puedes Cargar Realmente con 288 Wh",
+      "level": 2,
+      "paragraphs": [
+        "Al calcular la autonomía real de una estación de energía portátil nunca debes dividir su capacidad nominal (288 Wh) directamente entre los vatios-hora de la batería de tu dron, porque siempre existen pérdidas térmicas y de conversión de voltaje. Si cargas por el puerto USB-C en corriente continua (DC-DC), la eficiencia ronda el 85%–88%, obteniendo unos 245 Wh útiles.",
+        "En cambio, si conectas el cargador de pared de 230V al enchufe AC de la estación, el inversor interno convierte corriente continua a alterna y el cargador del dron la vuelve a convertir a continua, cayendo la eficiencia al 72%–75% (unos 210 Wh útiles). Por eso siempre recomendamos conectar el hub de carga del dron directamente a los puertos USB-C PD de 100W de la Jackery."
+      ],
+      "table": {
+        "caption": "Estimación real de recargas completas con la Jackery Explorer 300 Plus (vía USB-C PD)",
+        "headers": [
+          "Modelo de dron",
+          "Capacidad batería (Wh)",
+          "Recargas completas estimadas",
+          "Tiempo por batería (hub 65W/100W)"
+        ],
+        "rows": [
+          [
+            "DJI Mini 4 Pro / Mini 3 (estándar)",
+            "18,1 Wh",
+            "11 – 12 baterías",
+            "45 – 55 minutos"
+          ],
+          [
+            "DJI Avata 2",
+            "31,7 Wh",
+            "6 – 7 baterías",
+            "45 minutos"
+          ],
+          [
+            "DJI Air 3S / Air 3",
+            "62,6 Wh",
+            "3,5 – 4 baterías",
+            "60 minutos"
+          ],
+          [
+            "DJI Mavic 3 Pro",
+            "77 Wh",
+            "3 baterías",
+            "70 – 80 minutos"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Química LiFePO4 y Seguridad Térmica en Vehículos",
+      "level": 2,
+      "paragraphs": [
+        "La principal evolución de la serie Plus de Jackery frente a la antigua Explorer 300 clásica es la adopción de celdas de fosfato de hierro y litio (LiFePO4). Además de multiplicar por seis la vida útil (de 500 a 3.000 ciclos conservando el 80% de capacidad), esta química es mucho más estable ante temperaturas elevadas y no sufre embalamiento térmico con la misma facilidad que las baterías NMC.",
+        "Esto aporta tranquilidad cuando dejas la estación en el coche mientras realizas una ruta de senderismo o cuando recargas baterías de dron en climas cálidos."
+      ],
+      "bullets": [
+        "Soporta descarga segura entre -10 °C y 40 °C.",
+        "Mantiene su carga en almacenamiento durante meses con mínima autodescarga.",
+        "Sistema BMS integrado que corta la salida ante cortocircuitos en cables dañados."
+      ]
+    },
+    {
+      "heading": "Carga Solar, Toma de Mechero y Velocidad en Campo",
+      "level": 2,
+      "paragraphs": [
+        "Durante viajes de varios días en furgoneta camper o acampada, la Jackery Explorer 300 Plus puede reponerse de tres maneras: en cualquier enchufe doméstico en 2 horas, conectada a la toma de 12V del coche mientras conduces entre localizaciones (unas 5,5 horas de 0 a 100%) o mediante un panel solar plegable de 40W o 100W a través de su entrada DC8020 con adaptador USB-C.",
+        "Además, admite carga pasante (pass-through), lo que te permite cargar las baterías de tu dron o la emisora DJI RC 2 mientras la propia estación recibe energía del coche o del panel solar."
+      ],
+      "callout": {
+        "label": "Usa cables USB-C certificados para 100W (5A)",
+        "text": "Para aprovechar los 100W del puerto USB-C PD de la Jackery con el cargador DJI 100W o el hub del Air 3S/Mavic 3, asegúrate de utilizar un cable USB-C con chip E-Marker certificado para 100W. Los cables de móvil estándar están limitados a 60W (3A)."
+      }
+    },
+    {
+      "heading": "Portabilidad Real y Uso con Baterías FPV (LiPo)",
+      "level": 2,
+      "paragraphs": [
+        "Con 3,75 kg y unas dimensiones de 23 × 15,5 × 16,7 cm, entra sin problemas en el suelo detrás del asiento del copiloto o dentro de una mochila amplia para acercarla a la zona de despegue. Su asa superior se pliega completamente al ras de la carcasa para poder apilar maletines rígidos encima.",
+        "Si vuelas drones FPV artesanales con cargadores inteligentes tipo ToolkitRC M6D o ISDT Q6 Nano que funcionan con entrada XT60 de corriente continua, puedes conectarlos al puerto de mechero 12V (hasta 120W) o mediante un adaptador USB-C PD a XT60 de 20V/5A para cargar paquetes LiPo 4S y 6S en pleno campo."
+      ]
+    },
+    {
+      "heading": "Limitaciones a Tener en Cuenta Antes de Comprar",
+      "level": 2,
+      "paragraphs": [
+        "La Jackery Explorer 300 Plus no es una estación para alimentar equipos industriales de cine de más de 300W continuos (como cargadores de drones agrícolas de 1.200W o focos LED de alta potencia), ni sustituye a una powerbank de bolsillo si planeas viajar en avión, ya que sus 288 Wh superan el límite legal aeronáutico de 100 Wh (y 160 Wh con permiso).",
+        "Para desplazamientos en coche, escapadas de fin de semana y rodajes de drones de consumo o prosumer (Mini, Avata, Air, Mavic), ofrece el equilibrio más práctico entre peso manejable, silencio y autonomía."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de Compra: Jackery 300 Plus vs EcoFlow RIVER 2 y Anker C300",
+    "paragraphs": [
+      "Elige la Jackery Explorer 300 Plus si buscas la estación más equilibrada, silenciosa y duradera en su tamaño para recargar hubs DJI por USB-C a 100W sin ruido de ventiladores y con la fiabilidad térmica de celdas LiFePO4.",
+      "Si tu presupuesto es más ajustado y vuelas drones pequeños tipo Mini que no pasan de 60W de carga, la EcoFlow RIVER 2 te ahorrará unos euros y se recarga en 60 minutos en casa; si editas con portátil potente en campo, la Anker SOLIX C300 añade salidas USB-C de 140W."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo cargar simultáneamente el hub de baterías del dron y la emisora DJI RC 2?",
+      "answer": "Sí. La Jackery Explorer 300 Plus cuenta con dos puertos USB-C, un puerto USB-A de 15W y una toma de corriente alterna AC. Puedes conectar el hub del dron a un USB-C de alta potencia y la emisora DJI RC 2 al otro puerto USB-C o al USB-A sin problema."
+    },
+    {
+      "question": "¿Se puede llevar la Jackery Explorer 300 Plus en un avión?",
+      "answer": "No. Las aerolíneas prohíben transportar baterías de litio que superen los 100 Wh (o 160 Wh con autorización expresa). Al tener 288 Wh, esta estación está destinada exclusivamente a transporte en coche, furgoneta, tren o barco."
+    },
+    {
+      "question": "¿Es mejor cargar el hub del dron por USB-C o por el enchufe normal AC?",
+      "answer": "Siempre es mejor usar el puerto USB-C PD directamente con un cable USB-C a USB-C de 100W. Evitas encender el inversor AC de la estación, ahorrando alrededor de un 15% de energía y eliminando el ruido del ventilador."
+    },
+    {
+      "question": "¿Cuántas baterías de DJI Air 3S o Mavic 3 carga con una sola carga completa?",
+      "answer": "Con sus 288 Wh nominales (unos 245 Wh útiles vía USB-C), permite recargar entre 3,5 y 4 baterías de DJI Air 3S (62,6 Wh cada una) o aproximadamente 3 baterías completas de DJI Mavic 3 Pro (77 Wh)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baterias-cargadores-hubs-drones",
+    "bateria-inteligente-dji-mini-4-pro-mini-3",
+    "centro-carga-bidireccional-dji-mini-4-pro",
+    "mejores-estaciones-energia-bolsas-lipo-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

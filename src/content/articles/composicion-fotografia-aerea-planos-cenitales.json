@@ -1,0 +1,212 @@
+{
+  "id": 82,
+  "slug": "composicion-fotografia-aerea-planos-cenitales",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-optica-tarjetas-sd",
+  "title": "Composición en Fotografía Aérea: Planos Cenitales Top-Down, Líneas Guía y Escala",
+  "metaDescription": "Guía práctica en español sobre composicion fotografia aerea consejos: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "composicion fotografia aerea consejos",
+  "secondaryKeywords": [
+    "dji air 3s",
+    "dji mini 4 pro",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre composicion fotografia aerea consejos para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Air 3S",
+    "DJI Mini 4 Pro"
+  ],
+  "droneSpecBadge": {
+    "category": "Técnica Fotográfica Aérea",
+    "weight": "Ángulos clave: -90° (Cenital), -45° (Oblicuo), 0°",
+    "camera": "Disparo RAW (DNG) + Cuadrícula de Tercios / Diagonal",
+    "flightTime": "Hora dorada y luz lateral para revelar relieve",
+    "regulationAlert": "Respeta siempre la altura máxima legal de 120 m AGL al buscar planos cenitales amplios."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "wordCount": 950,
+  "readTime": "5 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La composición en fotografía aérea se distingue de la terrestre porque elimina la línea del horizonte en los planos cenitales (-90°), transformando paisajes en geometrías abstractas. Para lograr imágenes impactantes, busca líneas guía diagonales (carreteras, ríos, espigones), introduce un elemento de escala humana o vehículo, aprovecha las sombras largas de primera y última hora del día para dar volumen y dispara siempre en formato RAW.",
+  "comparisonTable": {
+    "caption": "Guía de ángulos de gimbal y recursos compositivos en fotografía con dron",
+    "headers": [
+      "Tipo de Plano",
+      "Ángulo del Gimbal",
+      "Mejor Sujeto / Escenario",
+      "Recurso Compositivo Clave"
+    ],
+    "rows": [
+      [
+        "Cenital (Top-Down)",
+        "-90° exactos (vertical al suelo)",
+        "Carreteras, bosques, playas, rotondas, salinas",
+        "Simetría, patrones repetitivos y contraste de colores"
+      ],
+      [
+        "Oblicuo Alto",
+        "-30° a -60°",
+        "Edificios, acantilados, pueblos, puertos",
+        "Líneas guía hacia el punto de interés + horizonte alto"
+      ],
+      [
+        "Horizonte Bajo / Panorámico",
+        "0° a -15°",
+        "Montañas, atardeceres, nubes bajas",
+        "Capas de profundidad (primer plano, medio y fondo)"
+      ],
+      [
+        "Teleobjetivo Aéreo (70 mm)",
+        "-10° a -45°",
+        "Arquitectura, fauna lejana, picos nevados",
+        "Compresión de perspectiva y aislamiento de sujetos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Air 3S",
+      "badge": "Doble Focal (24 mm + 70 mm) Creativa",
+      "bestFor": "Fotógrafos aéreos que buscan compresión de planos con teleobjetivo 3x sin acercarse demasiado",
+      "category": "Dron Fotográfico Clase C1",
+      "flightTime": "45 min nominales",
+      "cameraSpec": "Principal 1\" CMOS (24mm) + Tele 1/1.3\" (70mm) 48/50MP",
+      "rangeSpec": "DJI O4 + Sensor LiDAR frontal",
+      "weightClass": "724 g (C1)",
+      "priceRange": "1.099 € / 1.099 $",
+      "keySpecs": [
+        "Sensor principal de 1 pulgada con hasta 14 pasos de rango dinámico en RAW",
+        "Teleobjetivo medio de 70 mm (3x) ideal para comprimir carreteras sinuosas y montañas",
+        "Modo Panorámica libre (Free Panorama) que cose imágenes de altísima resolución"
+      ],
+      "pros": [
+        "La doble focal permite variar la composición sin mover el dron de posición",
+        "Rango dinámico superior en contraluces de amanecer y atardecer"
+      ],
+      "cons": [
+        "Requiere formación A1/A3 y Remote ID por pesar 724 g"
+      ],
+      "analysis": "El DJI Air 3S amplía enormemente las posibilidades compositivas gracias a su segunda cámara de 70 mm. Mientras un gran angular de 24 mm tiende a hacer pequeños los elementos del fondo, el teleobjetivo 3x aplana la perspectiva y acerca las cumbres montañosas detrás de un coche o una casa, creando encuadres imposibles con un dron de lente única.",
+      "queryES": "DJI Air 3S",
+      "queryUS": "DJI Air 3S"
+    },
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "Mejor Dron Sub-250g para Foto Vertical",
+      "bestFor": "Viajeros que buscan RAW de 48 MP y disparo vertical real por debajo de 249 g",
+      "category": "Dron Ultraligero C0",
+      "flightTime": "34 min nominales",
+      "cameraSpec": "1/1.3\" CMOS · f/1.7 · 12/48 MP RAW · Vertical Real",
+      "rangeSpec": "DJI O4 (10 km CE / 20 km FCC)",
+      "weightClass": "249 g (C0)",
+      "priceRange": "759 € / 759 $",
+      "keySpecs": [
+        "Gimbal físico que rota 90° para encuadres verticales sin recorte",
+        "Horquillado automático de exposición (AEB de 3 o 5 tomas) para alto contraste",
+        "Detección omnidireccional para encuadrar cerca de copas de árboles o rocas"
+      ],
+      "pros": [
+        "Formato vertical nativo perfecto para portadas y redes sociales",
+        "Peso sub-250 g para viajar por todo el mundo con mínimas trabas"
+      ],
+      "cons": [
+        "Lente fija de 24 mm sin teleobjetivo óptico"
+      ],
+      "analysis": "El DJI Mini 4 Pro es la herramienta más ágil para composición vertical y fotografía de viaje. Su capacidad de girar el sensor 90 grados permite aprovechar líneas guía verticales (como cascadas o caminos estrechos) a resolución completa, y su modo AEB de 5 fotos RAW resuelve cualquier contraste extremo entre cielo y tierra.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    }
+  ],
+  "sections": [
+    {
+      "id": "planos-cenitales-top-down-sin-horizonte",
+      "heading": "El Poder del Plano Cenital (-90°): Geometría y Abstracción",
+      "level": 2,
+      "paragraphs": [
+        "El plano cenital (top-down), inclinando la cámara exactamente a -90 grados perpendicular al suelo, es la perspectiva exclusiva del dron. Al eliminar el cielo y la línea del horizonte, el espectador pierde la referencia espacial habitual y el paisaje se convierte en un lienzo de formas, texturas y colores.",
+        "Para que un cenital no resulte plano o confuso, busca contraste entre dos elementos opuestos: la espuma blanca del mar rompiendo sobre arena negra, una carretera asfaltada cruzando un bosque otoñal o parcelas agrícolas de distintos tonos. Activa la cuadrícula de líneas y la cruz central en DJI Fly para alinear ejes de simetría con precisión milimétrica."
+      ],
+      "bullets": [
+        "Evita cenitales a mediodía sobre terreno uniforme sin sombras; parecen mapas planos sin relieve.",
+        "Usa la rotación del dron (yaw) sobre su propio eje para colocar líneas principales en diagonal de esquina a esquina."
+      ]
+    },
+    {
+      "id": "lineas-guia-y-regla-de-tercios",
+      "heading": "Líneas Guía, Diagonales y Regla de los Tercios en Altura",
+      "level": 2,
+      "paragraphs": [
+        "Las líneas guía (leading lines) conducen la mirada del espectador a través de la fotografía. Desde el aire son especialmente eficaces los ríos serpenteantes, caminos de tierra, muros de piedra, vías férreas o muelles marítimos.",
+        "En lugar de centrar siempre el sujeto principal, sitúa el punto de interés en una de las cuatro intersecciones de la cuadrícula de tercios y haz que una línea diagonal nazca en el borde inferior del encuadre hasta morir en ese sujeto."
+      ]
+    },
+    {
+      "id": "importancia-de-la-escala-humana",
+      "heading": "La Escala: Cómo Hacer Que un Paisaje Parezca Gigantesco",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy habitual al empezar a fotografiar desde 100 metros de altura es perder la noción de tamaño: una cascada enorme o un acantilado pueden parecer rocas diminutas si no hay ningún referente conocido en el encuadre.",
+        "Incluir una referencia de escala —una persona caminando por la arena, un coche solitario en una curva, una barca pequeña o una cabaña— permite al cerebro calibrar al instante la inmensidad del entorno y multiplica el impacto narrativo de la foto."
+      ],
+      "callout": {
+        "type": "tip",
+        "label": "Truco de sombras largas",
+        "text": "En playas o desiertos al amanecer, una persona apenas ocupa unos píxeles en un plano cenital, pero su sombra alargada proyectada sobre el suelo crea una silueta gráfica espectacular."
+      }
+    },
+    {
+      "id": "luz-lateral-y-altura-de-vuelo",
+      "heading": "Luz Lateral vs Mediodía y la Regla de No Subir Siempre al Máximo",
+      "level": 2,
+      "paragraphs": [
+        "Muchos principiantes despegan y suben automáticamente hasta los 120 metros legales pensando que más alto significa mejor foto. Sin embargo, entre los 25 y 60 metros de altura es donde suelen lograrse las composiciones más equilibradas, conservando detalle en las texturas del primer plano y separación entre capas.",
+        "Respecto a la iluminación, la hora dorada (primera hora tras el alba y última antes del ocaso) proyecta luz rasante lateral que esculpe el relieve de dunas, tejados y montañas, algo imposible bajo la luz cenital dura de las dos de la tarde."
+      ]
+    },
+    {
+      "id": "ajustes-camara-raw-aeb-y-panoramicas",
+      "heading": "Ajustes Técnicos Imprescindibles: RAW, Horquillado AEB y Panorámicas",
+      "level": 2,
+      "paragraphs": [
+        "Configura siempre el formato de fotografía en 'RAW' o 'JPEG + RAW' en tu app de vuelo. Los archivos DNG conservan toda la información de luces y sombras para rescatar un cielo quemado sin destruir los colores en Lightroom.",
+        "Cuando dispares hacia el sol (contraluz), activa el modo AEB (Auto Exposure Bracketing) de 3 o 5 disparos: el dron capturará varias exposiciones seguidas en menos de un segundo que luego podrás fusionar en un HDR limpio y natural."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen Práctico para Mejorar Tus Fotos en el Próximo Vuelo",
+    "paragraphs": [
+      "Activa la cuadrícula de tercios y el histograma en pantalla, dispara en RAW durante la primera o última hora de luz, alterna planos oblicuos a 40 metros de altura con cenitales exactos a -90 grados y busca siempre un elemento de escala o una línea guía diagonal."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor disparar en 12 MP o 48 MP en drones DJI?",
+      "answer": "Para luz baja, amaneceres o escenas con mucho contraste, dispara en 12 MP RAW (aprovecha la agrupación de píxeles con menos ruido y mejor rango dinámico). Reserva los 48 MP exclusivamente para días muy soleados si vas a imprimir a gran tamaño o recortar mucho."
+    },
+    {
+      "question": "¿Se necesita filtro ND para hacer fotografías aéreas?",
+      "answer": "No es obligatorio para fotografía fija diurna (a diferencia del vídeo). Solo necesitarás un filtro ND intenso (ND64 o ND1000) si quieres hacer fotos de larga exposición para sedar el agua del mar o estelas de coches de noche, o un polarizador (CPL) para quitar reflejos del agua."
+    },
+    {
+      "question": "¿Cómo se consigue el efecto 'Inception' o panorama esférico 360°?",
+      "answer": "La mayoría de drones DJI actuales incluyen modos automáticos de Panorámica (Esfera, 180°, Gran Angular). El dron gira y dispara entre 9 y 26 fotos solo; luego puedes exportarlas en formato Tiny Planet desde la propia app o unir los RAW en Lightroom."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-nd-polarizados-drones",
+    "mejores-tarjetas-microsd-drones-4k",
+    "filtros-freewell-drones-dji",
+    "filtros-kf-concept-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "id": 327,
+  "slug": "betafpv-cetus-pro-vs-cetus-x",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "drones-fpv-inmersivos",
+  "title": "BetaFPV Cetus Pro vs Cetus X: ¿Con Qué Kit Empezar en FPV?",
+  "metaDescription": "Comparativa directa BetaFPV Cetus Pro vs BetaFPV Cetus X: tabla de autonomía, cámara 4K, alcance, normativa y cuál comprar en Amazon.",
+  "primaryKeyword": "betafpv cetus pro vs cetus x",
+  "secondaryKeywords": [
+    "betafpv cetus pro",
+    "betafpv cetus x",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en betafpv cetus pro vs cetus x con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "BetaFPV Cetus Pro",
+    "BetaFPV Cetus X"
+  ],
+  "droneSpecBadge": {
+    "category": "Kits FPV RTF · Whoop Brushless",
+    "weight": "45 g (Cetus Pro) vs 55 g (Cetus X)",
+    "camera": "Analógica 800TVL vs Caddx/M04 1200TVL (sin 4K nativo)",
+    "flightTime": "4–5 minutos reales con baterías LiPo 1S",
+    "regulationAlert": "Ambos pesan menos de 250 g; en vuelo FPV con gafas es obligatorio contar con un observador visual (VLOS)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-23",
+  "publishedAt": "2027-04-23",
+  "updatedAt": "2027-04-23",
+  "wordCount": 1245,
+  "readTime": "6 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El BetaFPV Cetus Pro es el mejor kit para empezar desde cero en interiores gracias a su sensor de altitud y frenado de emergencia, mientras que el BetaFPV Cetus X es claramente superior si ya practicaste en simulador y quieres potencia 2S, transmisión ExpressLRS y vuelo freestyle en exteriores. La emisora LiteRadio 3 del Cetus X también ofrece mayor compatibilidad futura.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: BetaFPV Cetus Pro vs BetaFPV Cetus X",
+    "headers": [
+      "Especificación",
+      "BetaFPV Cetus Pro",
+      "BetaFPV Cetus X"
+    ],
+    "rows": [
+      [
+        "Peso sin batería",
+        "33,19 g (45 g con 1S 450mAh)",
+        "55 g (aprox. 79 g con 2× 1S 450mAh)"
+      ],
+      [
+        "Motores",
+        "1102 18000KV Brushless (1S)",
+        "1103 11000KV Brushless (2S)"
+      ],
+      [
+        "Protocolo de radio",
+        "FrSky D8 (LiteRadio 2 SE)",
+        "ExpressLRS 2.4 GHz (LiteRadio 3)"
+      ],
+      [
+        "Transmisor de vídeo (VTX)",
+        "25 mW fijo (800TVL)",
+        "M04 25–400 mW ajustable (1200TVL)"
+      ],
+      [
+        "Asistencia de vuelo",
+        "Barómetro + Flujo óptico (Modo Tortuga)",
+        "Betaflight puro (sin sensor de altura)"
+      ],
+      [
+        "Gafas incluidas",
+        "VR02 FPV Goggles",
+        "VR03 FPV Goggles (con ranura DVR microSD)"
+      ],
+      [
+        "Precio aproximado en Amazon",
+        "210 € – 245 €",
+        "260 € – 310 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BetaFPV Cetus Pro",
+      "badge": "Ideal para Primer Contacto en Interiores",
+      "bestFor": "Pilotos sin experiencia previa que buscan aprender en casa con ayudas de mantenimiento de altura",
+      "category": "Kit FPV RTF 1S",
+      "flightTime": "4 a 5 minutos por batería BT2.0 1S 450 mAh",
+      "cameraSpec": "Cámara analógica C02 (800TVL) + VTX 25 mW",
+      "rangeSpec": "80 a 150 metros en campo abierto (protocolo FrSky D8)",
+      "weightClass": "45 g en orden de vuelo",
+      "priceRange": "210 € – 245 €",
+      "keySpecs": [
+        "Triple modo de vuelo: Normal (con auto-altura), Sport y Manual (Acro)",
+        "Función de aterrizaje de emergencia automática ante colisión o pérdida de control",
+        "Chasis whoop PA12 flexible con conductos protectores de 360°",
+        "Incluye emisora LiteRadio 2 SE, gafas VR02, 3 baterías y cargador USB",
+        "Modo Tortuga para voltear el dron tras caer boca abajo sin levantarse"
+      ],
+      "pros": [
+        "El sensor óptico y barómetro permiten mantener la altura automáticamente en modo Normal",
+        "Muy dócil y seguro para volar dentro de un salón o garaje",
+        "Precio más contenido e incluye todo lo necesario en un maletín"
+      ],
+      "cons": [
+        "Potencia 1S limitada para días con brisa en exteriores",
+        "Las gafas VR02 no graban vídeo (sin DVR) y el VTX de 25 mW tiene poco alcance"
+      ],
+      "analysis": "El BetaFPV Cetus Pro está diseñado específicamente para eliminar la frustración de los primeros diez vuelos en FPV. Su gran baza frente a otros whoops es la incorporación de un sensor de flujo óptico y barómetro que activan el mantenimiento de altitud en el modo Normal: si sueltas el stick del gas en el centro, el dron flota a una altura constante mientras practicas los giros con las gafas puestas. Además, sus motores brushless 1102 en configuración 1S son lo bastante suaves para no romper objetos en interiores, permitiendo pasar progresivamente al modo Sport y al modo Manual (Acro) cuando ya dominas las trazadas.",
+      "queryES": "BetaFPV Cetus Pro kit",
+      "queryUS": "BetaFPV Cetus Pro FPV kit"
+    },
+    {
+      "name": "BetaFPV Cetus X",
+      "badge": "Mejor Potencia 2S, Alcance ELRS y DVR",
+      "bestFor": "Quienes ya practican en simulador y quieren volar en parques, hacer freestyle ligero y grabar sus vuelos",
+      "category": "Kit FPV RTF 2S",
+      "flightTime": "4 a 5 minutos por par de baterías 1S (en serie 2S)",
+      "cameraSpec": "Cámara C04 (1200TVL) + VTX M04 ajustable de 25 a 400 mW",
+      "rangeSpec": "Más de 600 metros reales gracias a ExpressLRS 2.4 GHz",
+      "weightClass": "79 g en orden de vuelo",
+      "priceRange": "260 € – 310 €",
+      "keySpecs": [
+        "Propulsión 2S con motores 1103 11000KV para maniobras rápidas y recuperación ante caídas",
+        "Controladora compatible con Betaflight (disponible en versión Betaflight o Cetus FC)",
+        "Emisora LiteRadio 3 con protocolo ExpressLRS 2.4 GHz y puerto USB para simuladores",
+        "Gafas VR03 con antena externa mejorada y ranura microSD para grabar vídeo DVR",
+        "Incluye 4 baterías 1S 450 mAh BT2.0 (2 pares para vuelo 2S) y maletín"
+      ],
+      "pros": [
+        "Salto enorme en potencia, respuesta y resistencia al viento en exteriores",
+        "Protocolo ExpressLRS y emisora LiteRadio 3 aprovechables con futuros drones FPV",
+        "Las gafas VR03 permiten grabar tus vuelos en tarjeta microSD (DVR)"
+      ],
+      "cons": [
+        "Demasiado rápido y nervioso para pasillos estrechos si eres principiante absoluto",
+        "La versión con firmware Betaflight carece de mantenimiento automático de altura"
+      ],
+      "analysis": "El BetaFPV Cetus X sube de categoría en todos los apartados críticos del vuelo FPV. Al trabajar con dos baterías 1S en serie (2S), sus motores 1103 entregan el empuje necesario para realizar flips, rolls y vuelos rasantes en parques incluso con algo de brisa. También corrige las dos grandes carencias del Cetus Pro: sustituye el antiguo protocolo FrSky por ExpressLRS 2.4 GHz —el estándar actual de largo alcance y baja latencia— y actualiza las gafas a las VR03, que por fin integran grabador DVR en microSD y un VTX capaz de emitir hasta 400 mW.",
+      "queryES": "BetaFPV Cetus X kit",
+      "queryUS": "BetaFPV Cetus X FPV kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-1s-vs-2s",
+      "level": 2,
+      "heading": "Propulsión 1S vs 2S: Interior Relajado frente a Freestyle en Parque",
+      "paragraphs": [
+        "La diferencia más palpable nada más armar los motores está en el voltaje de trabajo. El Cetus Pro funciona con una única celda LiPo (1S, 3,8V nominales en LiHV), lo que produce una entrega de potencia lineal y controlable dentro de casa. En un salón o cochera, un exceso de gas no estampa el dron contra el techo con violencia.",
+        "El Cetus X conecta dos baterías 1S en serie para operar a 2S (7,6V). Ese doble voltaje transforma por completo la relación peso-empuje: el dron acelera con nervio, frena en seco al salir de un picado y puede volar en exteriores abiertos sin ser arrastrado por una brisa moderada. A cambio, en habitaciones pequeñas resulta demasiado rápido para manos inexpertas."
+      ],
+      "bullets": [
+        "Cetus Pro (1S): menor inercia, ideal para circuitos caseros entre sillas y puertas.",
+        "Cetus X (2S): mayor margen de recuperación tras acrobacias (split-S, power loops) en campo abierto."
+      ]
+    },
+    {
+      "id": "protocolos-frsky-vs-elrs",
+      "level": 2,
+      "heading": "FrSky D8 vs ExpressLRS (ELRS) y la Vida Útil de tu Emisora",
+      "paragraphs": [
+        "Al comprar un kit Ready-To-Fly (RTF), conviene mirar más allá del dron y evaluar qué podrás reutilizar cuando quieras dar el salto a un cinewhoop o un dron de 3 a 5 pulgadas. El Cetus Pro incluye la emisora LiteRadio 2 SE bajo protocolo FrSky D8, un estándar fiable a corta distancia pero ya superado en el mundo FPV moderno.",
+        "Por su parte, el Cetus X incorpora la LiteRadio 3 equipada con ExpressLRS (ELRS) a 2.4 GHz. ELRS ofrece una tasa de refresco superior, menor latencia en los sticks y un alcance que multiplica varias veces el del FrSky D8. Además, ambas emisoras se conectan por USB-C al ordenador para entrenar en simuladores como Liftoff, Velocidrone o Uncrashed sin gastar baterías."
+      ],
+      "callout": {
+        "type": "tip",
+        "label": "Recomendación antes del Primer Vuelo",
+        "text": "Dedica al menos 4 o 5 horas en un simulador de PC usando la emisora del kit antes de activar el modo Manual (Acro) en el mundo real. Ahorrarás hélices, chasis y frustraciones."
+      }
+    },
+    {
+      "id": "gafas-vr02-vs-vr03-dvr",
+      "level": 2,
+      "heading": "Gafas VR02 vs VR03 y Potencia de Transmisión de Vídeo",
+      "paragraphs": [
+        "Ninguno de estos dos kits graba vídeo en 4K; ambos utilizan transmisión analógica estándar de baja latencia pensada para entrenar reflejos. Sin embargo, el sistema de vídeo del Cetus X marca una diferencia práctica importante: su transmisor VTX M04 puede configurarse de 25 mW hasta 400 mW, atravesando mejor árboles o esquinas sin llenar la pantalla de nieve.",
+        "Además, las gafas VR03 del Cetus X incluyen ranura para tarjeta microSD (DVR) para guardar la señal analógica tal y como la ves en vuelo. Revisar esas grabaciones es muy útil para analizar errores de trazada o localizar el dron si cae entre hierba alta."
+      ],
+      "table": {
+        "caption": "Comparativa del sistema de vídeo y gafas FPV",
+        "headers": [
+          "Elemento",
+          "Kit Cetus Pro (VR02)",
+          "Kit Cetus X (VR03)"
+        ],
+        "rows": [
+          [
+            "Resolución de cámara",
+            "800TVL (Sensor C02)",
+            "1200TVL (Sensor C04)"
+          ],
+          [
+            "Potencia VTX",
+            "25 mW fija",
+            "25 / 100 / 200 / 400 mW"
+          ],
+          [
+            "Grabación DVR en gafas",
+            "No disponible",
+            "Sí (microSD hasta 128 GB)"
+          ],
+          [
+            "Antena",
+            "Integrada interna",
+            "Externa SMA reemplazable"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "firmware-cetus-vs-betaflight",
+      "level": 2,
+      "heading": "Asistencia de Altura vs Firmware Betaflight Puro",
+      "paragraphs": [
+        "Al buscar el BetaFPV Cetus X en Amazon conviene fijarse en qué versión del controlador de vuelo (FC) estás comprando: existe la variante con firmware Cetus (que conserva ayudas de mantenimiento de altura) y la variante con firmware Betaflight (el estándar profesional de código abierto).",
+        "El Cetus Pro viene de serie con las ayudas activadas, lo que facilita muchísimo el estacionario inicial. La versión Betaflight del Cetus X elimina la asistencia barométrica, pero te da acceso completo al configurador Betaflight en PC para ajustar curvas PID, rates de giro, filtros y osd personalizado, preparándote para cualquier dron FPV avanzado."
+      ],
+      "callout": {
+        "type": "warning",
+        "label": "Normativa para Vuelo con Gafas FPV",
+        "text": "Tanto en España (AESA/EASA) como en Latinoamérica, volar con gafas FPV que bloquean la visión directa exige ir acompañado de un observador visual a tu lado que mantenga el dron a la vista (VLOS) en todo momento."
+      }
+    },
+    {
+      "id": "mantenimiento-baterias-bt2",
+      "level": 2,
+      "heading": "Baterías BT2.0, Repuestos y Durabilidad del Chasis",
+      "paragraphs": [
+        "BetaFPV acierta en ambos kits utilizando conectores BT2.0 en lugar del antiguo PH2.0, reduciendo la caída de tensión (voltage sag) bajo aceleraciones fuertes. El chasis de nailon PA12 soporta decenas de golpes contra paredes o césped, aunque siempre es recomendable tener a mano un juego extra de hélices de 40 mm y un par de baterías adicionales.",
+        "Ten en cuenta que las baterías LiHV 1S de 450 mAh pierden capacidad si se dejan cargadas al 100% (4,35V) durante semanas. Al terminar tu sesión de vuelo, déjalas en voltaje de almacenamiento (~3,85V) para duplicar su vida útil."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto Final: ¿BetaFPV Cetus Pro o Cetus X?",
+    "paragraphs": [
+      "Compra el BetaFPV Cetus Pro si nunca has tocado un mando FPV, quieres volar principalmente dentro de casa o en un jardín pequeño, y valoras tener un botón de aterrizaje de emergencia y mantenimiento automático de altura mientras tu cerebro se acostumbra a la vista en primera persona.",
+      "Elige el BetaFPV Cetus X (preferiblemente versión Betaflight + ELRS) si ya has dedicado unas horas al simulador, planeas volar en parques amplios y quieres un equipo con potencia 2S, grabación DVR en las gafas y una emisora ExpressLRS que te servirá cuando compres tu segundo dron FPV."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El BetaFPV Cetus X o el Cetus Pro graban vídeo en 4K?",
+      "answer": "No. Ambos kits son drones FPV analógicos de entrenamiento centrados en la baja latencia de vuelo. El Cetus X permite grabar la señal analógica estándar en una tarjeta microSD dentro de las gafas VR03 (DVR), mientras que el Cetus Pro ni siquiera incluye grabador DVR."
+    },
+    {
+      "question": "¿Se pueden usar las emisoras del Cetus Pro o Cetus X en un simulador de PC?",
+      "answer": "Sí. Tanto la LiteRadio 2 SE del Cetus Pro como la LiteRadio 3 del Cetus X disponen de puerto USB-C compatible con PC y Mac para usarse como joystick en simuladores FPV como Liftoff, Tryp FPV o Velocidrone."
+    },
+    {
+      "question": "¿Cuánto dura realmente la batería de estos drones FPV?",
+      "answer": "Los microdrones whoop FPV tienen autonomías cortas comparadas con drones de fotografía: espera entre 4 y 5 minutos por vuelo. Por eso el Cetus Pro trae 3 baterías y el Cetus X incluye 4 celdas 1S (equivalente a 2 vuelos en configuración 2S)."
+    },
+    {
+      "question": "¿Qué versión del BetaFPV Cetus X conviene comprar en Amazon?",
+      "answer": "La versión Betaflight con protocolo ExpressLRS (ELRS 2.4 GHz) es la más recomendable a medio plazo, ya que ofrece mayor alcance, te enseña a usar el software estándar del sector FPV y te permite reutilizar la emisora LiteRadio 3 con drones más avanzados."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-avata-2-analisis-opiniones",
+    "mejores-drones-fpv-listos-para-volar",
+    "mejores-drones-betafpv",
+    "mejores-gafas-mandos-fpv-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

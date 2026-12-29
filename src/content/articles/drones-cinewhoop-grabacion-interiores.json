@@ -1,0 +1,288 @@
+{
+  "id": 255,
+  "slug": "drones-cinewhoop-grabacion-interiores",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "drones-fpv-inmersivos",
+  "title": "Mejores Drones Cinewhoop con Protectores para Planos Secuencia en Interiores",
+  "metaDescription": "Guía de drones cinewhoop grabacion interiores: comparamos DJI Avata 2 y GEPRC TinyGO 4K y los mejores modelos reales en Amazon España y USA/Latam con pros, contras y precios.",
+  "primaryKeyword": "drones cinewhoop grabacion interiores",
+  "secondaryKeywords": [
+    "dji avata 2",
+    "geprc tinygo 4k",
+    "dji flip",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en drones cinewhoop grabacion interiores con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "DJI Avata 2",
+    "GEPRC TinyGO 4K",
+    "DJI Flip",
+    "DJI Neo"
+  ],
+  "droneSpecBadge": {
+    "category": "Cinewhoop & Interiores · Protectores Integrales",
+    "weight": "135 g – 377 g (ductos protectores integrados)",
+    "camera": "Gran angular 4K/60fps estabilizado (RockSteady / Gyroflow)",
+    "flightTime": "6 – 31 min según batería LiPo o inteligente",
+    "regulationAlert": "En espacios interiores privados cerrados no aplica la normativa de espacio aéreo exterior, pero extrema la seguridad cerca de personas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "wordCount": 1310,
+  "readTime": "7 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor dron cinewhoop listo para volar en interiores profesionales es el DJI Avata 2 por su sensor de 1/1.3\" luminoso con poca luz, su transmisión O4 de baja latencia y su modo Tortuga para rebotar y seguir grabando. Si buscas algo aún más compacto y económico para pasillos estrechos, el DJI Neo (135 g) destaca en vuelos fáciles sin gafas, mientras que el GEPRC TinyGO 4K es ideal para iniciarse en FPV manual puro.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores drones cinewhoop con protectores en Amazon",
+    "headers": [
+      "Modelo",
+      "Tipo de vuelo",
+      "Cámara y sensor",
+      "Peso / Autonomía",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "DJI Avata 2",
+        "FPV inmersivo (Goggles 3)",
+        "1/1.3\" 4K/60fps HDR 155°",
+        "377 g / 23 min",
+        "999 € – 1.199 €"
+      ],
+      [
+        "GEPRC TinyGO 4K",
+        "FPV analógico manual (kit)",
+        "Caddx Loris 4K/60fps",
+        "~140 g / 6 min",
+        "310 € – 380 €"
+      ],
+      [
+        "DJI Flip",
+        "Híbrido plegable con aros",
+        "1/1.3\" 4K/60fps HDR",
+        "249 g / 31 min",
+        "439 € – 779 €"
+      ],
+      [
+        "DJI Neo",
+        "Ultracompacto / FPV / IA",
+        "1/2\" 4K/30fps RockSteady",
+        "135 g / 18 min",
+        "199 € – 349 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Avata 2",
+      "badge": "Estándar Profesional",
+      "bestFor": "Inmobiliarias, concesionarios, gimnasios y productoras que graban planos secuencia inmersivos en 4K",
+      "category": "Cinewhoop FPV Listo para Volar",
+      "flightTime": "23 min teóricos (16–18 min reales en interior)",
+      "cameraSpec": "Sensor 1/1.3\" CMOS, 4K/60fps HDR, campo visual 155°, D-Log M 10 bits",
+      "rangeSpec": "OcuSync O4 hasta 13 km FCC (penetración excelente tras paredes)",
+      "weightClass": "377 g (Clase C1)",
+      "priceRange": "999 € – 1.199 €",
+      "keySpecs": [
+        "Protectores de hélices integrados de perfil bajo mucho más silenciosos que el Avata original",
+        "Sensor grande 1/1.3\" con gran rendimiento en interiores poco iluminados",
+        "Estabilización RockSteady 3.0+ o grabación de datos giroscópicos para Gyroflow",
+        "Botón de frenado de emergencia y modo estacionario automático con el Motion 3",
+        "46 GB de memoria interna para no perder planos por olvido de microSD"
+      ],
+      "pros": [
+        "Calidad de imagen cinematográfica real en interiores sin ruido digital excesivo",
+        "La transmisión O4 atraviesa muros de hormigón mucho mejor que sistemas analógicos",
+        "Muy fácil de controlar con el RC Motion 3 incluso sin experiencia FPV previa"
+      ],
+      "cons": [
+        "Con 377 g genera bastante corriente de aire si vuelas cerca de papeles o cortinas",
+        "Su anchura de 212 mm exige algo más de cuidado en marcos de puerta estrechos que un TinyWhoop"
+      ],
+      "analysis": "El DJI Avata 2 domina las grabaciones de planos secuencia (one-take) en hoteles, oficinas, bodegas y concesionarios porque resuelve los dos puntos débiles de los cinewhoops tradicionales: la calidad de imagen en interiores oscuros y la autonomía. Su sensor de 1/1.3 pulgadas con perfil D-Log M de 10 bits captura sombras limpias sin obligarte a iluminar cada pasillo, mientras que los 16–18 minutos reales por batería permiten repetir la coreografía varias veces sin aterrizar cada tres minutos. Además, si prefieres volar en modo manual completo con el FPV Remote Controller 3, te da total libertad para atravesar huecos de escalera.",
+      "queryES": "DJI Avata 2 Fly More Combo",
+      "queryUS": "DJI Avata 2 Fly More Combo"
+    },
+    {
+      "name": "GEPRC TinyGO 4K",
+      "badge": "Mejor Kit FPV Manual Económico",
+      "bestFor": "Pilotos que quieren aprender vuelo Acro puro y grabar en 4K dentro de espacios muy reducidos",
+      "category": "TinyWhoop 4K RTF",
+      "flightTime": "5 – 6 min por juego de baterías 1S/2S",
+      "cameraSpec": "Cámara dual Caddx Loris 4K/60fps a bordo + enlace FPV analógico",
+      "rangeSpec": "Enlace analógico 5,8 GHz (ideal para interiores cercanos)",
+      "weightClass": "140 g con baterías",
+      "priceRange": "310 € – 380 €",
+      "keySpecs": [
+        "Kit completo Ready-to-Fly con dron, gafas FPV analógicas, emisora y cargador",
+        "Chasis de 79 mm de distancia entre ejes capaz de colarse por huecos diminutos",
+        "Protectores integrales muy elásticos que rebotan contra muebles sin dejar marcas",
+        "Graba vídeo 4K/60fps en tarjeta microSD integrada sin estática analógica",
+        "Permite practicar modo Acro manual sin riesgo de romper objetos valiosos"
+      ],
+      "pros": [
+        "Precio muy inferior al ecosistema DJI para empezar con gafas y mando real",
+        "Tamaño diminuto que cabe por el respaldo de una silla",
+        "Repuestos muy baratos si partes un aro tras un choque fuerte"
+      ],
+      "cons": [
+        "La imagen que ves en las gafas es analógica de baja resolución (el 4K se guarda en la SD)",
+        "Autonomía corta de unos 5 a 6 minutos que exige tener varias baterías"
+      ],
+      "analysis": "El GEPRC TinyGO 4K es la puerta de entrada clásica al mundo cinewhoop artesanal sin tener que soldar ni configurar Betaflight desde cero. A diferencia del Avata 2, su peso pluma y sus aros flexibles permiten volar cerca de personas o entre estanterías de cristal con un nivel de riesgo mínimo. Conviene tener claro su funcionamiento híbrido: mientras pilotas ves una señal analógica fluida en las gafas para no tener retardo, y la cámara Caddx a bordo graba simultáneamente el archivo 4K limpio en la tarjeta SD para estabilizarlo después en Gyroflow.",
+      "queryES": "GEPRC TinyGO 4K RTF kit",
+      "queryUS": "GEPRC TinyGO 4K RTF FPV kit"
+    },
+    {
+      "name": "DJI Flip",
+      "badge": "Mejor Híbrido con Aros",
+      "bestFor": "Creadores que combinan grabación en interiores con vuelos exteriores clásicos de cámara",
+      "category": "Dron Plegable con Protectores",
+      "flightTime": "31 min teóricos",
+      "cameraSpec": "Sensor 1/1.3\" CMOS, 4K/60fps HDR, gimbal mecánico 3 ejes",
+      "rangeSpec": "OcuSync O4 hasta 13 km FCC / 8 km CE",
+      "weightClass": "249 g (Clase C0)",
+      "priceRange": "439 € – 779 €",
+      "keySpecs": [
+        "Aros protectores integrales de fibra de carbono que se pliegan bajo el cuerpo",
+        "Estabilizador mecánico de 3 ejes para nivelar el horizonte en tomas lentas",
+        "Peso de 249 gramos válido para exteriores en Clase C0",
+        "Puede despegar de la palma de la mano y seguir sujetos sin mando",
+        "Calidad óptica idéntica a la del DJI Mini 4 Pro en formato horizontal"
+      ],
+      "pros": [
+        "Sirve tanto para recorrer una oficina con seguridad como para paisajes exteriores",
+        "Autonomía de hasta 31 minutos, inaudita en un dron con protectores integrados",
+        "Mucho más silencioso y dócil que un cinewhoop FPV"
+      ],
+      "cons": [
+        "No está pensado para acrobacias ni giros inclinados en modo Acro",
+        "Sus protectores plegables son más rígidos que los de un TinyWhoop ante golpes fuertes"
+      ],
+      "analysis": "El DJI Flip ocupa un espacio único entre un dron de cámara convencional y un cinewhoop. Al integrar protectores completos de fibra de carbono alrededor de sus cuatro rotores dentro de un cuerpo de 249 gramos, elimina el miedo a rozar una pared o una lámpara mientras grabas un recorrido inmobiliario tranquilo. A diferencia del Avata 2, monta un gimbal mecánico de 3 ejes que mantiene el horizonte perfectamente plano sin necesidad de gafas FPV, permitiéndote mirar la pantalla del mando DJI RC 2 y encuadrar con precisión milimétrica.",
+      "queryES": "DJI Flip dron",
+      "queryUS": "DJI Flip drone"
+    },
+    {
+      "name": "DJI Neo",
+      "badge": "Más Compacto y Barato",
+      "bestFor": "Creadores de contenido, eventos familiares y vuelos rápidos en espacios muy estrechos",
+      "category": "Micro Cinewhoop / Vlog",
+      "flightTime": "18 min teóricos (12–14 min reales)",
+      "cameraSpec": "Sensor 1/2\", 4K/30fps estabilización RockSteady / HorizonBalancing",
+      "rangeSpec": "Wi-Fi 50 m con móvil o hasta 10 km O4 con mando/gafas",
+      "weightClass": "135 g (Clase C0)",
+      "priceRange": "199 € – 349 €",
+      "keySpecs": [
+        "Peso pluma de 135 gramos con aros protectores completos de plástico resistente",
+        "Compatible con DJI Goggles 3 y RC Motion 3 para convertirlo en un micro cinewhoop FPV",
+        "Despegue y aterrizaje directo en la palma de la mano sin mando",
+        "22 GB de memoria interna de serie",
+        "Audio limpio mediante cancelación de ruido de hélices en la app DJI Fly"
+      ],
+      "pros": [
+        "Inofensivo para muebles y personas gracias a sus 135 gramos y aros cerrados",
+        "Precio de entrada de 199 € si ya tienes mando o gafas DJI compatibles",
+        "Cabe en un bolsillo grande y se despliega en cinco segundos"
+      ],
+      "cons": [
+        "Sensor pequeño de 1/2\" que genera grano en habitaciones mal iluminadas",
+        "El sonido de sus hélices pequeñas es agudo y algo estridente en salas con eco"
+      ],
+      "analysis": "El DJI Neo es el micro cinewhoop más versátil por debajo de los 200 euros. Aunque nació como dron de seguimiento automático para vlogs, al vincularlo con las DJI Goggles 3 y un mando RC Motion 3 o FPV Controller 3 se transforma en un diminuto cinewhoop digital de 135 gramos capaz de pasar por cualquier puerta o ventana abierta. Su limitación principal en interiores es el tamaño de su sensor de media pulgada: exige buena iluminación artificial para mantener el vídeo limpio de ruido, pero como herramienta para practicar recorridos estrechos sin miedo a romper nada no tiene rival en su rango de precio.",
+      "queryES": "DJI Neo dron",
+      "queryUS": "DJI Neo drone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-un-cinewhoop",
+      "heading": "Qué define a un dron cinewhoop para interiores",
+      "level": 2,
+      "paragraphs": [
+        "Un cinewhoop es un dron compacto cuyas hélices van rodeadas por conductos o aros protectores (ducts) diseñados para dos objetivos: proteger personas, paredes y mobiliario en caso de contacto, y canalizar el flujo de aire para ganar estabilidad a baja velocidad.",
+        "A diferencia de un dron convencional con brazos abiertos como un Mini 4K, si un cinewhoop roza el marco de una puerta, el aro absorbe el golpe y las palas siguen girando sin romperse ni dañar la pintura."
+      ],
+      "bullets": [
+        "Ductos cerrados: impiden que las palas toquen cortinas, cables o personas.",
+        "Lente gran angular: un campo de visión amplio (140°–155°) aumenta la sensación de velocidad incluso volando despacio.",
+        "Estabilización por giroscopio: RockSteady o Gyroflow eliminan el temblor manteniendo la fluidez dinámica."
+      ]
+    },
+    {
+      "id": "luz-interior-y-sensor",
+      "heading": "Por qué el tamaño del sensor importa más en interiores",
+      "level": 2,
+      "paragraphs": [
+        "En exteriores a pleno sol casi cualquier cámara 4K ofrece buena nitidez, pero dentro de un restaurante, un museo o una vivienda la cantidad de luz disponible se reduce drásticamente. Los sensores pequeños de 1/2 pulgada obligan a subir el ISO por encima de 1600, introduciendo ruido digital y pérdida de detalle en las sombras.",
+        "Por eso modelos como el DJI Avata 2 o el DJI Flip (ambos con sensor de 1/1.3\") marcan una diferencia abismal en planos secuencia comerciales: permiten mantener velocidades de obturación adecuadas (1/100 o 1/120 s) sin que la imagen parezca lavada."
+      ],
+      "callout": {
+        "label": "Cuidado con el parpadeo de luces LED",
+        "text": "Al grabar en interiores con luminarias fluorescentes o LED baratas, ajusta el obturador a múltiplos de la frecuencia eléctrica (1/50 s o 1/100 s en Europa de 50 Hz; 1/60 s o 1/120 s en América de 60 Hz) para evitar bandas oscuras parpadeantes."
+      }
+    },
+    {
+      "id": "motion-controller-vs-mando-dos-sticks",
+      "heading": "Controlador Motion vs mando tradicional de dos palancas",
+      "level": 2,
+      "paragraphs": [
+        "Si nunca has pilotado un dron FPV en simulador, el mando tipo joystick de una mano (DJI RC Motion 3) te permitirá realizar un recorrido fluido por una casa en tu primera tarde gracias al freno automático y al puntero en pantalla. Sin embargo, no permite volar de lado puro ni hacer giros inversos.",
+        "Para cine inmobiliario avanzado o persecuciones en naves industriales, los operadores experimentados prefieren el mando tradicional de dos palancas en modo Manual o Normal para controlar la guiñada y el alabeo de forma independiente."
+      ]
+    },
+    {
+      "id": "audio-y-privacidad-interiores",
+      "heading": "Ruido en salas cerradas y seguridad con personas",
+      "level": 2,
+      "paragraphs": [
+        "Ten en cuenta que los cinewhoops pequeños giran sus hélices a muchas revoluciones y generan un zumbido agudo que se amplifica en pasillos con eco. Nunca grabes sonido ambiente directamente desde el dron si hay voces; utiliza grabadoras externas o micrófonos inalámbricos en los actores y añade diseño sonoro en posproducción.",
+        "Aunque lleven protectores, las hélices siguen aspirando pelo largo y telas ligeras hacia arriba. Mantén siempre al menos un metro de margen lateral respecto a personas y evita volar justo por encima de cabezas."
+      ]
+    },
+    {
+      "id": "estabilizacion-gyroflow-vs-rocksteady",
+      "heading": "RockSteady integrado frente a posproducción en Gyroflow",
+      "level": 2,
+      "paragraphs": [
+        "Los drones DJI permiten activar RockSteady para obtener el vídeo ya estabilizado nada más aterrizar, ideal para entregas rápidas a clientes en el mismo día. Si buscas una perfección absoluta en transiciones lentas, desactiva la estabilización en cámara para grabar con el máximo ángulo visual y procesa los datos giroscópicos gratuitamente en Gyroflow en tu ordenador."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué cinewhoop comprar según tu tipo de proyecto",
+    "paragraphs": [
+      "Si te dedicas al vídeo comercial, inmobiliario o eventos y buscas calidad 4K impecable con poca luz y facilidad de uso, el DJI Avata 2 es la inversión más rentable. Su transmisión O4 atraviesa paredes sin perder la señal en mitad de una toma.",
+      "Si tu prioridad es un presupuesto contenido o vuelos ocasionales en espacios muy estrechos, el DJI Neo (199 €) sirve como herramienta ultracompacta sin riesgo, mientras que el DJI Flip destaca cuando necesitas también un dron de cámara clásico para exteriores."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito licencia o permiso de AESA para volar un cinewhoop dentro de un edificio?",
+      "answer": "No. La normativa aeronáutica de AESA/EASA y de la mayoría de autoridades aéreas regula únicamente el espacio aéreo exterior. Dentro de un recinto completamente cerrado y techado (naves, viviendas, pabellones), basta con la autorización del propietario del inmueble y las medidas de seguridad laboral."
+    },
+    {
+      "question": "¿Un cinewhoop pierde la señal GPS dentro de edificios?",
+      "answer": "Sí, es completamente normal perder la señal GPS bajo techo. Por eso en interiores los drones se apoyan en sus sensores ópticos inferiores y barómetro para mantener la altura, aunque si vuelas sobre suelos muy oscuros o brillantes debes controlar el desplazamiento manualmente."
+    },
+    {
+      "question": "¿Qué pasa si el DJI Avata 2 choca contra una pared y cae boca abajo?",
+      "answer": "Gracias a sus protectores integrales y al Modo Tortuga incluido en las gafas, puedes pulsar un botón en el mando para que los motores inviertan el giro brevemente, dando la vuelta al dron desde el suelo sin tener que ir a recogerlo."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-avata-2-analisis-opiniones",
+    "mejores-drones-fpv-listos-para-volar",
+    "mejores-drones-betafpv",
+    "mejores-gafas-mandos-fpv-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

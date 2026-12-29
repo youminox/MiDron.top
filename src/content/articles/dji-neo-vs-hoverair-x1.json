@@ -1,0 +1,266 @@
+{
+  "id": 321,
+  "slug": "dji-neo-vs-hoverair-x1",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "drones-camara-ultraligeros",
+  "title": "DJI Neo vs HOVERAir X1 (y ProMax): ¿Qué Dron Selfie Autónomo Elegir?",
+  "metaDescription": "Comparativa directa DJI Neo vs HOVERAir X1: tabla de autonomía, cámara 4K, alcance, normativa y cuál comprar en Amazon.",
+  "primaryKeyword": "dji neo vs hoverair x1",
+  "secondaryKeywords": [
+    "dji neo",
+    "hoverair x1",
+    "hoverair x1 promax",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en dji neo vs hoverair x1 con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "DJI Neo",
+    "HOVERAir X1",
+    "HOVERAir X1 ProMax"
+  ],
+  "droneSpecBadge": {
+    "category": "Drones Selfie Autónomos",
+    "weight": "125 g – 192,5 g (Sub-250g C0)",
+    "camera": "4K 30fps vs 2.7K 30fps / 8K",
+    "flightTime": "11 – 18 min nominales",
+    "regulationAlert": "Todos pesan menos de 250 g (C0) y cuentan con protectores integrales de hélices."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "wordCount": 1640,
+  "readTime": "8 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Frente al HOVERAir X1 estándar, el DJI Neo gana por goleada en relación calidad-precio: cuesta unos 130 euros menos (199 € vs 329 €), graba en 4K a 30 fps frente a 2.7K, ofrece mayor autonomía y puede ampliarse con mandos O4 y gafas FPV. Sin embargo, si haces deportes rápidos como ciclismo o esquí y tienes presupuesto, el HOVERAir X1 ProMax supera al Neo gracias a su seguimiento a 42 km/h, sensor de 1/1.3\" en 8K/4K 120 fps y vuelo seguro sobre agua.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: DJI Neo vs HOVERAir X1 vs HOVERAir X1 ProMax",
+    "headers": [
+      "Especificación",
+      "DJI Neo",
+      "HOVERAir X1",
+      "HOVERAir X1 ProMax"
+    ],
+    "rows": [
+      [
+        "Peso al despegue",
+        "135 g",
+        "125 g",
+        "192,5 g"
+      ],
+      [
+        "Vídeo máximo",
+        "4K 30 fps",
+        "2.7K 30 fps",
+        "8K 30 fps / 4K 120 fps"
+      ],
+      [
+        "Almacenamiento",
+        "22 GB internos",
+        "32 GB internos",
+        "64 GB + ranura microSD"
+      ],
+      [
+        "Velocidad seguimiento",
+        "~28 km/h",
+        "~24 km/h",
+        "42 km/h (picos 60 km/h)"
+      ],
+      [
+        "Vuelo sobre agua",
+        "Limitado (riesgo en viento)",
+        "No recomendado",
+        "Sí (OmniTerrain)"
+      ],
+      [
+        "Compatibilidad mando/FPV",
+        "Sí (O4 RC 2 / Goggles 3)",
+        "No (solo móvil Wi-Fi)",
+        "Opcional (Beacon 1 km)"
+      ],
+      [
+        "Autonomía real",
+        "13–14 min",
+        "9–11 min",
+        "13–15 min"
+      ],
+      [
+        "Precio aproximado",
+        "199 € / 199 $",
+        "329 € / 349 $",
+        "759 € / 699 $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Neo",
+      "badge": "Ganador Calidad-Precio",
+      "bestFor": "Viajeros, creadores cotidianos y principiantes que buscan máxima versatilidad por 199 €",
+      "category": "Dron Autónomo / FPV",
+      "flightTime": "18 min nominales (13–14 min reales)",
+      "cameraSpec": "Sensor 1/2\" 12 MP, 4K 30 fps con RockSteady",
+      "rangeSpec": "50 m Wi-Fi / 6–10 km con mando O4",
+      "weightClass": "135 g (Sub-250g)",
+      "priceRange": "199 € / 199 $",
+      "keySpecs": [
+        "Despegue en palma con 6 modos inteligentes seleccionables sin teléfono",
+        "Grabación de audio inalámbrica sincronizada con la app DJI Fly o DJI Mic 2",
+        "Escalable a mando DJI RC-N3, DJI RC 2 y gafas DJI Goggles 3 / N3",
+        "22 GB de almacenamiento interno con transferencia rápida por Wi-Fi"
+      ],
+      "pros": [
+        "Precio de entrada imbatible con vídeo 4K real por menos de 200 euros",
+        "Ecosistema DJI: crece contigo hacia vuelo tradicional de largo alcance o FPV",
+        "Muy resistente a golpes en su chasis rígido monocasco"
+      ],
+      "cons": [
+        "No se pliega, por lo que ocupa algo más de ancho en el bolsillo",
+        "Ruido acústico agudo perceptible en lugares cerrados o tranquilos"
+      ],
+      "analysis": "El DJI Neo llegó para redefinir el segmento de drones selfie autónomos atacando directamente al HOVERAir X1 en precio y capacidades. Por 199 euros ofrece vídeo 4K a 30 fps con estabilización RockSteady, 13–14 minutos reales de vuelo y algo que HOVERAir X1 no tiene: compatibilidad completa con mandos O4 y gafas FPV. Incluso en el paquete Fly More Combo con tres baterías y mando RC-N3 sigue costando casi lo mismo que un HOVERAir X1 suelto, convirtiéndolo en la compra más lógica para el usuario medio.",
+      "queryES": "DJI Neo",
+      "queryUS": "DJI Neo Drone"
+    },
+    {
+      "name": "HOVERAir X1",
+      "badge": "Más Silencioso y Plegable",
+      "bestFor": "Quienes priorizan guardarlo plegado en el bolsillo del pantalón y un sonido discreto",
+      "category": "Dron Selfie Plegable",
+      "flightTime": "11,5 min reales",
+      "cameraSpec": "2.7K 30 fps / 1080p 60 fps",
+      "rangeSpec": "30 m Wi-Fi",
+      "weightClass": "125 g (Sub-250g)",
+      "priceRange": "329 € / 349 $",
+      "keySpecs": [
+        "Diseño plegable por la mitad que cabe literalmente en un bolsillo estrecho",
+        "Motorización más silenciosa y tono menos agudo que el DJI Neo",
+        "32 GB de memoria interna con descarga Wi-Fi directa al móvil",
+        "Calidad de seguimiento en caminatas muy fluida y natural"
+      ],
+      "pros": [
+        "Portabilidad extrema al plegarse plano como un smartphone grueso",
+        "Sonido menos intrusivo cuando despega en terrazas o plazas públicas",
+        "Software de seguimiento muy pulido para caminar o correr suave"
+      ],
+      "cons": [
+        "Resolución máxima limitada a 2.7K y precio superior al DJI Neo",
+        "Sin posibilidad de usar mandos de largo alcance ni volar sobre agua"
+      ],
+      "analysis": "El HOVERAir X1 conserva dos virtudes físicas frente al DJI Neo: se pliega ocupando la mitad de superficie y sus hélices generan un zumbido algo más suave y grave. Sin embargo, técnicamente ha quedado descolgado frente al Neo por su precio de salida más alto, su cámara limitada a 2.7K y su autonomía de apenas 10 minutos reales. Solo resulta recomendable frente al Neo si lo encuentras muy rebajado en Amazon o si el formato plegable de bolsillo es innegociable para ti.",
+      "queryES": "HOVERAir X1",
+      "queryUS": "HOVERAir X1 Self-Flying Camera"
+    },
+    {
+      "name": "HOVERAir X1 ProMax",
+      "badge": "Rey de la Acción y Calidad",
+      "bestFor": "Esquiadores, ciclistas rápidos y profesionales que quieren 8K/4K 120 fps en bolsillo",
+      "category": "Dron Autónomo Deportivo",
+      "flightTime": "16 min nominales (13–15 min reales)",
+      "cameraSpec": "1/1.3\" CMOS, 8K 30 fps / 4K 120 fps, 10 bits HLG",
+      "rangeSpec": "1 km con Beacon opcional",
+      "weightClass": "192,5 g (Sub-250g)",
+      "priceRange": "759 € / 699 $",
+      "keySpecs": [
+        "Sensor grande de 1/1.3\" con 14 pasos de rango dinámico y 10 bits",
+        "Seguimiento a 42 km/h con detección trasera de obstáculos ToF",
+        "Sistema OmniTerrain certificado para nieve, agua y acantilados",
+        "Ranura microSD hasta 1 TB + baterías Thermo opcionales hasta -20 °C"
+      ],
+      "pros": [
+        "Calidad de imagen y velocidad de seguimiento muy por encima del DJI Neo",
+        "Plegable, con jaula de carbono y seguro sobre superficies sin textura",
+        "Cámara lenta en 4K a 120 fps única en este tamaño"
+      ],
+      "cons": [
+        "Cuesta casi cuatro veces más que un DJI Neo básico",
+        "Requiere el accesorio Beacon aparte si quieres control por joysticks"
+      ],
+      "analysis": "Si subimos el listón presupuestario, el HOVERAir X1 ProMax juega en otra liga completamente distinta al DJI Neo y al X1 original. Es el único dron autónomo de bolsillo capaz de seguirte a 42 km/h bajando una pista de esquí o un sendero en bicicleta de montaña mientras graba en 4K a 120 fps o 8K con un sensor de 1/1.3 pulgadas. Su detección trasera de obstáculos y su capacidad para volar sobre agua y nieve justifican su precio para deportistas extremos.",
+      "queryES": "HOVERAir X1 ProMax",
+      "queryUS": "HOVERAir X1 ProMax"
+    }
+  ],
+  "sections": [
+    {
+      "id": "portabilidad-y-ruido",
+      "heading": "Portabilidad real y ruido en espacios públicos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el DJI Neo pesa solo 10 gramos más que el HOVERAir X1 (135 g frente a 125 g), su estructura es rígida y cuadrada. Cabe sin problema en una riñonera o bolso, pero abulta demasiado para el bolsillo delantero de un pantalón. Los HOVERAir (X1 y X1 ProMax) se pliegan por la mitad y se deslizan fácilmente en cualquier bolsillo de chaqueta.",
+        "En acústica, el DJI Neo emite un zumbido agudo característico de hélices pequeñas de 5 palas a altas revoluciones. En entornos abiertos no molesta, pero en una plaza tranquila llama más la atención que el tono ligeramente más grave del HOVERAir X1."
+      ]
+    },
+    {
+      "id": "seguimiento-ia-y-deporte",
+      "heading": "Precisión del seguimiento autónomo y velocidad máxima",
+      "level": 2,
+      "paragraphs": [
+        "Para caminar, hacer turismo urbano o trotar suave, tanto el DJI Neo como el HOVERAir X1 mantienen al sujeto centrado con gran solvencia. La diferencia aparece cuando aceleras el ritmo: el Neo empieza a perder distancia por encima de 25–28 km/h y, al carecer de sensores traseros, puede chocar si retrocede hacia un árbol.",
+        "Aquí es donde el HOVERAir X1 ProMax marca territorio: sigue a 42 km/h sostenidos, frena si detecta obstáculos detrás gracias a su sensor ToF y no pierde la referencia de altura al cruzar un puente sobre un río."
+      ],
+      "bullets": [
+        "Audio de vlog: ambos permiten grabar la voz desde el móvil filtrando el ruido de las hélices por inteligencia artificial.",
+        "Grabación vertical: tanto el Neo como los HOVERAir permiten clips verticales 9:16 (1080p en Neo/X1, 4K en X1 ProMax)."
+      ]
+    },
+    {
+      "id": "escalabilidad-y-ecosistema",
+      "heading": "Ecosistema: por qué el DJI Neo escala mejor que el X1",
+      "level": 2,
+      "paragraphs": [
+        "El HOVERAir X1 es un producto cerrado: nace y muere como cámara selfie de corto alcance por Wi-Fi (unos 30 metros). El DJI Neo, en cambio, integra el chip de transmisión O4 en sus entrañas. Puedes comprarlo solo por 199 € hoy, y el año que viene emparejarlo con un mando DJI RC 2 para volar a kilómetros de distancia o con unas gafas DJI Goggles N3 para experimentar el vuelo inmersivo FPV."
+      ],
+      "callout": {
+        "label": "El truco del DJI Neo sin mando",
+        "text": "Si compras el DJI Neo básico sin mando, puedes controlarlo manualmente desde la pantalla táctil del móvil hasta 50 metros mediante joysticks virtuales en la app DJI Fly."
+      }
+    },
+    {
+      "id": "vuelo-sobre-agua-y-seguridad",
+      "heading": "Seguridad sobre agua, nieve y viento",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el DJI Neo como el HOVERAir X1 estándar confían en sensores ópticos inferiores para mantener la altura en ausencia de mando. Sobre agua en movimiento o nieve uniforme, estos sensores pueden fallar y hacer descender la aeronave. Solo el HOVERAir X1 Pro y ProMax están certificados con OmniTerrain para operar de forma fiable sobre estas superficies."
+      ],
+      "callout": {
+        "label": "Resumen de compra rápida",
+        "text": "Por menos de 350 €, elige el DJI Neo (especialmente el Combo). Si tu presupuesto supera los 550–750 € y practicas deportes de velocidad, da el salto al HOVERAir X1 Pro o ProMax."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: cuál elegir en Amazon",
+    "paragraphs": [
+      "Para el 80% de los usuarios que buscan un dron selfie autónomo divertido, económico y con vídeo 4K nítido, el DJI Neo es el ganador indiscutible frente al HOVERAir X1 original: cuesta mucho menos, graba a mayor resolución, dura más en el aire y permite crecer hacia mandos reales y gafas FPV.",
+      "Reserva la compra de HOVERAir para los modelos superiores X1 Pro o X1 ProMax únicamente si eres deportista de acción (MTB, esquí, trail running rápido) y necesitas seguimiento a 42 km/h, sensor trasero anticolisión y grabación en 4K 60/120 fps o 8K."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es más resistente a golpes: DJI Neo o HOVERAir X1?",
+      "answer": "El DJI Neo tiene una estructura monocasco rígida muy dura que absorbe caídas leves sin desajustar bisagras. El HOVERAir X1 cuenta con una jaula elástica muy flexible que protege bien las hélices, aunque sus bisagras plegables requieren algo más de cuidado."
+    },
+    {
+      "question": "¿El DJI Neo necesita tarjeta microSD?",
+      "answer": "No utiliza tarjeta microSD; incluye 22 GB de almacenamiento interno rápido (suficientes para unos 40 minutos de vídeo 4K a 30 fps) que descargas directamente al teléfono por Wi-Fi o al ordenador por cable USB-C."
+    },
+    {
+      "question": "¿Vale la pena comprar el HOVERAir X1 normal frente al DJI Neo?",
+      "answer": "Al precio oficial actual, no. El DJI Neo es más barato, graba en 4K frente a 2.7K y es compatible con mandos O4 y gafas FPV. El X1 solo compite si lo encuentras en oferta muy por debajo de 200 euros o si necesitas obligatoriamente que se doble plano para un bolsillo."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-flip-analisis-opiniones",
+    "dji-mini-4-pro-opiniones-analisis",
+    "dji-mini-4k-analisis-opiniones",
+    "dji-neo-analisis-opiniones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

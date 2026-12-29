@@ -1,0 +1,239 @@
+{
+  "id": 315,
+  "slug": "dji-mini-4-pro-vs-dji-mini-3",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "drones-camara-ultraligeros",
+  "title": "DJI Mini 4 Pro vs DJI Mini 3: ¿Merece la Pena Pagar la Diferencia?",
+  "metaDescription": "Comparativa directa DJI Mini 4 Pro vs DJI Mini 3: tabla de autonomía, cámara 4K, alcance, normativa y cuál comprar en Amazon.",
+  "primaryKeyword": "dji mini 4 pro vs dji mini 3",
+  "secondaryKeywords": [
+    "dji mini 4 pro",
+    "dji mini 3",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en dji mini 4 pro vs dji mini 3 con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "DJI Mini 4 Pro",
+    "DJI Mini 3"
+  ],
+  "droneSpecBadge": {
+    "category": "Drones Sub-250g (Clase C0)",
+    "weight": "< 249 g ambos modelos",
+    "camera": "Sensor 1/1.3\" f/1.7 (4K 60/100 vs 4K 30)",
+    "flightTime": "34 min vs 38 min nominales",
+    "regulationAlert": "Ambos pesan menos de 249 g (Clase C0), aptos para volar en categoría A1 sin examen teórico."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "wordCount": 1578,
+  "readTime": "8 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Ambos comparten el excelente sensor de 1/1.3 pulgadas con apertura f/1.7 y rotación vertical real del gimbal, por lo que en fotografía diurna las diferencias son mínimas. Pagar la diferencia por el DJI Mini 4 Pro merece la pena si necesitas sensores omnidireccionales de obstáculos, seguimiento ActiveTrack 360°, grabación 4K a 60 fps/10 bits D-Log M y transmisión O4. Si solo buscas paisaje 4K 30 fps y vertical en espacios abiertos al mejor precio, el DJI Mini 3 sigue siendo una compra redonda.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: DJI Mini 4 Pro vs DJI Mini 3",
+    "headers": [
+      "Característica",
+      "DJI Mini 4 Pro",
+      "DJI Mini 3"
+    ],
+    "rows": [
+      [
+        "Peso al despegue",
+        "< 249 g (C0)",
+        "< 249 g (C0)"
+      ],
+      [
+        "Sensor y apertura",
+        "1/1.3\" CMOS, f/1.7 (48 MP)",
+        "1/1.3\" CMOS, f/1.7 (12 MP / 48 MP)"
+      ],
+      [
+        "Vídeo máximo",
+        "4K 60 fps HDR / 4K 100 fps",
+        "4K 30 fps HDR"
+      ],
+      [
+        "Perfil de color",
+        "10 bits D-Log M / HLG / Normal",
+        "8 bits Normal"
+      ],
+      [
+        "Grabación vertical real",
+        "Sí (gimbal rotatorio 90°)",
+        "Sí (gimbal rotatorio 90°)"
+      ],
+      [
+        "Sensores de obstáculos",
+        "Omnidireccionales 360° + APAS",
+        "Solo sensores inferiores"
+      ],
+      [
+        "Seguimiento ActiveTrack",
+        "Sí (ActiveTrack 360°)",
+        "No"
+      ],
+      [
+        "Transmisión de vídeo",
+        "O4 (10 km CE / 20 km FCC)",
+        "O2 (6 km CE / 10 km FCC)"
+      ],
+      [
+        "Autonomía nominal",
+        "34 minutos",
+        "38 minutos"
+      ],
+      [
+        "Precio orientativo",
+        "799 € – 999 €",
+        "469 € – 649 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "Más Seguro y Versátil",
+      "bestFor": "Creadores profesionales, vloggers activos y vuelos en entornos complejos con obstáculos",
+      "category": "Dron Ultraligero Pro",
+      "flightTime": "34 min nominales (26–28 min reales)",
+      "cameraSpec": "1/1.3\" 48 MP, 4K 60 fps HDR, 4K 100 fps, D-Log M 10 bits",
+      "rangeSpec": "O4: 10 km CE / 20 km FCC",
+      "weightClass": "< 249 g (Clase C0)",
+      "priceRange": "799 € / 759 $",
+      "keySpecs": [
+        "Sensores de obstáculos en las 6 direcciones con frenado y esquiva automática",
+        "Seguimiento ActiveTrack 360° con trayectoria personalizable en pantalla",
+        "Vuelo automático por puntos Waypoints y control de crucero",
+        "Transmisión O4 FHD 60 fps compatible con mando DJI RC 2"
+      ],
+      "pros": [
+        "Protección total contra colisiones en vuelos laterales, traseros y de seguimiento",
+        "Grabación a 60 fps y 10 bits muy superior para montaje cinematográfico",
+        "Señal de radio O4 mucho más robusta en ciudad o zonas con árboles"
+      ],
+      "cons": [
+        "Cuesta alrededor de 300–350 € más que el Mini 3 equivalente",
+        "Autonomía ligeramente inferior (unos 3 minutos menos reales que el Mini 3)"
+      ],
+      "analysis": "El DJI Mini 4 Pro representa la madurez absoluta de la serie sub-250g. Aunque hereda el tamaño de sensor del Mini 3, actualiza el procesador de imagen para ofrecer 4K a 60 fps reales en HDR, cámara lenta en 4K a 100 fps y perfil plano D-Log M de 10 bits. Sin embargo, el verdadero argumento que justifica pagar la diferencia está en la seguridad y autonomía inteligente: sus sensores omnidireccionales y el sistema ActiveTrack 360° permiten grabar planos complejos rodeando edificios o siguiéndote en bicicleta con una tranquilidad que el Mini 3 no puede ofrecer.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    },
+    {
+      "name": "DJI Mini 3",
+      "badge": "Campeón de Autonomía y Precio",
+      "bestFor": "Viajeros, creadores de Reels/TikTok y aficionados que priorizan autonomía y calidad de foto",
+      "category": "Dron Ultraligero Intermedio",
+      "flightTime": "38 min nominales (29–31 min reales)",
+      "cameraSpec": "1/1.3\" 48 MP, 4K 30 fps HDR, vertical nativo",
+      "rangeSpec": "O2: 6 km CE / 10 km FCC",
+      "weightClass": "< 249 g (Clase C0)",
+      "priceRange": "469 € / 419 $",
+      "keySpecs": [
+        "Mismo sensor luminoso 1/1.3\" f/1.7 con Dual Native ISO para buenas fotos nocturnas",
+        "Rotación real del gimbal de 90° para grabación vertical nativa sin recorte",
+        "38 minutos de autonomía nominal (la mayor de los Mini estándar europeos)",
+        "Disponible en pack con el mando con pantalla DJI RC"
+      ],
+      "pros": [
+        "Ahorro de más de 300 € manteniendo el mismo sensor y formato vertical nativo",
+        "Autonomía real superior: roza la media hora efectiva por batería",
+        "Muy silencioso y ligero en vuelo estacionario"
+      ],
+      "cons": [
+        "Sin sensores anticolisión (solo sensores inferiores de aterrizaje)",
+        "Limitado a 4K 30 fps en 8 bits sin seguimiento ActiveTrack ni Waypoints"
+      ],
+      "analysis": "El DJI Mini 3 es uno de los secretos mejor guardados en Amazon frente a modelos más recientes. Al compartir el sensor CMOS de 1/1.3 pulgadas con apertura f/1.7 y el gimbal rotatorio vertical del Mini 4 Pro, entrega fotografías aéreas y clips verticales para redes sociales con una calidad sorprendentemente parecida a un precio mucho menor. Además, al no alimentar procesadores de visión 360° ni tantos sensores, exprime la batería hasta los 38 minutos nominales. Su única carencia seria es la ausencia de detección de obstáculos y seguimiento automático.",
+      "queryES": "DJI Mini 3",
+      "queryUS": "DJI Mini 3 Drone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "lo-que-comparten-ambos",
+      "heading": "Lo que comparten: sensor 1/1.3\", apertura f/1.7 y vertical real",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de lo que ocurre al comparar con el Mini 4K, aquí el salto en cámara no está en el tamaño del sensor sino en el procesamiento. Tanto el DJI Mini 3 como el Mini 4 Pro montan un sensor de 1/1.3 pulgadas con apertura f/1.7 y píxeles cuádruples 4-en-1, lo que les otorga una ventaja clara frente a drones de entrada cuando cae el sol.",
+        "Ambos permiten también girar mecánicamente el cabezal del estabilizador 90 grados para grabar en formato vertical 9:16 real sin desperdiciar resolución. Si tu objetivo principal es publicar fotos o vídeos de viajes en Instagram Reels o YouTube Shorts a 30 fps, el Mini 3 cumple exactamente con el mismo formato nativo."
+      ]
+    },
+    {
+      "id": "donde-gana-mini-4-pro",
+      "heading": "Dónde justifica el Mini 4 Pro su sobreprecio",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia de 300 a 350 euros se invierte en cuatro pilares concretos: seguridad activa, fluidez de vídeo, alcance y automatización. El Mini 4 Pro duplica la tasa de cuadros en 4K (de 30 a 60 fps en HDR) e incorpora 10 bits D-Log M para evitar bandas de color en degradados de cielo al editar.",
+        "En vuelo, los sensores omnidireccionales y el enlace de radio O4 aportan un margen de seguridad enorme. Si vuelas cerca de bosques, barrancos o fachadas, el Mini 4 Pro detecta el peligro y frena o esquiva; el Mini 3 impactará si calculas mal la distancia en un vuelo lateral."
+      ],
+      "bullets": [
+        "Waypoints: el Mini 4 Pro memoriza rutas GPS exactas con giros de cámara programados.",
+        "Luz auxiliar inferior: el Mini 4 Pro integra un LED en la panza para iluminar aterrizajes nocturnos.",
+        "Modo Noche (Night Shots): el procesador del Mini 4 Pro reduce el ruido en vídeo nocturno de forma mucho más agresiva."
+      ]
+    },
+    {
+      "id": "autonomia-y-baterias-compatibles",
+      "heading": "Autonomía real y compatibilidad de baterías",
+      "level": 2,
+      "paragraphs": [
+        "Curiosamente, el DJI Mini 3 gana el pulso de la duración en el aire. Con la batería estándar de 2453 mAh alcanza hasta 38 minutos nominales (unos 29–31 minutos reales hasta aterrizar con margen de seguridad), frente a los 34 minutos nominales (26–28 reales) del Mini 4 Pro.",
+        "Un detalle práctico muy valorado por quienes actualizan de modelo: las baterías inteligentes estándar de 2453 mAh del Mini 3 son físicamente compatibles con el Mini 4 Pro (aunque en el Mini 4 Pro superan ligeramente los 249 g si usas ciertas baterías antiguas de Mini 3 Pro, conviene verificar en báscula si vuelas bajo normativa estricta C0)."
+      ],
+      "callout": {
+        "label": "Nota sobre peso con baterías Plus en Europa",
+        "text": "En Norteamérica y Latam existe la Batería Inteligente Plus (47–51 min), pero eleva el peso del dron por encima de 290 g. En Europa está restringida de serie porque anula la certificación C0 sub-250g."
+      }
+    },
+    {
+      "id": "mandos-dji-rc-vs-rc-2",
+      "heading": "Mando DJI RC (Mini 3) frente a DJI RC 2 (Mini 4 Pro)",
+      "level": 2,
+      "paragraphs": [
+        "Ambos modelos se venden en Amazon en packs con mando con pantalla integrada (DJI RC para el Mini 3 y DJI RC 2 para el Mini 4 Pro), eliminando la molestia de conectar cables al teléfono móvil.",
+        "El DJI RC 2 del Mini 4 Pro es notablemente más rápido al abrir la aplicación DJI Fly, cuenta con antenas externas plegables de mayor ganancia y ofrece 32 GB de almacenamiento interno. No obstante, la pantalla de 700 nits del DJI RC original del Mini 3 sigue siendo perfectamente legible en días soleados."
+      ],
+      "callout": {
+        "label": "Mejor configuración calidad-precio",
+        "text": "El pack DJI Mini 3 Fly More Combo con mando DJI RC suele encontrarse en oferta en Amazon por un precio similar al del Mini 4 Pro básico sin baterías extra, resultando mucho más práctico para viajar."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo comprar el Mini 3 y cuándo dar el salto al Mini 4 Pro",
+    "paragraphs": [
+      "Compra el DJI Mini 3 si valoras la autonomía por encima de todo, vuelas mayoritariamente en espacios despejados (playas, montañas, campos), editas sin etalonaje complejo y prefieres ahorrar más de 300 euros para invertir en baterías extra o filtros ND.",
+      "Elige el DJI Mini 4 Pro si necesitas seguimiento ActiveTrack 360° fiable, quieres grabar acción fluida en 4K 60 fps o cámara lenta 4K 100 fps, trabajas con perfiles de 10 bits D-Log M o valoras la tranquilidad de contar con sensores anticolisión 360° en cada vuelo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se nota mucha diferencia en fotos entre el DJI Mini 3 y el Mini 4 Pro?",
+      "answer": "En fotografía diurna con buena luz las diferencias son muy pequeñas porque ambos comparten sensor 1/1.3\" f/1.7. El Mini 4 Pro ofrece algo mejor rango dinámico en RAW de 48 MP y mejor reducción de ruido nocturno gracias a su procesador más nuevo."
+    },
+    {
+      "question": "¿El DJI Mini 3 tiene seguimiento de personas u objetos?",
+      "answer": "No. El DJI Mini 3 no incluye ActiveTrack porque carece de sensores de obstáculos frontales y laterales para evitar choques mientras sigue a un objetivo. Si necesitas que el dron te siga solo, debes ir al Mini 4 Pro o al DJI Flip/Neo."
+    },
+    {
+      "question": "¿El DJI Mini 3 tiene grabación vertical real?",
+      "answer": "Sí. Fue precisamente el primer modelo económico de la serie en heredar el gimbal rotatorio de 90 grados, grabando vídeo vertical 9:16 nativo en 4K 30 fps sin recortar la imagen."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-flip-analisis-opiniones",
+    "dji-mini-4-pro-opiniones-analisis",
+    "dji-mini-4k-analisis-opiniones",
+    "dji-neo-analisis-opiniones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

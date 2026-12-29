@@ -1,0 +1,243 @@
+{
+  "id": 286,
+  "slug": "interferencias-magneticas-puentes-coches-hormigon",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "helices-repuestos-seguridad",
+  "title": "Por Qué Jamás Debes Despegar un Dron Sobre Hormigón Armado, Capó de Coche o Puentes",
+  "metaDescription": "Guía práctica en español sobre interferencia magnetica dron despegar: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "interferencia magnetica dron despegar",
+  "secondaryKeywords": [
+    "pgytech landing pad pro",
+    "dji mini 4k",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre interferencia magnetica dron despegar para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "PGYTECH Landing Pad Pro",
+    "DJI Mini 4K"
+  ],
+  "droneSpecBadge": {
+    "category": "Seguridad de Vuelo y Brújula",
+    "weight": "Afecta a drones de 249 g a >2 kg",
+    "camera": "Sensor crítico: Magnetómetro (Compass)",
+    "flightTime": "Riesgo máximo: primeros 5–10 m de ascenso",
+    "regulationAlert": "Un error de brújula por ferralla o metal al despegar puede provocar pérdida de orientación (TBE) o cambio forzado a modo ATTI."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "wordCount": 1544,
+  "readTime": "8 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Despegar un dron sobre el capó de un coche, un puente metálico o losas de hormigón armado distorsiona el campo magnético local que lee la brújula (magnetómetro) durante la inicialización. Si el dron memoriza un norte erróneo antes de elevarse, al separarse del metal en el aire la lectura cambia de golpe, generando discrepancia entre la IMU y la brújula que puede provocar giros incontrolados o vuelo errático sin asistencia GPS.",
+  "comparisonTable": {
+    "caption": "Nivel de riesgo magnético según la superficie de despegue",
+    "headers": [
+      "Superficie de despegue",
+      "Riesgo magnético",
+      "Causa física principal",
+      "Acción segura recomendada"
+    ],
+    "rows": [
+      [
+        "Capó o techo de coche / furgoneta",
+        "Crítico",
+        "Chapa ferromagnética + cableado eléctrico cercano",
+        "Alejarse mínimo 4–5 metros del vehículo"
+      ],
+      [
+        "Puentes metálicos o alcantarillas",
+        "Muy Alto",
+        "Estructuras de acero masivas bajo la base",
+        "Despegar desde tierra o pista en margen"
+      ],
+      [
+        "Hormigón armado / Azoteas con ferralla",
+        "Alto",
+        "Malla interna de varillas de acero corrugado",
+        "Usar despegue en mano o elevarse rápido +3 m"
+      ],
+      [
+        "Tierra compacta / Césped con Landing Pad",
+        "Mínimo",
+        "Ausencia de masas ferrosas bajo el sensor",
+        "Superficie ideal tras comprobar calibre"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "PGYTECH Landing Pad Pro",
+      "badge": "Aislamiento de Tierra y Polvo",
+      "bestFor": "Despegar con seguridad sobre arena, hierba o grava lejos de coches y acero",
+      "category": "Pista de Aterrizaje Plegable",
+      "flightTime": "Despliegue en 5 segundos",
+      "cameraSpec": "Diámetro 50 cm / 55 cm en cuero PU impermeable",
+      "rangeSpec": "Doble cara de alto contraste (naranja / gris) para VPS",
+      "weightClass": "350 g",
+      "priceRange": "24 € / 24 $",
+      "keySpecs": [
+        "Superficie rígida plegable de cuero sintético PU lavable y resistente al agua",
+        "Sin anillos metálicos internos que puedan interferir con la brújula del dron",
+        "Diseño de alto contraste que facilita el reconocimiento visual del Retorno al Origen",
+        "Peso suficiente para no volar con la corriente descendente de un dron Mini o Air"
+      ],
+      "pros": [
+        "Evita que las hélices levanten gravilla o arena hacia los motores brushless",
+        "Se pliega en cuatro partes y cabe en el bolsillo frontal de cualquier mochila"
+      ],
+      "cons": [
+        "No neutraliza una viga de acero debajo si la colocas sobre un puente metálico",
+        "Con viento muy fuerte en playa conviene sujetar las esquinas con piedras"
+      ],
+      "analysis": "La PGYTECH Landing Pad Pro de 50 cm es un accesorio sencillo pero decisivo para evitar despegar desde lugares comprometidos. Muchos pilotos terminan usando el capó del coche porque el suelo tiene hierba alta, tierra suelta o barro. Con esta pista plegable puedes apartarte cinco metros de cualquier vehículo o estructura de hormigón y crear al instante una plataforma limpia, nivelada y libre de metales. Además, su contraste naranja y gris mejora la lectura de los sensores ópticos inferiores durante el aterrizaje de precisión.",
+      "queryES": "PGYTECH Landing Pad Pro",
+      "queryUS": "PGYTECH Landing Pad Pro"
+    },
+    {
+      "name": "DJI Mini 4K",
+      "badge": "Sensores Duales Sensibles",
+      "bestFor": "Pilotos principiantes que necesitan entender la importancia de una buena calibración",
+      "category": "Dron Ultraligero GPS",
+      "flightTime": "31 min nominales",
+      "cameraSpec": "4K/30fps · Gimbal 3 ejes",
+      "rangeSpec": "OcuSync O2 hasta 10 km (FCC)",
+      "weightClass": "246 g (Clase C0)",
+      "priceRange": "299 € / 299 $",
+      "keySpecs": [
+        "Sistema combinado de GPS/GLONASS/Galileo + brújula electrónica de 3 ejes",
+        "Sensores inferiores de posicionamiento visual (VPS) para aterrizajes estables",
+        "Alertas tempranas en la app DJI Fly cuando detecta anomalías magnéticas",
+        "Peso ultraligero de 246 gramos sin necesidad de licencia compleja"
+      ],
+      "pros": [
+        "Excelente estabilidad en vuelo estacionario cuando despega en zonas limpias",
+        "Avisa en pantalla antes de armar si la interferencia magnética supera el umbral"
+      ],
+      "cons": [
+        "Si ignoras la alerta de brújula y despegas en mano sobre metal, puede derivar en modo ATTI",
+        "No incluye pista de aterrizaje en el kit estándar"
+      ],
+      "analysis": "El DJI Mini 4K ilustra perfectamente cómo funcionan los sistemas modernos de navegación: aunque cuenta con múltiples satélites GPS para conocer su posición en el mapa, depende de su magnetómetro interno para saber hacia dónde apunta el morro. Si lo enciendes sobre una alcantarilla metálica o el techo de un automóvil, la aplicación mostrará un aviso amarillo o rojo de interferencia magnética. Respetar esa advertencia y moverte unos pasos hacia tierra firme garantiza que el dron mantenga un vuelo recto y un Retorno al Origen milimétrico.",
+      "queryES": "DJI Mini 4K",
+      "queryUS": "DJI Mini 4K"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona la brújula del dron y por qué el metal la engaña",
+      "level": 2,
+      "paragraphs": [
+        "El GPS le indica al dron en qué coordenadas geográficas se encuentra, pero no le dice hacia dónde está mirando mientras permanece quieto en el aire. Para conocer su rumbo (heading), la controladora de vuelo lee continuamente el campo magnético terrestre mediante un diminuto chip magnetómetro.",
+        "Cuando apoyas el dron sobre un puente de hierro, una tapa de registro o el capó de un coche, el acero distorsiona las líneas del campo magnético local. En el momento en que enciendes la aeronave, la controladora toma esa lectura distorsionada como referencia inicial. Al despegar y alejarte un metro del metal, el campo magnético cambia bruscamente y choca con lo que miden los giroscopios (IMU)."
+      ],
+      "bullets": [
+        "Discrepancia brújula-IMU: la controladora detecta que el dron gira pero la brújula dice lo contrario.",
+        "Efecto Toilet Bowl (TBE): el dron comienza a describir círculos cada vez más amplios sin control.",
+        "Paso forzado a modo ATTI: el dron desactiva el freno GPS y deriva a merced del viento."
+      ]
+    },
+    {
+      "heading": "El peligro oculto del hormigón armado en aceras, presas y azoteas",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del acero a la vista, el hormigón armado parece una superficie inofensiva y perfectamente plana para despegar. Sin embargo, en su interior alberga una cuadrícula densa de varillas de hierro corrugado (ferralla) que a menudo está imantada de forma irregular.",
+        "Es habitual que el dron no muestre ninguna alerta antes de armar motores sobre una losa de hormigón, pero al ascender los dos primeros metros experimente un pequeño bandazo lateral o pida calibración urgente en pantalla. En azoteas de edificios se suman además motores de ascensores, antenas de telefonía y cableado eléctrico trifásico."
+      ],
+      "callout": {
+        "type": "warning",
+        "label": "Nunca calibres la brújula encima de hormigón o cerca del coche",
+        "text": "Si tu aplicación pide calibrar la brújula, camina al menos 5 metros lejos de vehículos, relojes metálicos, hebillas grandes, postes de luz y losas armadas. Calibrar sobre una interferencia fija el error en la memoria del dron."
+      }
+    },
+    {
+      "heading": "Qué hacer si el dron entra en modo ATTI o avisa de error de brújula en vuelo",
+      "level": 2,
+      "paragraphs": [
+        "Si tras despegar de una zona comprometida aparece el mensaje 'Error de brújula / Compass Interference' o 'Cambio a modo ATTI', mantén la calma: el dron sigue respondiendo a tus palancas de control, simplemente ha dejado de frenar automáticamente con el GPS.",
+        "No pulses el botón de Retorno al Origen (RTH) si la brújula está fallando, ya que la aeronave podría volar en una dirección equivocada. En su lugar, pilota manualmente usando la orientación visual o la imagen de la cámara, aléjate suavemente de la estructura metálica y aterriza en una zona despejada."
+      ],
+      "table": {
+        "caption": "Síntomas de interferencia magnética y respuesta correcta del piloto",
+        "headers": [
+          "Mensaje o síntoma",
+          "Momento en que ocurre",
+          "Respuesta segura"
+        ],
+        "rows": [
+          [
+            "Aviso de interferencia antes de armar",
+            "En el suelo antes del despegue",
+            "Apagar o mover el dron 5 m a tierra firme"
+          ],
+          [
+            "Giro errático en círculos (TBE)",
+            "Entre 1 y 5 metros tras despegar",
+            "Aterrizar de inmediato y reiniciar en zona limpia"
+          ],
+          [
+            "Salto a modo ATTI (sin freno GPS)",
+            "Al pasar cerca de puentes o torres",
+            "Subir ligeramente y pilotar en manual lejos del metal"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Alternativa segura cuando no hay suelo limpio: el despegue desde la mano",
+      "level": 2,
+      "paragraphs": [
+        "Si estás en una acera de hormigón armado o en un muelle metálico sin posibilidad de desplazarte a tierra, el despegue desde la palma de la mano (en drones ligeros de menos de 250 gramos como el DJI Mini 4K, Mini 4 Pro o Flip) eleva los sensores unos 1,5 metros por encima del acero del suelo.",
+        "Al sostener el dron con el brazo extendido lejos de tu cuerpo (y sin llevar pulseras magnéticas o un smartwatch pegado al chasis), reduces drásticamente el campo residual de la ferralla antes de encenderlo. Aun así, asciende rápido hasta los 3-4 metros nada más despegar para estabilizar la lectura."
+      ]
+    },
+    {
+      "heading": "Checklist rápido antes de pulsar el botón de despegue",
+      "level": 2,
+      "paragraphs": [
+        "Convertir la comprobación del entorno magnético en un hábito automático de diez segundos evita la mayoría de accidentes absurdos en los primeros metros de vuelo.",
+        "Antes de armar motores, mira debajo del dron, revisa la barra de estado de la aplicación y confirma que tienes suficiente señal de satélites (mínimo 10-12 satélites bloqueados en blanco)."
+      ],
+      "bullets": [
+        "Comprueba que no haya alcantarillas, vías de tren ni cables subterráneos visibles bajo el punto de partida.",
+        "Coloca tu Landing Pad a al menos 4 metros del coche.",
+        "Permanece en vuelo estacionario a 1,5 metros durante 5 segundos tras despegar para confirmar que no deriva."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Accesorios que eliminan los riesgos de despegue",
+    "paragraphs": [
+      "Una pista de aterrizaje plegable no metálica como la PGYTECH Landing Pad Pro te da libertad para despegar sobre tierra, grava o césped sin ensuciar los motores ni tentar la suerte sobre el capó del coche.",
+      "Combínala con un buen hábito de inspección visual y recuerda que si el dron te pide calibrar la brújula, debes hacerlo siempre en campo abierto lejos de cualquier masa metálica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué algunos pilotos despegan desde el capó del coche sin que pase nada?",
+      "answer": "En ocasiones el dron consigue compensar la diferencia al subir rápido o el aviso pasa desapercibido, pero sigue siendo una lotería peligrosa. Basta con que la chapa del coche esté imantada o haya un cableado eléctrico debajo para desencadenar un fallo de brújula justo a los 2 metros de altura."
+    },
+    {
+      "question": "¿Debo calibrar la brújula cada vez que cambio de sitio para volar?",
+      "answer": "No es necesario calibrarla en cada vuelo si no cambias cientos de kilómetros de ubicación o si el dron no muestra una alerta específica. Calibrar en zonas con ferralla oculta es peor que no calibrar."
+    },
+    {
+      "question": "¿Puedo volar cerca de un puente metálico si despegué lejos de él?",
+      "answer": "Sí, puedes acercarte a grabar un puente manteniendo una distancia prudencial de seguridad (al menos 5–10 metros respecto a las vigas principales de acero) y vigilando en pantalla que no aparezcan avisos de interferencia magnética."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-imprescindibles-dron",
+    "accesorios-sunnylife-startrc-drones",
+    "mando-dji-rc-2-vs-dji-rc-n2",
+    "mejores-helices-landing-pad-protectores-dron",
+    "mejores-baterias-cargadores-hubs-drones"
+  ]
+}

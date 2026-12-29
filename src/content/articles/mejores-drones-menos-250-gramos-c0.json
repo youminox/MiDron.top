@@ -1,0 +1,390 @@
+{
+  "id": 13,
+  "slug": "mejores-drones-menos-250-gramos-c0",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "drones-camara-ultraligeros",
+  "title": "Mejores Drones de Menos de 250 Gramos (Clase C0 sin Examen)",
+  "metaDescription": "Guía de mejores drones menos de 250 gramos: comparamos DJI Mini 4 Pro y DJI Mini 4K y los mejores modelos reales en Amazon España y USA/Latam con pros, contras y precios.",
+  "primaryKeyword": "mejores drones menos de 250 gramos",
+  "secondaryKeywords": [
+    "dji mini 4 pro",
+    "dji mini 4k",
+    "potensic atom 4k",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (top-ranking) centrada en mejores drones menos de 250 gramos con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "DJI Mini 4 Pro",
+    "DJI Mini 4K",
+    "Potensic ATOM 4K",
+    "DJI Flip",
+    "DJI Neo",
+    "Autel EVO Nano+"
+  ],
+  "droneSpecBadge": {
+    "category": "Ultraligeros Sub-250g (Clase C0)",
+    "weight": "135 g – 249 g",
+    "camera": "4K/30fps a 4K/100fps · Sensores 1/2.3\" a 1/1.28\"",
+    "flightTime": "18 – 34 min nominales",
+    "regulationAlert": "Clase C0 (<250 g): exentos de examen de piloto A1/A3 en la UE; solo registro de operador."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "wordCount": 1490,
+  "readTime": "8 min de lectura",
+  "requiresImage": true,
+  "image": "/images/articles/mejores-drones-menos-250-gramos-c0.webp",
+  "imageAlt": "Dron ultraligero plegable de menos de 250 gramos posado sobre la palma de una mano frente a acantilados costeros",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "Los drones de menos de 250 gramos con marcado de clase C0 permiten volar en España y Europa sin examen oficial de piloto A1/A3. El DJI Mini 4 Pro lidera el segmento gracias a sus sensores omnidireccionales 360°, 4K/60fps vertical nativo y D-Log M de 10 bits. El DJI Flip ofrece ese mismo sensor por 439 € con protectores integrados; el DJI Mini 4K (299 €) y el Potensic ATOM 4K (269 €) son los reyes calidad-precio; y el DJI Neo (199 €) el más compacto.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de los mejores drones de menos de 250 gramos en Amazon",
+    "headers": [
+      "Modelo",
+      "Peso / Clase",
+      "Sensor y Vídeo",
+      "Obstáculos / Seguimiento",
+      "Autonomía real",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "DJI Mini 4 Pro",
+        "249 g (C0)",
+        "1/1.3\" · 4K/60fps · 10-bit",
+        "360° + ActiveTrack 360°",
+        "25–27 min",
+        "799 € / 759 $"
+      ],
+      [
+        "DJI Flip",
+        "249 g (C0)",
+        "1/1.3\" · 4K/60fps · 10-bit",
+        "Frontal 3D + Follow IA",
+        "23–25 min",
+        "439 € / 439 $"
+      ],
+      [
+        "DJI Mini 4K",
+        "246 g (C0)",
+        "1/2.3\" · 4K/30fps (100 Mbps)",
+        "No (solo sensor inferior)",
+        "23–25 min",
+        "299 € / 299 $"
+      ],
+      [
+        "Potensic ATOM 4K",
+        "249 g",
+        "1/3\" Sony · 4K/30fps (50 Mbps)",
+        "Visual Tracking (sin sensores)",
+        "22–24 min",
+        "269 € / 279 $"
+      ],
+      [
+        "DJI Neo",
+        "135 g (C0)",
+        "1/2\" · 4K/30fps (1 eje + EIS)",
+        "Follow IA sin mando",
+        "12–14 min",
+        "199 € / 199 $"
+      ],
+      [
+        "Autel EVO Nano+",
+        "249 g",
+        "1/1.28\" RYYB · 4K/30fps",
+        "Frontal, trasero e inferior",
+        "20–22 min",
+        "599 € / 649 $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "Mejor Sub-250g Profesional",
+      "bestFor": "Creadores exigentes que quieren sensores 360°, 4K vertical nativo y 10 bits sin salir de la Clase C0",
+      "category": "Ultraligero C0 Pro",
+      "flightTime": "34 min nominales (25–27 min reales)",
+      "cameraSpec": "1/1.3\" CMOS 48 MP · 4K/60fps HDR · 4K/100fps · Vertical real 90°",
+      "rangeSpec": "OcuSync O4: hasta 10 km CE / 20 km FCC",
+      "weightClass": "249 g (Clase C0)",
+      "priceRange": "799 € / 759 $",
+      "keySpecs": [
+        "Detección omnidireccional de obstáculos en 360 grados con APAS 5.0",
+        "Perfiles D-Log M y HLG de 10 bits para gradación profesional",
+        "Waypoints programables y ActiveTrack 360° con trazado manual"
+      ],
+      "pros": [
+        "Máxima seguridad anticolisión y calidad de imagen bajo 250 gramos",
+        "Rotación física del gimbal para vídeo vertical 4K real",
+        "Enlace OcuSync O4 inmune a interferencias urbanas"
+      ],
+      "cons": [
+        "Precio elevado (más de 1.100 € en el Fly More Combo con RC 2)",
+        "Solo 2 GB internos; obliga a comprar microSD V30"
+      ],
+      "analysis": "El DJI Mini 4 Pro es la cima tecnológica de la categoría sub-250g. Incorpora evasión de obstáculos en todas direcciones, seguimiento inteligente de 360 grados y grabación en 10 bits manteniendo el peso exacto de 249 gramos con marcado C0 de fábrica. Si trabajas en viajes o eventos donde necesitas volar con agilidad legal sin cargar con un dron de 724 gramos, no tiene rival.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    },
+    {
+      "name": "DJI Flip",
+      "badge": "Mejor Híbrido Creadores",
+      "bestFor": "Vloggers, ciclistas y viajeros que quieren sensor 1/1.3\" y protectores integrales por 439 €",
+      "category": "Ultraligero C0 Híbrido",
+      "flightTime": "31 min nominales (23–25 min reales)",
+      "cameraSpec": "1/1.3\" CMOS 48 MP · 4K/60fps HDR · D-Log M 10-bit",
+      "rangeSpec": "OcuSync O4: hasta 8 km CE / 13 km FCC",
+      "weightClass": "249 g (Clase C0)",
+      "priceRange": "439 € / 439 $",
+      "keySpecs": [
+        "Protectores integrados de fibra de carbono para despegar desde la mano",
+        "Modos autónomos sin mando y compatibilidad total con RC-N3 y RC 2",
+        "Sensor infrarrojo 3D frontal para frenado automático"
+      ],
+      "pros": [
+        "Mismo sensor principal de 1/1.3\" que el Mini 4 Pro por la mitad de precio",
+        "Despegue y aterrizaje instantáneo en la palma de la mano",
+        "Carga paralela de 2 baterías a la vez con cargador PD de 65W"
+      ],
+      "cons": [
+        "Más sensible al viento lateral por la superficie de los protectores",
+        "Sin sensores traseros/laterales y vertical recortado a 2.7K"
+      ],
+      "analysis": "El DJI Flip democratiza el sensor de 1/1.3 pulgadas y 10 bits dentro de los 249 gramos. Su diseño plegable con jaulas integradas permite utilizarlo como dron autónomo de seguimiento sin sacar el mando de la mochila, o volarlo a larga distancia con OcuSync O4 cuando buscas planos amplios de paisaje.",
+      "queryES": "DJI Flip",
+      "queryUS": "DJI Flip"
+    },
+    {
+      "name": "DJI Mini 4K",
+      "badge": "Mejor Calidad-Precio <300 €",
+      "bestFor": "Principiantes y viajeros que buscan 4K real estabilizado de 3 ejes por menos de 300 €",
+      "category": "Ultraligero C0",
+      "flightTime": "31 min nominales (23–25 min reales)",
+      "cameraSpec": "1/2.3\" CMOS 12 MP · 4K/30fps a 100 Mbps · Gimbal 3 ejes",
+      "rangeSpec": "OcuSync O2: hasta 6 km CE / 10 km FCC",
+      "weightClass": "246 g (Clase C0)",
+      "priceRange": "299 € / 299 $",
+      "keySpecs": [
+        "Estabilizador mecánico de 3 ejes y resistencia al viento Nivel 5",
+        "Grabación 4K a 100 Mbps y fotos RAW DNG de 12 MP",
+        "Transmisión digital OcuSync O2 fiable y QuickShots automáticos"
+      ],
+      "pros": [
+        "El mejor dron 4K de entrada por fiabilidad y calidad de archivo",
+        "246 g reales con etiqueta C0 y repuestos en cualquier tienda",
+        "Vuelo estable de hasta 25 minutos reales por batería"
+      ],
+      "cons": [
+        "Carece de sensores de obstáculos y seguimiento ActiveTrack",
+        "Color limitado a 8 bits y 30 fps en 4K"
+      ],
+      "analysis": "Por 299 euros, el DJI Mini 4K es la recomendación universal para quien quiere estrenar un dron de menos de 250 gramos con cámara seria. Su gimbal de 3 ejes y el enlace OcuSync O2 lo mantienen muy por encima de drones económicos Wi-Fi, ofreciendo resultados nítidos y estables en viajes.",
+      "queryES": "DJI Mini 4K",
+      "queryUS": "DJI Mini 4K"
+    },
+    {
+      "name": "Potensic ATOM 4K",
+      "badge": "Alternativa Económica con Seguimiento",
+      "bestFor": "Quienes buscan gimbal de 3 ejes, seguimiento visual y kit 3 baterías por ~389 €",
+      "category": "Ultraligero Sub-250g",
+      "flightTime": "32 min nominales (22–24 min reales)",
+      "cameraSpec": "1/3\" Sony CMOS 12 MP · 4K/30fps (50 Mbps) · Gimbal 3 ejes",
+      "rangeSpec": "PixSync 3.0 hasta 6 km",
+      "weightClass": "249 g",
+      "priceRange": "269 € / 279 $",
+      "keySpecs": [
+        "Seguimiento visual automático de personas y vehículos",
+        "Hub de carga paralelo en el Fly More Kit (3 baterías a la vez)",
+        "Resistencia al viento Nivel 5 en 249 gramos plegables"
+      ],
+      "pros": [
+        "Incluye seguimiento visual automático ausente en el DJI Mini 4K",
+        "Combo completo con 3 baterías más asequible que DJI",
+        "Carga simultánea rápida de las 3 baterías en 90 minutos"
+      ],
+      "cons": [
+        "Bitrate de 50 Mbps y menor rango dinámico en cielos brillantes",
+        "Comprobar que incluya marcado C0 europeo en envíos recientes"
+      ],
+      "analysis": "El Potensic ATOM 4K (versión de 3 ejes) es la alternativa más seria fuera de DJI por debajo de 250 gramos. Gana al Mini 4K en seguimiento automático y carga paralela en su Fly More Kit, aunque queda un paso por detrás en procesamiento de color y nitidez de vídeo.",
+      "queryES": "Potensic ATOM 4K",
+      "queryUS": "Potensic ATOM 4K"
+    },
+    {
+      "name": "DJI Neo",
+      "badge": "Más Ligero y Barato (135 g)",
+      "bestFor": "Selfies rápidos, ciclismo urbano y presupuestos por debajo de 200 €",
+      "category": "Micro Vlog C0",
+      "flightTime": "18 min nominales (12–14 min reales)",
+      "cameraSpec": "1/2\" CMOS 12 MP · 4K/30fps · Gimbal 1 eje + RockSteady",
+      "rangeSpec": "50 m Wi-Fi / 6 km CE con mando RC-N3 opcional",
+      "weightClass": "135 g (Clase C0)",
+      "priceRange": "199 € / 199 $",
+      "keySpecs": [
+        "Pesa la mitad del límite legal (135 g) con hélices 100% protegidas",
+        "Vuelo autónomo sin mando y 22 GB de memoria interna",
+        "Compatible con mando O4 y gafas DJI Goggles 3"
+      ],
+      "pros": [
+        "El dron C0 más barato de DJI (199 €) y cabe en cualquier bolsillo",
+        "Despegue instantáneo desde la mano en 4 segundos",
+        "Seguro para volar en parques o cerca de personas"
+      ],
+      "cons": [
+        "Gimbal de solo 1 eje y autonomía real de 12–14 minutos",
+        "Sin ranura microSD y sensible a viento fuerte"
+      ],
+      "analysis": "Con 135 gramos, el DJI Neo demuestra que un dron sub-250g puede ser todavía más pequeño y seguro. Es el modelo perfecto para grabar clips cortos de seguimiento en 4K sin llevar mando ni mochila grande.",
+      "queryES": "DJI Neo",
+      "queryUS": "DJI Neo"
+    },
+    {
+      "name": "Autel EVO Nano+",
+      "badge": "Alternativa Sensor RYYB",
+      "bestFor": "Fotógrafos que valoran sensor grande 1/1.28\" RYYB y ausencia de geofencing estricto",
+      "category": "Ultraligero Sub-250g",
+      "flightTime": "28 min nominales (20–22 min reales)",
+      "cameraSpec": "1/1.28\" CMOS RYYB 50 MP f/1.9 · 4K/30fps",
+      "rangeSpec": "SkyLink hasta 10 km FCC",
+      "weightClass": "249 g",
+      "priceRange": "599 € / 649 $",
+      "keySpecs": [
+        "Matriz RYYB diseñada para captar más luz en fotografía nocturna",
+        "Sensores de obstáculos frontales, traseros e inferiores",
+        "Sin bloqueos de geofencing por software en zonas autorizadas"
+      ],
+      "pros": [
+        "Gran sensor de 1/1.28 pulgadas muy luminoso",
+        "Incluye sensores frontales y traseros en menos de 250 g",
+        "Disponible en colores llamativos (naranja/rojo) fáciles de ver en el cielo"
+      ],
+      "cons": [
+        "Solo graba hasta 4K/30fps en 8 bits y sin rotación vertical física",
+        "App y actualizaciones menos frecuentes que DJI"
+      ],
+      "analysis": "El Autel EVO Nano+ destaca por su sensor RYYB de 1/1.28 pulgadas y por incluir detección frontal y trasera sin pasar de 249 gramos. Aunque el DJI Mini 4 Pro lo supera en 4K/60fps, 10 bits y sensores laterales, sigue siendo una opción interesante si buscas un dron naranja muy visible sin bloqueos automáticos de zona.",
+      "queryES": "Autel EVO Nano+",
+      "queryUS": "Autel EVO Nano+"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-clase-c0-espana-ue",
+      "heading": "Qué significa realmente la Clase C0 (<250 g) en España y Europa",
+      "level": 2,
+      "paragraphs": [
+        "La frontera de los 250 gramos (MTOM, Masa Máxima al Despegue) es el punto de inflexión de la normativa europea EASA y española AESA. Todos los drones con etiqueta oficial C0 (<250 g) operan en Categoría Abierta subcategoría A1 con las máximas facilidades administrativas.",
+        "Esto implica dos ventajas enormes frente a drones de 300 a 900 gramos: no tienes que estudiar ni aprobar el examen online A1/A3 y tampoco necesitas llevar activado un sistema de identificación a distancia (Remote ID), además de poder sobrevolar zonas urbanas siempre que evites concentraciones de personas y zonas restringidas en ENAIRE."
+      ],
+      "bullets": [
+        "Sí es obligatorio registrarte gratis como operador de UAS en AESA si el dron lleva cámara.",
+        "Debes pegar de forma visible tu número de operador en el fuselaje del dron.",
+        "La altura máxima legal de vuelo es de 120 metros sobre el punto de despegue (y la C0 limita el ascenso por software a 120 m)."
+      ]
+    },
+    {
+      "id": "ojo-con-baterias-plus-y-accesorios",
+      "heading": "Cuidado con las Baterías Plus y accesorios: no superes los 250 g",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle que muchos compradores pasan por alto al importar o comprar packs en Amazon USA/Latam es el peso de las 'Baterías Plus'. En el DJI Mini 4 Pro o Mini 3, la batería estándar pesa unos 77–80 gramos y deja el conjunto en 249 gramos exactos; la Batería Plus de 45 minutos eleva el peso real a unos 290 gramos.",
+        "Del mismo modo, añadir protectores de hélices genéricos, trenes de aterrizaje o luces estroboscópicas pesadas hace que el dron pase de 250 gramos en báscula y pierda la exención C0 en Europa."
+      ],
+      "callout": {
+        "label": "Báscula de cocina antes de despegar",
+        "text": "Si montas filtros ND ligeros (aprox. 1 g) o pegatinas de vinilo, comprueba el peso real con tarjeta microSD y batería puestas para asegurarte de mantenerte por debajo de 250 gramos."
+      }
+    },
+    {
+      "id": "resistencia-viento-ultraligeros",
+      "heading": "Resistencia al viento: ¿vuelan bien los drones de 249 g en costa y montaña?",
+      "level": 2,
+      "paragraphs": [
+        "Existe el mito de que un dron de menos de 250 gramos no sirve para la playa o la montaña. En realidad, modelos como el DJI Mini 4 Pro, Mini 4K y Potensic ATOM 4K homologan resistencia al viento Nivel 5 (hasta 10,7 m/s o unos 38 km/h), suficiente para volar con seguridad casi todo el año.",
+        "Los únicos modelos sub-250g más sensibles a las ráfagas son el DJI Neo (135 g) y, en menor medida, el DJI Flip debido a la superficie lateral de sus protectores fijos."
+      ],
+      "table": {
+        "caption": "Requisitos legales comparados: Europa (AESA/EASA) vs Latinoamérica",
+        "headers": [
+          "Región / Autoridad",
+          "Dron <250 g con cámara",
+          "Examen piloto",
+          "Límite de altura"
+        ],
+        "rows": [
+          [
+            "España / UE (AESA / EASA C0)",
+            "Registro operador obligatorio (gratis)",
+            "No requerido (A1)",
+            "120 m AGL"
+          ],
+          [
+            "México (AFAC Micro)",
+            "Exento de registro comercial (uso recreativo)",
+            "No requerido",
+            "122 m (400 pies)"
+          ],
+          [
+            "Colombia (Aerocivil RAC 100)",
+            "Categoría Abierta básica",
+            "No requerido (recreativo)",
+            "122 m (400 pies)"
+          ],
+          [
+            "EE. UU. (FAA <250 g)",
+            "Exento de registro FAA si es recreativo",
+            "Test gratuito TRUST",
+            "122 m (400 pies)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-baterias-y-sd-incluir",
+      "heading": "Qué añadir al carrito junto a tu dron sub-250g",
+      "level": 2,
+      "paragraphs": [
+        "Con una sola batería los drones de menos de 250 g ofrecen entre 22 y 26 minutos efectivos (12–14 min en el Neo). Si vas de viaje o senderismo, el Fly More Combo con tres baterías resulta mucho más rentable que comprar baterías sueltas después.",
+        "Completa el pedido con una tarjeta microSD U3 V30 de 128 GB (salvo en el DJI Neo que usa memoria interna) y un cargador USB-C GaN de 65W para recargar el hub rápidamente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de compra: el mejor dron de menos de 250 gramos para ti",
+    "paragraphs": [
+      "Si buscas la máxima seguridad en vuelo, sensores omnidireccionales 360°, grabación vertical 4K real y color de 10 bits sin examen de piloto, el DJI Mini 4 Pro es el rey absoluto de la Clase C0.",
+      "Para presupuestos intermedios de creadores de vídeo, el DJI Flip (439 €) ofrece la misma calidad de cámara por casi la mitad de precio con despegue en la mano. Y si quieres gastar menos de 300 euros, elige entre el DJI Mini 4K (299 €, mejor calidad 4K y señal), el Potensic ATOM 4K (269 €, si necesitas seguimiento visual) o el DJI Neo (199 €, el más pequeño y autónomo)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito licencia o examen para volar un dron de menos de 250 gramos en España?",
+      "answer": "No necesitas examen de piloto (A1/A3) si pesa menos de 250 g y tiene marcado C0. Sin embargo, si lleva cámara sí es obligatorio registrarte gratis como operador en AESA, pegar el número en el dron y consultar siempre ENAIRE Drones."
+    },
+    {
+      "question": "¿Puedo volar un dron C0 (<250 g) sobre personas o en la ciudad?",
+      "answer": "Puedes volar en entornos urbanos y sobre edificios en categoría A1 siempre que no haya concentraciones de personas (manifestaciones, conciertos, playas abarrotadas) y el espacio aéreo no esté restringido en ENAIRE (como zonas CTR de aeropuertos). Evita sobrevolar personas ajenas deliberadamente."
+    },
+    {
+      "question": "¿Cuál es el mejor dron de menos de 250 gramos barato?",
+      "answer": "El DJI Mini 4K (299 €) es la mejor opción económica por su gimbal mecánico de 3 ejes, vídeo 4K a 100 Mbps y transmisión OcuSync O2. Si buscas gastar menos de 200 euros para clips autónomos en redes, el DJI Neo (199 €) es imbatible."
+    },
+    {
+      "question": "¿Qué pasa si le pongo una Batería Plus a mi DJI Mini 4 Pro en Europa?",
+      "answer": "La Batería Plus sube el peso del dron a unos 290 gramos, superando el límite legal de 250 gramos. En Europa esto invalida la operación bajo los privilegios de la Clase C0."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-flip-analisis-opiniones",
+    "dji-mini-4-pro-opiniones-analisis",
+    "dji-mini-4k-analisis-opiniones",
+    "dji-neo-analisis-opiniones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "id": 214,
+  "slug": "que-es-modo-atti-como-controlar-dron-sin-gps",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "drones-principiantes-iniciacion",
+  "title": "Qué Es el Modo ATTI (Sin GPS) y Cómo Recuperar el Control si Pierdes Satélites",
+  "metaDescription": "Guía práctica en español sobre que es modo atti dron sin gps: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "que es modo atti dron sin gps",
+  "secondaryKeywords": [
+    "dji mini 4k",
+    "potensic atom 4k",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre que es modo atti dron sin gps para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Mini 4K",
+    "Potensic ATOM 4K"
+  ],
+  "droneSpecBadge": {
+    "category": "Emergencia y Pilotaje Manual",
+    "weight": "Aplica a todos los drones GPS (249 g a >2 kg)",
+    "camera": "Estabiliza inclinación (actitud) y altitud, NO posición",
+    "flightTime": "Requiere corrección activa continua de deriva",
+    "regulationAlert": "En modo ATTI el Retorno a Casa (RTH) automático no puede navegar hacia el punto de despegue."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "wordCount": 1326,
+  "readTime": "7 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El modo ATTI (Attitude) se activa cuando un dron pierde la señal de satélites GPS y el sensor óptico inferior no logra leer el suelo. En este estado, la electrónica mantiene el dron nivelado horizontalmente y conserva la altura mediante el barómetro, pero deja de frenar en el aire: el aparato se desliza por inercia y a favor del viento hasta que el piloto aplica palanca contraria.",
+  "comparisonTable": {
+    "caption": "Diferencias operativas entre Modo GPS, Modo OPTI y Modo ATTI",
+    "headers": [
+      "Modo de vuelo",
+      "Sensores activos",
+      "Mantiene altura",
+      "Frena solo al soltar sticks",
+      "Funciona el RTH"
+    ],
+    "rows": [
+      [
+        "GPS / P-Mode",
+        "GNSS + IMU + Barómetro + VPS",
+        "Sí",
+        "Sí (frenado automático)",
+        "Sí"
+      ],
+      [
+        "OPTI / Vision",
+        "Flujo óptico inferior + Barómetro",
+        "Sí (< 10 m)",
+        "Sí (si hay luz y textura)",
+        "No"
+      ],
+      [
+        "ATTI (Attitude)",
+        "IMU + Barómetro únicamente",
+        "Sí (aproximada)",
+        "No (deriva con el viento)",
+        "No"
+      ],
+      [
+        "Manual / Acro (FPV)",
+        "Solo giroscopios",
+        "No",
+        "No",
+        "No"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4K",
+      "badge": "Excelente Estabilidad GNSS",
+      "bestFor": "Principiantes que buscan un receptor multi-constelación fiable que minimiza las caídas a modo ATTI",
+      "category": "Dron Ultraligero 4K",
+      "flightTime": "31 min nominales (25 min reales)",
+      "cameraSpec": "CMOS 1/2.3\" · 4K 30fps · Gimbal 3 ejes",
+      "rangeSpec": "OcuSync O2 hasta 10 km (FCC)",
+      "weightClass": "246 g",
+      "priceRange": "299 € – 319 €",
+      "keySpecs": [
+        "Receptor GNSS triple (GPS + GLONASS + Galileo) de enganche rápido",
+        "Sistema de visión inferior que actúa como respaldo por debajo de 10 metros",
+        "Alertas claras en pantalla DJI Fly cuando cae la señal satelital",
+        "Menos de 249 g con resistencia al viento nivel 5"
+      ],
+      "pros": [
+        "Muy difícil que entre en modo ATTI en exteriores despejados gracias a sus tres constelaciones",
+        "Gimbal de 3 ejes que mantiene la imagen estable para orientarte visualmente si pierdes GPS"
+      ],
+      "cons": [
+        "No dispone de botón físico dedicado para practicar modo ATTI de forma voluntaria",
+        "Sin sensores laterales si deriva cerca de árboles"
+      ],
+      "analysis": "El DJI Mini 4K es uno de los drones de iniciación más seguros frente a pérdidas inesperadas de posicionamiento, ya que combina GPS, GLONASS y Galileo junto al flujo óptico inferior. Aun así, si vuelas bajo puentes metálicos, en cañones estrechos o durante interferencias magnéticas, pasará a modo ATTI y te exigirá pilotaje manual suave para traerlo de vuelta.",
+      "queryES": "DJI Mini 4K dron",
+      "queryUS": "DJI Mini 4K drone"
+    },
+    {
+      "name": "Potensic ATOM 4K",
+      "badge": "Alternativa Sub-250g con Gimbal 3 Ejes",
+      "bestFor": "Pilotos que desean un dron ligero con buen retorno GPS y modos de vuelo progresivos",
+      "category": "Dron Ultraligero 4K",
+      "flightTime": "32 min nominales (26 min reales)",
+      "cameraSpec": "CMOS Sony 1/3\" · 4K 30fps · Gimbal 3 ejes",
+      "rangeSpec": "PixSync 3.0 hasta 6 km",
+      "weightClass": "249 g",
+      "priceRange": "299 € – 349 €",
+      "keySpecs": [
+        "Posicionamiento GPS rápido con bloqueo de despegue si no hay satélites suficientes",
+        "Sensores inferiores ToF y ópticos para aterrizaje estable",
+        "Tres modos de velocidad (Video, Normal, Sport) para suavizar la respuesta"
+      ],
+      "pros": [
+        "Buena retención de posición en exteriores con viento moderado",
+        "Interfaz PotensicPro clara con indicador numérico de satélites"
+      ],
+      "cons": [
+        "En zonas con interferencias de brújula puede pasar a modo ATTI de forma brusca",
+        "Sin sensores anticolisión laterales ni frontales"
+      ],
+      "analysis": "El Potensic ATOM 4K ofrece un comportamiento muy noble en exteriores y bloquea por defecto el despegue hasta asegurar un número mínimo de satélites. Conocer cómo responde si pierde esa señal en un entorno urbano denso es clave para recuperarlo sin nervios.",
+      "queryES": "Potensic ATOM 4K dron",
+      "queryUS": "Potensic ATOM 4K drone"
+    }
+  ],
+  "sections": [
+    {
+      "level": 2,
+      "heading": "Qué ocurre exactamente cuando el dron entra en modo ATTI",
+      "paragraphs": [
+        "En un vuelo normal con GPS, cuando sueltas las palancas del mando el dron frena en seco e inclina sus motores contra el viento para mantenerse clavado en el mismo metro cuadrado. En modo ATTI (Attitude), la controladora desconecta el bucle de posición geográfica y solo utiliza la IMU para mantener el dron plano y el barómetro para conservar la altura aproximada.",
+        "Esto significa dos cosas críticas: primero, si venías volando hacia delante y sueltas el stick, el dron seguirá avanzando por pura inercia varios metros como un coche en punto muerto sobre hielo. Segundo, si sopla viento de 25 km/h hacia el este, el dron derivará exactamente a 25 km/h hacia el este aunque no toques el mando."
+      ],
+      "bullets": [
+        "No pierdes el control: el dron sigue obedeciendo perfectamente a tus palancas",
+        "El botón de Retorno a Casa (RTH) queda inoperativo porque el dron no sabe dónde está",
+        "El aterrizaje automático vertical sigue funcionando si bajas la palanca izquierda del todo"
+      ]
+    },
+    {
+      "level": 2,
+      "heading": "Causas más frecuentes de pérdida de GPS en vuelo",
+      "paragraphs": [
+        "Un dron rara vez pierde todos los satélites en mitad de un descampado sin motivo. Lo más habitual es que entre en modo ATTI al despegar demasiado rápido sin esperar a que el icono de satélites se ponga en blanco/verde, o al volar entre edificios altos de hormigón y cristal que rebotan y bloquean la señal.",
+        "También ocurre con frecuencia al volar debajo de puentes metálicos, dentro de garajes, o cuando una interferencia electromagnética fuerte (torres de alta tensión, antenas de telefonía) provoca un error de brújula (Compass Error), forzando al sistema a ignorar el GPS para evitar un 'flyaway' (fuga descontrolada)."
+      ],
+      "callout": {
+        "label": "Prevención antes de despegar",
+        "text": "Nunca despegues con menos de 10–12 satélites fijados y espera siempre a escuchar o leer el mensaje 'Punto de origen actualizado' en la aplicación antes de alejarte."
+      }
+    },
+    {
+      "level": 2,
+      "heading": "Protocolo paso a paso para recuperar el dron en modo ATTI",
+      "paragraphs": [
+        "Lo primero es mantener la calma: un dron en modo ATTI no se cae del cielo, simplemente se desliza con el aire. No mires únicamente la pantalla si el aparato está a la vista; busca el dron en el cielo para comprobar hacia qué lado lo empuja el viento y aléjalo de árboles o fachadas.",
+        "Aplica toques suaves y contrarios en el stick derecho para frenar su deriva. Si no distingues hacia dónde apunta el morro por la distancia, da un toque corto hacia delante en el stick derecho y observa en la pantalla de vídeo hacia qué dirección se mueve el paisaje o usa la flecha del mapa de actitud en la esquina de la app para orientarlo hacia ti."
+      ],
+      "table": {
+        "caption": "Acciones inmediatas si salta el aviso 'Modo ATTI / Sin GPS'",
+        "headers": [
+          "Paso",
+          "Acción del piloto",
+          "Objetivo"
+        ],
+        "rows": [
+          [
+            "1. Orientación",
+            "Mirar el dron o el radar de actitud",
+            "Saber hacia dónde apunta la cámara"
+          ],
+          [
+            "2. Altura",
+            "Subir ligeramente si hay obstáculos bajos",
+            "Evitar choques y buscar mejor señal GPS"
+          ],
+          [
+            "3. Frenado",
+            "Aplicar palanca suave contra el viento",
+            "Detener la deriva lateral"
+          ],
+          [
+            "4. Retorno",
+            "Traerlo en línea recta o aterrizar en zona segura",
+            "Evitar que el viento lo aleje fuera de vista"
+          ]
+        ]
+      }
+    },
+    {
+      "level": 2,
+      "heading": "Por qué ganar altura suele devolver la señal satelital",
+      "paragraphs": [
+        "Si el fallo de GPS se produjo por efecto cañón entre edificios, árboles altos o paredes de un barranco, ascender verticalmente unos 15 o 20 metros (siempre comprobando que no hay techos, cables ni ramas encima) despeja el horizonte visual de la antena superior del dron.",
+        "En cuestión de segundos el receptor volverá a captar suficientes satélites y frenará automáticamente. Si tras subir persiste el modo ATTI por un fallo de brújula, aterriza cuanto antes en el claro más cercano y seguro que tengas debajo."
+      ],
+      "callout": {
+        "label": "Cuándo aterrizar de inmediato",
+        "text": "Si el viento empuja el dron más rápido de lo que puedes traerlo hacia ti o la señal de vídeo empieza a pixelarse, desciende en vertical en un descampado seguro antes de perderlo de vista sobre tejados o agua."
+      }
+    },
+    {
+      "level": 2,
+      "heading": "Cómo entrenar el vuelo sin GPS de forma segura",
+      "paragraphs": [
+        "Muchos pilotos con cientos de horas de vuelo se bloquean la primera vez que su dron entra en modo ATTI porque siempre han confiado en el frenado automático del GPS. Puedes entrenar esta habilidad sin riesgo utilizando un mini dron económico de interiores sin GPS (como un Holy Stone HS210) o practicando en un simulador de vuelo configurando viento lateral.",
+        "Aprender a contrarrestar la inercia con toques suaves en lugar de soltar las palancas te convertirá en un piloto mucho más seguro ante cualquier imprevisto electrónico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El modo ATTI es peligroso para principiantes?",
+      "answer": "Puede sorprender a quien no está acostumbrado a que el dron no frene solo al soltar las palancas. Con movimientos suaves de stick y manteniendo el dron lejos de obstáculos, es completamente controlable."
+    },
+    {
+      "question": "¿Se puede activar el modo ATTI manualmente en un DJI Mini?",
+      "answer": "No desde el mando estándar en los modelos Mini recientes (que ofrecen Cine, Normal y Sport). Solo aparece automáticamente si se pierde la señal GPS y falla el flujo óptico."
+    },
+    {
+      "question": "¿Funciona el Retorno a Casa (RTH) si el dron está en modo ATTI?",
+      "answer": "No. Sin coordenadas GPS válidas, el dron no conoce su posición respecto al punto de despegue. Si pierde también la señal del mando, permanecerá en estacionario o iniciará un aterrizaje vertical donde se encuentre."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-drones-baratos-buenos-amazon",
+    "mejores-drones-para-principiantes",
+    "mejores-drones-deerc-snaptain-syma",
+    "mejores-drones-holy-stone",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

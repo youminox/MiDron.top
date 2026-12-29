@@ -1,0 +1,230 @@
+{
+  "id": 271,
+  "slug": "dji-avata-2-vs-dji-fpv",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "drones-fpv-inmersivos",
+  "title": "DJI Avata 2 vs DJI FPV: ¿Cinewhoop Seguro o Velocidad Acrobática?",
+  "metaDescription": "Comparativa directa DJI Avata 2 vs DJI FPV Combo: tabla de autonomía, cámara 4K, alcance, normativa y cuál comprar en Amazon.",
+  "primaryKeyword": "dji avata 2 vs dji fpv",
+  "secondaryKeywords": [
+    "dji avata 2",
+    "dji fpv combo",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en dji avata 2 vs dji fpv con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "DJI Avata 2",
+    "DJI FPV Combo"
+  ],
+  "droneSpecBadge": {
+    "category": "Comparativa FPV · Cinewhoop vs Freestyle",
+    "weight": "377 g (Avata 2) vs 795 g (DJI FPV)",
+    "camera": "Sensor 1/1.3\" D-Log M vs Sensor 1/2.3\"",
+    "flightTime": "23 min vs 20 min de vuelo",
+    "regulationAlert": "Ambos superan los 250 g y requieren volar con observador (spotter) al usar gafas FPV en categoría abierta."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "wordCount": 1408,
+  "readTime": "7 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El DJI Avata 2 es claramente superior para el 90 % de los pilotos por su diseño Cinewhoop con protectores integrados, sensor CMOS de 1/1.3 pulgadas con perfil D-Log M de 10 bits, transmisión O4 de menor latencia y clase C1 (377 g). El DJI FPV original solo compensa si buscas velocidad punta de 140 km/h y aceleración freestyle pura en espacios muy abiertos, asumiendo su fragilidad ante choques y su peso de 795 g.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica cara a cara: DJI Avata 2 vs DJI FPV Combo",
+    "headers": [
+      "Especificación",
+      "DJI Avata 2",
+      "DJI FPV Combo"
+    ],
+    "rows": [
+      [
+        "Tipo de chasis",
+        "Cinewhoop con conductos protectores",
+        "Dron de carreras / freestyle abierto"
+      ],
+      [
+        "Peso al despegue",
+        "377 g (Etiqueta C1 en Europa)",
+        "795 g (Sin etiqueta de clase)"
+      ],
+      [
+        "Velocidad máxima (Modo M)",
+        "27 m/s (~97 km/h)",
+        "39 m/s (~140 km/h)"
+      ],
+      [
+        "Sensor de cámara",
+        "CMOS 1/1.3\" (4K/60 HDR, D-Log M 10 bits)",
+        "CMOS 1/2.3\" (4K/60, 8 bits)"
+      ],
+      [
+        "Transmisión de vídeo",
+        "DJI O4 (hasta 13 km FCC / 10 km CE)",
+        "DJI O3 (hasta 10 km FCC / 6 km CE)"
+      ],
+      [
+        "Autonomía máxima",
+        "23 minutos",
+        "20 minutos"
+      ],
+      [
+        "Almacenamiento interno",
+        "46 GB integrados + microSD",
+        "Solo ranura microSD"
+      ],
+      [
+        "Gafas compatibles de serie",
+        "DJI Goggles 3 (micro-OLED + Real View)",
+        "DJI FPV Goggles V2"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Avata 2",
+      "badge": "Ganador Global FPV",
+      "bestFor": "Creadores de contenido, vuelos inmersivos cerca de personas o edificios y aprendizaje seguro",
+      "category": "Dron Cinewhoop FPV C1",
+      "flightTime": "23 minutos",
+      "cameraSpec": "CMOS 1/1.3\" 4K/60 fps (155° FOV) D-Log M 10 bits",
+      "rangeSpec": "DJI O4 (24 ms latencia)",
+      "weightClass": "377 g (Clase C1)",
+      "priceRange": "999 € / 999 $ (Fly More 1 bat.) – 1.199 € (3 bat.)",
+      "keySpecs": [
+        "Protectores de hélices integrados que absorben roces en interiores",
+        "Estabilización RockSteady 3.0+ y HorizonSteady con datos Gyroflow",
+        "Modo Acro Fácil con DJI RC Motion 3 para hacer flips y rolls con un botón",
+        "Etiqueta de clase C1 que permite operar legalmente en subcategoría A1"
+      ],
+      "pros": [
+        "Calidad de cámara muy superior: 10 bits D-Log M y gran rendimiento nocturno",
+        "Mucho más resistente a golpes leves y mucho más silencioso",
+        "Gafas Goggles 3 con cámaras frontales para ver el entorno sin quitarlas"
+      ],
+      "cons": [
+        "En Modo Manual puro pierde potencia frente a un 5 pulgadas en viento fuerte",
+        "Para acrobacias manuales exige comprar aparte el mando DJI FPV Remote Controller 3"
+      ],
+      "analysis": "El DJI Avata 2 corrige prácticamente todos los puntos débiles de la primera generación y deja obsoleto al DJI FPV en calidad de grabación. Su sensor de 1/1.3 pulgadas permite grabar en D-Log M de 10 bits para igualar el color con un Mini 4 Pro o Air 3S, mientras que la transmisión O4 mantiene la imagen nítida a 1080p/100 fps en las Goggles 3. Además, su peso de 377 g con etiqueta C1 facilita la operativa legal en Europa.",
+      "queryES": "DJI Avata 2",
+      "queryUS": "DJI Avata 2"
+    },
+    {
+      "name": "DJI FPV Combo",
+      "badge": "Velocidad Extrema (140 km/h)",
+      "bestFor": "Pilotos que buscan empuje bruto de 5 pulgadas, aceleración de 0 a 100 km/h en 2 s y vuelos de montaña rápidos",
+      "category": "Dron Freestyle / Racing RTF",
+      "flightTime": "20 minutos (8–10 min en vuelo agresivo)",
+      "cameraSpec": "CMOS 1/2.3\" 4K/60 fps (8 bits)",
+      "rangeSpec": "DJI O3 (28 ms latencia)",
+      "weightClass": "795 g",
+      "priceRange": "899 € – 1.099 € (según stock)",
+      "keySpecs": [
+        "Motores de alta potencia capaces de alcanzar 140 km/h en modo Manual",
+        "Freno de emergencia y vuelo estacionario con un solo botón",
+        "Incluye mando tradicional de dos joysticks en el combo original",
+        "Sensores frontales e inferiores activos en modo Normal"
+      ],
+      "pros": [
+        "Aceleración y velocidad punta muy superiores al Avata 2",
+        "Se comporta mejor persiguiendo coches o motos en circuito abierto",
+        "Batería de 6S con gran pegada en maniobras verticales"
+      ],
+      "cons": [
+        "Brazos de plástico expuestos que se parten con facilidad en impactos",
+        "Ruido muy agudo y estridente que llama la atención a cientos de metros",
+        "Sensor antiguo 1/2.3\" sin 10 bits y peor comportamiento con poca luz"
+      ],
+      "analysis": "El DJI FPV fue un hito al acercar el vuelo de carreras listo para volar a usuarios sin conocimientos de soldadura, ofreciendo una aceleración brutal de 0 a 100 km/h en apenas dos segundos. Sin embargo, su chasis de casi 800 gramos sin protectores no perdona errores contra el suelo: una caída en asfalto suele partir un brazo o el módulo de cámara. Hoy en día queda relegado a persecuciones rápidas en espacios abiertos o mercado de segunda mano.",
+      "queryES": "DJI FPV Combo",
+      "queryUS": "DJI FPV Combo"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cinewhoop frente a dron freestyle: dos filosofías de vuelo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos se pilotan con gafas inmersivas, el DJI Avata 2 y el DJI FPV pertenecen a categorías distintas. El Avata 2 es un cinewhoop de 3 pulgadas con hélices entubadas pensado para volar a baja altura, cruzar arcos, rodear personas con seguridad y capturar planos fluidos en interiores o bosques.",
+        "El DJI FPV es un cuadracóptero de 5 pulgadas con hélices abiertas de alto paso. No está diseñado para pasar cerca de obstáculos ni personas, sino para lanzar caídas en picado por laderas de montaña, realizar power loops a gran velocidad y perseguir vehículos deportivos."
+      ]
+    },
+    {
+      "heading": "Salto generacional en cámara: 1/1.3\" D-Log M vs 1/2.3\" 8 bits",
+      "level": 2,
+      "paragraphs": [
+        "En calidad de imagen no hay empate posible. El DJI FPV monta un sensor pequeño de 1/2.3 pulgadas con grabación a 8 bits y un rango dinámico limitado que tiende a quemar los cielos en cuanto sales de una zona arbolada.",
+        "El DJI Avata 2 incorpora un sensor mucho mayor de 1/1.3 pulgadas con capacidad 4K/60 fps HDR y perfil de color D-Log M de 10 bits. Además, registra datos de giroscopio internos para estabilizar las tomas en postproducción con Gyroflow si prefieres desactivar RockSteady en cámara."
+      ],
+      "bullets": [
+        "Avata 2: rango dinámico amplio, sombras limpias al atardecer y 46 GB internos.",
+        "DJI FPV: imagen más contrastada, ruido visible en interiores y sin memoria interna.",
+        "Ambos ofrecen grabación 4K a 60 fps y cámara lenta 2.7K a 120 fps (4K/100 fps en Avata 2)."
+      ]
+    },
+    {
+      "heading": "Resistencia a golpes, sonido y seguridad en campo",
+      "level": 2,
+      "paragraphs": [
+        "En el aprendizaje FPV, chocar contra una rama o rozar una pared forma parte del proceso. El Avata 2 absorbe impactos moderados gracias a sus conductos flexibles y cuenta con el modo Tortuga (Turtle Mode) para darse la vuelta desde las gafas si cae boca abajo.",
+        "El DJI FPV, con sus 795 gramos de inercia y brazos rígidos, suele sufrir roturas costosas ante cualquier golpe lateral. Asimismo, su firma acústica es muy agresiva en comparación con el zumbido más grave y contenido del Avata 2."
+      ],
+      "callout": {
+        "label": "Normativa FPV",
+        "text": "Para volar legalmente con gafas FPV en España y Europa (AESA/EASA) debes ir siempre acompañado de un observador visual que mantenga contacto directo con el dron sin gafas."
+      }
+    },
+    {
+      "heading": "Diferencias en mandos, gafas y ecosistema DJI O4 vs O3",
+      "level": 2,
+      "paragraphs": [
+        "El paquete estándar del DJI Avata 2 incluye las DJI Goggles 3 con pantallas micro-OLED de 1080p y el mando intuitivo DJI RC Motion 3. Si deseas volar en Modo Manual (Acro) completo sin autonivelación, deberás adquirir el DJI FPV Remote Controller 3 por separado.",
+        "Por el contrario, el DJI FPV Combo original venía de serie con el mando clásico de doble stick y las Goggles V2. Sin embargo, la transmisión O4 del Avata 2 ofrece mayor penetración tras muros y árboles que el sistema O3 antiguo."
+      ]
+    },
+    {
+      "heading": "Impacto del peso y la etiqueta C1 en Europa",
+      "level": 2,
+      "paragraphs": [
+        "El DJI Avata 2 cuenta con marcado de clase C1 (377 g), lo que te permite volar en categoría abierta subcategoría A1 con el certificado gratuito A1/A3, manteniendo mayores facilidades cerca de áreas recreativas.",
+        "El DJI FPV pesa 795 g y carece de etiqueta de clase C1/C2 por ser anterior a 2024, lo que en Europa lo relega a la categoría A3 (a un mínimo de 150 metros de zonas residenciales, comerciales o industriales)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: cuál comprar según tu estilo",
+    "paragraphs": [
+      "Compra el DJI Avata 2 (preferiblemente en el pack Fly More con 3 baterías y centro de carga) si quieres grabar vídeo profesional inmersivo, volar en espacios medianos o interiores con seguridad, disfrutar de la mejor imagen en gafas OLED y cumplir fácilmente la normativa C1.",
+      "Elige el DJI FPV únicamente si encuentras una unidad de liquidación muy rebajada y tu única prioridad es alcanzar 140 km/h en campo abierto haciendo acrobacias freestyle, asumiendo el coste de reparar brazos y hélices."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El DJI Avata 2 puede hacer acrobacias en Modo Manual como el DJI FPV?",
+      "answer": "Sí, permite volar en Modo Manual completo (Acro), aunque necesitas comprar el mando DJI FPV Remote Controller 3 aparte. No obstante, su velocidad punta es de 97 km/h frente a los 140 km/h del DJI FPV y tiene menor empuje en recuperaciones bruscas."
+    },
+    {
+      "question": "¿Son compatibles las Goggles V2 del DJI FPV con el DJI Avata 2?",
+      "answer": "No directamente en el lanzamiento; el DJI Avata 2 utiliza el protocolo de transmisión O4 diseñado para las DJI Goggles 3 (y Goggles Integra / Goggles 2 tras actualizaciones de firmware específicas), no siendo compatible con las antiguas Goggles V2."
+    },
+    {
+      "question": "¿Cuánto dura realmente la batería del Avata 2 frente al DJI FPV?",
+      "answer": "En vuelo de crucero suave, el Avata 2 ronda los 17–20 minutos reales, mientras que el DJI FPV en vuelo rápido suele bajar a 10–14 minutos reales debido al alto consumo de sus motores."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-avata-2-analisis-opiniones",
+    "mejores-drones-fpv-listos-para-volar",
+    "mejores-drones-betafpv",
+    "mejores-gafas-mandos-fpv-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

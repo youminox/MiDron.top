@@ -1,0 +1,230 @@
+{
+  "id": 70,
+  "slug": "seguro-responsabilidad-civil-drones-obligatorio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "drones-profesionales-fotografia",
+  "title": "Seguro de Responsabilidad Civil para Drones: Cuándo Es Obligatorio y Coberturas",
+  "metaDescription": "Guía práctica en español sobre seguro obligatorio drones espana: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "seguro obligatorio drones espana",
+  "secondaryKeywords": [
+    "dji mini 4 pro",
+    "dji air 3s",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre seguro obligatorio drones espana para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Mini 4 Pro",
+    "DJI Air 3S"
+  ],
+  "droneSpecBadge": {
+    "category": "Normativa AESA / EASA y Latam",
+    "weight": "Umbral clave: <250 g (C0) vs ≥250 g (C1/C2)",
+    "camera": "Aplica a drones recreativos y profesionales",
+    "flightTime": "Coberturas habituales: 150.000 € – 900.000 €",
+    "regulationAlert": "En España (RD 517/2024) es obligatorio para ≥250 g, categoría específica y uso profesional."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "wordCount": 1374,
+  "readTime": "7 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En España, tras la entrada en vigor del Real Decreto 517/2024, el seguro de responsabilidad civil para drones es obligatorio para todas las aeronaves de 250 gramos o más (clases C1, C2, C3 o sin marcado en A3), para cualquier operación en categoría específica (STS-01/STS-02 o con autorización) sin importar el peso, y para vuelos profesionales o comerciales donde lo exija la operativa. Los drones recreativos de menos de 250 g en categoría abierta A1 (como el DJI Mini 4 Pro) están exentos en España, aunque contratar una póliza sigue siendo muy recomendable.",
+  "comparisonTable": {
+    "caption": "Cuándo es obligatorio el seguro de responsabilidad civil según peso, categoría y país",
+    "headers": [
+      "País / Autoridad",
+      "Dron <250 g Recreativo (A1 / C0)",
+      "Dron ≥250 g (C1/C2/C3)",
+      "Operación Profesional / Específica",
+      "Cobertura mínima habitual"
+    ],
+    "rows": [
+      [
+        "España (AESA · RD 517/2024)",
+        "No obligatorio (Recomendado)",
+        "Obligatorio en todo vuelo",
+        "Obligatorio siempre",
+        "150.000 € – 300.000 € (hasta 750.000 DEG)"
+      ],
+      [
+        "México (AFAC · NOM-107)",
+        "No obligatorio (<2 kg recreativo)",
+        "Obligatorio si >2 kg o comercial",
+        "Obligatorio en RPAS comercial",
+        "Según póliza de daños a terceros"
+      ],
+      [
+        "Colombia (Aerocivil · RAC 100)",
+        "No obligatorio (Categoría Abierta)",
+        "Exigido en zonas urbanas / >250 g según caso",
+        "Obligatorio en Categoría Específica",
+        "Cobertura RC según MTOM"
+      ],
+      [
+        "Argentina (ANAC) y Chile (DGAC)",
+        "Exento recreativo básico",
+        "Obligatorio en trabajo aéreo / zonas pobladas",
+        "Obligatorio con certificado de operador",
+        "Responsabilidad civil frente a terceros"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "Exento de Seguro Recreativo <250 g en España",
+      "bestFor": "Pilotos recreativos y viajeros que quieren máxima calidad 4K con requisitos legales mínimos",
+      "category": "Dron Ultraligero C0",
+      "flightTime": "34 min nominales",
+      "cameraSpec": "CMOS 1/1.3\" · 48 MP · 4K/60fps HDR + Vertical real",
+      "rangeSpec": "OcuSync O4 (10 km CE / 20 km FCC)",
+      "weightClass": "249 g (Clase C0)",
+      "priceRange": "799 € / 759 $",
+      "keySpecs": [
+        "Peso de 249 gramos con marcado europeo de clase C0 homologado",
+        "Detección omnidireccional de obstáculos en 360 grados con APAS 5.0",
+        "No requiere seguro obligatorio en España para uso recreativo en subcategoría A1",
+        "Exento de examen de piloto A1/A3 (solo registro gratuito de operador en AESA)"
+      ],
+      "pros": [
+        "Reduce costes fijos anuales al no exigir póliza obligatoria en vuelo recreativo A1",
+        "Sus sensores 360° minimizan el riesgo de colisión accidental contra terceros"
+      ],
+      "cons": [
+        "Si realizas trabajos comerciales o vuelas en categoría específica (STS), sí necesitarás seguro",
+        "No cubre daños a terceros por accidente: un seguro voluntario de 25 €/año sigue siendo prudente"
+      ],
+      "analysis": "El DJI Mini 4 Pro es el ejemplo perfecto de cómo la ingeniería de peso impacta directamente en tus obligaciones legales. Al mantenerse en 249 gramos con certificación C0, entra en España dentro de la excepción del RD 517/2024 para drones recreativos en subcategoría A1, lo que te exime legalmente de contratar un seguro obligatorio y de superar el examen A1/A3. Sin embargo, exención legal no equivale a inmunidad civil: si una ráfaga imprevista estrella el dron contra el parabrisas de un coche o lesiona a un peatón, el operador responde con su patrimonio personal. Por eso muchos pilotos de Mini 4 Pro contratan igualmente un seguro de RC recreativo económico o activan pólizas por días cuando viajan al extranjero.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    },
+    {
+      "name": "DJI Air 3S",
+      "badge": "Requiere Seguro Obligatorio (Clase C1 · 724 g)",
+      "bestFor": "Fotógrafos aéreos avanzados y productoras que operan en A1/A3 con cobertura RC activa",
+      "category": "Dron Semiprofesional C1",
+      "flightTime": "45 min nominales",
+      "cameraSpec": "Doble cámara: 1\" CMOS Gran Angular + 1/1.3\" Tele 3x · 4K/120fps",
+      "rangeSpec": "OcuSync O4 (10 km CE / 20 km FCC)",
+      "weightClass": "724 g (Clase C1)",
+      "priceRange": "1.099 € / 1.099 $",
+      "keySpecs": [
+        "Masa máxima al despegue de 724 gramos con etiqueta de clase C1",
+        "Sensor LiDAR frontal orientado hacia adelante para evasión nocturna de obstáculos",
+        "Doble cámara con sensor principal de 1 pulgada y teleobjetivo medio de 70 mm",
+        "Exige certificado de formación A1/A3, Remote ID activo y seguro RC obligatorio en España"
+      ],
+      "pros": [
+        "Resistencia al viento y calidad de imagen nocturna muy superiores a cualquier dron <250 g",
+        "La etiqueta C1 permite volar en subcategoría A1 cerca de personas no participantes (sin sobrevuelo)"
+      ],
+      "cons": [
+        "Obliga a mantener en vigor una póliza de responsabilidad civil antes de cada despegue en España",
+        "Mayor energía cinética de impacto: requiere extremar las distancias de seguridad"
+      ],
+      "analysis": "Con sus 724 gramos de peso y certificación de clase C1, el DJI Air 3S cruza el umbral legal en España y gran parte de Europa. Para despegar legalmente con este modelo necesitas completar la formación online gratuita A1/A3 en AESA, introducir tu número de operador en el sistema de identificación a distancia directa (Remote ID) de la app DJI Fly y llevar contigo una póliza de seguro de responsabilidad civil en vigor. A cambio, obtienes una plataforma extraordinariamente estable con sensor principal de una pulgada, teleobjetivo de 70 mm y LiDAR frontal nocturno. En producciones audiovisuales, bodas o inspecciones inmobiliarias, las aseguradoras españolas ofrecen pólizas anuales específicas para clase C1 desde unos 45 a 90 euros al año.",
+      "queryES": "DJI Air 3S",
+      "queryUS": "DJI Air 3S"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cambio-normativo-rd-517-2024-espana",
+      "heading": "Qué cambió en España con el Real Decreto 517/2024 sobre el seguro de drones",
+      "level": 2,
+      "paragraphs": [
+        "Durante años existió una contradicción habitual en España: el Reglamento Europeo 2019/947 no exigía seguro a drones de menos de 20 kg en categoría abierta si no lo pedía la ley nacional, pero la normativa española previa obligaba a asegurar prácticamente cualquier aeronave pilotada por control remoto. El Real Decreto 517/2024 (en vigor desde junio de 2024) armonizó definitivamente la regulación española con el marco europeo.",
+        "Bajo el texto actual, los vuelos en categoría abierta subcategoría A1 con aeronaves de menos de 250 gramos (etiqueta C0 o construcción privada sub-250 g) quedan exentos de la obligatoriedad de seguro en España cuando no superan los 19 m/s. En cambio, cualquier dron de 250 gramos o más —como un DJI Air 3S (C1), un Mavic 3 (C2) o un dron FPV de 600 gramos— sí está obligado por ley a contar con seguro de responsabilidad civil en cada vuelo."
+      ],
+      "bullets": [
+        "Exento en España: dron <250 g en categoría abierta A1 (por ejemplo, DJI Mini 4K, Mini 4 Pro o DJI Neo).",
+        "Obligatorio en España: cualquier dron ≥250 g en categoría abierta (A1 con C1, A2 con C2 o A3).",
+        "Obligatorio sin excepción: todas las operaciones en categoría específica (escenarios estándar STS-01/STS-02 o con autorización operacional), independientemente de que el dron pese 200 gramos."
+      ]
+    },
+    {
+      "id": "cobertura-minima-y-reglamento-785-2004",
+      "heading": "Qué cobertura mínima debes contratar y qué debe incluir la póliza",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el seguro es obligatorio en España, la póliza debe cubrir la responsabilidad civil frente a terceros por daños personales y materiales derivados de la operación de la aeronave. Para drones de menos de 20 kg en operaciones estándar, la referencia del Reglamento (CE) 785/2004 establece límites vinculados a los Derechos Especiales de Giro (hasta 750.000 DEG, equivalentes a unos 900.000 euros para aeronaves de menos de 500 kg), aunque las pólizas comerciales españolas para categoría abierta y específica suelen ofrecer coberturas de entre 300.000 € y 1.000.000 € por siniestro.",
+        "Asegúrate de que el certificado de seguro especifique claramente el número de serie del dron (o la matrícula/modelo exacto), el ámbito territorial (España, Unión Europea o mundial si viajas), el tipo de uso (recreativo frente a profesional/comercial) y que no excluya vuelos en entorno urbano o sobre edificaciones si vas a operar en A1 o STS-01."
+      ],
+      "callout": {
+        "label": "Cuidado con el seguro del hogar",
+        "text": "Algunas pólizas de hogar incluyen daños causados por aeromodelos ligeros de forma recreativa, pero suelen excluir explícitamente los drones con cámara, el uso comercial o los vuelos fuera del recinto privado. Pide siempre confirmación por escrito a tu aseguradora."
+      }
+    },
+    {
+      "id": "seguro-en-latinoamerica-y-eeuu",
+      "heading": "Requisitos de seguro para drones en Latinoamérica y Estados Unidos",
+      "level": 2,
+      "paragraphs": [
+        "Si vuelas o viajas con tu dron por Latinoamérica, las exigencias cambian según la autoridad aeronáutica nacional. En México, la NOM-107-SCT3-2019 de la AFAC exime de póliza obligatoria a los RPAS micro (hasta 2 kg) en uso estrictamente recreativo, pero exige seguro de responsabilidad civil por daños a terceros para cualquier RPAS micro en uso comercial y para todos los drones pequeños (>2 kg a 25 kg) y grandes.",
+        "En Colombia, la normativa RAC 100 de la Aerocivil exige póliza de responsabilidad civil extracontractual para operaciones en categoría específica y trabajos aéreos comerciales, mientras que en Argentina (ANAC) y Chile (DGAC bajo la norma DAN 151) el seguro es requisito indispensable para obtener el certificado de explotador o permisos de vuelo sobre áreas pobladas. En Estados Unidos (FAA Part 107 / vuelo recreativo), el seguro no es obligatorio por ley federal, pero casi todos los clientes corporativos y rodajes exigen coberturas de 1 millón de dólares."
+      ]
+    },
+    {
+      "id": "dji-care-refresh-no-es-seguro-rc",
+      "heading": "Por qué DJI Care Refresh NO sustituye al seguro de responsabilidad civil",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más comunes entre pilotos novatos es pensar que contratar DJI Care Refresh al comprar el dron cumple con la ley. DJI Care Refresh es únicamente una garantía extendida o plan de reemplazo para reparar o sustituir tu propio dron en caso de rotura, caída al agua o extravío (Flyaway).",
+        "En ningún caso cubre los daños físicos o materiales que tu dron pueda ocasionar a un tercero: ni una luna rota de un vehículo, ni lesiones a una persona, ni desperfectos en el tejado de una propiedad privada. Para cubrir esa responsabilidad necesitas obligatoriamente una póliza de Responsabilidad Civil (RC) emitida por una compañía aseguradora autorizada."
+      ],
+      "callout": {
+        "label": "Diferencia clave",
+        "text": "DJI Care Refresh protege tu bolsillo si se rompe tu dron; el Seguro de Responsabilidad Civil protege tu patrimonio (y cumple con AESA) si tu dron daña a otra persona o propiedad."
+      }
+    },
+    {
+      "id": "documentacion-que-debes-llevar-en-vuelo",
+      "heading": "Documentación obligatoria que debes llevar en cada salida de vuelo",
+      "level": 2,
+      "paragraphs": [
+        "Ante una inspección rutinaria de la Guardia Civil (Equipo PEGASO), Policía Nacional o autoridad aeronáutica local, no basta con tener el seguro pagado en el correo electrónico. Conviene llevar en el teléfono o impresos en la mochila todos los documentos acreditativos de la aeronave y del operador.",
+        "En España, el paquete mínimo incluye el certificado de registro de operador de UAS en AESA (cuyo número debe ir pegado físicamente en el chasis del dron), el certificado de formación A1/A3 o A2 si tu dron pesa 250 g o más, el justificante de vigencia del seguro de responsabilidad civil y la captura o registro de coordinación aérea si vuelas en zonas con restricciones de ENAIRE."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre seguro anual o póliza por días para tu dron",
+    "paragraphs": [
+      "Si vuelas más de tres o cuatro veces al año con un dron de 250 g o más —como el DJI Air 3S— o realizas encargos remunerados, un seguro anual especializado en drones es siempre la opción más rentable. En España existen pólizas recreativas anuales desde 25–40 € y pólizas profesionales (válidas para categoría abierta y escenarios STS) entre 60 € y 140 € al año según el capital asegurado.",
+      "Si únicamente vas a viajar unos días con un equipo pesado o necesitas cubrir un rodaje puntual en otra jurisdicción, las pólizas temporales por días o semanas permiten activar la cobertura desde el móvil con emisión instantánea del certificado en PDF antes de despegar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es obligatorio el seguro para volar un DJI Mini 4K o Mini 4 Pro en España?",
+      "answer": "No es obligatorio en España si los vuelas de forma recreativa dentro de la categoría abierta subcategoría A1, ya que pesan menos de 250 gramos y cuentan con marcado de clase C0 bajo el Real Decreto 517/2024. No obstante, si operas en categoría específica o realizas trabajos en zonas que exijan autorización, sí necesitarás seguro."
+    },
+    {
+      "question": "¿Cuánto cuesta un seguro de responsabilidad civil para dron en España?",
+      "answer": "Un seguro de responsabilidad civil básico para uso recreativo con cobertura de 150.000 € a 300.000 € suele costar entre 25 € y 45 € al año. Para uso profesional o cobertura ampliada en categoría específica (STS-01/STS-02) hasta 600.000 € o 900.000 €, el precio anual habitual se sitúa entre 65 € y 150 €."
+    },
+    {
+      "question": "¿Qué multa me pueden poner por volar sin seguro cuando es obligatorio?",
+      "answer": "En España, operar un dron de 250 gramos o más (o realizar vuelos en categoría específica) sin el seguro de responsabilidad civil obligatorio en vigor constituye una infracción grave de la Ley de Seguridad Aérea, con sanciones económicas que parten desde los 4.501 euros para operadores recreativos y pueden superar los 90.000 euros en operaciones profesionales."
+    },
+    {
+      "question": "¿Sirve el mismo seguro de dron si viajo de España a Latinoamérica o viceversa?",
+      "answer": "Depende exclusivamente del ámbito territorial contratado en tu póliza. La mayoría de seguros económicos cubren únicamente España o la Unión Europea y el Espacio Económico Europeo. Si vas a viajar a México, Colombia, Argentina o Estados Unidos, debes solicitar expresamente cobertura mundial o contratar una póliza temporal local."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-air-3s-analisis-opiniones",
+    "mejores-drones-camara-4k-estabilizador",
+    "mejores-drones-profesionales-fotografia-aerea",
+    "mejores-drones-autel-robotics",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

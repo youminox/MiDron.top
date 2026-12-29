@@ -1,0 +1,265 @@
+{
+  "id": 335,
+  "slug": "dji-air-3s-vs-dji-mavic-3-pro",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "drones-profesionales-fotografia",
+  "title": "DJI Air 3S vs DJI Mavic 3 Pro: Comparativa para Fotografía Profesional",
+  "metaDescription": "Comparativa directa DJI Air 3S vs DJI Mavic 3 Pro: tabla de autonomía, cámara 4K, alcance, normativa y cuál comprar en Amazon.",
+  "primaryKeyword": "dji air 3s vs dji mavic 3 pro",
+  "secondaryKeywords": [
+    "dji air 3s",
+    "dji mavic 3 pro",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en dji air 3s vs dji mavic 3 pro con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "DJI Air 3S",
+    "DJI Mavic 3 Pro"
+  ],
+  "droneSpecBadge": {
+    "category": "Gama Profesional · C1 vs C2",
+    "weight": "724 g (Air 3S · C1) vs 958 g (Mavic 3 Pro · C2)",
+    "camera": "1\" + 70mm (Air 3S) vs Hasselblad 4/3\" + 70mm + 166mm (Mavic 3 Pro)",
+    "flightTime": "45 min (Air 3S) vs 43 min (Mavic 3 Pro)",
+    "regulationAlert": "El Air 3S es clase C1 (examen A1/A3); el Mavic 3 Pro es clase C2 (requiere certificado A2 adicional en Europa)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-26",
+  "publishedAt": "2027-04-26",
+  "updatedAt": "2027-04-26",
+  "wordCount": 1295,
+  "readTime": "7 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El DJI Air 3S es la compra más inteligente para el 80% de fotógrafos y creadores profesionales: cuesta alrededor de 700 € menos, pesa menos (clase C1), integra LiDAR nocturno y transmisión O4 más moderna, y su nuevo sensor de 1 pulgada se acerca mucho al Mavic 3 Pro. El DJI Mavic 3 Pro sigue siendo imbatible si necesitas apertura variable Hasselblad 4/3\", 5.1K/Apple ProRes o el teleobjetivo extremo de 166 mm (7×).",
+  "comparisonTable": {
+    "caption": "Comparativa profesional: DJI Air 3S vs DJI Mavic 3 Pro",
+    "headers": [
+      "Especificación",
+      "DJI Air 3S",
+      "DJI Mavic 3 Pro"
+    ],
+    "rows": [
+      [
+        "Sensor principal (24 mm)",
+        "CMOS 1 pulgada · 50 MP · f/1.8 fija",
+        "Hasselblad CMOS 4/3\" · 20 MP · f/2.8–f/11"
+      ],
+      [
+        "Teleobjetivos",
+        "1 tele (70 mm 3× · 1/1.3\" 48 MP)",
+        "2 teles (70 mm 3× + 166 mm 7×)"
+      ],
+      [
+        "Vídeo máximo y códec",
+        "4K/120fps · H.265 10-bit D-Log M",
+        "5.1K/50fps · 4K/120fps · D-Log (ProRes en Cine)"
+      ],
+      [
+        "Transmisión",
+        "DJI O4 (20 km FCC / 10 km CE)",
+        "DJI O3+ (15 km FCC / 8 km CE)"
+      ],
+      [
+        "Sensores nocturnos",
+        "Omnidireccional + LiDAR frontal",
+        "Omnidireccional visual (sin LiDAR)"
+      ],
+      [
+        "Peso y Clase UE",
+        "724 g (Clase C1)",
+        "958 g (Clase C2)"
+      ],
+      [
+        "Precio aprox. (Fly More)",
+        "1.499 € – 1.599 € (RC 2)",
+        "2.199 € – 2.799 € (RC / RC Pro)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Air 3S",
+      "badge": "Mejor Relación Capacidad-Precio-Normativa",
+      "bestFor": "Profesionales autónomos, bodas, viajes e inmobiliaria que buscan calidad casi-Mavic en formato C1",
+      "category": "Profesional Ligero · C1",
+      "flightTime": "45 minutos nominales (35–38 minutos reales)",
+      "cameraSpec": "1\" CMOS 50 MP (24 mm) + 1/1.3\" 48 MP (70 mm) · 4K/120fps",
+      "rangeSpec": "20 km FCC / 10 km CE (DJI O4)",
+      "weightClass": "724 g (Clase C1)",
+      "priceRange": "1.099 € – 1.599 €",
+      "keySpecs": [
+        "Sensor principal de 1 pulgada con 14 pasos de rango dinámico",
+        "Transmisión O4 más moderna y estable que el O3+ del Mavic 3 Pro",
+        "LiDAR frontal para detección de obstáculos y RTH seguro en oscuridad",
+        "42 GB internos de serie (frente a 8 GB en el Mavic 3 Pro estándar)",
+        "Etiqueta C1 (<900 g): vuela en categoría A1 sin exigir licencia A2"
+      ],
+      "pros": [
+        "Ahorro de entre 700 y 1.000 € respecto al Mavic 3 Pro Fly More",
+        "Tecnología de seguridad y enlace más reciente (O4 + LiDAR + RTH sin GPS)",
+        "Más ligero en mochila y con menos restricciones normativas (C1 vs C2)"
+      ],
+      "cons": [
+        "Apertura fija f/1.8 (obliga a usar filtros ND con sol fuerte para mantener 180°)",
+        "Sin teleobjetivo largo de 166 mm ni perfil completo D-Log de 10 bits/ProRes"
+      ],
+      "analysis": "El DJI Air 3S ha puesto en aprietos comerciales al propio Mavic 3 Pro. Al incorporar un sensor principal de 1 pulgada con 14 pasos de rango dinámico, el Air 3S ofrece una calidad fotográfica y de vídeo 4K/60fps HDR que satisface las exigencias de productoras, agencias inmobiliarias y documentalistas. Además, al haber salido después, estrena ventajas tecnológicas que el Mavic 3 Pro no tiene: enlace O4 compatible con el DJI RC 2, 42 GB de almacenamiento interno y un sensor LiDAR frontal vital para rodajes nocturnos.",
+      "queryES": "DJI Air 3S",
+      "queryUS": "DJI Air 3S drone"
+    },
+    {
+      "name": "DJI Mavic 3 Pro",
+      "badge": "Estándar de Cine Aéreo y Triple Cámara",
+      "bestFor": "Productoras de cine/TV, inspecciones a distancia y fotógrafos que exigen sensor 4/3\" Hasselblad",
+      "category": "Buque Insignia · Clase C2",
+      "flightTime": "43 minutos nominales (34–36 minutos reales)",
+      "cameraSpec": "Hasselblad 4/3\" 20 MP (f/2.8–f/11) + Tele 70 mm + Tele 166 mm (7×)",
+      "rangeSpec": "15 km FCC / 8 km CE (DJI O3+)",
+      "weightClass": "958 g (Clase C2)",
+      "priceRange": "2.099 € – 2.799 €",
+      "keySpecs": [
+        "Único dron compacto con sensor Micro Cuatro Tercios (4/3\") Hasselblad",
+        "Diafragma mecánico ajustable de f/2.8 a f/11 para controlar exposición sin cambiar filtros",
+        "Triple lente real: 24 mm (gran angular), 70 mm (3×) y 166 mm (zoom óptico 7×)",
+        "Grabación en 5.1K/50fps y DCI 4K con perfil completo D-Log (y Apple ProRes en versión Cine)",
+        "Velocidad punta elevada y excelente estabilidad en rodajes cinematográficos"
+      ],
+      "pros": [
+        "Calidad óptica Hasselblad 4/3\" y apertura variable insuperables en fotografía profesional",
+        "El teleobjetivo de 166 mm (7×) abre planos imposibles de fauna, arquitectura o acción",
+        "Opción de Apple ProRes 422 HQ y 1 TB SSD en la edición Mavic 3 Pro Cine"
+      ],
+      "cons": [
+        "Precio elevado y clase C2 (958 g), que exige licencia A2 y mayor distancia a personas",
+        "Usa transmisión O3+ y carece de LiDAR frontal nocturno"
+      ],
+      "analysis": "El DJI Mavic 3 Pro sigue siendo la herramienta definitiva cuando la factura exige estándares de cine o televisión. Su sensor Hasselblad 4/3\" capta una profundidad tonal y un detalle en archivo RAW de 12 bits difíciles de igualar, y su diafragma mecánico ajustable (f/2.8–f/11) ahorra aterrizajes constantes para cambiar filtros ND cuando entra y sale una nube. A ello suma la tercera cámara de 166 mm (7× óptico), insustituible para grabar barcos, montañas o vida salvaje a gran distancia.",
+      "queryES": "DJI Mavic 3 Pro",
+      "queryUS": "DJI Mavic 3 Pro drone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sensor-1-pulgada-vs-4-3",
+      "level": 2,
+      "heading": "Sensor de 1 Pulgada (Air 3S) vs Hasselblad 4/3\" (Mavic 3 Pro)",
+      "paragraphs": [
+        "El salto físico entre un sensor de 1 pulgada y uno Micro Cuatro Tercios (4/3\") sigue favoreciendo al Mavic 3 Pro, especialmente por su óptica Hasselblad y su diafragma mecánico variable de f/2.8 a f/11. Poder cerrar el diafragma a f/5.6 o f/8 en pleno rodaje permite mantener la regla de obturación de 180° sin aterrizar cada vez que cambia la luz.",
+        "Sin embargo, el DJI Air 3S se acerca muchísimo gracias a una generación de sensor más moderna con 14 pasos de rango dinámico y 50 MP (12,5 MP en Pixel Binning). En redes, web y pantallas 4K estándar, la diferencia visual entre ambos es mucho menor que la diferencia de precio."
+      ],
+      "bullets": [
+        "Mavic 3 Pro: 5.1K/50fps, D-Log completo (y Apple ProRes en Cine) + apertura variable.",
+        "Air 3S: 4K/120fps, D-Log M de 10 bits + mejor gestión de ruido en ISO alto nocturno."
+      ]
+    },
+    {
+      "id": "doble-camara-vs-triple-camara",
+      "level": 2,
+      "heading": "Doble Cámara (24+70 mm) vs Triple Cámara con 166 mm",
+      "paragraphs": [
+        "En la lente teleobjetivo media de 70 mm (3×), tanto el Air 3S como el Mavic 3 Pro montan exactamente el mismo tamaño de sensor (1/1.3 pulgadas y 48 MP), ofreciendo resultados prácticamente calcados para planos de compresión arquitectónica o seguimiento de vehículos.",
+        "La ventaja exclusiva del Mavic 3 Pro es su tercera lente de 166 mm (zoom óptico 7×). Aunque su sensor es más pequeño (1/2\"), permite inspeccionar estructuras, grabar fauna sin molestarla o capturar detalles lejanos con una nitidez que el zoom digital del Air 3S no alcanza."
+      ],
+      "callout": {
+        "type": "info",
+        "label": "Diferencia en Transmisión",
+        "text": "El DJI Air 3S monta el sistema OcuSync 4 (O4) de última generación, compatible con el mando DJI RC 2; el Mavic 3 Pro utiliza O3+ con el mando DJI RC o DJI RC Pro."
+      }
+    },
+    {
+      "id": "normativa-c1-vs-c2-europa",
+      "level": 2,
+      "heading": "El Peso de la Normativa: Clase C1 (Air 3S) vs Clase C2 (Mavic 3 Pro)",
+      "paragraphs": [
+        "En Europa y España (AESA), cruzar los 900 gramos cambia por completo las reglas del juego. El DJI Air 3S (724 g) lleva etiqueta C1: vuela en subcategoría A1 solo con el certificado gratuito A1/A3 y puedes acercarte con precaución a zonas residenciales.",
+        "El DJI Mavic 3 Pro pesa 958 gramos y lleva etiqueta C2. Esto te obliga a aprobar un segundo examen teórico (certificado A2) para volar en categoría A2 y a mantener una distancia horizontal mínima de 30 metros respecto a personas no participantes (o 5 metros activando el modo de baja velocidad)."
+      ],
+      "table": {
+        "caption": "Impacto operativo y legal entre clase C1 y clase C2 (AESA/EASA)",
+        "headers": [
+          "Requisito legal",
+          "DJI Air 3S (C1 · 724 g)",
+          "DJI Mavic 3 Pro (C2 · 958 g)"
+        ],
+        "rows": [
+          [
+            "Certificado necesario",
+            "A1/A3 (online gratuito)",
+            "A1/A3 + Examen A2"
+          ],
+          [
+            "Subcategoría habitual",
+            "A1 (cerca de entornos urbanos)",
+            "A2 (30 m de distancia a personas)"
+          ],
+          [
+            "Portabilidad en mochila",
+            "Compacto y ligero",
+            "Voluminoso; exige mochila grande"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "seguridad-lidar-y-autonomia",
+      "level": 2,
+      "heading": "LiDAR Nocturno y Batería: Donde el Air 3S Supera al Mavic",
+      "paragraphs": [
+        "Al ser un lanzamiento más reciente, el DJI Air 3S integra el módulo LiDAR frontal y el retorno inteligente sin GPS, dos tecnologías que el Mavic 3 Pro no posee. Si sueles despegar antes del amanecer o después de la puesta de sol, el Air 3S detecta obstáculos en oscuridad con mucha mayor fiabilidad.",
+        "Además, el Air 3S declara 45 minutos de vuelo (unos 36–38 minutos reales) frente a los 43 minutos del Mavic 3 Pro, logrando unos minutos extra de margen en localizaciones complicadas."
+      ],
+      "callout": {
+        "type": "warning",
+        "label": "Baterías No Intercambiables",
+        "text": "Las baterías del Air 3S y del Mavic 3 Pro son completamente distintas en voltaje, forma y cargador; tenlo en cuenta si ya dispones de accesorios de la serie Mavic 3."
+      }
+    },
+    {
+      "id": "rentabilidad-inversion-amazon",
+      "level": 2,
+      "heading": "Rentabilidad de la Inversión en Amazon: Qué Comprar Hoy",
+      "paragraphs": [
+        "La diferencia de precio entre ambos packs Fly More Combo en Amazon ronda los 700 euros (1.550 € aprox. el Air 3S frente a más de 2.200 € el Mavic 3 Pro). Para la inmensa mayoría de fotógrafos freelance, bodas, turismo o inmobiliaria, el Air 3S cubre el 95% de los encargos con menos peso y menos burocracia.",
+        "El Mavic 3 Pro solo justifica ese sobrecoste cuando el cliente exige Apple ProRes, 5.1K, apertura variable Hasselblad o el teleobjetivo de 166 mm para rodajes especializados."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto Profesional: ¿DJI Air 3S o DJI Mavic 3 Pro?",
+    "paragraphs": [
+      "Elige el DJI Air 3S si buscas el punto de equilibrio más rentable de DJI: sensor principal de 1 pulgada, teleobjetivo 70 mm, transmisión O4, LiDAR nocturno, 42 GB internos y etiqueta C1 sin necesidad de examen A2, ahorrando unos 700 euros respecto al Mavic.",
+      "Invierte en el DJI Mavic 3 Pro únicamente si trabajas en producciones cinematográficas o publicidad de alto nivel que requieren sensor Hasselblad 4/3\", diafragma variable mecánico, Apple ProRes o la versatilidad extrema de la tercera cámara de 166 mm."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál tiene mejor calidad de imagen nocturna: DJI Air 3S o Mavic 3 Pro?",
+      "answer": "Aunque el Mavic 3 Pro tiene un sensor físico más grande (4/3\"), el sensor de 1 pulgada de nueva generación del DJI Air 3S gestiona muy bien el ruido en ISO altos y, sobre todo, cuenta con LiDAR frontal para volar con seguridad de noche."
+    },
+    {
+      "question": "¿Qué licencia necesito para el DJI Mavic 3 Pro en España?",
+      "answer": "Al pesar 958 gramos y llevar etiqueta de clase C2, además del registro de operador y el certificado A1/A3, necesitas superar el examen teórico A2 de AESA para poder operarlo en subcategoría A2 cerca de entornos urbanos."
+    },
+    {
+      "question": "¿Puedo grabar en Apple ProRes con el DJI Air 3S?",
+      "answer": "No. El DJI Air 3S graba en H.264 y H.265 de 10 bits (D-Log M y HLG). Si necesitas Apple ProRes 422 HQ nativo en el dron, debes acudir específicamente al DJI Mavic 3 Pro Cine."
+    },
+    {
+      "question": "¿Es muy notable la diferencia de tamaño en la mochila?",
+      "answer": "Sí. El Air 3S pesa 724 gramos y sus baterías son más compactas, mientras que el Mavic 3 Pro roza el kilo de peso y ocupa bastante más espacio en equipaje de mano cuando llevas el kit de 3 baterías."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-air-3s-analisis-opiniones",
+    "mejores-drones-camara-4k-estabilizador",
+    "mejores-drones-profesionales-fotografia-aerea",
+    "mejores-drones-autel-robotics",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "id": 202,
+  "slug": "almacenamiento-largo-plazo-dron-humedad-silice",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maletines-mochilas-transporte",
+  "title": "Cómo Guardar tu Dron Varios Meses sin Uso: Baterías, Bolsas de Sílice y Gimbal",
+  "metaDescription": "Guía práctica en español sobre como guardar dron meses sin usar: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "como guardar dron meses sin usar",
+  "secondaryKeywords": [
+    "lykus titan mm410",
+    "zeee lipo safe bag",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre como guardar dron meses sin usar para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "Lykus Titan MM410",
+    "Zeee LiPo Safe Bag"
+  ],
+  "droneSpecBadge": {
+    "category": "Mantenimiento y Almacenamiento",
+    "weight": "Carga ideal: 50 % – 60 % (3,8 V/celda)",
+    "camera": "Humedad relativa < 45 % con gel sílice",
+    "flightTime": "Revisión obligatoria cada 90 días",
+    "regulationAlert": "Nunca guardes baterías LiPo al 100 % ni al 0 % durante meses; pierden capacidad permanente o se hinchan."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "wordCount": 980,
+  "readTime": "5 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para guardar un dron varios meses sin usarlo, descarga o carga todas las baterías hasta el 50–60 % (voltaje de almacenamiento ~3,8 V por celda), coloca el protector plástico del gimbal y la sujeción de hélices, introduce dos o tres bolsitas de gel de sílice dentro de un maletín estanco en lugar fresco y revisa el nivel de carga cada tres meses.",
+  "comparisonTable": {
+    "caption": "Guía de mantenimiento de almacenamiento según duración de inactividad",
+    "headers": [
+      "Tiempo sin volar",
+      "Nivel de batería recomendado",
+      "Protección física",
+      "Acción de mantenimiento"
+    ],
+    "rows": [
+      [
+        "1 a 2 semanas",
+        "50 % – 75 %",
+        "Protector gimbal + sujeción hélices",
+        "Dejar fuera del sol y de la humedad"
+      ],
+      [
+        "1 a 3 meses",
+        "50 % – 60 % (Storage)",
+        "Maletín rígido + 2 sobres gel sílice",
+        "Comprobar LEDs de batería al mes 2"
+      ],
+      [
+        "3 a 6 meses (Invierno)",
+        "50 % – 60 % (fuera del dron)",
+        "Maletín IP67 + LiPo Safe Bag ignífuga",
+        "Recargar al 100 % y bajar al 60 % cada 90 días"
+      ],
+      [
+        "> 6 meses",
+        "50 % – 60 % en lugar fresco (15–22 °C)",
+        "Renovar sobres de sílice naranja/azul",
+        "Ciclo completo y actualización firmware previo al vuelo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lykus Titan MM410",
+      "badge": "Maletín Estanco IP67",
+      "bestFor": "Guardar el dron y accesorios aislados de la humedad ambiental, polvo y golpes durante meses",
+      "category": "Maletín Rígido Hermético",
+      "flightTime": "Capacidad para dron Mini 4 Pro/Mini 3 + 7 baterías + RC 2",
+      "cameraSpec": "Espuma CNC de celda cerrada que no retiene humedad",
+      "rangeSpec": "Junta tórica perimetral IP67 estanca",
+      "weightClass": "1,7 kg",
+      "priceRange": "79 € / 79 $",
+      "keySpecs": [
+        "Sellado IP67 con junta de goma que bloquea la entrada de humedad",
+        "Válvula automática de compensación de presión",
+        "Espuma de alta densidad cortada a medida para evitar presión en el gimbal"
+      ],
+      "pros": [
+        "Combinado con sobres de sílice crea una cámara seca perfecta en zonas costeras",
+        "Evita que el peso de otros objetos aplaste las hélices en el armario",
+        "Asa ergonómica y orificios para candado"
+      ],
+      "cons": [
+        "Si guardas el dron húmedo tras volar con niebla, debes secarlo antes de cerrar la tapa",
+        "Ocupa más espacio en estantería que la bandolera de tela"
+      ],
+      "analysis": "Guardar un dron durante el invierno dentro de una mochila de tela en un trastero o armario cercano a la costa expone los conectores de la placa y las lentes del sensor a hongos y oxidación. El maletín rígido Lykus Titan MM410 incorpora una junta tórica estanca IP67: al añadir dos bolsas de gel de sílice en su interior, mantienes la humedad controlada por debajo del 40 % durante meses.",
+      "queryES": "Lykus Titan MM410",
+      "queryUS": "Lykus Titan MM410"
+    },
+    {
+      "name": "Zeee LiPo Safe Bag",
+      "badge": "Seguridad Ignífuga para Baterías",
+      "bestFor": "Almacenar baterías inteligentes o LiPo FPV fuera del dron en casa de forma segura",
+      "category": "Bolsa Ignífuga LiPo",
+      "flightTime": "Capacidad para 4–8 baterías de dron",
+      "cameraSpec": "Tejido multicapa de fibra de vidrio resistente a 500+ °C",
+      "rangeSpec": "Cierre de doble velcro y cremallera reforzada",
+      "weightClass": "220 g",
+      "priceRange": "15 € / 14 $",
+      "keySpecs": [
+        "Material ignífugo retardante de llama en interior y exterior",
+        "Aísla las baterías en caso de fuga térmica accidental",
+        "Imprescindible para viajar en avión o guardar LiPos en armarios"
+      ],
+      "pros": [
+        "Coste muy bajo para la tranquilidad que aporta en el hogar",
+        "Fácil de guardar dentro de una caja metálica o estantería ventilada"
+      ],
+      "cons": [
+        "No protege contra golpes fuertes; requiere trato cuidadoso",
+        "No es hermética contra humedad por sí sola (añadir sílice)"
+      ],
+      "analysis": "Aunque las baterías inteligentes actuales son mucho más estables que las LiPo abiertas de hace años, la buena práctica dicta no almacenarlas dentro de cajones llenos de papeles ni junto a fuentes de calor. La bolsa ignífuga Zeee LiPo Safe Bag cuesta unos 15 euros y contiene cualquier posible incidente térmico mientras las baterías descansan al 55 %.",
+      "queryES": "Zeee LiPo Safe Bag",
+      "queryUS": "Zeee LiPo Safe Bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-50-60-baterias",
+      "heading": "El punto exacto de batería: por qué 50–60 % y nunca 100 % ni 0 %",
+      "level": 2,
+      "paragraphs": [
+        "El componente que más sufre cuando un dron pasa tres o seis meses parado no es la cámara ni los motores, sino la química de sus baterías de iones de litio. Si las guardas al 100 %, la alta tensión interna oxida el electrolito y genera gases que hinchan la batería en cuestión de semanas.",
+        "Por el contrario, si las guardas vacías por debajo del 10 %, la autodescarga natural puede hacer caer las celdas por debajo del voltaje mínimo crítico (2,5 V), provocando que el circuito BMS bloquee la batería de forma irreversible y deje de cargar para siempre. El punto dulce universal es entre el 50 % y el 60 % (aproximadamente dos LEDs fijos y uno parpadeando en DJI)."
+      ],
+      "bullets": [
+        "Las baterías DJI modernas se autodescargan al ~60 % tras unos días, pero conviene comprobarlo.",
+        "Saca siempre la batería puesta en el cuerpo del dron antes de guardarlo meses.",
+        "Cada 90 días, haz un ciclo breve: carga al 100 % y vuelve a descargar al 55 %."
+      ]
+    },
+    {
+      "id": "humedad-hongos-y-gel-silice",
+      "heading": "Humedad, condensación y hongos en la lente: el papel del gel de sílice",
+      "level": 2,
+      "paragraphs": [
+        "Si vives en zonas costeras o húmedas, guardar el dron en un armario sin control higrométrico favorece la aparición de condensación microscópica dentro del objetivo de la cámara y corrosión verde en los pines metálicos de la batería.",
+        "La solución más sencilla y económica consiste en colocar dos o tres bolsitas de gel de sílice (preferiblemente con indicador de color naranja a verde cuando se saturan) dentro de un maletín estanco. Antes de cerrar el maletín tras el último vuelo, asegúrate de que el dron esté completamente seco a temperatura ambiente."
+      ],
+      "callout": {
+        "label": "Seca primero el dron si volaste con niebla",
+        "text": "Si cierras un maletín hermético IP67 con el dron todavía húmedo o frío tras volar en montaña, atraparás la humedad dentro como en un invernadero. Déjalo ventilar dos horas en una habitación seca antes de guardarlo."
+      }
+    },
+    {
+      "id": "gimbal-y-helices-sin-deformacion",
+      "heading": "Cómo proteger el gimbal y evitar que las hélices se deformen",
+      "level": 2,
+      "paragraphs": [
+        "El estabilizador de tres ejes está suspendido sobre gomas antivibración muy delicadas. Coloca siempre su protector plástico original antes de guardar la aeronave para que ningún movimiento fortuito fuerce los ejes ni raye el recubrimiento antirreflejos de la lente.",
+        "Igual de importante es revisar las hélices: si metes el dron plegado a presión dentro de una bolsa blanda, las puntas de las palas quedan dobladas durante meses. Ese plástico memoriza la curvatura, generando vibraciones (jello) y pérdida de empuje cuando vuelvas a volar en primavera."
+      ]
+    },
+    {
+      "id": "mando-con-pantalla-y-tarjetas",
+      "heading": "No olvides el mando DJI RC 2 y las tarjetas microSD",
+      "level": 2,
+      "paragraphs": [
+        "Mandos con pantalla integrada como el DJI RC 2 o el RC Pro también llevan baterías internas de iones de litio. Déjalos igualmente en torno al 50–60 % de carga y desenrosca los joysticks (o usa un protector frontal) para que no reciban presión lateral.",
+        "Aprovecha para volcar todas tus fotos y vídeos de la microSD al disco duro o la nube antes de guardar el equipo: así no dependerás de una tarjeta que lleve meses sin corriente."
+      ]
+    },
+    {
+      "id": "protocolo-al-volver-a-volar",
+      "heading": "Qué revisar al despertar el dron tras meses guardado",
+      "level": 2,
+      "paragraphs": [
+        "Cuando llegue el momento de volver a volar, no salgas directo al campo sin comprobar el equipo en casa. Carga todas las baterías y el mando al 100 %, enciende el dron en una mesa y verifica en la app si existen actualizaciones obligatorias de firmware o de zonas geográficas (FlySafe).",
+        "Inspecciona las gomas de las hélices y comprueba que ninguna batería presenta abultamiento ni diferencia de voltaje superior a 0,05 V entre celdas antes de despegar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Material económico para almacenar tu dron con garantías",
+    "paragraphs": [
+      "Un maletín rígido estanco como el Lykus Titan MM410, un paquete de sobres de gel de sílice reutilizables y una bolsa ignífuga Zeee LiPo Safe Bag representan una inversión pequeña que protege un equipo de cientos o miles de euros.",
+      "Guarda el conjunto en un armario interior alejado de radiadores, ventanas al sol y sótanos húmedos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo dejar una batería puesta dentro del dron durante varios meses?",
+      "answer": "No es recomendable. Incluso apagado, el dron puede mantener un consumo residual mínimo o quedar expuesto si una batería vieja se hincha dentro del compartimento, dificultando su extracción y dañando los contactos."
+    },
+    {
+      "question": "¿Qué temperatura es ideal para guardar un dron y sus baterías?",
+      "answer": "Entre 15 °C y 25 °C en un lugar seco y sombrío. Evita trasteros bajo cubierta en verano o garajes sin aislamiento donde las temperaturas bajen de 0 °C o superen los 40 °C."
+    },
+    {
+      "question": "¿Caducan las bolsas de gel de sílice?",
+      "answer": "Se saturan con la humedad que absorben. Si usas gel de sílice indicador, cambia de color cuando está lleno; muchos paquetes se pueden regenerar secándolos suavemente en el horno a 100 °C durante una hora (fuera del maletín)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maletines-rigidos-estuches-drones",
+    "mejores-mochilas-transporte-dron-camara",
+    "accesorios-pgytech-drones",
+    "maletines-lykus-titan-lekufee-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

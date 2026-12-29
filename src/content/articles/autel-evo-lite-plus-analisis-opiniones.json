@@ -1,0 +1,258 @@
+{
+  "id": 181,
+  "slug": "autel-evo-lite-plus-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "drones-profesionales-fotografia",
+  "title": "Autel EVO Lite+: Análisis del Sensor 1 Pulgada 5.4K y Apertura f/2.8",
+  "metaDescription": "Análisis técnico de Autel EVO Lite+: cámara, autonomía real, peso y comparativa frente a DJI Air 3S en Amazon España y USA/Latam.",
+  "primaryKeyword": "autel evo lite plus opiniones",
+  "secondaryKeywords": [
+    "autel evo lite+",
+    "dji air 3s",
+    "dji mavic 3 classic",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en autel evo lite plus opiniones con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "Autel EVO Lite+",
+    "DJI Air 3S",
+    "DJI Mavic 3 Classic"
+  ],
+  "droneSpecBadge": {
+    "category": "Dron Semiprofesional 1 Pulgada",
+    "weight": "835 g (sin marcado de clase C1/C2 en unidades antiguas)",
+    "camera": "Sensor CMOS 1\" 20 MP · 5.4K/30fps · Apertura f/2.8–f/11",
+    "flightTime": "40 min nominales (31–34 min reales)",
+    "regulationAlert": "Al superar 500 g sin etiqueta C1 en lotes previos a 2024, en Europa opera en subcategoría A3 (150 m de zonas residenciales)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "wordCount": 1280,
+  "readTime": "7 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Autel EVO Lite+ sigue destacando en Amazon como una alternativa sólida a DJI gracias a su sensor CMOS de 1 pulgada con apertura variable física de f/2.8 a f/11, vídeo 5.4K a 30 fps, 40 minutos de autonomía y ausencia de zonas de exclusión aérea (No-Fly Zones) impuestas por software. Frente al DJI Air 3S, ofrece diafragma ajustable, pero queda por detrás en detección omnidireccional, 4K/60fps y transmisión O4.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de Autel EVO Lite+ frente a DJI Air 3S y DJI Mavic 3 Classic",
+    "headers": [
+      "Modelo",
+      "Sensor y apertura",
+      "Vídeo máximo",
+      "Autonomía real / nominal",
+      "Detección obstáculos",
+      "Peso y precio aprox."
+    ],
+    "rows": [
+      [
+        "Autel EVO Lite+",
+        "1\" CMOS 20 MP (f/2.8 – f/11)",
+        "5.4K/30fps · 4K/60fps",
+        "32 min / 40 min",
+        "3 direcciones (frontal, trasera, inferior)",
+        "835 g / 1.199 €"
+      ],
+      [
+        "DJI Air 3S",
+        "1\" 50 MP (f/1.8) + Tele 70 mm (f/2.8)",
+        "4K/120fps (D-Log M 10-bit)",
+        "36 min / 45 min",
+        "Omnidireccional + LiDAR frontal",
+        "724 g / 1.099 €"
+      ],
+      [
+        "DJI Mavic 3 Classic",
+        "4/3\" CMOS 20 MP (f/2.8 – f/11)",
+        "5.1K/50fps · 4K/120fps",
+        "37 min / 46 min",
+        "Omnidireccional (APAS 5.0)",
+        "895 g / 1.499 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Autel EVO Lite+",
+      "badge": "Sin Geofencing Restrictivo",
+      "bestFor": "Fotógrafos que valoran apertura variable f/2.8–f/11 y operación libre de bloqueos de software",
+      "category": "Dron 5.4K Sensor 1 Pulgada",
+      "flightTime": "40 min nominales (~32 min reales en vuelo mixto)",
+      "cameraSpec": "CMOS 1\" 20 MP, apertura ajustable f/2.8–f/11, vídeo 5.4K/30fps y 4K/60fps, 6K/30fps en RAW fotos",
+      "rangeSpec": "Autel SkyLink hasta 12 km (FCC) / 6 km (CE)",
+      "weightClass": "835 g",
+      "priceRange": "1.149 € – 1.299 € / 1.199 $",
+      "keySpecs": [
+        "Diafragma mecánico ajustable f/2.8 a f/11 para controlar exposición sin filtros ND",
+        "Algoritmo nocturno Moonlight para vídeo limpio con poca luz",
+        "Transmisión 2.7K en tiempo real a corta distancia con SkyLink",
+        "No impone bloqueos Geo-Fence por software (responsabilidad del piloto)",
+        "Disponible en naranja Autel de alta visibilidad o gris espacial"
+      ],
+      "pros": [
+        "La apertura variable f/2.8–f/11 ahorra cambios constantes de filtros ND en foto y vídeo",
+        "Colorimetría cálida y gran rendimiento nocturno en sensor de 1 pulgada",
+        "Sin bloqueos de despegue por servidores en zonas autorizadas con permiso"
+      ],
+      "cons": [
+        "Carece de sensores laterales de obstáculos (solo frontal, trasero e inferior)",
+        "Mando sin pantalla integrada; requiere conectar siempre smartphone vía USB"
+      ],
+      "analysis": "El Autel EVO Lite+ ocupa un nicho muy apreciado por fotógrafos aéreos y pilotos comerciales en España y Latinoamérica que prefieren no depender del ecosistema DJI. Su gran baza técnica es la combinación de un sensor CMOS de 1 pulgada de 20 megapíxeles con un diafragma mecánico real de f/2.8 a f/11. Poder cerrar la apertura desde la app Autel Sky te permite ajustar la exposición en pleno vuelo o alargar la obturación en cascadas sin aterrizar a cambiar filtros. En fotografía nocturna y crepuscular, su modo Moonlight reduce el ruido cromático con solvencia. Sus puntos débiles frente a la generación actual de DJI son evidentes: pesa 835 gramos, no tiene detección lateral ni LiDAR, su app Autel Sky recibe actualizaciones menos frecuentes y su grabación 10-bit Log ofrece menor margen de etalonaje que el D-Log M de DJI. Sin embargo, para quien busca libertad frente a geofencing estricto y buena óptica de 1 pulgada en oferta de Amazon, sigue siendo una herramienta capaz.",
+      "queryES": "Autel EVO Lite Plus",
+      "queryUS": "Autel EVO Lite Plus"
+    },
+    {
+      "name": "DJI Air 3S",
+      "badge": "Mejor Compra Global 1 Pulgada",
+      "bestFor": "Creadores que buscan doble cámara, LiDAR nocturno, 4K/120fps y certificación C1",
+      "category": "Dron Doble Cámara C1",
+      "flightTime": "45 min nominales (~36 min reales)",
+      "cameraSpec": "Principal 1\" 50 MP f/1.8 + Tele 70 mm f/2.8, 4K/120fps 10-bit D-Log M",
+      "rangeSpec": "OcuSync O4 hasta 20 km (FCC) / 10 km (CE)",
+      "weightClass": "724 g (Clase C1)",
+      "priceRange": "1.099 € / 1.099 $",
+      "keySpecs": [
+        "Doble cámara real (gran angular 24 mm + teleobjetivo medio 70 mm)",
+        "Sensores omnidireccionales con LiDAR frontal para vuelos nocturnos seguros",
+        "42 GB de almacenamiento interno integrado",
+        "Marcado de clase C1 europeo para volar en subcategoría A1"
+      ],
+      "pros": [
+        "Más ligero (724 g), más moderno y con etiqueta C1 legal en Europa",
+        "Doble focal y 4K/120fps muy superiores en versatilidad audiovisual",
+        "Mando DJI RC 2 con pantalla integrada de 700 nits disponible en combo"
+      ],
+      "cons": [
+        "Apertura fija f/1.8 (obliga a usar filtros ND en días soleados)",
+        "Sistema Geo-Zone de DJI puede requerir desbloqueo previo en algunas zonas"
+      ],
+      "analysis": "El DJI Air 3S supera al Autel EVO Lite+ en casi todos los apartados técnicos actuales por un precio similar o inferior. Además de contar con un sensor principal de 1 pulgada y 50 MP, añade un teleobjetivo de 70 mm ideal para compresión de planos, grabación 4K a 120 fps, enlace O4 mucho más estable y sensores anticolisión omnidireccionales con LiDAR. Para la mayoría de compradores en España, su marcado de clase C1 también supone una ventaja legal enorme.",
+      "queryES": "DJI Air 3S",
+      "queryUS": "DJI Air 3S"
+    },
+    {
+      "name": "DJI Mavic 3 Classic",
+      "badge": "Alternativa 4/3 con Apertura Variable",
+      "bestFor": "Profesionales de fotografía y vídeo que quieren sensor 4/3 Hasselblad y f/2.8–f/11",
+      "category": "Dron Profesional C1",
+      "flightTime": "46 min nominales (~37 min reales)",
+      "cameraSpec": "Sensor 4/3\" Hasselblad 20 MP, apertura f/2.8–f/11, 5.1K/50fps Apple ProRes/D-Log",
+      "rangeSpec": "OcuSync O3+ hasta 15 km (FCC) / 8 km (CE)",
+      "weightClass": "895 g (Clase C1)",
+      "priceRange": "1.499 € / 1.499 $",
+      "keySpecs": [
+        "Sensor Micro Cuatro Tercios (4/3\") con rango dinámico de 12,8 pasos",
+        "Apertura ajustable f/2.8 a f/11 igual que el EVO Lite+ pero en sensor mayor",
+        "Detección omnidireccional APAS 5.0 y RTH avanzado",
+        "Certificado europeo de clase C1"
+      ],
+      "pros": [
+        "Calidad de imagen Hasselblad claramente superior en rango dinámico",
+        "Mantiene la apertura variable física que atrae del EVO Lite+",
+        "Autonomía líder cercana a 38 minutos reales"
+      ],
+      "cons": [
+        "Precio unos 300–350 € superior al Autel EVO Lite+",
+        "No tiene cámara teleobjetivo secundaria"
+      ],
+      "analysis": "Si te atrae el Autel EVO Lite+ precisamente por su apertura variable f/2.8–f/11 para fotografía profesional pero tu presupuesto permite subir un escalón, el DJI Mavic 3 Classic ofrece esa misma flexibilidad de diafragma sobre un sensor 4/3\" Hasselblad mucho más capaz en rango dinámico, 5.1K a 50 fps y con protección anticolisión en los 360 grados.",
+      "queryES": "DJI Mavic 3 Classic",
+      "queryUS": "DJI Mavic 3 Classic"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Sensor de 1 pulgada y apertura variable f/2.8–f/11 en el Autel EVO Lite+",
+      "level": 2,
+      "paragraphs": [
+        "El argumento central del Autel EVO Lite+ es su bloque de cámara estabilizado en 3 ejes. Monta un sensor CMOS de 1 pulgada de 20 megapíxeles capaz de grabar en 5.4K (5472 × 3076) a 30 fps o en 4K hasta 60 fps con un bitrate máximo de 150 Mbps en códec H.265. Pero lo que lo diferencia de la mayoría de drones de su rango es el diafragma mecánico ajustable desde f/2.8 hasta f/11.",
+        "En la práctica, poder cerrar la apertura a f/8 o f/11 permite reducir hasta 4 pasos de luz sobre la marcha sin bajar el dron para colocar un filtro ND, además de aumentar la profundidad de campo y conseguir estrellas definidas en farolas durante fotografía nocturna."
+      ],
+      "bullets": [
+        "Resolución foto: 20 MP (5472 × 3648) en formato JPG y DNG (RAW)",
+        "Rango ISO foto/vídeo: 100 – 6400 (hasta 48000 en modo Moonlight nocturno)",
+        "Perfil de color: Estándar y A-Log de 10 bits para gradación"
+      ]
+    },
+    {
+      "heading": "Autonomía real, estabilidad en viento y transmisión Autel SkyLink",
+      "level": 2,
+      "paragraphs": [
+        "La batería LiPo 3S de 6175 mAh (68,7 Wh) anuncia 40 minutos en condiciones de laboratorio. En vuelos reales con brisa moderada y grabación continua en 5.4K, la autonomía efectiva antes de iniciar el retorno con el 20 % de margen ronda los 31 a 34 minutos, una cifra muy competitiva.",
+        "El sistema de radio Autel SkyLink trabaja en triple banda (2,4 GHz, 5,8 GHz y 5,2 GHz según región) ofreciendo una imagen nítida en el móvil. Sin embargo, en entornos urbanos con alta saturación de Wi-Fi, la estabilidad de señal queda un paso por debajo del OcuSync O4 del DJI Air 3S."
+      ],
+      "callout": {
+        "type": "info",
+        "label": "Naranja Autel vs. Gris Espacial",
+        "text": "Si vuelas en zonas abiertas, nieve o costa, la versión en naranja clásico de Autel mejora muchísimo la visibilidad directa (VLOS) a 300–400 metros de distancia frente a los drones grises."
+      }
+    },
+    {
+      "heading": "Ausencia de Geofencing y situación normativa (AESA / Latinoamérica)",
+      "level": 2,
+      "paragraphs": [
+        "Autel Robotics no implementa bloqueos de software restrictivos (No-Fly Zones) que impidan girar los motores cerca de aeródromos cuando un piloto profesional cuenta con la autorización oficial correspondiente. Esto agiliza trabajos urgentes donde otros drones exigen códigos de desbloqueo en línea.",
+        "No obstante, en Europa debes tener muy en cuenta un detalle legal: la mayoría de unidades del Autel EVO Lite+ vendidas en Amazon carecen de etiqueta de marcado de clase C1 y superan los 500 gramos (835 g). Bajo normativa AESA/EASA, esto implica operar como dron legado en categoría Abierta A3 (lejos de personas y a mínimo 150 metros de zonas urbanas), a diferencia del DJI Air 3S o Mavic 3 Classic que sí portan clase C1."
+      ],
+      "callout": {
+        "type": "warning",
+        "label": "Revisa el marcado de clase en Europa",
+        "text": "Si necesitas volar en entornos urbanos o cerca de personas en España (subcategoría A1), el Autel EVO Lite+ sin etiqueta C1 no te lo permitirá en categoría abierta. En ese caso, elige DJI Air 3S (C1) o DJI Mini 4 Pro (C0)."
+      }
+    },
+    {
+      "heading": "Experiencia con el mando y la aplicación Autel Sky",
+      "level": 2,
+      "paragraphs": [
+        "El controlador incluido con el EVO Lite+ tiene un diseño ergonómico limpio, sin pantalla integrada, pensado para sujetar el teléfono móvil en la parte superior mediante una pinza extensible. La autonomía del mando ronda las 4,5 horas y permite cargar parcialmente el teléfono si lo necesitas.",
+        "La aplicación Autel Sky ofrece controles manuales completos, histograma en vivo, cebras de sobreexposición y modos automáticos como Flick, Rocket o Orbit. Su principal debe frente a DJI Fly es la ausencia de rutas programadas por Waypoints avanzados en el firmware estándar y un ecosistema de accesorios de terceros mucho más reducido."
+      ]
+    },
+    {
+      "heading": "Cuándo sigue mereciendo la pena comprar el Autel EVO Lite+",
+      "level": 2,
+      "paragraphs": [
+        "A precio oficial de lanzamiento (~1.300 €), el Autel EVO Lite+ pierde la batalla directa contra el DJI Air 3S. Sin embargo, cuando aparece en ofertas puntuales en Amazon por debajo de 900–950 € (especialmente en packs Premium con 3 baterías y filtros), se convierte en una opción muy atractiva para fotografía paisajística en entornos rurales abiertos.",
+        "Es especialmente recomendable para fotógrafos que valoran el control físico de apertura f/2.8–f/11, para pilotos en Latinoamérica sin restricciones estrictas de marcado C1 y para quienes trabajan en ubicaciones remotas sin cobertura donde el geofencing de otras marcas puede convertirse en un problema."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué versión y accesorios buscar antes de comprar",
+    "paragraphs": [
+      "Si decides apostar por el Autel EVO Lite+, busca el paquete Premium Bundle en Amazon: incluye tres baterías, hub de carga múltiple, bolsa de transporte rígida y un set básico de filtros ND. Comprar las baterías sueltas de Autel posteriormente suele ser caro y con menor disponibilidad de stock que las de DJI.",
+      "Verifica también que el vendedor ofrezca garantía oficial en tu región y comprueba los requisitos de registro de tu autoridad aeronáutica local (AESA en España, AFAC en México, Aerocivil en Colombia o ANAC en Argentina) al tratarse de una aeronave de 835 gramos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Autel EVO Lite+ tiene geofencing o bloqueo de zonas de vuelo?",
+      "answer": "No. A diferencia de DJI, Autel no bloquea el despegue por software en zonas restringidas. Muestra avisos informativos, pero deja la responsabilidad legal 100 % en manos del piloto, algo útil cuando ya dispones de permisos aeronáuticos oficiales."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Autel EVO Lite y el EVO Lite+?",
+      "answer": "El EVO Lite estándar monta un sensor más pequeño de 1/1.28 pulgadas (50 MP) con gimbal de 4 ejes para vídeo vertical real, pero apertura fija f/1.9. El EVO Lite+ sube a un sensor de 1 pulgada (20 MP) con vídeo 5.4K y apertura variable física de f/2.8 a f/11."
+    },
+    {
+      "question": "¿Se puede volar el Autel EVO Lite+ en ciudad en España?",
+      "answer": "En categoría Abierta, no (salvo que cuente con marcado C1 oficial). Al pesar 835 gramos y haber salido al mercado sin etiqueta de clase C1, queda relegado a subcategoría A3: mínimo 150 metros de distancia de zonas residenciales, comerciales o industriales."
+    },
+    {
+      "question": "¿Es mejor el Autel EVO Lite+ o el DJI Air 3S?",
+      "answer": "Para la gran mayoría de usuarios, el DJI Air 3S es superior: tiene doble cámara (24 mm y 70 mm), sensores omnidireccionales con LiDAR, 4K/120fps, mejor transmisión O4 y etiqueta C1 europea. El EVO Lite+ solo gana si necesitas apertura variable f/2.8–f/11 a precio rebajado y cero geofencing."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-air-3s-analisis-opiniones",
+    "mejores-drones-camara-4k-estabilizador",
+    "mejores-drones-profesionales-fotografia-aerea",
+    "mejores-drones-autel-robotics",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

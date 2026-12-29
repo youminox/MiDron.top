@@ -1,0 +1,209 @@
+{
+  "id": 262,
+  "slug": "checklist-prevuelo-piloto-dron-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "drones-principiantes-iniciacion",
+  "title": "Checklist Prevuelo Profesional en 60 Segundos Antes de Cada Despegue",
+  "metaDescription": "Guía práctica en español sobre checklist prevuelo piloto dron: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "checklist prevuelo piloto dron",
+  "secondaryKeywords": [
+    "pgytech landing pad pro",
+    "sandisk extreme microsdxc",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre checklist prevuelo piloto dron para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "PGYTECH Landing Pad Pro",
+    "SanDisk Extreme microSDXC"
+  ],
+  "droneSpecBadge": {
+    "category": "Seguridad Operacional · Protocolo Pre-Vuelo",
+    "weight": "Aplica a todos los drones desde 135 g hasta >2 kg",
+    "camera": "Verificación de microSD V30, filtro ND, gimbal y baterías",
+    "flightTime": "60 segundos de revisión evitan el 90 % de accidentes evitables",
+    "regulationAlert": "Comprueba siempre el mapa oficial de zonas geográficas (ENAIRE en España o autoridad local en Latam) antes de desplegar los brazos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "wordCount": 970,
+  "readTime": "5 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una checklist prevuelo profesional en 60 segundos se divide en tres bloques: 1) En casa o antes de salir (baterías al 100 %, tarjeta microSD V30 formateada en el dron, mapa aéreo verificado y parte meteorológico); 2) Inspección física en tierra (retirar protector de gimbal y sujeta-hélices, revisar palas sin muescas y asegurar clic de batería sobre pista de aterrizaje); 3) Verificación en pantalla tras despegar 2 metros (GPS >12 satélites, Punto de Origen actualizado y prueba rápida de mandos).",
+  "comparisonTable": {
+    "caption": "Checklist rápida prevuelo en 60 segundos por fases",
+    "headers": [
+      "Fase",
+      "Elemento a comprobar",
+      "Estado correcto",
+      "Riesgo si se omite"
+    ],
+    "rows": [
+      [
+        "1. Planificación",
+        "Mapa aéreo + viento (Kp)",
+        "Zona libre y viento < límite dron",
+        "Multas o deriva por rachas"
+      ],
+      [
+        "2. Físico (tierra)",
+        "Gimbal, hélices y batería",
+        "Sin protector, palas firmes, clic oído",
+        "Daño en gimbal o caída en vuelo"
+      ],
+      [
+        "3. Almacenamiento",
+        "Tarjeta microSD V30",
+        "Insertada y con >30 % libre",
+        "Perder la toma o error de grabación"
+      ],
+      [
+        "4. Electrónico",
+        "Satélites y Home Point",
+        ">12 satélites y RTH fijado",
+        "Vuelo en modo ATTI sin freno GPS"
+      ],
+      [
+        "5. Despegue (2 m)",
+        "Estacionario 10 segundos",
+        "Sin vibraciones ni avisos",
+        "Detección tardía de hélice dañada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "PGYTECH Landing Pad Pro",
+      "badge": "Despegue Limpio y Seguro",
+      "bestFor": "Pilotos que despegan desde arena, grava, hierba alta o tierra suelta sin dañar motores",
+      "category": "Pista de Aterrizaje Plegable",
+      "flightTime": "Despliegue en 5 segundos; evita suciedad en motores y sensores",
+      "cameraSpec": "Superficie de cuero PU impermeable de 50 cm con dos caras de alto contraste",
+      "rangeSpec": "Compatible con drones Mini, Air, Mavic y Autel",
+      "weightClass": "350 g",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "Diseño plegable compacto que cabe dentro de mochilas fotográficas",
+        "Material semirrígido pesado que no sale volando con el rebufo de las hélices",
+        "Colores naranja y azul de alta visibilidad para facilitar el aterrizaje de precisión",
+        "Impermeable y lavable con un paño húmedo tras volar en barro o playa"
+      ],
+      "pros": [
+        "Evita que el polvo o arena entren en los rodamientos de los motores brushless",
+        "Impide que briznas de hierba bloqueen las hélices traseras bajas",
+        "Mucho más estable frente al viento que las pistas finas de tela sin peso"
+      ],
+      "cons": [
+        "Pesa 350 g, más que las pistas ultraligeras de tela con piquetas",
+        "Con 50 cm exige algo de puntería al aterrizar un dron grande como el Mavic 3"
+      ],
+      "analysis": "Incorporar el PGYTECH Landing Pad Pro a tu rutina prevuelo protege la salud mecánica del dron desde el segundo cero. Cuando despegas directamente desde tierra seca o arena de playa, las hélices generan un vórtice que aspira partículas finas hacia los imanes del motor y las lentes inferiores. Colocar esta pista impermeable crea una base plana, limpia y de alto contraste que además permite que la función de Aterrizaje de Precisión del dron reconozca visualmente el punto exacto de retorno.",
+      "queryES": "PGYTECH Landing Pad Pro 50 cm",
+      "queryUS": "PGYTECH Landing Pad Pro"
+    },
+    {
+      "name": "SanDisk Extreme microSDXC",
+      "badge": "Tarjeta Estándar 4K V30",
+      "bestFor": "Evitar cortes de grabación en vídeo 4K/60fps y errores de escritura lenta en pleno vuelo",
+      "category": "Tarjeta de Memoria V30 U3 A2",
+      "flightTime": "128 GB o 256 GB (hasta 2–4 horas de vídeo 4K)",
+      "cameraSpec": "Lectura hasta 190 MB/s, escritura hasta 90–130 MB/s, clase V30 / U3",
+      "rangeSpec": "Compatible con todos los drones DJI, Autel, Potensic y cámaras FPV",
+      "weightClass": "0,5 g",
+      "priceRange": "15 € – 28 €",
+      "keySpecs": [
+        "Certificación V30 garantizada (30 MB/s mínimos sostenidos de escritura)",
+        "Clasificación A2 ideal para ráfagas RAW y archivos de telemetría",
+        "Resistente a temperaturas extremas (-25 °C a 85 °C), golpes y rayos X",
+        "Incluye adaptador SD estándar para lectura rápida"
+      ],
+      "pros": [
+        "Cero avisos de 'Tarjeta lenta' al grabar 4K/60fps o 100 fps",
+        "Fiabilidad contrastada en miles de ciclos de formateo",
+        "Precio muy económico en capacidades de 128 GB y 256 GB"
+      ],
+      "cons": [
+        "Cuidado con falsificaciones si compras a vendedores externos no verificados en marketplaces",
+        "Para Apple ProRes en Mavic 3 Cine hace falta el SSD interno, no microSD"
+      ],
+      "analysis": "Uno de los fallos más frustrantes en campo es completar la lista prevuelo, despegar y descubrir a los diez segundos que la tarjeta microSD está llena o es demasiado lenta para 4K/60fps. La SanDisk Extreme microSDXC con certificación V30/U3 es el estándar recomendado por DJI para soportar tasas sostenidas de hasta 150 Mbps sin pérdida de fotogramas, siempre que la compres vendida y enviada por Amazon o distribuidor oficial y la formatees desde el propio menú del dron.",
+      "queryES": "SanDisk Extreme 128GB microSDXC V30 A2",
+      "queryUS": "SanDisk Extreme 128GB microSDXC U3 V30"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fase-1-en-casa-antes-de-salir",
+      "heading": "Bloque 1 (En casa): normativa, clima y carga de equipos",
+      "level": 2,
+      "paragraphs": [
+        "Un vuelo seguro empieza antes de salir por la puerta. Abre el mapa aeronáutico oficial de tu país (ENAIRE Drones en España, o la web de AFAC/Aerocivil/ANAC/DGAC correspondiente) para confirmar que la zona elegida no tiene NOTAM temporales, reservas naturales ZEPA ni proximidad a helipuertos.",
+        "Revisa también la previsión de viento en altura (apps como UAV Forecast o Windy muestran la velocidad a 50 y 100 metros, que suele ser el doble que a ras de suelo) y comprueba que tanto las baterías del dron como el mando RC y tu teléfono estén cargados."
+      ]
+    },
+    {
+      "id": "fase-2-inspeccion-fisica-en-tierra",
+      "heading": "Bloque 2 (En campo): inspección física en 20 segundos",
+      "level": 2,
+      "paragraphs": [
+        "Coloca el dron sobre tu pista de aterrizaje limpia y realiza siempre este barrido visual táctil de delante hacia atrás antes de pulsar el botón de encendido:"
+      ],
+      "bullets": [
+        "Retira el protector de gimbal y el sujetador de hélices de silicona.",
+        "Despliega primero los brazos delanteros y luego los traseros (en la mayoría de modelos DJI) verificando que encajen firmemente.",
+        "Toca cada una de las 8 palas de hélice buscando muescas, grietas blancas por torsión o tornillos flojos.",
+        "Empuja la batería inteligente hasta escuchar un 'clic' metálico claro en ambos laterales y tira suavemente para confirmar que no se sale.",
+        "Comprueba que la tarjeta microSD esté insertada y limpia la lente con una pera de aire o microfibra si pusiste un filtro ND."
+      ],
+      "callout": {
+        "label": "El error del clic fantasma en la batería",
+        "text": "Una batería mal encajada puede permitir el despegue y desconectarse en pleno vuelo al vibrar los motores. Confirma siempre visualmente que los dos pestillos laterales quedan al ras del fuselaje."
+      }
+    },
+    {
+      "id": "fase-3-encendido-y-telemetria",
+      "heading": "Bloque 3 (Encendido): satélites, punto de origen y altura RTH",
+      "level": 2,
+      "paragraphs": [
+        "Enciende primero la emisora/mando y después el dron sobre una superficie horizontal sin metales debajo (evita capós de coches, tapas de alcantarilla o puentes de hierro que alteran la brújula magnética). Mientras calibran los sensores, escucha el aviso de voz 'El Punto de Origen se ha actualizado' y comprueba el icono de satélites en blanco (al menos 12–15 satélites).",
+        "Dedica tres segundos a ajustar la Altura de Regreso Automático (RTH) en función de los obstáculos del lugar: debe ser al menos 15 o 20 metros superior al árbol, edificio o antena más alta de tu entorno."
+      ]
+    },
+    {
+      "id": "fase-4-prueba-estacionario-2-metros",
+      "heading": "Bloque 4 (Despegue): la regla de los 2 metros durante 10 segundos",
+      "level": 2,
+      "paragraphs": [
+        "Despega de forma decidida hasta situar el dron a unos 2 metros de altura sobre la pista de aterrizaje y mantén el estacionario durante 10 segundos sin tocar los mandos. Escucha si el zumbido de los motores es uniforme (un sonido agudo irregular delata una hélice dañada), observa que no deriva lateralmente sin control y mueve suavemente alabeo y cabeceo para confirmar que responde a tus órdenes antes de alejarte."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo calibrar la brújula (compass) antes de cada vuelo?",
+      "answer": "No. Calibrar la brújula en cada salida es innecesario y puede introducir errores si hay hierro oculto bajo el suelo. Solo debes calibrarla cuando la app DJI Fly te lo pida explícitamente o si has viajado cientos de kilómetros desde tu último vuelo."
+    },
+    {
+      "question": "¿Qué ocurre si despego antes de que el dron coja señal GPS?",
+      "answer": "Si despegas con pocos satélites, el dron volará asistido solo por sus sensores ópticos inferiores y el Punto de Origen no se guardará en el punto de partida (o se guardará más tarde en otro lugar). Espera siempre los 20–40 segundos necesarios hasta tener señal GPS sólida."
+    },
+    {
+      "question": "¿Conviene formatear la tarjeta microSD en el ordenador o en el dron?",
+      "answer": "Siempre desde el menú de cámara de la aplicación del dron antes de empezar una sesión importante. Así el sistema de archivos queda optimizado con la estructura de carpetas exacta del fabricante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-drones-baratos-buenos-amazon",
+    "mejores-drones-para-principiantes",
+    "mejores-drones-deerc-snaptain-syma",
+    "mejores-drones-holy-stone",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

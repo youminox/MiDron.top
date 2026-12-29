@@ -1,0 +1,246 @@
+{
+  "id": 248,
+  "slug": "bateria-estandar-vs-bateria-plus-249g-dji",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "baterias-carga-energia",
+  "title": "Batería Estándar vs Batería Plus en DJI Mini: Autonomía Extra frente a Pérdida de C0",
+  "metaDescription": "Guía práctica en español sobre bateria plus dji mini 4 pro peso legal: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "bateria plus dji mini 4 pro peso legal",
+  "secondaryKeywords": [
+    "batería inteligente dji mini 4 pro",
+    "dji mini 4 pro",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre bateria plus dji mini 4 pro peso legal para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "Batería Inteligente DJI Mini 4 Pro",
+    "DJI Mini 4 Pro"
+  ],
+  "droneSpecBadge": {
+    "category": "Energía y Normativa (C0 <250 g vs >250 g)",
+    "weight": "249 g (Estándar) vs ~290 g (Plus)",
+    "camera": "No afecta a la cámara",
+    "flightTime": "34 min (Estándar) vs 45–47 min (Plus)",
+    "regulationAlert": "En la Unión Europea, insertar una Batería Plus en un DJI Mini supera los 250 g, invalida la clase C0 y activa restricciones legales."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "wordCount": 944,
+  "readTime": "5 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Batería de Vuelo Inteligente Plus (3.850 mAh) eleva la autonomía del DJI Mini 4 Pro y Mini 3 de 34 a 45–47 minutos nominales, pero suma unos 41 gramos extra haciendo que el dron pese alrededor de 290 gramos. Al superar el límite legal de 250 gramos, en Europa pierdes la etiqueta Clase C0, quedas fuera de la subcategoría A1 libre y no puedes volar legalmente sobre zonas residenciales sin las restricciones de categoría A3 (150 m de distancia).",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas y legales entre Batería Estándar y Batería Plus en DJI Mini 4 Pro / Mini 3",
+    "headers": [
+      "Parámetro",
+      "Batería Estándar (2.590 mAh)",
+      "Batería Plus (3.850 mAh)",
+      "Consecuencia práctica"
+    ],
+    "rows": [
+      [
+        "Peso de la batería",
+        "~77,9 g",
+        "~121 g (+43 g)",
+        "La Plus añade más masa al eje trasero"
+      ],
+      [
+        "Peso total del dron",
+        "249 g (Clase C0)",
+        "~290 g (Sin C0 / >250 g)",
+        "Supera la frontera legal de 250 g en UE y América"
+      ],
+      [
+        "Autonomía nominal",
+        "34 min (Mini 4 Pro) / 38 min (Mini 3)",
+        "45 min (Mini 4 Pro) / 51 min (Mini 3)",
+        "+10 a +12 minutos reales en el aire"
+      ],
+      [
+        "Normativa EASA (España/UE)",
+        "Categoría Abierta A1 (sin examen)",
+        "Pasa a A3 (150 m de edificios/personas)",
+        "Inhabilita el vuelo legal en pueblos o playas con gente"
+      ],
+      [
+        "Venta oficial en Europa",
+        "Incluida en todos los packs UE",
+        "No comercializada oficialmente en UE",
+        "Solo disponible en USA, Latam o importación"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Batería Inteligente DJI Mini 4 Pro",
+      "badge": "Estándar Legal 249 g (Clase C0)",
+      "bestFor": "Pilotos en España, UE y Latinoamérica que quieren conservar las exenciones de <250 g",
+      "category": "Batería Oficial 2.590 mAh",
+      "flightTime": "34 min nominales (25–27 min reales)",
+      "cameraSpec": "18.96 Wh · Li-Ion 2S · Peso 77,9 g",
+      "rangeSpec": "Compatible con DJI Mini 4 Pro, Mini 3 y Mini 3 Pro",
+      "weightClass": "77,9 g (Mantiene dron en 249 g)",
+      "priceRange": "65 € – 75 € / 65 $ – 69 $",
+      "keySpecs": [
+        "Mantiene el peso exacto de despegue por debajo de 250 gramos (Clase C0)",
+        "Compatible de forma cruzada con Mini 4 Pro, Mini 3 Pro y Mini 3",
+        "Sistema inteligente BMS con autodescarga de almacenamiento automática",
+        "Carga rápida en ~58 minutos mediante cargador USB-C PD 30W"
+      ],
+      "pros": [
+        "Legalidad total en categoría abierta A1 sin examen A1/A3 ni Remote ID en Europa",
+        "Más ligera y ágil; permite añadir un filtro ND de 1,2 g sin pasarse de peso"
+      ],
+      "cons": [
+        "25–27 minutos de autonomía real exigen llevar 2 o 3 unidades para sesiones largas",
+        "Menor capacidad frente a la versión Plus en rutas remotas de montaña"
+      ],
+      "analysis": "La Batería de Vuelo Inteligente estándar de 2.590 mAh es la pieza clave que permite a la familia DJI Mini 4 Pro y Mini 3 mantenerse milimétricamente en 249 gramos. Aunque 26 minutos reales parezcan menos atractivos sobre el papel que los 36 minutos de la batería Plus, comprar dos baterías estándar en lugar de una Plus te ofrece más de 50 minutos totales de vuelo con el beneficio irrenunciable de conservar intacta la etiqueta C0.",
+      "queryES": "Batería Inteligente DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro Intelligent Flight Battery"
+    },
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "Plataforma C0 Modular",
+      "bestFor": "Viajeros que valoran ligereza legal y máxima calidad de imagen en 249 g",
+      "category": "Ultraligero Clase C0",
+      "flightTime": "34 min (Estándar) / 45 min (Plus)",
+      "cameraSpec": "CMOS 1/1.3\" · 48 MP · 4K/60fps HDR · D-Log M",
+      "rangeSpec": "OcuSync O4: 10 km CE / 20 km FCC",
+      "weightClass": "249 g (con batería estándar)",
+      "priceRange": "799 € – 1.129 € / 759 $ – 1.099 $",
+      "keySpecs": [
+        "Reconoce automáticamente en firmware si lleva insertada una batería estándar o Plus",
+        "Activa el aviso de peso >250 g y Remote ID en regiones compatibles al usar la Plus",
+        "Sensores omnidireccionales 360° y retorno avanzado RTH",
+        "Compatible con el Centro de Carga Bidireccional para ambas versiones"
+      ],
+      "pros": [
+        "Versatilidad absoluta en viajes internacionales",
+        "Excelente eficiencia aerodinámica con cualquiera de las dos baterías"
+      ],
+      "cons": [
+        "En Europa la versión C0 bloquea algunas funciones si se altera la clase",
+        "El coste de las baterías extra originales es elevado"
+      ],
+      "analysis": "El DJI Mini 4 Pro detecta electrónicamente mediante el chip BMS qué batería has insertado. Si colocas una Batería Plus adquirida en Estados Unidos o Latinoamérica, el firmware actualiza el peso registrado, activa el módulo de identificación remota (en países donde aplica) y muestra el aviso correspondiente en pantalla.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué cambia físicamente y en el vuelo con la Batería Plus",
+      "level": 2,
+      "paragraphs": [
+        "Aunque externamente la carcasa de la Batería Plus es idéntica para encajar en el mismo hueco trasero del DJI Mini 4 Pro, Mini 3 Pro y Mini 3, en su interior sustituye las celdas de 2.590 mAh por celdas de mayor densidad energética de 3.850 mAh (28,4 Wh). Esto aporta unos 11 minutos reales adicionales de vuelo estacionario o de crucero.",
+        "Sin embargo, esos 43 gramos extra concentrados en la parte trasera desplazan ligeramente el centro de gravedad y obligan a los motores a girar a mayores revoluciones por minuto para sostener los 290 gramos totales. Como resultado, el dron hace un ruido ligeramente más grave y consume algo más por minuto en subidas rápidas."
+      ],
+      "bullets": [
+        "Misma forma exterior: encaja en el mismo dron y en el mismo hub de carga bidireccional.",
+        "Tiempo de carga más largo: tarda unos 78 minutos con cargador PD 30W frente a 58 min de la estándar.",
+        "Autonomía real en campo: pasa de ~26 minutos (estándar) a ~36 minutos (Plus)."
+      ]
+    },
+    {
+      "heading": "Impacto legal en España y la Unión Europea (pérdida de la etiqueta C0)",
+      "level": 2,
+      "paragraphs": [
+        "Bajo el Reglamento Europeo de UAS (EASA / AESA), la ventaja estrella del DJI Mini 4 Pro es su etiqueta de clase C0 (<250 gramos), que permite volar en la subcategoría abierta A1 sin necesidad de examen, sobrevolando ocasionalmente zonas residenciales (nunca concentraciones de personas) y sin transmitir Remote ID.",
+        "En el instante en que insertas una Batería Plus, el peso al despegue (MTOM) sube a 290 gramos. Legalmente, el dron deja de cumplir la condición física de C0 (<250 g) y pasa a operar fuera de su certificación original, quedando relegado a la categoría A3 (a un mínimo de 150 metros de distancia horizontal de zonas urbanas, edificios y parques) además de exigir formación A1/A3. Por esta razón DJI ni siquiera distribuye la Batería Plus de forma oficial en Europa."
+      ],
+      "callout": {
+        "label": "Impacto en Latinoamérica (AFAC, Aerocivil, ANAC)",
+        "text": "En países como México (AFAC) o Colombia (Aerocivil), la frontera de los 250 gramos también separa la categoría micro exenta de registro/licencia de las categorías sujetas a matrícula y permisos. Superar los 250 g con una Batería Plus puede obligarte a registrar el dron."
+      }
+    },
+    {
+      "heading": "Qué ocurre con el firmware de DJI al insertar una Batería Plus en Europa",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios que compran una Batería Plus de importación se preguntan si el dron simplemente volará más tiempo sin decir nada. No es así: el controlador de vuelo lee el identificador del chip BMS de la batería y detecta al instante que es una unidad de 3.850 mAh.",
+        "En las últimas versiones de firmware de DJI Fly, si tu DJI Mini 4 Pro tiene etiqueta C0 europea, la aplicación mostrará un aviso indicando que el peso supera los 250 gramos y puede activar la emisión de Remote ID o limitar ciertos parámetros conforme a la normativa local."
+      ],
+      "table": {
+        "caption": "Comparativa de coste por minuto de vuelo: 2 Estándar vs 1 Plus",
+        "headers": [
+          "Configuración",
+          "Autonomía total real",
+          "Peso en vuelo",
+          "Legalidad C0 (<250 g)"
+        ],
+        "rows": [
+          [
+            "1x Batería Estándar",
+            "~26 min",
+            "249 g",
+            "Sí (100 % legal en A1)"
+          ],
+          [
+            "2x Baterías Estándar (rotación)",
+            "~52 min (en 2 vuelos)",
+            "249 g cada vuelo",
+            "Sí (100 % legal en A1)"
+          ],
+          [
+            "1x Batería Plus",
+            "~36 min (en 1 vuelo)",
+            "~290 g",
+            "No (pierde C0 / pasa a >250 g)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cuándo sí tiene sentido usar una Batería Plus",
+      "level": 2,
+      "paragraphs": [
+        "Solo existen dos escenarios donde la Batería Plus aporta una ventaja técnica real: primero, si vives o viajas en países donde el registro hasta 250 g ya lo tienes superado y necesitas realizar un plano largo continuo sobre un cañón, glaciar o bosque remoto sin aterrizar a mitad de la toma.",
+        "Segundo, en vuelos de mapeo o inspección agrícola en fincas privadas aisladas (fuera de entornos urbanos) donde volar 36 minutos seguidos permite cubrir más hectáreas en una sola pasada."
+      ]
+    },
+    {
+      "heading": "Alternativa inteligente: el Pack Fly More con 3 baterías estándar",
+      "level": 2,
+      "paragraphs": [
+        "Para el 95 % de los pilotos, cambiar una batería estándar por otra toma menos de 40 segundos en el suelo y te devuelve al aire con otros 26 minutos reales mientras mantienes el dron legal en 249 gramos. Además, repartir la energía en tres baterías independientes te protege si una falla o sufre un golpe en viaje."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Recomendación final: Estándar o Plus",
+    "paragraphs": [
+      "Si vuelas en España, Europa o países con límite estricto en 250 gramos, quédate siempre con la Batería de Vuelo Inteligente estándar de 2.590 mAh y compra una o dos unidades adicionales (o el Centro de Carga Bidireccional) para sumar casi una hora y cuarto de vuelo total sin perder las ventajas legales de la Clase C0.",
+      "Reserva la Batería Plus exclusivamente si operas en regiones remotas sin restricciones de 250 g y necesitas vuelos ininterrumpidos de más de 35 minutos para rutas largas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Batería Plus del DJI Mini 3 Pro sirve para el DJI Mini 4 Pro?",
+      "answer": "Sí, las baterías estándar y Plus son físicamente compatibles entre el DJI Mini 3, DJI Mini 3 Pro y DJI Mini 4 Pro. Sin embargo, el cargador y el dron registrarán el aumento de peso a ~290 gramos en cualquiera de los tres modelos."
+    },
+    {
+      "question": "¿Puedo llevar la Batería Plus en el equipaje de mano del avión?",
+      "answer": "Sí. La Batería Plus tiene una capacidad de 28,4 Wh, muy por debajo del límite internacional de 100 Wh permitido por la IATA y las aerolíneas para baterías de litio en equipaje de mano en cabina (nunca en maleta facturada)."
+    },
+    {
+      "question": "¿Si pongo una Batería Plus en España me pueden multar si no tengo el examen A1/A3?",
+      "answer": "Sí. Al superar los 250 gramos, el dron deja de estar amparado por la exención de Clase C0. Si vuelas en categoría abierta sin tener el certificado A1/A3 o si vuelas a menos de 150 metros de zonas urbanas en A3, te expones a sanciones administrativas de AESA."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baterias-cargadores-hubs-drones",
+    "bateria-inteligente-dji-mini-4-pro-mini-3",
+    "centro-carga-bidireccional-dji-mini-4-pro",
+    "mejores-estaciones-energia-bolsas-lipo-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

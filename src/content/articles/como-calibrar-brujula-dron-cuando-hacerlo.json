@@ -1,0 +1,203 @@
+{
+  "id": 40,
+  "slug": "como-calibrar-brujula-dron-cuando-hacerlo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "helices-repuestos-seguridad",
+  "title": "Cuándo y Cómo Calibrar la Brújula del Dron (y Por Qué NO Hacerlo en Cada Vuelo)",
+  "metaDescription": "Guía práctica en español sobre como calibrar brujula dron: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "como calibrar brujula dron",
+  "secondaryKeywords": [
+    "dji mini 4 pro",
+    "potensic atom 4k",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre como calibrar brujula dron para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Mini 4 Pro",
+    "Potensic ATOM 4K"
+  ],
+  "droneSpecBadge": {
+    "category": "Calibración de Magnetómetro",
+    "weight": "Aplica a todos los drones con GPS",
+    "camera": "Evita el efecto 'toilet bowling' en estacionario",
+    "flightTime": "Proceso guiado en 2 giros de 360°",
+    "regulationAlert": "Calibrar sobre hormigón armado, coches o relojes inteligentes corrompe el magnetómetro y puede causar un flyaway."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "wordCount": 1272,
+  "readTime": "7 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Solo debes calibrar la brújula (magnetómetro) de tu dron cuando la aplicación te lo pida expresamente, tras viajar más de 50–100 km desde tu último vuelo, después de una actualización importante de firmware o tras un golpe fuerte. NO la calibres antes de cada vuelo: si ya está bien calibrada en un entorno limpio y la recalibras cerca de metal oculto (como aceras con ferralla o el capó de un coche), introducirás un error magnético peligroso.",
+  "comparisonTable": {
+    "caption": "Cuándo calibrar la brújula del dron y cuándo evitar hacerlo",
+    "headers": [
+      "Situación",
+      "¿Calibrar brújula?",
+      "Motivo técnico"
+    ],
+    "rows": [
+      [
+        "Vuelves a volar en el mismo parque o ciudad",
+        "NO",
+        "La declinación magnética local no ha cambiado"
+      ],
+      [
+        "Viajas más de 50–100 km (otro país o provincia)",
+        "SÍ (si la app avisa)",
+        "Cambia la inclinación y declinación magnética terrestre"
+      ],
+      [
+        "Aviso 'Interferencia magnética' sobre un coche o acera",
+        "NO (muévete de sitio)",
+        "El dron está sano; es el suelo metálico quien lo altera"
+      ],
+      [
+        "El dron hace círculos en estacionario (Toilet Bowling)",
+        "SÍ (en campo abierto)",
+        "Desfase entre el magnetómetro y el GPS real"
+      ],
+      [
+        "Tras golpe fuerte o cambio de firmware",
+        "SÍ",
+        "Posible desajuste físico o reseteo de valores de fábrica"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "Doble brújula redundante",
+      "bestFor": "Vuelos seguros en entornos complejos gracias a sensores magnéticos calibrados de fábrica",
+      "flightTime": "34 min nominales",
+      "cameraSpec": "1/1.3\" CMOS · 4K/60fps",
+      "rangeSpec": "OcuSync O4",
+      "weightClass": "249 g (C0)",
+      "priceRange": "759 – 999 €/$",
+      "keySpecs": [
+        "Algoritmo avanzado de fusión sensorial (GPS + IMU + magnetómetro)",
+        "Aviso inteligente en DJI Fly únicamente cuando detecta anomalía real",
+        "Estabilidad precisa en vuelo estacionario sin derivas"
+      ],
+      "pros": [
+        "Apenas requiere calibración manual salvo grandes desplazamientos geográficos",
+        "Detecta interferencias antes de armar motores"
+      ],
+      "cons": [
+        "Sensible si intentas despegar desde cubiertas metálicas de barcos o vehículos"
+      ],
+      "analysis": "El DJI Mini 4 Pro viene calibrado con alta precisión desde fábrica y rara vez solicita calibración de brújula si vuelas en tu región habitual. Cuando viajas en avión a otro continente o te alejas cientos de kilómetros, el asistente de DJI Fly te guiará en dos pasos sencillos. Si ves un aviso amarillo de interferencia magnética antes de despegar, basta con alejarte tres metros de barandillas o coches sin tocar la calibración.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    },
+    {
+      "name": "Potensic ATOM 4K",
+      "badge": "Calibración rápida",
+      "bestFor": "Pilotos que buscan un dron sub-250 g con rutina de calibración clara y retorno a casa fiable",
+      "flightTime": "32 min nominales",
+      "cameraSpec": "Sony CMOS 1/3\" · 4K/30fps · Gimbal 3 ejes",
+      "rangeSpec": "PixSync 3.0 hasta 6 km",
+      "weightClass": "249 g",
+      "priceRange": "269 – 349 €/$",
+      "keySpecs": [
+        "Asistente paso a paso en la app PotensicPro para giro horizontal y vertical",
+        "Indicador LED de estado en el dron para confirmar calibración exitosa",
+        "Retorno automático a casa (RTH) preciso tras fijar satélites GPS"
+      ],
+      "pros": [
+        "Proceso de calibración muy intuitivo para principiantes",
+        "Estabilidad GPS sólida tras calibrar en zona despejada"
+      ],
+      "cons": [
+        "Suele pedir calibración con algo más de frecuencia que DJI al cambiar de zona"
+      ],
+      "analysis": "En drones como el Potensic ATOM 4K, mantener la brújula bien calibrada es clave para que el Retorno a Casa (RTH) funcione en línea recta sin desviarse. Su aplicación muestra animaciones claras de cómo sostener el dron en horizontal y en vertical durante los dos giros de 360 grados, confirmando el éxito mediante señales acústicas y cambio de color en los LED.",
+      "queryES": "Potensic ATOM 4K dron",
+      "queryUS": "Potensic ATOM 4K drone"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué hace exactamente la brújula del dron y por qué es vital",
+      "level": 2,
+      "paragraphs": [
+        "El GPS le dice al dron en qué coordenadas geográficas está, pero no hacia dónde apunta su morro. Esa orientación espacial (rumbo o yaw) la proporciona el magnetómetro interno, más conocido como brújula digital.",
+        "Cuando activas el Retorno a Casa (RTH) o vuelas en modo GPS, el controlador de vuelo cruza los datos del magnetómetro con los del GPS para saber en qué dirección inclinar el dron. Si la brújula está mal calibrada, el dron cree que apunta al norte cuando apunta al oeste, generando trayectorias erráticas."
+      ]
+    },
+    {
+      "heading": "Por qué NO debes calibrar la brújula antes de cada vuelo",
+      "level": 2,
+      "paragraphs": [
+        "Existe el mito heredado de los primeros drones de 2014 de que hay que hacer el 'baile de la brújula' cada vez que sacas el dron de la mochila. Hoy en día, calibrar sin necesidad es contraproducente.",
+        "Cada vez que ejecutas una calibración, sobrescribes la referencia limpia de fábrica o de tu última zona abierta con la lectura magnética del lugar donde estás de pie. Si estás sobre una plaza con vigas de acero subterráneas, tuberías o cables de alta tensión, el dron grabará esa distorsión como si fuera el norte real."
+      ],
+      "callout": {
+        "label": "Error clásico",
+        "text": "Si tu app muestra 'Interferencia magnética' al encender el dron en un aparcamiento o balcón, NO lo calibres ahí. Coge el dron, camina 10 metros hacia césped o tierra despejada y verás cómo el aviso desaparece solo."
+      }
+    },
+    {
+      "heading": "Cómo calibrar la brújula paso a paso sin errores",
+      "level": 2,
+      "paragraphs": [
+        "Cuando realmente necesites calibrar (por ejemplo, al llegar de viaje a otro país o tras un aviso persistente en campo abierto), sigue este protocolo estricto:"
+      ],
+      "bullets": [
+        "1. Elige un terreno abierto de césped o tierra, a al menos 10 metros de coches, farolas, bancos metálicos y edificios.",
+        "2. Quítate el reloj inteligente, llaves del coche y guarda el móvil o el mando a un metro de distancia (o deja que un compañero pulse 'Iniciar' en la pantalla).",
+        "3. Sostén el dron en horizontal a la altura del pecho con el morro hacia delante y gira sobre tu propio eje 360° suavemente hasta que la app o los LED pasen al paso 2.",
+        "4. Coloca el dron en vertical (morro apuntando hacia abajo o hacia arriba según indique el dibujo exacto de tu app: en DJI suele ser morro abajo o lateral según modelo) y gira otros 360° hasta recibir la confirmación."
+      ]
+    },
+    {
+      "heading": "Síntomas en vuelo de una brújula mal calibrada",
+      "level": 2,
+      "paragraphs": [
+        "El síntoma más característico es el llamado 'toilet bowling': sueltas los sticks para dejar el dron en vuelo estacionario y, en lugar de quedarse quieto, empieza a dibujar círculos cada vez más amplios alrededor de un punto.",
+        "Otro síntoma claro es que al pulsar hacia delante en el stick derecho, el dron se desplaza en diagonal en lugar de seguir una línea recta respecto a su cámara. Si notas cualquiera de estos comportamientos, aterriza inmediatamente en modo manual suave y recalibra en una zona limpia."
+      ]
+    },
+    {
+      "heading": "Despegar desde barcos, coches o estructuras metálicas",
+      "level": 2,
+      "paragraphs": [
+        "Si alguna vez debes despegar desde la cubierta de un barco o cerca de una estructura metálica grande (puentes de hierro, tejados metálicos), jamás calibres la brújula encima del metal. Calibra previamente en tierra firme.",
+        "Si el dron no te deja armar motores sobre el metal por interferencia magnética, realiza un despegue desde la mano (hand launch) alejado de las partes metálicas más gruesas para que, al subir dos metros, recupere la lectura limpia del campo magnético terrestre."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cada cuánto tiempo hay que calibrar la brújula de un dron DJI?",
+      "answer": "No existe un plazo fijo de días. Solo debes calibrarla si la aplicación DJI Fly lo solicita, si te desplazas más de 50–100 km de tu lugar habitual de vuelo, tras un accidente o después de instalar imanes o accesorios metálicos cerca del dron."
+    },
+    {
+      "question": "¿Puedo calibrar la brújula dentro de mi casa antes de salir?",
+      "answer": "Nunca. Las viviendas están llenas de vigas de hierro, cableado eléctrico y electrodomésticos con imanes que corromperán por completo la calibración y provocarán un comportamiento peligroso al salir al exterior."
+    },
+    {
+      "question": "¿En qué dirección se apunta el dron en el segundo giro vertical?",
+      "answer": "Depende del fabricante: en la mayoría de modelos DJI actuales se coloca de lado o con el morro apuntando hacia el suelo, mientras que en otros modelos (como algunos Potensic o Holy Stone) se apunta hacia arriba. Sigue siempre la animación exacta que muestra tu aplicación en pantalla."
+    },
+    {
+      "question": "¿Qué diferencia hay entre calibrar la brújula y calibrar la IMU?",
+      "answer": "La brújula (magnetómetro) mide el rumbo magnético respecto al norte terrestre y se calibra girando el dron en el aire en campo abierto. La IMU mide la inclinación y aceleración (giroscopios/acelerómetros) y se calibra con el dron completamente inmóvil sobre una superficie plana y nivelada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-imprescindibles-dron",
+    "accesorios-sunnylife-startrc-drones",
+    "mando-dji-rc-2-vs-dji-rc-n2",
+    "mejores-helices-landing-pad-protectores-dron",
+    "mejores-baterias-cargadores-hubs-drones"
+  ]
+}

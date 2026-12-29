@@ -1,0 +1,251 @@
+{
+  "id": 68,
+  "slug": "regla-180-grados-obturacion-tabla-filtros-nd",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-optica-tarjetas-sd",
+  "title": "Regla de los 180 Grados y Tabla Práctica de Qué Filtro ND Usar (ND8 a ND128)",
+  "metaDescription": "Guía práctica en español sobre regla 180 grados filtros nd dron: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "regla 180 grados filtros nd dron",
+  "secondaryKeywords": [
+    "freewell all day 6-pack mini 4 pro",
+    "k&f concept nd4-nd64 cpl",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre regla 180 grados filtros nd dron para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "Freewell All Day 6-Pack Mini 4 Pro",
+    "K&F Concept ND4-ND64 CPL"
+  ],
+  "droneSpecBadge": {
+    "category": "Cinematografía Aérea 4K",
+    "weight": "Velocidad obturación = 1 / (2 × FPS)",
+    "camera": "Ejemplo: 24/30 fps -> 1/50 s o 1/60 s",
+    "flightTime": "Filtros ND8 a ND128 según luz solar",
+    "regulationAlert": "Nunca pongas o quites un filtro ND con el dron encendido: bloqueas los motores del gimbal y puedes dañarlos."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "wordCount": 1691,
+  "readTime": "9 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La regla de los 180 grados establece que la velocidad de obturación en vídeo debe ser exactamente el doble de la tasa de fotogramas por segundo (FPS): si grabas a 24 o 25 fps usa 1/50 s; si grabas a 30 fps usa 1/60 s; y a 60 fps usa 1/120 s. Como los drones tienen apertura fija muy luminosa, a plena luz del día necesitas filtros ND (de ND8 a ND128) para restar luz sin subir el obturador y conservar un desenfoque de movimiento cinematográfico natural.",
+  "comparisonTable": {
+    "caption": "Tabla práctica de qué filtro ND montar según las condiciones de luz (a ISO 100)",
+    "headers": [
+      "Condición de iluminación",
+      "Filtro ND recomendado (24/30 fps)",
+      "Filtro ND recomendado (60 fps)",
+      "Pasos de luz que resta"
+    ],
+    "rows": [
+      [
+        "Amanecer / Atardecer / Muy nublado",
+        "ND8 o ND16",
+        "ND4 o ND8",
+        "3 a 4 pasos (ND8–ND16)"
+      ],
+      [
+        "Día parcialmente nublado",
+        "ND16 o ND32",
+        "ND8 o ND16",
+        "4 a 5 pasos (ND16–ND32)"
+      ],
+      [
+        "Día soleado despejado",
+        "ND32 o ND64",
+        "ND16 o ND32",
+        "5 a 6 pasos (ND32–ND64)"
+      ],
+      [
+        "Sol fuerte en playa, mar o nieve",
+        "ND64 o ND128",
+        "ND32 o ND64",
+        "6 a 7 pasos (ND64–ND128)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pack Freewell All Day 6-Pack (Para DJI Mini 4 Pro / Air 3)",
+      "badge": "El estándar óptico más equilibrado",
+      "bestFor": "Cubrir desde amaneceres nublados hasta sol duro de mediodía",
+      "flightTime": "Diseño GimbalSafe ultraligero (< 1,2 g)",
+      "cameraSpec": "Cristal óptico alemán con recubrimiento multicapa antirreflejos",
+      "rangeSpec": "Incluye ND8, ND16, ND32, ND64, ND128 y CPL",
+      "weightClass": "~1,1 g por filtro — No afecta al calibrado del gimbal",
+      "priceRange": "69 € – 89 € / $69 – $89 USD",
+      "keySpecs": [
+        "Cubre de 3 a 7 pasos de luz (ND8 hasta ND128) más polarizador CPL",
+        "Tecnología GimbalSafe probada para no sobrecargar los motores del estabilizador",
+        "Recubrimiento resistente al polvo, aceite y arañazos",
+        "Estuche magnético de viaje con paño de limpieza incluido"
+      ],
+      "pros": [
+        "Incluye el ND128, imprescindible en nieve, desierto o playas a mediodía",
+        "Neutralidad de color excelente sin dominantes verdes o magenta",
+        "Peso mínimo que mantiene el dron por debajo de 250 gramos"
+      ],
+      "cons": [
+        "Precio superior frente a kits de iniciación básicos",
+        "Cambiar filtros fijos requiere aterrizar cada vez que cambia mucho el sol"
+      ],
+      "analysis": "El kit Freewell All Day de 6 unidades resuelve cualquier situación de luz que te encuentres al grabar vídeo con un dron de apertura fija. Incluye desde un ND8 para horas doradas hasta un ND128 indispensable cuando grabas a 24 o 30 fps sobre nieve o mar brillante, además de un polarizador circular (CPL) para eliminar reflejos en el agua y saturar el cielo. Su cristal óptico mantiene intacta la nitidez del sensor 4K y su marco ultraligero GimbalSafe evita vibraciones o errores de sobrecarga en el estabilizador.",
+      "queryES": "Freewell All Day 6-Pack DJI Mini 4 Pro",
+      "queryUS": "Freewell All Day 6-Pack Mini 4 Pro"
+    },
+    {
+      "name": "Kit K&F Concept ND4–ND64 + CPL (Para DJI Mini / Air)",
+      "badge": "Mejor relación calidad-precio en filtros",
+      "bestFor": "Empezar a aplicar la regla de los 180 grados sin gastar mucho",
+      "flightTime": "Marco de aluminio aeronáutico CNC",
+      "cameraSpec": "Vidrio óptico AGC japonés con 28 capas de recubrimiento",
+      "rangeSpec": "Packs habituales: ND8, ND16, ND32, ND64 (y CPL o UV)",
+      "weightClass": "~1,0 g por filtro",
+      "priceRange": "39 € – 55 € / $39 – $55 USD",
+      "keySpecs": [
+        "28 capas nano-coating hidrofóbicas y oleofóbicas fáciles de limpiar",
+        "Anclaje rápido por bayoneta preciso sin holguras",
+        "Apenas introduce pérdida de contraste o destellos (flares)",
+        "Estuche rígido compacto con ranuras individuales"
+      ],
+      "pros": [
+        "Excelente calidad óptica a casi la mitad de precio que marcas premium",
+        "Repelencia al agua útil en vuelos cerca de cascadas o costa",
+        "Ajuste firme que no se suelta con vibraciones del vuelo"
+      ],
+      "cons": [
+        "La mayoría de packs estándar llegan hasta ND64 (sin ND128 para nieve)",
+        "En algunos kits económicos los filtros híbridos ND/PL no giran de forma independiente"
+      ],
+      "analysis": "Si buscas aplicar la regla de los 180 grados por primera vez sin invertir cerca de cien euros, los kits de K&F Concept ofrecen un rendimiento óptico sorprendentemente limpio. Sus cristales AGC con recubrimiento multicapa mantienen una buena fidelidad cromática en perfiles planos como D-Log M, evitando que las sombras viren a tonos verdosos. Cubren el rango habitual de ND8 a ND64, suficiente para el 90% de vuelos en Europa y Latinoamérica durante todo el año.",
+      "queryES": "K&F Concept filtros ND DJI Mini 4 Pro",
+      "queryUS": "K&F Concept ND Filter Set DJI Mini"
+    }
+  ],
+  "sections": [
+    {
+      "level": 2,
+      "heading": "Qué es la regla de los 180 grados y por qué evita el vídeo entrecortado",
+      "paragraphs": [
+        "El nombre proviene de las cámaras de cine clásicas de película de 35 mm, que usaban un disco obturador giratorio delante del celuloide. Un ángulo de obturación de 180 grados significaba que el disco permanecía abierto exactamente la mitad del tiempo de cada fotograma y cerrado la otra mitad, generando un desenfoque de movimiento (motion blur) natural idéntico al que percibe el ojo humano.",
+        "En cámaras digitales de dron, esa proporción equivale a fijar la velocidad de obturación en el doble de los fotogramas por segundo (FPS). Si grabas en 4K a 30 fps sin filtro ND bajo el sol, la cámara automática disparará a 1/1000 s o 1/2000 s: cada fotograma saldrá congelado como una foto fija y, al reproducir el vídeo, las olas, los coches o un vuelo rasante sobre rocas se verán nerviosos y entrecortados (efecto staccato)."
+      ],
+      "callout": {
+        "label": "Fórmula rápida",
+        "text": "Velocidad de obturación = 1 / (2 × FPS). Para 24 fps -> 1/50 s; para 25 fps -> 1/50 s; para 30 fps -> 1/60 s; para 60 fps -> 1/120 s."
+      }
+    },
+    {
+      "level": 2,
+      "heading": "Por qué necesitas filtros ND en lugar de cerrar el diafragma",
+      "paragraphs": [
+        "En una cámara réflex o mirrorless de tierra, si hay demasiada luz para grabar a 1/50 s, simplemente cierras el diafragma de f/2.8 a f/11. Sin embargo, el 95% de los drones de consumo y prosumer (toda la gama DJI Mini, Air 3S, Avata 2 o Potensic) tienen una apertura fija muy luminosa de f/1.7 o f/1.8 que no se puede cerrar.",
+        "Como el ISO base tampoco puede bajar por debajo de 100 (en algunos perfiles D-Log M el mínimo es incluso ISO 400), la única herramienta óptica para evitar que la imagen salga completamente quemada en blanco a 1/60 s es colocar unas 'gafas de sol' delante de la lente: un filtro de Densidad Neutra (ND)."
+      ],
+      "bullets": [
+        "Los filtros ND restan luz de forma uniforme sin alterar (en teoría) los colores.",
+        "Cada duplicación del número ND (ND4 -> ND8 -> ND16 -> ND32) resta 1 paso completo de luz.",
+        "El filtro CPL (polarizador) además elimina reflejos en agua y cristales, y resta entre 1,5 y 2 pasos."
+      ]
+    },
+    {
+      "level": 2,
+      "heading": "Cómo calcular el filtro ND exacto en 10 segundos sobre el terreno",
+      "paragraphs": [
+        "No memorices tablas rígidas sin mirar el histograma, porque la intensidad solar cambia según la hora y la latitud. El método infalible en campo consiste en encender el dron sin filtro, poner la cámara en modo Manual (M) con el ISO fijo al mínimo (100) y mirar qué velocidad de obturación automática te pide el exposímetro para lograr una exposición correcta (0,0 EV).",
+        "A partir de esa lectura, cuenta pasos hacia abajo multiplicando por dos hasta llegar a tu velocidad objetivo (1/60 s para 30 fps). Por ejemplo, si sin filtro la cámara necesita 1/1000 s para exponer bien: bajar a 1/500 es ND2, a 1/250 es ND4, a 1/125 es ND8 y a 1/60 s es ND16. Por tanto, debes montar un filtro ND16."
+      ],
+      "table": {
+        "caption": "Equivalencia entre velocidad medida sin filtro y filtro ND necesario (objetivo 1/60 s a 30 fps)",
+        "headers": [
+          "Velocidad sin filtro (a EV 0)",
+          "Pasos que sobran",
+          "Filtro ND ideal",
+          "Velocidad resultante"
+        ],
+        "rows": [
+          [
+            "1/500 s",
+            "3 pasos",
+            "ND8",
+            "1/60 s"
+          ],
+          [
+            "1/1000 s",
+            "4 pasos",
+            "ND16",
+            "1/60 s"
+          ],
+          [
+            "1/2000 s",
+            "5 pasos",
+            "ND32",
+            "1/60 s"
+          ],
+          [
+            "1/4000 s",
+            "6 pasos",
+            "ND64",
+            "1/60 s"
+          ]
+        ]
+      }
+    },
+    {
+      "level": 2,
+      "heading": "Cuándo conviene saltarse la regla de los 180 grados",
+      "paragraphs": [
+        "Aunque la regla de los 180 grados es la base del cine aéreo, hay dos escenarios donde romperla es mejor opción. El primero es en vuelos a gran altura (80–120 metros) con movimientos muy lentos: como apenas hay objetos cercanos pasando rápido por el encuadre, el desenfoque de movimiento apenas se nota y puedes subir a 1/120 s sin perder fluidez.",
+        "El segundo caso es cuando grabas para extraer fotogramas fijos, hacer fotogrametría 3D o aplicar estabilización digital agresiva en posproducción (como Gyroflow en drones FPV). El software de estabilización necesita fotogramas nítidos sin desenfoque de movimiento, por lo que en FPV con Gyroflow suele usarse un obturador más rápido (regla de 90° o 45°, es decir, 1/120 s o 1/240 s a 30 fps)."
+      ]
+    },
+    {
+      "level": 2,
+      "heading": "Filtros ND fijos vs filtros ND variables (VND) en drones",
+      "paragraphs": [
+        "Aunque los filtros ND variables (VND) son muy cómodos en cámaras de mano porque permiten girar un anillo de ND4 a ND32 sin cambiar de cristal, en drones ligeros presentan dos pegas importantes: son más pesados (pueden forzar el gimbal del Mini) y, al usar dos cristales polarizados superpuestos, suelen generar una mancha oscura en forma de 'X' en lentes gran angulares cuando los llevas al extremo.",
+        "Por eso, en drones fotográficos es preferible usar filtros ND fijos individuales: son más ligeros, ofrecen mejor nitidez en las esquinas y evitan viñeteos cruzados en cielos azules."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué kit de filtros ND comprar primero",
+    "paragraphs": [
+      "Si solo vas a comprar un paquete, evita los kits que únicamente traen ND4, ND8 y ND16: a mediodía en verano te quedarás corto y seguirás sobreexponiendo a 1/60 s. Busca siempre un pack que incluya al menos ND16, ND32 y ND64.",
+      "Si grabas con frecuencia en playas blancas, alta montaña nevada o zonas tropicales, ve directamente a un pack completo como el Freewell All Day 6-Pack que añade el ND128 y un polarizador CPL."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar los filtros ND también para hacer fotos aéreas?",
+      "answer": "En fotografía normal de paisaje no necesitas filtros ND (de hecho, restan luz y obligan a bajar la velocidad de obturación, lo que puede trepidar la foto si hay viento). Solo se usan en fotografía aérea cuando buscas largas exposiciones creativas (por ejemplo, 1 o 2 segundos para sedar el agua de una cascada o estelas de coches)."
+    },
+    {
+      "question": "¿Qué diferencia hay entre un filtro ND y un filtro ND/PL?",
+      "answer": "Un filtro ND solo reduce la cantidad de luz que entra al sensor. Un filtro ND/PL combina densidad neutra con un polarizador lineal o circular, reduciendo la luz y además eliminando reflejos en el agua y aumentando el contraste del cielo (exige girar el anillo según la posición del sol)."
+    },
+    {
+      "question": "¿Cómo se coloca correctamente un filtro ND sin dañar el gimbal?",
+      "answer": "Apaga siempre el dron antes de manipular el filtro. Sujeta suavemente el cabezal de la cámara con dos dedos de una mano para inmovilizarla sin forzar los brazos del estabilizador, y con la otra mano gira y retira el anillo protector original para encajar el filtro ND en su lugar."
+    },
+    {
+      "question": "¿Qué hago si empieza a atardecer y llevo un filtro ND32 puesto?",
+      "answer": "Si la luz baja y tu velocidad de 1/60 s empieza a quedar oscura (subiendo el ISO por encima de 400–800), aterriza, apaga el dron y cambia a un filtro más suave (ND8) o vuelve a colocar el protector transparente original para no introducir ruido digital en el vídeo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-nd-polarizados-drones",
+    "mejores-tarjetas-microsd-drones-4k",
+    "filtros-freewell-drones-dji",
+    "filtros-kf-concept-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

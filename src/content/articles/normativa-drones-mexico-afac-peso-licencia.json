@@ -1,0 +1,253 @@
+{
+  "id": 102,
+  "slug": "normativa-drones-mexico-afac-peso-licencia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "drones-profesionales-fotografia",
+  "title": "Normativa de Drones en México (AFAC / NOM-107): Registro, Peso 250g y Licencias",
+  "metaDescription": "Guía práctica en español sobre normativa drones mexico afac: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "normativa drones mexico afac",
+  "secondaryKeywords": [
+    "dji mini 4k",
+    "dji mini 4 pro",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre normativa drones mexico afac para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Mini 4K",
+    "DJI Mini 4 Pro"
+  ],
+  "droneSpecBadge": {
+    "category": "Normativa Aeronáutica México (AFAC)",
+    "weight": "Micro: ≤ 2 kg · Ligero: 2–25 kg · Pesado: > 25 kg",
+    "camera": "NOM-107-SCT3-2019 vigente",
+    "flightTime": "Techo máximo estándar: 122 m (400 pies) AGL",
+    "regulationAlert": "Volar en zonas restringidas o sin registro en equipos >250 g conlleva sanciones administrativas de la AFAC."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "wordCount": 1810,
+  "readTime": "9 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En México, la normativa de drones está regulada por la AFAC bajo la norma oficial NOM-107-SCT3-2019. Los drones recreativos de hasta 2 kg (Micro) pueden volarse sin licencia de piloto, aunque si superan los 250 gramos o se usan con fines comerciales exigen registro del RPAS ante la AFAC. Todos los vuelos recreativos deben mantenerse por debajo de 122 metros (400 pies), en línea visual directa (VLOS), lejos de aeropuertos (9,2 km) y solo de día.",
+  "comparisonTable": {
+    "caption": "Clasificación de drones en México según peso máximo de despegue (NOM-107-SCT3-2019)",
+    "headers": [
+      "Categoría AFAC",
+      "Peso máximo (MTOW)",
+      "Uso Recreativo",
+      "Uso Comercial",
+      "Registro AFAC"
+    ],
+    "rows": [
+      [
+        "RPAS Micro (Sub-250g)",
+        "≤ 250 gramos",
+        "Sin licencia ni autorización",
+        "Requiere registro y póliza RC",
+        "Opcional en uso recreativo puro"
+      ],
+      [
+        "RPAS Micro (251 g – 2 kg)",
+        "251 g a 2,000 g",
+        "Sin licencia, respetando límites",
+        "Autorización de operación AFAC",
+        "Obligatorio (folio de registro)"
+      ],
+      [
+        "RPAS Ligero",
+        "> 2 kg hasta 25 kg",
+        "Requiere autorización y registro",
+        "Licencia de piloto RPAS + autorización",
+        "Obligatorio + matrícula"
+      ],
+      [
+        "RPAS Pesado",
+        "> 25 kg",
+        "Restringido (clubes/autorización)",
+        "Licencia de piloto RPAS + certificado",
+        "Obligatorio + aeronavegabilidad"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4K",
+      "badge": "Ideal Sub-250g México",
+      "bestFor": "Viajeros y aficionados que buscan grabar en México sin trámites complejos",
+      "category": "Dron Ultraligero 4K",
+      "flightTime": "31 min nominales (24–26 min reales)",
+      "cameraSpec": "Sensor 1/2.3\" 4K/30fps · Gimbal 3 ejes",
+      "rangeSpec": "Transmisión O2 hasta 10 km (FCC en México)",
+      "weightClass": "246 g",
+      "priceRange": "299 € / 299 $",
+      "keySpecs": [
+        "Peso de 246 gramos que lo sitúa por debajo del umbral de 250 g en la NOM-107",
+        "Opera bajo norma de potencia FCC en México para máximo alcance de señal",
+        "Estabilizador mecánico de 3 ejes resistente al viento en costa o montaña",
+        "Modo de retorno a casa (RTH) con registro de altitud configurable"
+      ],
+      "pros": [
+        "No requiere licencia de piloto para vuelos recreativos en zonas permitidas",
+        "Tamaño de bolsillo discreto para transportar en vuelos nacionales"
+      ],
+      "cons": [
+        "Carece de sensores anticolisión laterales y frontales",
+        "Si se usa para fines comerciales remunerados exige registro y póliza"
+      ],
+      "analysis": "El DJI Mini 4K es una opción sumamente práctica para volar en México bajo la categoría RPAS Micro sin superar la barrera crítica de los 250 gramos. Al operar en territorio mexicano bajo la norma de potencia FCC, su sistema de transmisión OcuSync 2 ofrece un enlace mucho más limpio y de mayor alcance que en Europa, reduciendo cortes de vídeo en zonas abiertas. Para fotografía turística y paisajes naturales donde no existan restricciones de aeródromos ni áreas protegidas sin permiso, su peso de 246 gramos permite disfrutar del vuelo recreativo con total tranquilidad cumpliendo las distancias y alturas máximas de la AFAC.",
+      "queryES": "DJI Mini 4K",
+      "queryUS": "DJI Mini 4K"
+    },
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "Sub-250g Profesional",
+      "bestFor": "Creadores de contenido y trabajos audiovisuales ligeros en regla",
+      "category": "Dron Ultraligero Profesional",
+      "flightTime": "34 min nominales (Estándar)",
+      "cameraSpec": "CMOS 1/1.3\" 4K/60fps HDR · 10-bit D-Log M",
+      "rangeSpec": "Transmisión O4 hasta 20 km (FCC)",
+      "weightClass": "249 g (Estándar)",
+      "priceRange": "799 € / 759 $",
+      "keySpecs": [
+        "Peso de 249 g con batería estándar (sube a 290 g si usas la batería Plus)",
+        "Sensores omnidireccionales para mayor seguridad en entornos complejos",
+        "Grabación vertical nativa sin recorte para redes sociales y clientes",
+        "Perfil de color 10-bit D-Log M apto para producciones comerciales"
+      ],
+      "pros": [
+        "Permite volar en formato sub-250 g con prestaciones de cámara semiprofesionales",
+        "El sistema O4 mantiene una señal robusta en entornos con ruido electromagnético"
+      ],
+      "cons": [
+        "Usar la batería Plus de 3850 mAh supera los 250 g y cambia las exigencias de registro",
+        "Inversión inicial notable frente a drones recreativos básicos"
+      ],
+      "analysis": "Para quienes realizan trabajos audiovisuales en México o buscan la máxima seguridad operativa gracias a la detección de obstáculos 360°, el DJI Mini 4 Pro representa el equilibrio perfecto. Con la batería estándar mantiene 249 gramos exactos, evitando caer en categorías de mayor peso siempre que no instales protectores de hélices o baterías Plus. Su cámara de 1/1.3 pulgadas con grabación en 10 bits ofrece calidad comercial suficiente para inmobiliaria, turismo o eventos privados tras tramitar el folio de registro ante la AFAC.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué es la NOM-107-SCT3-2019 y qué autoridad regula los drones en México",
+      "level": 2,
+      "paragraphs": [
+        "En México, todo vehículo aéreo no tripulado recibe la denominación técnica de RPAS (Sistema de Aeronave Pilotada a Distancia) y está regulado por la Agencia Federal de Aviación Civil (AFAC), anteriormente conocida como DGAC. El marco jurídico obligatorio vigente es la Norma Oficial Mexicana NOM-107-SCT3-2019, publicada en el Diario Oficial de la Federación, la cual establece los requisitos de diseño, operación, registro y licencias en todo el espacio aéreo mexicano.",
+        "La norma divide los drones según su peso máximo de despegue (MTOW, incluyendo batería, cámara y accesorios) en tres grandes bloques: RPAS Micro (hasta 2 kg), RPAS Ligero (más de 2 kg y hasta 25 kg) y RPAS Pesado (más de 25 kg). Además, distingue claramente entre operación recreativa (sin fines de lucro) y operación comercial o privada no recreativa, siendo este segundo grupo el que concentra la mayor carga documental."
+      ],
+      "bullets": [
+        "RPAS Micro ≤ 250 g recreativo: es el segmento con menos trabas burocráticas siempre que respetes las zonas prohibidas.",
+        "RPAS Micro entre 251 g y 2 kg: aunque sea uso recreativo, la norma exige registrar el equipo ante la AFAC.",
+        "Uso comercial: cualquier trabajo remunerado (bodas, topografía, cine, publicidad) exige registro y autorización de operación sin importar que el dron pese menos de 250 g."
+      ]
+    },
+    {
+      "heading": "Reglas operativas obligatorias para cualquier vuelo recreativo",
+      "level": 2,
+      "paragraphs": [
+        "Incluso si pilotas un dron de menos de 250 gramos en tu tiempo libre, debes cumplir estrictamente las limitaciones operativas de la NOM-107. La altitud máxima permitida es de 122 metros (400 pies) sobre el nivel del terreno (AGL) y la distancia horizontal máxima respecto al piloto está limitada a 457 metros (1,500 pies), siempre manteniendo el dron dentro de tu línea visual directa (VLOS) sin ayuda de binoculares ni pantallas FPV como único medio.",
+        "Asimismo, está estrictamente prohibido operar sobre personas ajenas al vuelo (manteniendo una distancia horizontal mínima de seguridad de 46 metros sobre aglomeraciones), volar de noche sin autorización especial o despegar bajo los efectos del alcohol. Los vuelos deben realizarse exclusivamente en condiciones meteorológicas visuales (VMC), entre la salida y la puesta del sol."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Nunca vueles a menos de 9,2 kilómetros (5 millas náuticas) de cualquier aeropuerto controlado, ni a menos de 3,7 kilómetros de aeródromos no controlados o 900 metros de helipuertos."
+      }
+    },
+    {
+      "heading": "Cómo registrar tu dron ante la AFAC y cuándo hace falta licencia",
+      "level": 2,
+      "paragraphs": [
+        "El trámite de registro de un RPAS ante la AFAC se realiza enviando la documentación técnica del equipo, factura o comprobante de propiedad, identificación oficial (INE o pasaporte) y comprobante de domicilio mediante los canales habilitados por la Dirección de Aviación de la AFAC. Una vez validado, se asigna un folio de registro que debe ir adherido de forma legible en el fuselaje de la aeronave.",
+        "En cuanto a la licencia de piloto de RPAS, no se exige para drones Micro (≤ 2 kg) en vuelos recreativos ni en operaciones comerciales de bajo riesgo que cuenten con autorización específica, aunque sí es obligatoria para operar cualquier dron Ligero (de 2 a 25 kg) o Pesado (> 25 kg). Obtener la licencia implica aprobar cursos en centros de capacitación aeronáutica autorizados por la AFAC, presentar examen médico aeronáutico vigente y acreditar horas de vuelo práctico."
+      ],
+      "table": {
+        "caption": "Límites numéricos de vuelo recreativo en México (NOM-107)",
+        "headers": [
+          "Parámetro operativo",
+          "Límite máximo permitido",
+          "Observación técnica"
+        ],
+        "rows": [
+          [
+            "Altura máxima sobre el suelo",
+            "122 metros (400 pies)",
+            "Medida desde el punto de despegue (AGL)"
+          ],
+          [
+            "Distancia horizontal máxima",
+            "457 metros (1,500 pies)",
+            "Siempre en línea visual directa (VLOS)"
+          ],
+          [
+            "Distancia a aeropuertos",
+            "9,2 km (5 MN)",
+            "Aplica a todos los pesos incluyendo <250 g"
+          ],
+          [
+            "Distancia a helipuertos",
+            "900 metros",
+            "Especial atención en CDMX, Monterrey y Guadalajara"
+          ],
+          [
+            "Velocidad máxima en Micro",
+            "161 km/h (87 nudos)",
+            "Aplicable a equipos ≤ 2 kg"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Zonas prohibidas especiales: INAH, áreas naturales y edificios públicos",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de la normativa aeronáutica de la AFAC, en México existen leyes federales independientes que restringen el uso de drones en puntos turísticos muy demandados. El Instituto Nacional de Antropología e Historia (INAH) prohíbe terminantemente despegar o sobrevolar zonas arqueológicas como Teotihuacán, Chichén Itzá, Tulum o Palenque sin un permiso previo de filmación gestionado ante su coordinación nacional, el cual conlleva el pago de derechos.",
+        "De igual modo, la Comisión Nacional de Áreas Naturales Protegidas (CONANP) restringe el vuelo sobre reservas de la biosfera, santuarios de fauna marina (como zonas de avistamiento de ballenas) y parques nacionales para evitar alterar a las especies. Tampoco está permitido sobrevolar instalaciones militares, presas, refinerías ni recintos gubernamentales como el Zócalo de la Ciudad de México."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si viajas a México con un dron desde el extranjero, ten en cuenta que las aduanas en aeropuertos permiten ingresar un dron de uso personal sin pagar impuestos adicionales dentro de tu franquicia de equipaje, pero debes llevar las baterías LiPo exclusivamente en tu equipaje de mano."
+      }
+    },
+    {
+      "heading": "Seguro de responsabilidad civil y errores frecuentes al volar",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la NOM-107 no exige una póliza de seguro de responsabilidad civil para vuelos recreativos con drones Micro menores a 250 gramos, sí la hace obligatoria para operaciones comerciales y para cualquier RPAS de mayor peso que requiera autorización de vuelo. Contratar una póliza específica de daños a terceros resulta altamente recomendable si vuelas cerca de propiedades privadas o en zonas costeras concurridas.",
+        "Entre los errores más sancionados destacan confiar en que la app de DJI desbloquea zonas restringidas automáticamente (la app muestra advertencias geográficas, pero la responsabilidad legal es del piloto), volar desde playas con helipuertos hoteleros cercanos sin verificar la distancia mínima de 900 metros y usar baterías extendidas que elevan el peso por encima de los 250 gramos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito registrar un DJI Mini de 249 gramos ante la AFAC?",
+      "answer": "Si lo utilizas exclusivamente para vuelos recreativos sin fines de lucro y mantienes el peso por debajo de 250 gramos (sin protectores ni baterías Plus), la NOM-107 no exige licencia ni trámite complejo de aeronavegabilidad. Si vas a realizar trabajos comerciales con él, sí debes registrarlo y contar con autorización."
+    },
+    {
+      "question": "¿Puedo volar mi dron en las playas de Cancún, Tulum o Los Cabos?",
+      "answer": "Puedes volar en zonas costeras abiertas siempre que mantengas una distancia mínima de 9,2 km respecto a los aeropuertos, 900 m respecto a helipuertos de hoteles, no vueles sobre personas ajenas y respetes las prohibiciones expresas de la zona arqueológica de Tulum (INAH) y reservas protegidas (CONANP)."
+    },
+    {
+      "question": "¿Qué pasa si un extranjero vuela un dron en México sin permiso comercial?",
+      "answer": "Los turistas pueden volar drones recreativos cumpliendo las mismas reglas de la NOM-107 que los residentes. Sin embargo, realizar grabaciones comerciales remuneradas sin autorización de la AFAC ni permisos locales puede derivar en la retención del equipo por autoridades locales y multas económicas."
+    },
+    {
+      "question": "¿Qué altura máxima permite la ley mexicana para drones?",
+      "answer": "El límite general establecido por la AFAC para todos los RPAS en operación visual estándar es de 122 metros (400 pies) medidos desde el nivel del terreno donde despegas, y nunca más allá de 457 metros de distancia horizontal."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-air-3s-analisis-opiniones",
+    "mejores-drones-camara-4k-estabilizador",
+    "mejores-drones-profesionales-fotografia-aerea",
+    "mejores-drones-autel-robotics",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

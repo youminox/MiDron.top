@@ -1,0 +1,226 @@
+{
+  "id": 52,
+  "slug": "configuracion-camara-dron-video-cinematografico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-optica-tarjetas-sd",
+  "title": "Configuración Ideal de Cámara en Drones para Vídeo Cinematográfico (ISO, FPS, WB)",
+  "metaDescription": "Guía práctica en español sobre configuracion camara dron video cinematografico: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "configuracion camara dron video cinematografico",
+  "secondaryKeywords": [
+    "freewell all day 6-pack mini 4 pro",
+    "dji mini 4 pro",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre configuracion camara dron video cinematografico para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "Freewell All Day 6-Pack Mini 4 Pro",
+    "DJI Mini 4 Pro"
+  ],
+  "droneSpecBadge": {
+    "category": "Cinematografía Aérea",
+    "weight": "Regla 180°: Obturador = 1 / (2 x FPS)",
+    "camera": "FPS cine: 24/25 fps | Acción: 60 fps",
+    "flightTime": "ISO base: 100 | WB: Manual (Kelvin)",
+    "regulationAlert": "Dejar la cámara en Auto provoca saltos de exposición y desenfoque de movimiento entrecortado."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "wordCount": 1657,
+  "readTime": "8 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr vídeo cinematográfico con un dron debes cambiar la cámara a modo Manual, grabar en 4K a 24 o 25 fps (o 60 fps para cámara lenta), fijar la velocidad de obturación al doble de los fotogramas por segundo (1/50 s para 24/25 fps, 1/60 s para 30 fps) usando un filtro ND adecuado, mantener el ISO en su valor nativo más bajo (100) y bloquear el balance de blancos en Kelvin.",
+  "comparisonTable": {
+    "caption": "Tabla de referencia rápida de FPS, obturación (regla 180°) y filtro ND según la luz",
+    "headers": [
+      "Tasa de fotogramas",
+      "Obturación ideal (180°)",
+      "Filtro ND día nublado",
+      "Filtro ND sol intenso",
+      "Uso cinematográfico"
+    ],
+    "rows": [
+      [
+        "24 fps / 25 fps",
+        "1/50 s",
+        "ND8 – ND16",
+        "ND64 – ND128",
+        "Aspecto fílmico clásico con motion blur natural"
+      ],
+      [
+        "30 fps",
+        "1/60 s",
+        "ND8 – ND16",
+        "ND32 – ND64",
+        "Documental web, YouTube y redes fluidas"
+      ],
+      [
+        "60 fps",
+        "1/120 s",
+        "ND4 – ND8",
+        "ND16 – ND32",
+        "Cámara lenta (slow motion 50% en línea 30/24 fps)"
+      ],
+      [
+        "100 fps (Slow-Mo)",
+        "1/200 s",
+        "Sin filtro o ND4",
+        "ND8 – ND16",
+        "Acción rápida (vehículos, surf, aves)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Freewell All Day 6-Pack Mini 4 Pro",
+      "badge": "Control de Obturación 180°",
+      "bestFor": "Aplicar la regla de los 180 grados desde el amanecer hasta el mediodía soleado sin sobreexponer la toma",
+      "category": "Kit Filtros ND / ND-PL",
+      "flightTime": "Peso ultraligero GimbalSafe (< 1,5 g/filtro)",
+      "cameraSpec": "Cristal óptico alemán multirrevestido",
+      "rangeSpec": "Incluye ND16, ND32, ND64, ND128, ND256 y UV",
+      "weightClass": "1,1 g por filtro",
+      "priceRange": "75 € / 69 $",
+      "keySpecs": [
+        "Densidades ND16 a ND256 diseñadas específicamente para la apertura fija f/1.7 del Mini 4 Pro",
+        "Tecnología GimbalSafe que garantiza que el peso del marco no sobrecargue los motores del estabilizador",
+        "Recubrimiento oleofóbico resistente al agua, polvo y arañazos",
+        "Estuche magnético compacto para cambiar de densidad en campo en segundos"
+      ],
+      "pros": [
+        "Permite clavar 1/50 s a plena luz del día sin quemar las altas luces",
+        "Cero viñeteado y fidelidad cromática neutra sin dominantes verdes o magenta"
+      ],
+      "cons": [
+        "No incluye filtros híbridos polarizados (ND/PL) en esta versión básica",
+        "Requiere aterrizar para cambiar de filtro si cambia drásticamente la luz"
+      ],
+      "analysis": "En drones con apertura fija como f/1.7 o f/2.8, es físicamente imposible respetar la regla de los 180 grados a plena luz del día sin filtros de densidad neutra (ND). Sin ellos, la cámara dispara el obturador a 1/2000 s, generando un efecto estroboscópico nervioso en olas, árboles y coches. El kit Freewell All Day para el DJI Mini 4 Pro cubre todo el abanico lumínico desde tardes nubladas (ND16) hasta playas y nieve al mediodía (ND128 y ND256), manteniendo el equilibrio perfecto del gimbal.",
+      "queryES": "Freewell All Day 6-Pack Mini 4 Pro",
+      "queryUS": "Freewell All Day 6-Pack Mini 4 Pro"
+    },
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "Cámara Manual Completa 10 Bits",
+      "bestFor": "Creadores que buscan control total de exposición, histograma, cebras, D-Log M y tasas de hasta 4K/100fps",
+      "category": "Dron Ultraligero Cinematográfico",
+      "flightTime": "34 minutos nominales",
+      "cameraSpec": "CMOS 1/1.3\" f/1.7 4K/60fps HDR y 4K/100fps",
+      "rangeSpec": "Transmisión O4 hasta 20 km (FCC) / 10 km (CE)",
+      "weightClass": "< 249 g (Clase C0)",
+      "priceRange": "799 € / 759 $",
+      "keySpecs": [
+        "Modo Pro completo con control independiente de ISO, obturación y balance de blancos en Kelvin",
+        "Doble ISO nativo y grabación en 10 bits D-Log M / HLG con bitrate de 150 Mbps",
+        "Grabación vertical real (el gimbal gira físicamente 90 grados sin recortar resolución)",
+        "Funciones cinematográficas automatizadas: Waypoints, Cruise Control y ActiveTrack 360°"
+      ],
+      "pros": [
+        "El Cruise Control mantiene una velocidad constante para planos suaves sin temblores de dedo",
+        "Permite ajustar la suavidad de curva del gimbal (Expo y velocidad de inclinación)"
+      ],
+      "cons": [
+        "La apertura fija f/1.7 obliga a usar filtros ND de alta densidad en días soleados",
+        "En vuelos nocturnos a ISO muy alto conviene usar el modo Nocturno dedicado"
+      ],
+      "analysis": "El DJI Mini 4 Pro reúne prácticamente todas las herramientas de una cámara de cine en menos de 249 gramos. Más allá de su sensor de 1/1.3 pulgadas con 10 bits, su mayor secreto para lograr planos cinematográficos es la combinación de ajustes manuales de exposición con herramientas de asistencia al vuelo como Cruise Control (control de crucero) y la personalización de la sensibilidad de los sticks en Modo Cine, que eliminan los tirones bruscos al girar o inclinar el gimbal.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-salir-del-modo-automatico",
+      "heading": "Por qué debes abandonar el modo Automático de cámara desde hoy",
+      "level": 2,
+      "paragraphs": [
+        "Cuando grabas en modo Automático, el procesador del dron recalcula la exposición y el balance de blancos en cada fotograma. Si haces un plano orbital alrededor de una montaña y pasas de mirar hacia el sol a mirar hacia la sombra del valle, la cámara subirá y bajará el brillo bruscamente a mitad de la toma, creando parpadeos imposibles de corregir limpiamente en edición.",
+        "Pasar a modo Manual (Pro) te devuelve el control total de la estética visual. Una vez fijados el ISO, la velocidad de obturación y los grados Kelvin antes de iniciar el plano, la luz y el color se mantienen orgánicos y consistentes de principio a fin, exactamente como ocurre en el cine profesional."
+      ]
+    },
+    {
+      "id": "regla-180-grados-y-fps",
+      "heading": "Elección de FPS y la regla de los 180 grados para motion blur natural",
+      "level": 2,
+      "paragraphs": [
+        "La tasa de fotogramas (FPS) define el ritmo de tu vídeo. Para un acabado cinematográfico clásico, graba a 24 fps (o 25 fps en Europa para evitar parpadeos con luces artificiales de 50 Hz). Si publicas en YouTube con estética documental fluida, 30 fps funciona muy bien; reserva los 60 fps o 100 fps únicamente para planos que quieras ralentizar en postproducción (cámara lenta).",
+        "La regla de los 180 grados dicta que la velocidad de obturación debe ser el doble de tus FPS: si grabas a 24/25 fps, fija el obturador en 1/50 s; si grabas a 30 fps, usa 1/60 s; y para 60 fps, usa 1/120 s. Esta velocidad introduce un ligero desenfoque de movimiento (motion blur) natural que hace que los vuelos rasantes sobre el agua o árboles se perciban suaves y agradables al ojo."
+      ],
+      "bullets": [
+        "24/25 fps + 1/50 s: máximo aspecto cinematográfico.",
+        "30 fps + 1/60 s: estándar versátil sin parpadeos.",
+        "60 fps + 1/120 s: ideal para ralentizar al 40% o 50% en una línea de tiempo de 24/30 fps."
+      ]
+    },
+    {
+      "id": "iso-y-balance-blancos-manual",
+      "heading": "ISO nativo, balance de blancos en Kelvin y herramientas de exposición",
+      "level": 2,
+      "paragraphs": [
+        "Mantén siempre el ISO en su valor base más bajo (ISO 100 en casi todos los drones de consumo durante el día). Subir el ISO añade ruido digital y reduce el rango dinámico del sensor. Si necesitas oscurecer la imagen porque estás al 1/50 s con mucha luz solar, nunca subas la obturación a 1/1000 s como primer recurso: enrosca un filtro ND16, ND32 o ND64.",
+        "Para el balance de blancos (WB), desactiva el modo Auto y selecciona el modo Manual en Kelvin. Como guía rápida: usa 5500K–5600K en días soleados, 6000K–6500K en días muy nublados para dar un tono cálido agradable, y entre 4500K y 5200K en amaneceres o atardeceres según quieras conservar los tonos dorados o azulados."
+      ],
+      "callout": {
+        "label": "Activa Histograma y Cebras",
+        "text": "Las pantallas de los mandos o móviles engañan bajo el sol brillante. Activa siempre el Histograma y el Aviso de Sobreexposición (cebras) en la app de vuelo: si ves rayas parpadeantes sobre las nubes o el agua, coloca un filtro ND más oscuro hasta que desaparezcan."
+      }
+    },
+    {
+      "id": "ajustes-gimbal-y-nitidez",
+      "heading": "Ajustes secretos del gimbal, estilo de imagen y enfoque manual",
+      "level": 2,
+      "paragraphs": [
+        "Un vídeo cinematográfico no depende solo de la exposición, sino de la suavidad mecánica del movimiento. Entra en los ajustes avanzados del controlador y reduce la velocidad máxima de inclinación del gimbal (Pitch Speed) a un valor bajo (entre 10 y 20°/s) y aumenta la suavidad (Pitch Smoothness) a 15–25. De este modo, aunque sueltes la ruleta del gimbal de golpe, la cámara frenará de forma progresiva y sedosa.",
+        "En el apartado de Estilo de imagen (si tu dron lo permite), baja la Nitidez (Sharpness) a -1 o -2 y la Reducción de Ruido a -1. Los drones aplican un exceso de enfoque digital de fábrica que hace vibrar las hojas de los árboles y los ladrillos; suavizarlo en cámara produce una imagen mucho más orgánica."
+      ]
+    },
+    {
+      "id": "movimientos-de-camara-y-composicion",
+      "heading": "Los 4 movimientos de vuelo que hacen profesional cualquier plano",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con la cámara perfectamente configurada, mover dos o tres palancas sin coordinación delata al piloto principiante. Cambia el dron al Modo Cine (C) antes de pulsar grabar y practica movimientos combinados lentos y sostenidos de al menos 8 a 10 segundos por clip.",
+        "Los cuatro planos esenciales son: el avance con elevación progresiva (reveal), el alejamiento en diagonal mirando hacia abajo (pull-away), el desplazamiento lateral paralelo manteniendo un edificio en primer plano (parallax) y la órbita suave (POI) manteniendo el sujeto centrado en la cuadrícula de la regla de los tercios."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Rutina rápida de 4 pasos antes de pulsar REC",
+    "paragraphs": [
+      "Primero, decide tus FPS según la escena (24/30 fps normal o 60 fps para slow motion) y ajusta el obturador al doble exacto. Segundo, coloca el filtro ND Freewell necesario en tierra para que el histograma quede centrado con ISO 100.",
+      "Tercero, bloquea el balance de blancos en Kelvin y cambia el enfoque a Manual (o bloquea AF en infinito sobre el paisaje) si vas a hacer un plano continuo para evitar que la cámara reenfoche sola al pasar un pájaro o una nube. Cuarto, pasa el selector del mando a Modo Cine y graba tomas limpias de al menos 10 segundos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor grabar a 24 fps o a 60 fps en un dron?",
+      "answer": "Graba a 24 o 25 fps (con obturador a 1/50 s) cuando quieras una sensación cinematográfica natural en velocidad normal. Graba a 60 fps (1/120 s) únicamente si planeas ralentizar ese clip en edición para hacer cámara lenta fluida, o en escenas deportivas muy rápidas."
+    },
+    {
+      "question": "¿Qué pasa si no tengo filtros ND y quiero grabar vídeo cinematográfico?",
+      "answer": "Puedes grabar igualmente en modo Manual bloqueando ISO 100 y el balance de blancos en Kelvin, pero tendrás que subir la velocidad de obturación (por ejemplo a 1/800 s o 1/1600 s) para no quemar la imagen. El resultado será nítido, aunque con menos desenfoque de movimiento natural."
+    },
+    {
+      "question": "¿Debo usar el perfil de color Normal o D-Log M?",
+      "answer": "Si quieres editar rápido en el móvil o no tienes tiempo para etalonar en ordenador, el modo Normal de 8 bits ofrece colores excelentes listos para publicar. Si editas en DaVinci Resolve, Premiere o CapCut Desktop y buscas máximo rango dinámico, elige D-Log M de 10 bits."
+    },
+    {
+      "question": "¿Conviene activar la cuadrícula en la pantalla de vuelo?",
+      "answer": "Sí, activa siempre la cuadrícula de la regla de los tercios y el punto central en los ajustes de cámara. Te ayuda a nivelar el horizonte y a mantener sujetos arquitectónicos o personas perfectamente encuadrados durante órbitas y desplazamientos laterales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-nd-polarizados-drones",
+    "mejores-tarjetas-microsd-drones-4k",
+    "filtros-freewell-drones-dji",
+    "filtros-kf-concept-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

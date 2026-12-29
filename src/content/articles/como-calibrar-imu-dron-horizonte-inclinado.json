@@ -1,0 +1,199 @@
+{
+  "id": 41,
+  "slug": "como-calibrar-imu-dron-horizonte-inclinado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "helices-repuestos-seguridad",
+  "title": "Cómo Calibrar la IMU del Dron en Frío para Corregir Derivas y Horizonte Inclinado",
+  "metaDescription": "Guía práctica en español sobre como calibrar imu dron horizonte inclinado: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "como calibrar imu dron horizonte inclinado",
+  "secondaryKeywords": [
+    "dji mini 4 pro",
+    "dji air 3s",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre como calibrar imu dron horizonte inclinado para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Mini 4 Pro",
+    "DJI Air 3S"
+  ],
+  "droneSpecBadge": {
+    "category": "Calibración de IMU y Gimbal",
+    "weight": "Requiere superficie 100% plana y nivelada",
+    "camera": "Corrige horizonte torcido y derivas en estacionario",
+    "flightTime": "Duración del proceso: 3 – 5 minutos",
+    "regulationAlert": "Calibrar la IMU sobre una mesa inclinada o en un coche en marcha provoca fallos graves de estabilización en vuelo."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "wordCount": 1162,
+  "readTime": "6 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para corregir derivas inesperadas o un horizonte inclinado en tu dron, debes calibrar la IMU (Unidad de Medición Inercial) en frío sobre una superficie completamente plana, nivelada y libre de vibraciones. Sigue las posiciones que marca la app (normalmente 5 o 6 orientaciones sin mover el dron durante el conteo) y, al finalizar, ejecuta una calibración automática del gimbal para nivelar la cámara.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido: ¿Calibrar IMU, Gimbal o Brújula?",
+    "headers": [
+      "Síntoma observado",
+      "Sensor implicado",
+      "Solución recomendada"
+    ],
+    "rows": [
+      [
+        "Horizonte ligeramente torcido en foto/vídeo",
+        "Gimbal / IMU",
+        "1º Calibrar Gimbal automático; si persiste, calibrar IMU"
+      ],
+      [
+        "El dron deriva hacia un lado en interiores o sin GPS",
+        "IMU (acelerómetro)",
+        "Calibración de IMU en frío sobre mesa nivelada"
+      ],
+      [
+        "Aviso 'Error de IMU / Calibrar IMU' tras un golpe",
+        "IMU",
+        "Calibración completa de IMU + inspección de hélices"
+      ],
+      [
+        "El dron gira en círculos en estacionario con GPS",
+        "Brújula (magnetómetro)",
+        "Calibración de brújula en campo abierto (no IMU)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "Calibración guiada 5 pasos",
+      "bestFor": "Pilotos que necesitan mantener una precisión milimétrica de horizonte en vídeo vertical y 4K",
+      "flightTime": "34 min nominales",
+      "cameraSpec": "1/1.3\" CMOS · Gimbal mecánico 3 ejes",
+      "rangeSpec": "OcuSync O4",
+      "weightClass": "249 g (C0)",
+      "priceRange": "759 – 999 €/$",
+      "keySpecs": [
+        "Asistente visual de calibración IMU en 5 posiciones dentro de DJI Fly",
+        "Ajuste fino manual del balanceo (Roll) del gimbal en incrementos de 0,1°",
+        "Sensores internos con compensación térmica automática"
+      ],
+      "pros": [
+        "Interfaz muy clara con dibujos exactos de cómo apoyar el dron",
+        "Permite corregir microinclinaciones del horizonte al vuelo sin aterrizar"
+      ],
+      "cons": [
+        "Las patas plegables exigen apoyar bien los laterales durante el paso 3 y 4"
+      ],
+      "analysis": "El DJI Mini 4 Pro ofrece tanto una calibración guiada de la IMU en cinco orientaciones como una herramienta de ajuste fino de horizonte en DJI Fly. Si tras viajar en avión o sufrir un aterrizaje brusco notas que el horizonte cae medio grado hacia un lado, calibrar la IMU en frío en casa y rematar con la calibración automática del gimbal deja la imagen perfectamente nivelada.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    },
+    {
+      "name": "DJI Air 3S",
+      "badge": "Estabilidad profesional",
+      "bestFor": "Grabación con teleobjetivo de 70 mm donde cualquier error de IMU o gimbal se amplifica",
+      "flightTime": "45 min nominales",
+      "cameraSpec": "Doble cámara 1\" + 70 mm 1/1.3\"",
+      "rangeSpec": "OcuSync O4",
+      "weightClass": "724 g (C1)",
+      "priceRange": "1.099 – 1.599 €/$",
+      "keySpecs": [
+        "IMU de grado superior diseñada para estabilizar el teleobjetivo de 3×",
+        "Sensor LiDAR frontal y sensores visuales omnidireccionales",
+        "Calibración automática del gimbal de alta precisión"
+      ],
+      "pros": [
+        "Gran estabilidad térmica incluso tras vuelos largos en verano",
+        "Horizonte sólido en panorámicas y giros rápidos"
+      ],
+      "cons": [
+        "Sus 724 g requieren apoyarlo con cuidado sobre superficie firme al girar los laterales"
+      ],
+      "analysis": "Cuando disparas con la cámara teleobjetivo de 70 mm del DJI Air 3S, una desviación de apenas 0,5 grados en la IMU o el gimbal resulta mucho más evidente que con un gran angular. Realizar una calibración en frío de la IMU cada cierto tiempo (o tras cambios bruscos de temperatura estacionales) garantiza que ambas cámaras mantengan el horizonte recto durante toda la misión.",
+      "queryES": "DJI Air 3S dron",
+      "queryUS": "DJI Air 3S drone"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué es la IMU y por qué se desajusta",
+      "level": 2,
+      "paragraphs": [
+        "La IMU (Unidad de Medición Inercial) es el cerebro del equilibrio del dron. Integra un giroscopio de 3 ejes (mide la velocidad de rotación) y un acelerómetro de 3 ejes (mide la inclinación respecto a la gravedad terrestre).",
+        "Con el paso de los meses, las vibraciones del transporte en coche o avión, los cambios extremos de temperatura (pasar de 35 °C en un maletero a un cuarto con aire acondicionado) o un aterrizaje duro pueden introducir un pequeño sesgo en los sensores internos, provocando que el dron crea que está nivelado cuando en realidad está inclinado 1 o 2 grados."
+      ]
+    },
+    {
+      "heading": "Por qué es clave hacer la calibración de la IMU en frío",
+      "level": 2,
+      "paragraphs": [
+        "Los acelerómetros y giroscopios son sensibles a la dilatación térmica. Si calibras la IMU justo después de aterrizar, con la placa base a 60 °C, los sensores guardarán esa referencia térmica alterada.",
+        "La forma correcta es hacer la calibración 'en frío': deja el dron apagado en una habitación a temperatura ambiente (18–24 °C) durante al menos 20 minutos, enciéndelo y entra inmediatamente al menú de calibración antes de que el cuerpo se caliente."
+      ],
+      "callout": {
+        "label": "Superficie 100% nivelada",
+        "text": "Usa un nivel de burbuja (físico o app de nivel) sobre la mesa antes de empezar. No calibres nunca la IMU sobre una cama, alfombra blanda, el suelo irregular del campo o la mesa de un restaurante."
+      }
+    },
+    {
+      "heading": "Pasos exactos para calibrar la IMU y el Gimbal",
+      "level": 2,
+      "paragraphs": [
+        "Retira las hélices o asegúrate de tener espacio libre (las hélices no giran durante el proceso, pero quitarlas evita que rocen la mesa al poner el dron de lado). Retira también el protector plástico del gimbal."
+      ],
+      "bullets": [
+        "1. Enciende el mando y el dron sobre una mesa rígida y nivelada en interior sin corrientes de aire.",
+        "2. Entra en Ajustes > Seguridad > Sensores > IMU > Calibrar.",
+        "3. Sigue el dibujo en pantalla colocando el dron en cada una de las 5 o 6 posiciones (boca arriba, lateral izquierdo, lateral derecho, morro arriba/abajo).",
+        "4. No toques ni golpees la mesa mientras la barra de progreso avanza en cada posición.",
+        "5. Al terminar, el dron se reiniciará. A continuación, entra en Ajustes > Control > Calibrar Gimbal > Automática."
+      ]
+    },
+    {
+      "heading": "Ajuste fino del horizonte en vuelo (cuando el gimbal sigue torcido)",
+      "level": 2,
+      "paragraphs": [
+        "Si tras calibrar la IMU y el gimbal notas que al volar lateralmente a velocidad el horizonte sigue inclinándose ligeramente (algo común en tomas con viento cruzado), utiliza el Ajuste Manual de Gimbal en tu aplicación.",
+        "En DJI Fly puedes corregir la inclinación lateral (Roll) en pasos de 0,1 grados hasta dejar la línea del mar o los edificios perfectamente horizontales en pantalla."
+      ]
+    },
+    {
+      "heading": "Cuándo NO es culpa de la IMU (hélices y amortiguadores)",
+      "level": 2,
+      "paragraphs": [
+        "Si el horizonte vibra o tiembla de forma nerviosa en lugar de mantenerse inclinado de forma constante, el problema no es la IMU. Revisa las gomas amortiguadoras de silicona que sujetan el gimbal al chasis para comprobar que ninguna esté rota o salida de su sitio.",
+        "También verifica que las hélices no estén dobladas ni melladas, ya que una vibración mecánica de alta frecuencia puede saturar el giroscopio de la IMU y provocar mensajes de error falsos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cada cuánto tiempo debo calibrar la IMU del dron?",
+      "answer": "No es necesario calibrarla periódicamente si el dron vuela recto y el horizonte está nivelado. Hazlo únicamente cuando la aplicación lo solicite, tras un golpe, después de una actualización mayor de firmware o si notas deriva constante sin viento."
+    },
+    {
+      "question": "¿Puedo calibrar la IMU en el campo sobre el capó del coche?",
+      "answer": "No es recomendable. El capó del coche suele estar inclinado, caliente por el motor o el sol y puede transmitir vibraciones, además de interferir magnéticamente si decides comprobar la brújula justo después."
+    },
+    {
+      "question": "¿Por qué se queda atascada la calibración de la IMU al 50%?",
+      "answer": "Suele ocurrir porque el dron detectó un micro-movimiento al apoyarlo en esa postura o porque la superficie no está estable. Apaga el dron, déjalo enfriar 15 minutos sobre una mesa firme, quita las hélices para que apoye plano y repite el proceso."
+    },
+    {
+      "question": "¿Calibrar la IMU borra mis fotos o ajustes de cámara?",
+      "answer": "No. La calibración de la IMU únicamente actualiza los parámetros de compensación de los acelerómetros y giroscopios internos; no afecta a la tarjeta microSD ni a tus perfiles de vídeo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-imprescindibles-dron",
+    "accesorios-sunnylife-startrc-drones",
+    "mando-dji-rc-2-vs-dji-rc-n2",
+    "mejores-helices-landing-pad-protectores-dron",
+    "mejores-baterias-cargadores-hubs-drones"
+  ]
+}

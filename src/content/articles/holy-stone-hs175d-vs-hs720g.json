@@ -1,0 +1,270 @@
+{
+  "id": 336,
+  "slug": "holy-stone-hs175d-vs-hs720g",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "drones-principiantes-iniciacion",
+  "title": "Holy Stone HS175D vs HS720G: ¿Cuál Elegir como Primer Dron GPS?",
+  "metaDescription": "Comparativa directa Holy Stone HS175D vs Holy Stone HS720G: tabla de autonomía, cámara 4K, alcance, normativa y cuál comprar en Amazon.",
+  "primaryKeyword": "holy stone hs175d vs hs720g",
+  "secondaryKeywords": [
+    "holy stone hs175d",
+    "holy stone hs720g",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en holy stone hs175d vs hs720g con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "Holy Stone HS175D",
+    "Holy Stone HS720G"
+  ],
+  "droneSpecBadge": {
+    "category": "Iniciación GPS · Holy Stone",
+    "weight": "215 g (HS175D · Sub-250g) vs 377 g (HS720G · >250g)",
+    "camera": "Lente fija (HS175D) vs Gimbal mecánico 2 ejes (HS720G)",
+    "flightTime": "23 min/bat (HS175D) vs 26 min/bat (HS720G)",
+    "regulationAlert": "El HS175D pesa <250 g (más libre); el HS720G pesa 377 g y requiere examen A1/A3 en la UE."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-27",
+  "publishedAt": "2027-04-27",
+  "updatedAt": "2027-04-27",
+  "wordCount": 1240,
+  "readTime": "6 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Holy Stone HS175D es mejor elección si buscas gastar menos de 185 € y mantenerte por debajo de 250 gramos (215 g) para evitar exámenes en Europa. El Holy Stone HS720G gana en estabilidad de imagen gracias a su gimbal mecánico de 2 ejes y mayor alcance Wi-Fi (999 m), pero sus 377 gramos obligan a sacar el certificado A1/A3 y su precio roza ya al del Potensic ATOM o DJI Mini 4K.",
+  "comparisonTable": {
+    "caption": "Comparativa directa: Holy Stone HS175D vs Holy Stone HS720G",
+    "headers": [
+      "Especificación",
+      "Holy Stone HS175D",
+      "Holy Stone HS720G"
+    ],
+    "rows": [
+      [
+        "Peso al despegue",
+        "215 g (Sub-250g)",
+        "377 g (>250 g)"
+      ],
+      [
+        "Estabilización de cámara",
+        "Sin gimbal (inclinación 90°)",
+        "Gimbal mecánico de 2 ejes"
+      ],
+      [
+        "Resolución cámara",
+        "4K foto / 2K vídeo SD",
+        "4K/30fps en tarjeta SD"
+      ],
+      [
+        "Autonomía por batería",
+        "23 min (2 baterías incl. = 46 min)",
+        "26 min (2 baterías incl. = 52 min)"
+      ],
+      [
+        "Alcance Wi-Fi 5 GHz",
+        "Hasta 500 metros",
+        "Hasta 999 metros"
+      ],
+      [
+        "Motores y posicionamiento",
+        "Brushless + GPS + Flujo óptico",
+        "Brushless + GPS + Flujo óptico"
+      ],
+      [
+        "Precio aproximado en Amazon",
+        "149 € – 185 €",
+        "229 € – 269 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Holy Stone HS175D",
+      "badge": "Mejor Opción Sub-250g Económica",
+      "bestFor": "Principiantes con presupuesto bajo 185 € que quieren volar sin examen A1/A3 en la UE",
+      "category": "Iniciación Sub-250g · GPS",
+      "flightTime": "23 minutos por batería (46 minutos totales con 2 baterías)",
+      "cameraSpec": "Cámara 4K foto / 2K vídeo · Inclinación motorizada 90° (sin gimbal)",
+      "rangeSpec": "Hasta 500 metros (Wi-Fi 5 GHz)",
+      "weightClass": "215 g (Sub-250g)",
+      "priceRange": "149 € – 185 €",
+      "keySpecs": [
+        "Peso ligero de 215 gramos por debajo de la barrera legal de 250 g",
+        "Motores brushless silenciosos con buena durabilidad",
+        "Incluye 2 baterías, maletín de transporte rígido y hélices de repuesto",
+        "GPS + flujo óptico inferior con Retorno Automático a Casa (RTH)",
+        "Modos Follow Me, Waypoints en mapa y vuelo circular"
+      ],
+      "pros": [
+        "Cumple con la franja <250 g en España, Europa y Latinoamérica",
+        "Kit muy completo con doble batería y estuche por ~165 euros",
+        "Muy fácil de transportar y despegar para primeras prácticas GPS"
+      ],
+      "cons": [
+        "Sin gimbal estabilizador: el vídeo muestra vibraciones en giros o con viento",
+        "Alcance Wi-Fi de 500 metros más corto que el del HS720G"
+      ],
+      "analysis": "El Holy Stone HS175D destaca dentro de la gama económica de la marca por una razón práctica clave: pesa 215 gramos. Mientras otros modelos de Holy Stone superan los 350 gramos y complican la normativa, el HS175D te permite practicar el vuelo GPS, las órbitas y el retorno automático en exteriores cumpliendo la categoría sub-250 g. Aunque su cámara carece de gimbal mecánico y el vídeo fluido se queda en 2K, su relación precio-equipamiento con dos baterías y maletín lo convierte en un excelente dron escuela.",
+      "queryES": "Holy Stone HS175D",
+      "queryUS": "Holy Stone HS175D drone"
+    },
+    {
+      "name": "Holy Stone HS720G",
+      "badge": "Mejor Estabilidad de Imagen con Gimbal 2 Ejes",
+      "bestFor": "Usuarios que prefieren un chasis más pesado para viento y vídeo estabilizado con gimbal",
+      "category": "Iniciación Avanzada · GPS",
+      "flightTime": "26 minutos por batería (52 minutos totales con 2 baterías)",
+      "cameraSpec": "Sensor Sony CMOS · 4K/30fps · Gimbal mecánico de 2 ejes",
+      "rangeSpec": "Hasta 999 metros (Wi-Fi 5 GHz)",
+      "weightClass": "377 g (>250 g)",
+      "priceRange": "229 € – 269 €",
+      "keySpecs": [
+        "Gimbal mecánico de 2 ejes que suaviza cabeceo y alabeo en vuelo",
+        "Chasis robusto de 377 gramos con motores brushless potentes frente al viento",
+        "Alcance ampliado de hasta 999 metros por Wi-Fi 5 GHz",
+        "2 baterías inteligentes de 26 minutos nominales y bolsa de transporte",
+        "Posicionamiento GPS + flujo óptico con RTH automático fiable"
+      ],
+      "pros": [
+        "Vídeo muchísimo más estable que el HS175D gracias al gimbal de 2 ejes",
+        "Mayor resistencia al viento y alcance cercano al kilómetro en campo abierto",
+        "Incluye 2 baterías y estuche completo de serie"
+      ],
+      "cons": [
+        "Pesa 377 g sin etiqueta de clase C1: en la UE queda limitado a subcategoría A3 (150 m lejos de edificios)",
+        "Su precio (~250 €) se acerca peligrosamente al del DJI Mini 4K o Potensic ATOM"
+      ],
+      "analysis": "El Holy Stone HS720G fue diseñado para corregir la gran carencia del HS175D: la falta de estabilización mecánica. Al añadir un gimbal de 2 ejes y un sensor Sony, sus grabaciones en 4K lucen mucho más limpias y niveladas. También suma unos gramos extra (377 g) que le dan mayor aplomo ante ráfagas de aire y casi duplica el alcance Wi-Fi. Sin embargo, al superar los 250 gramos sin marcado de clase europeo, en España queda relegado a zonas alejadas de áreas urbanas (categoría A3) y compite en precio contra drones superiores como el Potensic ATOM.",
+      "queryES": "Holy Stone HS720G",
+      "queryUS": "Holy Stone HS720G drone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "peso-215g-vs-377g-normativa",
+      "level": 2,
+      "heading": "215 g vs 377 g: El Impacto Legal en España y Europa",
+      "paragraphs": [
+        "La diferencia de 162 gramos entre ambos modelos no es un detalle menor: marca la frontera legal más importante de la normativa aeronáutica. El HS175D pesa 215 gramos, manteniéndose por debajo de los 250 g y permitiendo volar en categoría abierta A1 sin examen teórico (solo registro de operador).",
+        "El HS720G pesa 377 gramos y, al ser un diseño previo sin etiqueta de clase C1, en España y la Unión Europea pasa a categoría A3 (drones heredados >250 g). Eso obliga a aprobar el certificado A1/A3 y a volar únicamente a más de 150 metros de zonas residenciales, comerciales o industriales."
+      ],
+      "bullets": [
+        "HS175D (215 g): apto para vuelos recreativos en entornos abiertos cumpliendo A1.",
+        "HS720G (377 g): exige examen A1/A3 y distancia de 150 metros respecto a núcleos urbanos."
+      ]
+    },
+    {
+      "id": "gimbal-2-ejes-vs-lente-fija",
+      "level": 2,
+      "heading": "Gimbal de 2 Ejes vs Cámara Fija: Diferencia Real en Vídeo",
+      "paragraphs": [
+        "Si tu objetivo es grabar paisajes fluidos para guardar recuerdos o subir a redes, el HS720G gana por goleada en calidad visual. Su gimbal motorizado de 2 ejes absorbe las inclinaciones hacia delante cuando el dron acelera y las inclinaciones laterales cuando compensa el viento.",
+        "El HS175D carece de estabilización mecánica: solo inclina la lente arriba y abajo para encuadrar. Cuando el dron frena o gira rápido, toda la imagen se inclina con él y aparecen microvibraciones."
+      ],
+      "callout": {
+        "type": "info",
+        "label": "Alternativa Superior en el Mismo Precio que el HS720G",
+        "text": "Si estás dispuesto a gastar unos 250–289 € por el HS720G, valora seriamente el DJI Mini 4K o el Potensic ATOM 4K: pesan menos de 250 g, tienen gimbal de 3 ejes y enlace digital por cable mucho más fiable que el Wi-Fi."
+      }
+    },
+    {
+      "id": "alcance-wifi-5ghz-y-baterias",
+      "level": 2,
+      "heading": "Alcance Wi-Fi 5 GHz, Autonomía y Contenido de la Caja",
+      "paragraphs": [
+        "Ambos modelos utilizan transmisión Wi-Fi en banda de 5 GHz hacia tu smartphone (asegúrate de que tu teléfono soporte Wi-Fi ac/5 GHz). El HS175D se mueve con soltura hasta unos 350–500 metros en descampado, mientras que el HS720G estira la señal hasta cerca de 999 metros sin obstáculos.",
+        "En autonomía, los dos packs vienen muy bien equipados de serie con maletín y dos baterías: unos 20–23 minutos reales por batería en el HS175D y 23–26 minutos en el HS720G."
+      ],
+      "table": {
+        "caption": "Comparativa de puntos fuertes en campo",
+        "headers": [
+          "Factor",
+          "Ganador",
+          "Motivo"
+        ],
+        "rows": [
+          [
+            "Precio y ligereza legal",
+            "Holy Stone HS175D",
+            "Cuesta ~80 € menos y pesa 215 g"
+          ],
+          [
+            "Estabilidad de vídeo",
+            "Holy Stone HS720G",
+            "Gimbal mecánico de 2 ejes + sensor Sony"
+          ],
+          [
+            "Alcance y resistencia al aire",
+            "Holy Stone HS720G",
+            "Chasis de 377 g y Wi-Fi hasta 999 m"
+          ],
+          [
+            "Relación calidad-precio global",
+            "Holy Stone HS175D",
+            "Mejor como dron escuela por ~165 €"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "gps-rth-y-modos-vuelo",
+      "level": 2,
+      "heading": "GPS, Retorno Automático y Modos Inteligentes",
+      "paragraphs": [
+        "En seguridad de vuelo ambos comparten una electrónica muy similar. Combinan GPS para mantener la posición en exterior con un sensor óptico inferior que estabiliza el vuelo estacionario a baja altura cuando despegas en patios o pistas.",
+        "Los dos disponen de Retorno Automático a Casa (RTH) ante pérdida de señal o batería baja, modo Sígueme (Follow Me), vuelo orbital alrededor de un punto y rutas por puntos de referencia en el mapa de la app."
+      ],
+      "callout": {
+        "type": "warning",
+        "label": "Calibración de Brújula Obligatoria",
+        "text": "Tanto el HS175D como el HS720G requieren calibrar el compás magnético (girando el dron en horizontal y vertical) cada vez que cambies de ubicación antes de despegar."
+      }
+    },
+    {
+      "id": "cuando-subir-a-dji-o-potensic",
+      "level": 2,
+      "heading": "Cuándo Elegir Holy Stone y Cuándo Dar el Salto a DJI o Potensic",
+      "paragraphs": [
+        "Holy Stone brilla especialmente en la franja por debajo de 180 euros, donde el HS175D ofrece un paquete completo con dos baterías y estuche que ninguna marca premium iguala en precio. Es el dron perfecto para perder el miedo a volar.",
+        "Sin embargo, cuando el HS720G sube a 250–269 euros, entra en territorio de drones con gimbal de 3 ejes, transmisión digital por cable y peso inferior a 250 gramos como el Potensic ATOM 4K o el DJI Mini 4K, que ofrecen una experiencia técnica muy superior."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión: ¿Holy Stone HS175D o HS720G?",
+    "paragraphs": [
+      "Compra el Holy Stone HS175D si buscas un primer dron GPS barato (150–185 €), completo con 2 baterías y maletín, y quieres mantenerte por debajo de los 250 gramos para volar con menos trabas legales.",
+      "Elige el Holy Stone HS720G únicamente si lo encuentras en oferta por debajo de 200 € y vuelas en campo abierto lejos de poblaciones, donde su gimbal de 2 ejes y mayor alcance marcan diferencia. Si cuesta cerca de 260 €, te conviene ahorrar un poco más e ir a por un DJI Mini 4K o Potensic ATOM."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es mejor para principiantes: Holy Stone HS175D o HS720G?",
+      "answer": "El Holy Stone HS175D es más recomendable para principiantes porque cuesta alrededor de 80 € menos, pesa menos de 250 g (215 g) y viene con 2 baterías y maletín para aprender a volar sin miedo a golpes costosos."
+    },
+    {
+      "question": "¿El Holy Stone HS720G tiene gimbal de 3 ejes?",
+      "answer": "No. El Holy Stone HS720G monta un gimbal mecánico de 2 ejes (compensación vertical y lateral) combinado con estabilización electrónica, mientras que el HS175D no tiene gimbal estabilizador."
+    },
+    {
+      "question": "¿Necesito licencia para volar el Holy Stone HS720G en España?",
+      "answer": "Sí. Al pesar 377 gramos (>250 g) y carecer de marcado de clase C1, necesitas registrarte como operador en AESA, aprobar el certificado teórico A1/A3 y volar en subcategoría A3 a más de 150 metros de zonas urbanas."
+    },
+    {
+      "question": "¿Funcionan ambos con cualquier teléfono móvil?",
+      "answer": "Ambos requieren un smartphone compatible con Wi-Fi de 5 GHz (banda 802.11ac) para recibir la imagen FPV en directo. La inmensa mayoría de móviles modernos de los últimos 5 años son compatibles."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-drones-baratos-buenos-amazon",
+    "mejores-drones-para-principiantes",
+    "mejores-drones-deerc-snaptain-syma",
+    "mejores-drones-holy-stone",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "id": 100,
+  "slug": "que-hacer-perdida-senal-flyaway-recuperar-dron",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "helices-repuestos-seguridad",
+  "title": "Qué Hacer Ante Pérdida de Señal o Flyaway y Cómo Recuperar Coordenadas en Flight Log",
+  "metaDescription": "Guía práctica en español sobre que hacer si mi dron pierde senal flyaway: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "que hacer si mi dron pierde senal flyaway",
+  "secondaryKeywords": [
+    "dji mini 4 pro",
+    "dji rc 2",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre que hacer si mi dron pierde senal flyaway para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Mini 4 Pro",
+    "DJI RC 2"
+  ],
+  "droneSpecBadge": {
+    "category": "Seguridad y Recuperación en Vuelo",
+    "weight": "RTH automático tras 3–11 s sin enlace",
+    "camera": "Telemetría GPS/GLONASS/Galileo en Flight Log",
+    "flightTime": "Margen mínimo recomendado: 20% batería",
+    "regulationAlert": "Un flyaway fuera de control exige notificar a la autoridad aeronáutica local si supera 250 g o hay daños."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "wordCount": 2151,
+  "readTime": "11 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu dron pierde la señal durante el vuelo, mantén la calma, no apagues el mando y eleva las antenas apuntando hacia la última posición conocida mientras esperas que se active el Retorno a Casa (RTH) automático tras unos segundos. Si el dron sufre un flyaway por viento fuerte o fallo de brújula, cambia inmediatamente a modo Sport para contrarrestar la deriva y consulta la función 'Find My Drone' en la app para extraer las últimas coordenadas GPS exactas del registro de vuelo.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido según comportamiento del dron ante pérdida de enlace o deriva",
+    "headers": [
+      "Síntoma en pantalla",
+      "Causa técnica habitual",
+      "Tiempo de reacción",
+      "Acción inmediata del piloto"
+    ],
+    "rows": [
+      [
+        "Pantalla en negro / RC Signal Lost",
+        "Obstáculo físico (edificio, ladera) o interferencia 2,4/5,8 GHz",
+        "3 a 11 segundos",
+        "Orientar antenas y esperar RTH automático"
+      ],
+      [
+        "Deriva rápida lateral (ATTI Mode)",
+        "Error de brújula o pérdida de satélites GNSS bajo puentes/árboles",
+        "Inmediato (< 2 s)",
+        "Pasar a modo Sport y corregir rumbo manual"
+      ],
+      [
+        "El dron no avanza contra el viento",
+        "Viento en altura superior a velocidad máxima en modo Normal",
+        "Continuo",
+        "Descender de cota y activar modo Sport"
+      ],
+      [
+        "Desconexión total con batería crítica",
+        "Voltaje por debajo de 3,3 V/celda o impacto en vuelo",
+        "Irreversible en aire",
+        "Abrir Find My Drone y guardar últimas coordenadas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "Seguridad Omnidireccional y RTH Avanzado",
+      "bestFor": "Pilotos que buscan detección de obstáculos 360° durante el retorno automático",
+      "category": "Dron Ultraligero Sub-250g",
+      "flightTime": "34 min nominales (25–28 min reales)",
+      "cameraSpec": "Sensor CMOS 1/1.3\" 4K/60fps HDR",
+      "rangeSpec": "Transmisión O4 hasta 10 km CE / 20 km FCC",
+      "weightClass": "249 g (Clase C0)",
+      "priceRange": "799 € / 759 $",
+      "keySpecs": [
+        "Transmisión digital OcuSync 4 (O4) con salto automático de banda 2,4/5,1/5,8 GHz",
+        "RTH Avanzado capaz de trazar rutas esquivando edificios y árboles incluso de noche",
+        "Registro automático de telemetría Flight Log con coordenadas cada 0,1 segundos",
+        "Función Find My Drone integrada con alerta sonora ESC y parpadeo de LEDs"
+      ],
+      "pros": [
+        "La doble antena 2T4R reduce drásticamente las desconexiones en entornos urbanos",
+        "Si pierde señal por completo, regresa sorteando obstáculos sin intervención"
+      ],
+      "cons": [
+        "Con vientos superiores a 38 km/h en altura requiere bajar cota manualmente",
+        "El modo Sport desactiva los sensores anticolisión frontales y traseros"
+      ],
+      "analysis": "El DJI Mini 4 Pro minimiza la probabilidad de sufrir un flyaway gracias al enlace de vídeo O4 y al sistema RTH Avanzado. A diferencia de los drones básicos que ascienden en línea recta ante una desconexión, el Mini 4 Pro utiliza sus sensores binoculares omnidireccionales para reconstruir un mapa 3D del entorno y rodear obstáculos mientras vuelve al punto de origen. Además, su registro interno almacena cada segundo de vuelo en caché dentro del mando, lo que facilita localizar la aeronave con precisión métrica incluso si la batería se agota antes de aterrizar.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    },
+    {
+      "name": "DJI RC 2",
+      "badge": "Mando con Pantalla y Telemetría Local",
+      "bestFor": "Evitar fallos de conexión por cables USB defectuosos o bloqueos del teléfono móvil",
+      "category": "Radiocontrol con Pantalla",
+      "flightTime": "3 horas de autonomía continua",
+      "cameraSpec": "Pantalla FHD 5,5 pulgadas de 700 nits",
+      "rangeSpec": "2 antenas externas plegables + 2 internas",
+      "weightClass": "420 g",
+      "priceRange": "369 € / 369 $",
+      "keySpecs": [
+        "Almacenamiento interno de 32 GB con copias locales de todos los Flight Logs",
+        "Procesador dedicado sin interrupciones por llamadas o notificaciones móviles",
+        "Antenas externas orientables para optimizar el lóbulo de radiación 2,4/5,8 GHz",
+        "Receptor GNSS integrado para actualizar el punto de origen dinámico"
+      ],
+      "pros": [
+        "Elimina el punto de fallo más común en vuelo: el cable OTG desconectado",
+        "Permite consultar el mapa offline de Find My Drone sin depender de datos móviles"
+      ],
+      "cons": [
+        "Necesita descargar mapas de la zona por Wi-Fi antes de salir al campo",
+        "Precio elevado si se adquiere por separado respecto al combo inicial"
+      ],
+      "analysis": "Contar con un mando dedicado como el DJI RC 2 reduce a cero las pérdidas de imagen causadas por el sobrecalentamiento del smartphone o por un cable USB-C flojo. Sus dos antenas externas desplegables permiten orientar el plano de señal perpendicularmente hacia la dirección donde vuela el dron, recuperando el enlace en segundos cuando aparecen interferencias. En caso de accidente o aterrizaje forzoso fuera de la línea visual, la memoria interna del DJI RC 2 conserva intacto el registro de telemetría con las últimas coordenadas GPS y el vídeo en caché para iniciar la búsqueda a pie.",
+      "queryES": "DJI RC 2 mando",
+      "queryUS": "DJI RC 2 controller"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Protocolo de los primeros 15 segundos cuando aparece 'Signal Lost'",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la pantalla del móvil o del radiocontrol muestra el aviso 'RC Signal Lost' o la imagen se congela en blanco y negro, el error más grave que comete un piloto novato es apagar el mando o caminar mirando el suelo. El enlace de radio entre el mando y la aeronave funciona en dos frecuencias (2,4 GHz para penetración y 5,8 GHz para ancho de banda), ambas muy sensibles a la línea visual directa. Si un árbol, un talud de tierra o la esquina de un edificio se interponen entre tus antenas y el dron, el enlace cae al instante.",
+        "Durante los primeros tres segundos de desconexión, el dron entra en espera flotante; si no recibe señal, ejecuta la acción Failsafe configurada previamente (por defecto, Retorno a Casa o RTH). Tu prioridad es elevar el mando por encima de tu cabeza, orientar la cara plana de las antenas hacia el último rumbo conocido y moverte unos pasos hacia un punto despejado. En cuanto el dron asciende a la altura de RTH programada (recomendamos entre 60 y 80 metros en campo abierto), suele recuperar el enlace automáticamente antes de llegar al punto de despegue."
+      ],
+      "bullets": [
+        "Nunca apagues el radiocontrol: si se restablece la conexión, necesitarás tomar el control manual para esquivar ramas o ajustar el aterrizaje.",
+        "Verifica antes de despegar que la altura de RTH supera al menos en 15 metros el obstáculo más alto de la zona.",
+        "Comprueba que el punto de origen (Home Point) se ha grabado en verde con un mínimo de 10–12 satélites antes de alejarte."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si activaste por error el modo 'Hover' (flotar en el sitio) o 'Landing' (aterrizar) en lugar de RTH ante pérdida de señal, el dron NO volverá contigo y aterrizará donde esté, incluso sobre agua o copas de árboles."
+      }
+    },
+    {
+      "heading": "Diferencia entre pérdida de señal y flyaway real por viento o brújula",
+      "level": 2,
+      "paragraphs": [
+        "Una pérdida de señal estándar es un problema de radiofrecuencia con solución automática si el GPS funciona bien. Por el contrario, un flyaway real ocurre cuando el dron ignora los comandos o deriva sin control a pesar de mantener conexión. Las dos causas principales son la entrada en modo ATTI (pérdida de posicionamiento satelital por interferencia magnética cerca de estructuras metálicas o puentes) y los vientos en altura superiores a la velocidad de crucero del dron.",
+        "Los drones ultraligeros sub-250 gramos vuelan en modo Normal a unos 36–43 km/h. A ras de suelo puedes notar apenas una brisa de 15 km/h, pero a 80 metros de altitud las rachas superan con facilidad los 45 km/h. Si el dron intenta volver contra el viento en modo Normal o RTH, quedará clavado en el sitio o retrocederá alejándose cada vez más mientras consume batería. En esa situación debes cancelar el RTH, cambiar inmediatamente al modo Sport (que desbloquea velocidades de 57 a 68 km/h) y descender a 15–20 metros sobre el suelo, donde la fricción del terreno frena el viento."
+      ]
+    },
+    {
+      "heading": "Cómo usar Find My Drone y leer las coordenadas en el Flight Log",
+      "level": 2,
+      "paragraphs": [
+        "Si el dron no regresa y la telemetría se congela definitivamente, no cierres la aplicación de vuelo. En el ecosistema DJI Fly, entra en Perfil > Más > Buscar mi dron (Find My Drone). Esta herramienta muestra sobre el mapa satelital el último punto exacto registrado antes de apagarse la batería o producirse el impacto, junto con la hora, la altitud y la distancia respecto al punto de despegue.",
+        "Además de seguir la ruta en el mapa, pulsa el icono de la esquina inferior para reproducir los últimos 30 segundos de vídeo en caché. A menudo la cámara graba hacia dónde cayó la aeronave (por ejemplo, el tejado de una nave o un claro entre pinos), lo que acorta la búsqueda de horas a minutos. Cuando te acerques a menos de 20 metros del punto marcado y el dron aún conserve algo de batería, activa la opción 'Iniciar parpadeo y pitido' desde la app para que los motores emitan un sonido agudo cada dos segundos."
+      ],
+      "table": {
+        "caption": "Campos clave a revisar en el archivo Flight Log (.txt o .csv) tras un incidente",
+        "headers": [
+          "Parámetro del Log",
+          "Qué indica",
+          "Valor normal",
+          "Señal de anomalía"
+        ],
+        "rows": [
+          [
+            "OSD.latitude / longitude",
+            "Coordenadas WGS84 exactas",
+            "Actualización continua",
+            "Última línea válida marca zona de impacto"
+          ],
+          [
+            "OSD.flycState",
+            "Modo de vuelo activo",
+            "GPS_Atti / GoHome",
+            "Cambio súbito a Atti o Motor_Stop"
+          ],
+          [
+            "CUSTOM.hSpeed",
+            "Velocidad horizontal respecto al suelo",
+            "Acorde al stick",
+            "Negativa respecto al rumbo de vuelta (viento)"
+          ],
+          [
+            "BATTERY.cellVoltage",
+            "Voltaje individual de celdas",
+            "3,60 – 4,20 V",
+            "Diferencia > 0,2 V o caída bajo 3,2 V"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Extracción y análisis avanzado del registro de vuelo en PC",
+      "level": 2,
+      "paragraphs": [
+        "Para incidentes complejos o reclamaciones de garantía (como DJI Care Refresh Flyaway), conviene extraer el archivo original del registro de vuelo. En mandos con pantalla como el DJI RC 2 o smartphones Android, conecta el dispositivo al ordenador por USB y navega hasta la carpeta `Android/data/dji.go.v5/files/FlightRecord`. Allí encontrarás archivos con extensión `.txt` fechados con el día y la hora exacta del despegue.",
+        "Puedes subir ese archivo a visores especializados gratuitos como Airdata UAV o PhantomHelp Log Viewer. Estas plataformas decodifican la telemetría interna y generan una gráfica segundo a segundo con la posición de los sticks, la fuerza de las ráfagas de viento calculada por la inclinación del dron, los avisos de error de brújula y la trayectoria exacta superpuesta en Google Earth. Si el análisis demuestra que el flyaway se debió a un fallo de hardware sin error del piloto, el soporte técnico del fabricante suele aprobar la sustitución sin coste adicional."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Activa la sincronización automática de registros en la nube dentro de tu app de vuelo mientras tengas Wi-Fi. Así conservarás la telemetría aunque pierdas el teléfono o se dañe el mando."
+      }
+    },
+    {
+      "heading": "Medidas preventivas para eliminar el riesgo de flyaway",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de las pérdidas de aeronave se evitan con una lista de comprobación de 30 segundos antes de armar motores. Despega siempre desde una superficie libre de hierro o hormigón armado con ferralla gruesa (como tapaderas de alcantarilla o puentes metálicos), ya que alteran la brújula interna justo al calibrar el rumbo inicial. Si la app pide calibrar la brújula, hazlo en un claro despejado, lejos del coche y sin relojes inteligentes o llaves pegados al cuerpo.",
+        "Finalmente, respeta siempre la regla de vuelta contra el viento: si empiezas el vuelo con viento de cola, el dron avanzará rápido y consumirá poca batería en la ida, pero tardará el triple en regresar. Vuela siempre primero contra el viento durante el tramo de ida para asegurarte de que la vuelta a casa sea rápida y a favor de la corriente de aire."
+      ],
+      "bullets": [
+        "Configura el RTH a una altitud superior a los árboles o edificios del entorno, nunca por debajo de 40 metros en zonas arboladas.",
+        "Inicia el regreso manual cuando la batería alcance el 30% si vuelas a más de 500 metros de distancia.",
+        "Revisa que las hélices no tengan fisuras ni holguras antes de cada sesión; una pala rota en el aire provoca un giro incontrolable e impide el RTH."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El dron vuelve solo si se apaga la batería del móvil o del mando?",
+      "answer": "Sí, siempre que el dron mantenga señal GPS válida y tenga configurada la acción Failsafe en 'Return to Home' (RTH). Al apagarse el mando o desconectarse por completo, la aeronave detecta la pérdida de enlace tras 3 a 11 segundos, asciende a la altitud de seguridad programada y vuela de forma autónoma hasta el último Home Point registrado."
+    },
+    {
+      "question": "¿Cómo busco las coordenadas exactas si el formato está en grados decimales?",
+      "answer": "Las coordenadas que muestra Find My Drone o Airdata (por ejemplo, 40.416775, -3.703790) están en formato decimal WGS84. Basta con copiar ambos números separados por una coma en el buscador de Google Maps o Apple Maps en tu teléfono para trazar la ruta a pie hasta el punto exacto donde cayó el dron."
+    },
+    {
+      "question": "¿Puedo recuperar un dron si cayó al agua sin batería?",
+      "answer": "Si el dron impactó contra el agua, no volverá a emitir señal ni pitará en Find My Drone, pero la app conservará las últimas coordenadas GPS recibidas un instante antes del impacto. Anota ese punto exacto y ten en cuenta la deriva de la corriente si se trata de un río o mar."
+    },
+    {
+      "question": "¿Cuánto tiempo guarda la app el vídeo en caché para ayudar a localizarlo?",
+      "answer": "Mientras tengas activada la opción 'Guardar caché al grabar' en los ajustes de cámara de la app, el teléfono o mando almacena un vídeo de baja resolución (720p/1080p) de forma simultánea al vuelo. Este archivo ocupa poco espacio y permanece disponible hasta que se llena el límite de caché configurado (normalmente 2 GB o 4 GB)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-imprescindibles-dron",
+    "accesorios-sunnylife-startrc-drones",
+    "mando-dji-rc-2-vs-dji-rc-n2",
+    "mejores-helices-landing-pad-protectores-dron",
+    "mejores-baterias-cargadores-hubs-drones"
+  ]
+}

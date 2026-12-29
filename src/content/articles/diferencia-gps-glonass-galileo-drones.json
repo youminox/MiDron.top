@@ -1,0 +1,217 @@
+{
+  "id": 204,
+  "slug": "diferencia-gps-glonass-galileo-drones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "drones-camara-ultraligeros",
+  "title": "Cuántos Satélites GPS, Galileo y BeiDou Necesita un Dron para Despegar Seguro",
+  "metaDescription": "Guía práctica en español sobre gps glonass galileo satelites dron: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "gps glonass galileo satelites dron",
+  "secondaryKeywords": [
+    "potensic atom 4k",
+    "dji mini 4k",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre gps glonass galileo satelites dron para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "Potensic ATOM 4K",
+    "DJI Mini 4K"
+  ],
+  "droneSpecBadge": {
+    "category": "Navegación Satelital GNSS",
+    "weight": "Mínimo seguro: 10–12 satélites",
+    "camera": "GPS + Galileo + BeiDou / GLONASS",
+    "flightTime": "Fijación inicial: 20 a 60 segundos",
+    "regulationAlert": "Nunca despegues con el icono GNSS en rojo o amarillo; sin Home Point fijado el dron no volverá si pierde señal."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "wordCount": 980,
+  "readTime": "5 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un dron moderno necesita al menos entre 10 y 12 satélites GNSS conectados (con el icono en blanco) para fijar el Punto de Origen y despegar con seguridad, aunque en campo abierto suele enlazar entre 18 y 28 satélites combinando las constelaciones GPS, Galileo, BeiDou y GLONASS. Despegar con menos de 8 satélites activa el modo ATTI y provoca deriva por viento.",
+  "comparisonTable": {
+    "caption": "Constelaciones GNSS en drones modernos y número de satélites según escenario",
+    "headers": [
+      "Constelación / Región",
+      "Satélites en órbita aprox.",
+      "Ventaja en drones",
+      "Mínimo recomendado al despegue"
+    ],
+    "rows": [
+      [
+        "GPS (EE. UU.)",
+        "31 satélites operativos",
+        "Cobertura global base muy estable",
+        "Incluido en el conteo total"
+      ],
+      [
+        "Galileo (Unión Europea)",
+        "28+ satélites operativos",
+        "Mayor precisión horizontal y en latitudes altas",
+        "Mejora fijación en Europa y ciudades"
+      ],
+      [
+        "BeiDou (China)",
+        "35+ satélites operativos",
+        "Gran densidad sobre Asia, Europa y América",
+        "Muy usado en DJI, Potensic y FIMI"
+      ],
+      [
+        "GLONASS (Rusia)",
+        "24 satélites operativos",
+        "Complemento fiable en valles estrechos",
+        "Total combinado seguro: ≥ 12 en blanco"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Potensic ATOM 4K",
+      "badge": "Recepción GNSS Triple Rápida",
+      "bestFor": "Principiantes que buscan un dron < 250 g con fijación rápida de satélites y RTH fiable",
+      "category": "Ultraligero 4K con Gimbal",
+      "flightTime": "32 min nominales (25–27 min reales)",
+      "cameraSpec": "Sony 1/3\" CMOS · 4K/30fps · Gimbal 3 ejes",
+      "rangeSpec": "PixSync 3.0 hasta 6 km",
+      "weightClass": "249 g (Clase C0)",
+      "priceRange": "299 € / 279 $",
+      "keySpecs": [
+        "Receptor multiconstelación GPS + GLONASS + Galileo",
+        "Retorno automático a casa (RTH) por batería baja o pérdida de enlace",
+        "Peso inferior a 250 g sin necesidad de registro complejo"
+      ],
+      "pros": [
+        "Fija más de 15 satélites en campo abierto en menos de 40 segundos",
+        "Mantiene la posición estacionaria con firmeza incluso con brisa moderada",
+        "Excelente alternativa económica con gimbal real de 3 ejes"
+      ],
+      "cons": [
+        "Sin sensores laterales ni frontales de evasión de obstáculos",
+        "El enlace de vídeo usa cable al móvil (sin opción de mando con pantalla)"
+      ],
+      "analysis": "El Potensic ATOM 4K demuestra que no hace falta gastar mil euros para disfrutar de posicionamiento satelital fiable. Su receptor GNSS combina GPS, GLONASS y Galileo, logrando fijar el Punto de Origen con rapidez para mantener el dron quieto en el aire y ejecutar un Retorno a Casa preciso si se corta la señal del mando.",
+      "queryES": "Potensic ATOM 4K",
+      "queryUS": "Potensic ATOM 4K"
+    },
+    {
+      "name": "DJI Mini 4K",
+      "badge": "Estabilidad Referencia < 300 €",
+      "bestFor": "Quienes priorizan enlace OcuSync O2 y máxima fiabilidad del algoritmo RTH",
+      "category": "Ultraligero Iniciación C0",
+      "flightTime": "31 min nominales (23–25 min reales)",
+      "cameraSpec": "1/2.3\" CMOS · 4K/30fps · Gimbal 3 ejes",
+      "rangeSpec": "OcuSync O2 (6 km CE / 10 km FCC)",
+      "weightClass": "246 g (Clase C0)",
+      "priceRange": "299 € / 299 $",
+      "keySpecs": [
+        "Posicionamiento GPS + GLONASS + Galileo con sensores inferiores VPS",
+        "Registro preciso de Home Point con actualización dinámica",
+        "Resistencia al viento Nivel 5 (hasta 10,7 m/s)"
+      ],
+      "pros": [
+        "Algoritmo de retorno a casa muy pulido ante pérdida de enlace",
+        "Estabilidad sobresaliente en estacionario para fotos de larga exposición",
+        "Amplio ecosistema de repuestos y baterías en Amazon"
+      ],
+      "cons": [
+        "No incorpora sensores de obstáculos en el vuelo de regreso",
+        "Sin seguimiento automático ActiveTrack"
+      ],
+      "analysis": "En el rango de los 300 euros, el DJI Mini 4K combina recepción multiconstelación (GPS, GLONASS y Galileo) con el enlace OcuSync O2. En pruebas al aire libre enlaza habitualmente entre 18 y 24 satélites en menos de un minuto, garantizando un vuelo estacionario sólido y un aterrizaje de precisión sobre el punto de despegue.",
+      "queryES": "DJI Mini 4K",
+      "queryUS": "DJI Mini 4K"
+    }
+  ],
+  "sections": [
+    {
+      "id": "gps-vs-gnss-y-constelaciones",
+      "heading": "GPS, GLONASS, Galileo y BeiDou: por qué tu dron usa varias a la vez",
+      "level": 2,
+      "paragraphs": [
+        "Solemos llamar 'GPS' a la señal de posición del dron, aunque técnicamente el sistema correcto se denomina GNSS (Global Navigation Satellite System). GPS es únicamente la constelación estadounidense, mientras que GLONASS pertenece a Rusia, Galileo a la Unión Europea y BeiDou a China.",
+        "Los drones modernos como el DJI Mini 4 Pro, Air 3S, Mini 4K o Potensic ATOM escuchan tres o cuatro constelaciones al mismo tiempo. Si un edificio o una ladera bloquean parte del cielo y solo ves 5 satélites GPS, sumar otros 6 de Galileo y 7 de BeiDou te da 18 satélites útiles para triangular tu posición con margen de error inferior a un metro."
+      ],
+      "bullets": [
+        "Más satélites visibles = menor dilución de precisión (DOP) y estacionario más firme.",
+        "Galileo destaca especialmente por su precisión geométrica en Europa y latitudes medias.",
+        "El dron combina los datos satelitales con el barómetro y la IMU interna."
+      ]
+    },
+    {
+      "id": "cuantos-satelites-hacen-falta",
+      "heading": "Cuántos satélites necesitas realmente antes de dar gas",
+      "level": 2,
+      "paragraphs": [
+        "Matemáticamente, un receptor necesita al menos 4 satélites para calcular latitud, longitud, altitud y corrección de reloj. Sin embargo, en un dron en movimiento eso es insuficiente para garantizar un vuelo seguro frente a rebotes de señal.",
+        "Como norma práctica, nunca despegues hasta ver al menos 10–12 satélites conectados, el icono de satélite en color blanco y la confirmación sonora de que se ha registrado el Punto de Origen (Home Point). En campo abierto sin obstáculos es normal alcanzar entre 18 y 28 satélites tras esperar 30 o 45 segundos."
+      ],
+      "callout": {
+        "label": "Peligro de despegar en modo ATTI / OPTI",
+        "text": "Si despegas con el icono GNSS en rojo o amarillo (menos de 8 satélites), el dron entra en modo ATTI o flujo óptico: no frenará solo ante una ráfaga de viento ni podrá ejecutar el Retorno a Casa automático si pierdes la señal."
+      }
+    },
+    {
+      "id": "por-que-tarda-en-coger-satelites",
+      "heading": "Por qué a veces tarda en coger satélites (arranque en frío y obstáculos)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando viajas en avión a otro continente o pasas semanas sin encender el dron, el receptor GNSS realiza un 'arranque en frío': debe descargar de nuevo el almanaque con la posición actualizada de los satélites en ese cielo, lo que puede tardar entre 60 y 90 segundos.",
+        "También influye dónde apoyas el dron. Despegar pegado a una pared alta, bajo copas de árboles densas o encima de una estructura metálica (como el capó de un coche o un puente de hierro) bloquea la mitad del cielo y genera interferencias magnéticas en la brújula."
+      ]
+    },
+    {
+      "id": "tormentas-solares-y-kp-index",
+      "heading": "Tormentas geomagnéticas (Índice Kp): un factor invisible",
+      "level": 2,
+      "paragraphs": [
+        "La actividad solar intensa altera la ionosfera terrestre y degrada la precisión de las señales GNSS que atraviesan la atmósfera. Este fenómeno se mide con el índice Kp (de 0 a 9).",
+        "Con un índice Kp entre 0 y 3 volar es totalmente normal. Si alguna aplicación de previsión aeronáutica (como UAV Forecast) marca un Kp igual o superior a 5 (tormenta geomagnética), puedes notar que el dron tarda más en fijar satélites o deriva ligeramente en estacionario."
+      ]
+    },
+    {
+      "id": "accesorios-que-bloquean-antena-gps",
+      "heading": "Cuidado con pegatinas metálicas y luces sobre la antena GNSS",
+      "level": 2,
+      "paragraphs": [
+        "La antena cerámica del módulo GNSS suele ir alojada justo debajo de la carcasa superior trasera o delantera de la aeronave. Pegar allí una luz estroboscópica pesada, un localizador AirTag o una pegatina de vinilo metalizado atenúa drásticamente la recepción de satélites.",
+        "Si ves que tu dron ha pasado de coger 22 satélites a solo 9 tras instalar un accesorio, cambia ese accesorio de posición hacia un lateral o la panza."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas de despegue en cada salida",
+    "paragraphs": [
+      "Coloca el dron en una zona abierta y plana alejada de coches o estructuras metálicas, enciéndelo y espera 40 segundos con paciencia hasta escuchar la confirmación del Home Point.",
+      "Tanto si vuelas un DJI Mini 4K como un Potensic ATOM 4K, respetar esos 40 segundos en tierra es el seguro de vida más eficaz para tu aeronave."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es normal que el número de satélites suba al elevar el dron unos metros?",
+      "answer": "Sí, completamente normal. Al subir 10 o 15 metros en el aire desaparecen los obstáculos cercanos (árboles, muros, coches) y el dron pasa a ver el horizonte completo, sumando varios satélites adicionales en segundos."
+    },
+    {
+      "question": "¿Cuántos satélites es el máximo que puede mostrar un dron DJI?",
+      "answer": "Los modelos recientes con recepción múltiple (GPS + Galileo + BeiDou) muestran habitualmente entre 18 y 30 satélites en cielos despejados, pudiendo superar los 32 en zonas muy abiertas."
+    },
+    {
+      "question": "¿Puedo volar dentro de casa si tengo 0 satélites?",
+      "answer": "En interiores siempre tendrás 0 satélites. El dron se apoyará únicamente en sus sensores ópticos inferiores (VPS), pero requiere buena iluminación y un suelo con textura (no liso ni brillante) para no derivar contra las paredes."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-flip-analisis-opiniones",
+    "dji-mini-4-pro-opiniones-analisis",
+    "dji-mini-4k-analisis-opiniones",
+    "dji-neo-analisis-opiniones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "id": 209,
+  "slug": "tarjeta-samsung-pro-plus-microsd-dron",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "filtros-optica-tarjetas-sd",
+  "title": "Samsung PRO Plus microSDXC 256GB V30 A2: Velocidad Real en Vídeo 4K",
+  "metaDescription": "Análisis técnico de Samsung PRO Plus microSDXC 256GB: cámara, autonomía real, peso y comparativa frente a SanDisk Extreme 256GB en Amazon España y USA/Latam.",
+  "primaryKeyword": "samsung pro plus microsd dron",
+  "secondaryKeywords": [
+    "samsung pro plus microsdxc 256gb",
+    "sandisk extreme 256gb",
+    "lexar silver plus 256gb",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en samsung pro plus microsd dron con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "Samsung PRO Plus microSDXC 256GB",
+    "SanDisk Extreme 256GB",
+    "Lexar Silver Plus 256GB"
+  ],
+  "droneSpecBadge": {
+    "category": "Almacenamiento UHS-I V30 A2",
+    "weight": "0,25 g (formato microSDXC estándar)",
+    "camera": "Lectura hasta 180 MB/s · Escritura hasta 130 MB/s",
+    "flightTime": "Almacena ~4,5 horas en 4K60 a 120 Mbps",
+    "regulationAlert": "Recomendada por DJI para Mini 4 Pro, Air 3S, Avata 2 y Mavic 3 en grabaciones 4K/5.1K."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "wordCount": 1638,
+  "readTime": "8 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La tarjeta Samsung PRO Plus microSDXC de 256 GB (U3, V30, A2) alcanza hasta 180 MB/s en lectura y 130 MB/s en escritura secuencial, superando con holgura los 15–25 MB/s que exigen los drones DJI y FIMI en 4K a 60 fps y D-Log M. Es una de las tarjetas más fiables y económicas de Amazon frente a la SanDisk Extreme, sin cortes ni errores de escritura lenta.",
+  "comparisonTable": {
+    "caption": "Comparativa de tarjetas microSDXC V30 A2 de 256 GB para drones 4K en Amazon",
+    "headers": [
+      "Modelo (256 GB)",
+      "Lectura máx.",
+      "Escritura máx.",
+      "Clase Vídeo / App",
+      "Garantía fabricante",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Samsung PRO Plus",
+        "180 MB/s",
+        "130 MB/s",
+        "U3 · V30 · A2",
+        "10 años",
+        "23 € – 29 €"
+      ],
+      [
+        "SanDisk Extreme",
+        "190 MB/s",
+        "130 MB/s",
+        "U3 · V30 · A2",
+        "Vitalicia limitada",
+        "26 € – 34 €"
+      ],
+      [
+        "Lexar Silver Plus 1066x",
+        "205 MB/s",
+        "150 MB/s",
+        "U3 · V30 · A2",
+        "10 años",
+        "24 € – 31 €"
+      ],
+      [
+        "Samsung EVO Plus (2024)",
+        "160 MB/s",
+        "120 MB/s",
+        "U3 · V30 · A2",
+        "10 años",
+        "19 € – 24 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samsung PRO Plus microSDXC 256GB",
+      "badge": "Mejor Equilibrio Fiabilidad-Precio",
+      "bestFor": "Grabar vídeo 4K/60fps, 4K/100fps y ráfagas RAW en drones DJI Mini 4 Pro, Air 3S, Avata 2 o FIMI",
+      "category": "Tarjeta microSDXC UHS-I",
+      "flightTime": "~270 minutos de 4K a 120 Mbps",
+      "cameraSpec": "Hasta 180 MB/s lectura · 130 MB/s escritura (V30)",
+      "rangeSpec": "6 protecciones (agua, rayos X, imanes, caídas, desgaste, -25 °C a 85 °C)",
+      "weightClass": "0,25 g",
+      "priceRange": "23 € – 29 €",
+      "keySpecs": [
+        "Certificación UHS-I U3, V30 (mínimo 30 MB/s sostenidos) y A2 para apps",
+        "Velocidad de escritura real sostenida de 105–125 MB/s en lectores USB 3.2",
+        "Incluida en la lista oficial de tarjetas compatibles de DJI",
+        "Disponible con adaptador SD o con lector USB Samsung oficial en el pack"
+      ],
+      "pros": [
+        "Cero avisos de 'tarjeta lenta' al grabar 4K60 10-bit D-Log M o Hyperlapse RAW",
+        "Excelente control térmico durante grabaciones continuas de más de 30 minutos",
+        "Precio muy competitivo en Amazon España y USA frente a gamas Extreme PRO"
+      ],
+      "cons": [
+        "Para aprovechar los 180 MB/s de lectura necesitas un lector USB-C UHS-I propietario o DDR200",
+        "En lectores USB 3.0 convencionales el techo de lectura queda en ~95 MB/s"
+      ],
+      "analysis": "La Samsung PRO Plus microSDXC de 256 GB se ha consolidado como la tarjeta de cabecera para pilotos de drones 4K y 5.1K que buscan fiabilidad industrial sin pagar sobreprecios de tarjetas V60 o V90 que los drones de consumo ni siquiera aprovechan (ya que casi todos los drones DJI de consumo tienen ranura UHS-I). En pruebas reales de escritura sostenida mantiene más de 110 MB/s estables, cifra que multiplica por cinco la demanda de un flujo de vídeo 4K a 150 Mbps (18,75 MB/s). Además, soporta temperaturas de funcionamiento desde -25 °C hasta 85 °C, un margen clave cuando el chasis del dron se calienta al sol en verano.",
+      "queryES": "Samsung PRO Plus microSDXC 256GB",
+      "queryUS": "Samsung PRO Plus microSDXC 256GB"
+    },
+    {
+      "name": "SanDisk Extreme 256GB",
+      "badge": "Alternativa Clásica Oficial",
+      "bestFor": "Usuarios que prefieren el estándar tradicional recomendado en los manuales de DJI y GoPro",
+      "category": "Tarjeta microSDXC UHS-I",
+      "flightTime": "~270 minutos de 4K a 120 Mbps",
+      "cameraSpec": "Hasta 190 MB/s lectura · 130 MB/s escritura (V30)",
+      "rangeSpec": "Incluye licencia de software RescuePRO Deluxe",
+      "weightClass": "0,25 g",
+      "priceRange": "26 € – 34 €",
+      "keySpecs": [
+        "Velocidad U3 V30 A2 optimizada para cámaras de acción y drones",
+        "Tecnología QuickFlow para acelerar descargas en lectores compatibles",
+        "Alta resistencia a golpes, humedad y cambios térmicos"
+      ],
+      "pros": [
+        "Compatibilidad probada con absolutamente todas las generaciones de drones DJI",
+        "Incluye código de recuperación de archivos borrados accidentalmente"
+      ],
+      "cons": [
+        "Suele costar entre 4 y 7 euros más que la Samsung PRO Plus en capacidad de 256 GB",
+        "Mayor presencia de falsificaciones en vendedores externos no verificados"
+      ],
+      "analysis": "La SanDisk Extreme de 256 GB ofrece un rendimiento prácticamente idéntico al de la Samsung PRO Plus dentro del dron, ya que el cuello de botella real está en el bus UHS-I de la cámara y no en la tarjeta. Donde Samsung suele ganar es en la estabilidad de precio en ofertas de Amazon y en un menor historial de unidades falsificadas cuando compras vendido y enviado por Amazon.",
+      "queryES": "SanDisk Extreme 256GB microSDXC",
+      "queryUS": "SanDisk Extreme 256GB microSDXC"
+    },
+    {
+      "name": "Lexar Silver Plus 256GB",
+      "badge": "Mayor Velocidad de Descarga",
+      "bestFor": "Pilotos que vuelcan cientos de gigabytes cada semana y buscan la máxima rapidez hacia el portátil",
+      "category": "Tarjeta microSDXC UHS-I",
+      "flightTime": "~270 minutos de 4K a 120 Mbps",
+      "cameraSpec": "Hasta 205 MB/s lectura · 150 MB/s escritura (V30)",
+      "rangeSpec": "Clasificación IPX7 resistente al agua y vibraciones",
+      "weightClass": "0,25 g",
+      "priceRange": "24 € – 31 €",
+      "keySpecs": [
+        "Lectura de hasta 205 MB/s y escritura de hasta 150 MB/s",
+        "Compatible con DJI, Insta360, GoPro y consolas portátiles",
+        "Garantía limitada de 10 años"
+      ],
+      "pros": [
+        "Ligeramente más rápida en escritura secuencial y copia al ordenador",
+        "Precio muy parejo al de Samsung PRO Plus"
+      ],
+      "cons": [
+        "Requiere lector Lexar específico para alcanzar los 205 MB/s reales",
+        "Menos conocida entre usuarios novatos que SanDisk o Samsung"
+      ],
+      "analysis": "La Lexar Silver Plus de 256 GB aprieta al máximo el estándar UHS-I con picos de 150 MB/s en escritura, superando sobre el papel tanto a Samsung como a SanDisk. En vuelo el comportamiento es igual de fluido en 4K60, pero al descargar clips pesados al ordenador con un lector compatible recorta varios segundos por cada bloque de 50 GB.",
+      "queryES": "Lexar Silver Plus 256GB microSD",
+      "queryUS": "Lexar Silver Plus 256GB microSD"
+    }
+  ],
+  "sections": [
+    {
+      "level": 2,
+      "heading": "Por qué el estándar V30 y 130 MB/s importan en un dron 4K",
+      "paragraphs": [
+        "Un dron moderno como el DJI Mini 4 Pro o el Air 3S graba vídeo 4K a 60 o 100 fps con una tasa de bits de entre 130 y 150 Mbps. Al dividir entre 8 para pasar de megabits a megabytes, el dron exige escribir entre 16,25 y 18,75 MB cada segundo sin interrupciones.",
+        "La certificación V30 de la Samsung PRO Plus garantiza que la escritura sostenida nunca caerá por debajo de 30 MB/s incluso cuando la tarjeta está casi llena o caliente. Si usas una tarjeta antigua U1/V10, el búfer del dron se llenará y la grabación se detendrá en pleno plano."
+      ],
+      "bullets": [
+        "U3 y V30 aseguran un suelo mínimo de 30 MB/s continuos para 4K",
+        "La clase A2 acelera la escritura aleatoria al generar archivos de caché y miniaturas",
+        "130 MB/s de escritura pico permiten guardar ráfagas de fotos RAW de 48 MP sin esperas"
+      ]
+    },
+    {
+      "level": 2,
+      "heading": "Qué capacidad elegir: 128 GB, 256 GB o 512 GB",
+      "paragraphs": [
+        "Con un bitrate medio de 100 a 150 Mbps, cada minuto de vídeo 4K ocupa aproximadamente entre 750 MB y 1,1 GB. Una tarjeta de 128 GB se llena con apenas cuatro o cinco baterías si grabas de forma continua y tomas fotografías en DNG.",
+        "Por eso, la versión de 256 GB representa el punto óptimo de capacidad y coste por gigabyte. Permite afrontar un fin de semana completo de vuelos sin ir borrando archivos en el campo, manteniendo siempre espacio libre para que la controladora de la memoria NAND gestione el desgaste."
+      ],
+      "callout": {
+        "label": "Buenas prácticas de seguridad de datos",
+        "text": "Muchos pilotos prefieren llevar dos tarjetas Samsung PRO Plus de 128 GB o 256 GB en lugar de una sola de 512 GB: si sufres un accidente o pierdes el dron en agua o montaña, no pierdes el metraje de todo el viaje de golpe."
+      }
+    },
+    {
+      "level": 2,
+      "heading": "El truco de los 180 MB/s: qué lector USB necesitas",
+      "paragraphs": [
+        "Un detalle técnico que suele sorprender al comprar la Samsung PRO Plus es que, al insertarla en el lector SD integrado de muchos portátiles o en lectores USB 3.0 genéricos, la velocidad de copia se queda clavada en 90–95 MB/s.",
+        "Esto ocurre porque el límite teórico clásico del bus UHS-I es de 104 MB/s. Para desbloquear los 180 MB/s de lectura y 130 MB/s de escritura anunciados, Samsung emplea señalización de alta frecuencia (DDR200) que solo funciona con su propio lector USB Samsung incluido en ciertos packs o con lectores modernos compatibles con modo DDR200."
+      ]
+    },
+    {
+      "level": 2,
+      "heading": "Cómo formatear y cuidar la microSD en tu dron",
+      "paragraphs": [
+        "Evita borrar clips individuales desde el ordenador y volver a meter la tarjeta en el dron, ya que eso fragmenta la tabla de asignación de archivos. Formatea siempre la tarjeta directamente desde el menú de cámara de la aplicación del dron (DJI Fly, FIMI Navi o Autel Sky) antes de cada proyecto importante.",
+        "Recuerda también apagar el dron antes de extraer la microSD. Sacar la tarjeta en caliente mientras se cierra el archivo MP4 o MOV corrompe la cabecera del vídeo y deja el último plano ilegible."
+      ]
+    },
+    {
+      "level": 2,
+      "heading": "Cómo detectar tarjetas falsas al comprar en Amazon",
+      "paragraphs": [
+        "Las tarjetas de memoria son uno de los productos electrónicos más falsificados en internet. Al comprar la Samsung PRO Plus de 256 GB en Amazon, comprueba siempre que el vendedor sea 'Amazon' o la tienda oficial de Samsung Electronics, evitando vendedores terceros con precios sospechosamente bajos.",
+        "Nada más recibirla, pasa una prueba rápida de lectura/escritura con CrystalDiskMark o H2testw en Windows (o Blackmagic Disk Speed Test en Mac) para verificar que la capacidad real es de ~238 GB útiles y que la escritura supera sin problemas los 90–120 MB/s."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos finales antes de comprar tu Samsung PRO Plus",
+    "paragraphs": [
+      "Si ya tienes un lector USB-C rápido en casa, compra la versión estándar con adaptador SD azul y blanco (suele rondar los 23–26 € en 256 GB). Si aún descargas los archivos conectando el dron por cable, aprovecha el pack que incluye el lector USB Samsung para exprimir los 180 MB/s reales.",
+      "Guarda siempre una tarjeta de repuesto dentro del estuche del mando o de la mochila: olvidar la microSD en el lector del ordenador es uno de los contratiempos más frecuentes al llegar a una localización."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es compatible la Samsung PRO Plus 256GB con el DJI Mini 4 Pro y el DJI Air 3S?",
+      "answer": "Sí. Ambas cámaras figuran en la lista de compatibilidad oficial de DJI para la Samsung PRO Plus de 128 GB, 256 GB y 512 GB, soportando sin cortes grabación 4K a 60/100 fps y perfil de color D-Log M de 10 bits."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Samsung EVO Plus y Samsung PRO Plus?",
+      "answer": "Ambas son tarjetas U3 V30 A2 válidas para 4K, pero la PRO Plus ofrece velocidades de lectura y escritura superiores (180/130 MB/s frente a 160/120 MB/s en las versiones recientes) y mejor estabilidad sostenida en ráfagas RAW y bitrates altos por una diferencia mínima de precio."
+    },
+    {
+      "question": "¿Sirve esta tarjeta para un dron FPV como el DJI Avata 2 o gafas Goggles 3?",
+      "answer": "Sí, funciona perfectamente tanto en la ranura interna del DJI Avata 2 (como complemento a sus 46 GB internos) como en la ranura DVR de las gafas DJI Goggles 3 o BetaFPV VR03."
+    },
+    {
+      "question": "¿En qué formato debe formatearse la tarjeta para drones?",
+      "answer": "Las tarjetas de 64 GB o más utilizan el sistema de archivos exFAT por defecto, que permite grabar archivos de vídeo individuales mayores de 4 GB sin dividirlos. Formatearla desde la app del dron aplica exFAT automáticamente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-nd-polarizados-drones",
+    "mejores-tarjetas-microsd-drones-4k",
+    "filtros-freewell-drones-dji",
+    "filtros-kf-concept-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

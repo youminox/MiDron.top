@@ -1,0 +1,257 @@
+{
+  "id": 211,
+  "slug": "modulo-remote-id-dronetag-bs-holy-stone",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "helices-repuestos-seguridad",
+  "title": "Módulo Remote ID Externo Dronetag BS y Holy Stone: Cumplimiento Legal",
+  "metaDescription": "Análisis técnico de Dronetag BS Remote ID: cámara, autonomía real, peso y comparativa frente a Holy Stone Remote ID Module en Amazon España y USA/Latam.",
+  "primaryKeyword": "modulo remote id externo dron",
+  "secondaryKeywords": [
+    "dronetag bs remote id",
+    "holy stone remote id module",
+    "ruko remote id",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en modulo remote id externo dron con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "Dronetag BS Remote ID",
+    "Holy Stone Remote ID Module",
+    "Ruko Remote ID"
+  ],
+  "droneSpecBadge": {
+    "category": "Transpondedor Broadcast Remote ID",
+    "weight": "3 g (Dronetag BS) a 15 g (módulos con carcasa)",
+    "camera": "Emisión Bluetooth 4/5 + Wi-Fi NaN (según modelo)",
+    "flightTime": "Autonomía de 3 a 16 horas según batería",
+    "regulationAlert": "Obligatorio en EE. UU. (FAA) para drones >250 g o Part 107, y en Europa (EASA) para categoría específica o sin marcado C1/C2/C3 donde aplique."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "wordCount": 1760,
+  "readTime": "9 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un módulo Remote ID externo transmite por radio (Bluetooth o Wi-Fi) el número de serie del dron, su posición GPS y la ubicación del piloto para cumplir con las normativas FAA y EASA en drones antiguos o FPV que carecen de emisión de fábrica. El Dronetag BS destaca por su peso mínimo de 3 gramos para FPV, mientras que los módulos Holy Stone y Ruko ofrecen una solución plug-and-play económica con batería propia para drones de cámara.",
+  "comparisonTable": {
+    "caption": "Comparativa de módulos Remote ID externos disponibles en Amazon",
+    "headers": [
+      "Módulo Remote ID",
+      "Peso",
+      "Alimentación",
+      "Estándar compatible",
+      "Uso principal",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Dronetag BS",
+        "3 g (sin carcasa)",
+        "Soldado / JST a batería dron (3.3–17V)",
+        "FAA + EASA Direct Remote ID",
+        "Drones FPV y montajes a medida",
+        "89 € – 109 €"
+      ],
+      [
+        "Holy Stone Remote ID Module",
+        "13,8 g",
+        "Batería interna USB-C (~3–5 h)",
+        "FAA Standard Remote ID",
+        "Drones GPS antiguos y recreativos",
+        "69 € – 89 €"
+      ],
+      [
+        "Ruko Remote ID Module",
+        "15 g",
+        "Batería interna USB-C (~4–5 h)",
+        "FAA Remote ID",
+        "Ruko F11, Bwine y drones sin ID nativo",
+        "75 € – 95 €"
+      ],
+      [
+        "Dronetag Beacon",
+        "16 g",
+        "Batería interna USB-C (~16 h)",
+        "FAA + EASA Direct Remote ID",
+        "Drones legacy DJI, Autel y profesionales",
+        "199 € – 229 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Dronetag BS Remote ID",
+      "badge": "Más Ligero del Mercado (3 g)",
+      "bestFor": "Pilotos de drones FPV (Cinewhoops, 5 pulgadas, sub-250g) que necesitan cumplir Remote ID sin penalizar el peso",
+      "category": "Módulo Remote ID Integrado",
+      "flightTime": "Depende de la batería principal del dron",
+      "cameraSpec": "Bluetooth 4 & 5 + Wi-Fi Beacon / NaN (2.4 GHz)",
+      "rangeSpec": "Alcance de difusión hasta 3 km en línea de vista",
+      "weightClass": "3 g",
+      "priceRange": "89 € – 109 €",
+      "keySpecs": [
+        "Dimensiones ultracompactas de 17 × 14 × 5,5 mm y peso de solo 3 gramos",
+        "Compatible con normativa europea EASA (Direct Remote ID) y estadounidense FAA",
+        "Receptor GNSS integrado (GPS, Galileo, BeiDou, GLONASS) sin depender de la FC",
+        "Alimentación flexible de 3,3 V a 17 V mediante conector JST-SH o soldadura",
+        "Configuración completa desde la app Dronetag para añadir tu número de operador UAS"
+      ],
+      "pros": [
+        "Prácticamente invisible en peso y tamaño: ideal para mantener un cinewhoop por debajo de 250 g",
+        "Cumple simultáneamente con estándares EASA (Europa) y FAA (EE. UU.)",
+        "No requiere recargar una batería separada antes de volar"
+      ],
+      "cons": [
+        "Exige conocimientos básicos de electrónica (conectar a puerto UART/alimentación 5V del dron)",
+        "No incluye carcasa rígida ni velcro para pegarlo por fuera en drones cerrados como DJI"
+      ],
+      "analysis": "El Dronetag BS (Basic Solution) nació específicamente para resolver el quebradero de cabeza de los constructores de drones FPV y aeronaves personalizadas. Frente a módulos con batería propia que añaden entre 15 y 25 gramos y desequilibran el centro de gravedad de un dron pequeño, el Dronetag BS pesa apenas 3 gramos y se alimenta directamente desde un pad de 5V de la controladora de vuelo o de la línea de batería (hasta 4S). Además, incorpora su propio chip GNSS y antena, por lo que funciona incluso en drones de carreras que no llevan GPS instalado. Su cumplimiento dual FAA y EASA lo convierte en la opción más versátil si viajas entre Latinoamérica, Estados Unidos y Europa.",
+      "queryES": "Dronetag BS Remote ID",
+      "queryUS": "Dronetag BS Remote ID module"
+    },
+    {
+      "name": "Holy Stone Remote ID Module",
+      "badge": "Plug-and-Play Económico",
+      "bestFor": "Propietarios de drones recreativos o modelos antiguos sin Remote ID que no quieren soldar cables",
+      "category": "Módulo Remote ID Externo",
+      "flightTime": "3 a 5 horas de emisión continua",
+      "cameraSpec": "Bluetooth 5.0 Broadcast",
+      "rangeSpec": "Recepción estándar por apps de escaneo FAA",
+      "weightClass": "13,8 g",
+      "priceRange": "69 € – 89 €",
+      "keySpecs": [
+        "Carcasa compacta con fijación mediante velcro 3M incluido",
+        "Batería interna recargable por USB-C sin tocar la electrónica del dron",
+        "Módulo GPS independiente integrado con LED indicador de fijación satelital",
+        "Aprobado bajo Declaración de Cumplimiento (DOC) de la FAA"
+      ],
+      "pros": [
+        "Instalación en 30 segundos sobre la carcasa superior de cualquier dron",
+        "Puedes moverlo fácilmente de un dron a otro si tienes varios modelos antiguos"
+      ],
+      "cons": [
+        "Sus casi 14 gramos pueden hacer que un dron de 245 g supere el límite legal de 250 g",
+        "Diseñado principalmente para el estándar FAA (verifica compatibilidad EASA en Europa)"
+      ],
+      "analysis": "El Holy Stone Remote ID Module es la solución más rápida para poner al día drones GPS antiguos (como primeras generaciones de Holy Stone, Potensic, FIMI o DJI Phantom/Mavic sin actualización) cuando vuelas en Estados Unidos o territorios que adoptan el estándar FAA. Al llevar su propia batería y fijarse con velcro, no exige abrir el dron ni soldar nada.",
+      "queryES": "Holy Stone Remote ID Module",
+      "queryUS": "Holy Stone Remote ID Module FAA"
+    },
+    {
+      "name": "Ruko Remote ID",
+      "badge": "Alternativa Autónoma Similar",
+      "bestFor": "Pilotos de drones Ruko F11, Bwine o modelos de más de 500 g con espacio amplio en el fuselaje",
+      "category": "Módulo Remote ID Externo",
+      "flightTime": "~4 – 5 horas por carga",
+      "cameraSpec": "Emisión Bluetooth + módulo GPS interno",
+      "rangeSpec": "Cobertura local de radiodifusión estándar",
+      "weightClass": "15 g",
+      "priceRange": "75 € – 95 €",
+      "keySpecs": [
+        "Peso ligero de 15 g con diseño aerodinámico de perfil bajo",
+        "Carga rápida por USB-C en menos de 1 hora",
+        "Fijación mediante cinta adhesiva de doble cara o brida"
+      ],
+      "pros": [
+        "Funcionamiento autónomo con un único botón de encendido",
+        "Compatible con cualquier marca de dron con superficie plana superior"
+      ],
+      "cons": [
+        "Necesitas recordar cargarlo antes de cada jornada de vuelo",
+        "En drones sub-250 g rompe la barrera legal del cuarto de kilo"
+      ],
+      "analysis": "El módulo Remote ID de Ruko comparte filosofía con el de Holy Stone: un transpondedor autónomo de unos 15 gramos pensado para acoplarse en el lomo de drones de tamaño medio-grande como los Ruko F11GIM2 o Bwine F7. Resulta muy práctico si vuelas en EE. UU., aunque si necesitas cumplimiento estricto EASA en Europa conviene optar por la gama Dronetag.",
+      "queryES": "Ruko Remote ID Module",
+      "queryUS": "Ruko Remote ID Module FAA"
+    }
+  ],
+  "sections": [
+    {
+      "level": 2,
+      "heading": "Qué es el Remote ID y cuándo es obligatorio llevar un módulo externo",
+      "paragraphs": [
+        "El sistema Remote ID (Identificación a Distancia) funciona como una matrícula electrónica inalámbrica que emite en tiempo real la identidad del dron, su altitud, velocidad, coordenadas GPS y la posición del punto de despegue o del piloto. Su objetivo es que las autoridades puedan identificar aeronaves no tripuladas sin tener que interceptarlas físicamente.",
+        "Los drones modernos con marcado de clase europeo C1, C2 o C3 (y los DJI recientes actualizados en EE. UU.) ya integran esta emisión por Wi-Fi o Bluetooth de serie. Sin embargo, los drones antiguos sin actualizar, los kits FPV caseros y muchos modelos económicos de más de 250 gramos requieren un módulo externo acoplado si vuelas en zonas donde la ley exige identificación remota."
+      ],
+      "bullets": [
+        "EE. UU. (FAA): obligatorio para todos los drones que requieran registro (>250 g o uso comercial Part 107)",
+        "Unión Europea (AESA/EASA): obligatorio en categoría específica, en clases C1/C2/C3 y en ciertas zonas geográficas UAS",
+        "Drones sub-250 g recreativos sin marcado C1: exentos de Remote ID en categoría abierta A1 en la mayoría de casos"
+      ]
+    },
+    {
+      "level": 2,
+      "heading": "Diferencia entre el estándar EASA (Europa) y FAA (Estados Unidos)",
+      "paragraphs": [
+        "Aunque la tecnología base utiliza radiofrecuencia de 2,4 GHz (Bluetooth 4/5 y Wi-Fi Neighbor Awareness Networking), los campos de datos transmitidos cambian según la jurisdicción. En Europa, el sistema emite tu número de operador UAS registrado en AESA (con formato país + código), mientras que en Estados Unidos emite el número de serie del módulo vinculado a tu registro FAADroneZone.",
+        "Por este motivo, antes de comprar un módulo económico en Amazon asegúrate de si soporta ambos estándares. Los módulos chinos de bajo coste suelen estar certificados únicamente para FAA, mientras que Dronetag BS y Dronetag Beacon permiten configurar el perfil europeo EASA desde su aplicación móvil."
+      ],
+      "callout": {
+        "label": "Advertencia sobre el límite de 250 gramos",
+        "text": "Si tu dron pesa 249 gramos (como un DJI Mini 2 antiguo) y le pegas un módulo externo de 15 gramos, el peso total al despegue sube a 264 gramos, haciéndote perder los privilegios de la categoría sub-250 g."
+      }
+    },
+    {
+      "level": 2,
+      "heading": "Dónde colocar el módulo para no interferir con el GPS ni la brújula",
+      "paragraphs": [
+        "El error más habitual al instalar un módulo Remote ID con velcro es pegarlo justo encima de la antena GPS interna del dron. Un módulo con batería de litio y antena Bluetooth propia colocado sobre el receptor satelital puede bloquear la señal de los satélites o generar interferencias electromagnéticas en la brújula (compass).",
+        "Coloca el módulo siempre en la parte trasera del fuselaje o en un lateral alejado del módulo GPS principal, con la cara de la antena mirando hacia el cielo y lejos de las hélices. Tras pegarlo, enciende el dron en campo abierto y comprueba que tarda el mismo tiempo de siempre en fijar al menos 10–12 satélites."
+      ]
+    },
+    {
+      "level": 2,
+      "heading": "Instalación del Dronetag BS en drones FPV paso a paso",
+      "paragraphs": [
+        "A diferencia de los módulos autónomos, el Dronetag BS requiere conectarse a la electrónica del dron. Basta con localizar un pad libre de 5V y GND en la controladora de vuelo (FC), o bien soldar el cable JST incluido a la alimentación regulada de 5V para que se encienda automáticamente al conectar la batería LiPo del dron.",
+        "Una vez alimentado, vinculas el módulo por Bluetooth con la app Dronetag en tu móvil, introduces tu identificador de operador y actualizas el firmware. Desde ese momento, el módulo adquiere señal GPS por sí mismo y empieza a emitir sin necesidad de configuración adicional en Betaflight."
+      ]
+    },
+    {
+      "level": 2,
+      "heading": "Cómo verificar que tu módulo emite correctamente antes de volar",
+      "paragraphs": [
+        "Nunca des por sentado que el módulo está transmitiendo solo porque se enciende un LED verde. Descarga en tu teléfono una aplicación gratuita de escaneo de radiodifusión (como Drone Scanner de Dronetag o OpenDroneID) y comprueba que tu dron aparece en el mapa con su número de serie y coordenadas correctas tras esperar unos 30 segundos al aire libre.",
+        "Recuerda también mantener el firmware del módulo actualizado cada pocos meses para asegurar compatibilidad con los cambios de protocolo de las autoridades aeronáuticas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el módulo Remote ID adecuado para tu dron",
+    "paragraphs": [
+      "Si vuelas drones FPV armados por ti o cinewhoops ligeros donde cada gramo cuenta, el Dronetag BS de 3 gramos es la opción técnica superior y cumple tanto en Europa como en Estados Unidos.",
+      "Si tienes un dron comercial antiguo de más de 400 gramos y vuelas en EE. UU. o zonas con normativa FAA sin querer abrir el chasis, el módulo autónomo de Holy Stone o Ruko te ofrece cumplimiento inmediato por menos de 90 euros."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito un módulo Remote ID para volar un DJI Mini 4K o Mini 4 Pro?",
+      "answer": "No para uso recreativo en categoría abierta sub-250 g en Europa (aunque el Mini 4 Pro con marcado C0 no emite Remote ID y el Mini 4 Pro con C1 sí lo integra de fábrica). En EE. UU., si pesas menos de 250 g y vuelas solo por ocio tampoco es obligatorio."
+    },
+    {
+      "question": "¿Puedo usar un mismo módulo Holy Stone en varios drones distintos?",
+      "answer": "Sí, en EE. UU. para uso recreativo puedes trasladar el mismo módulo de un dron a otro siempre que actualices el registro en la plataforma correspondiente o utilices el número de serie del módulo asociado a tus aeronaves según la normativa vigente."
+    },
+    {
+      "question": "¿El Dronetag BS consume mucha batería de mi dron FPV?",
+      "answer": "No. Su consumo medio ronda los 50–80 mA a 5V, lo que representa menos del 1% de la energía de una batería FPV estándar, sin impacto apreciable en el tiempo de vuelo."
+    },
+    {
+      "question": "¿Un módulo Remote ID emite por Internet o telefonía móvil?",
+      "answer": "No. Los módulos Direct/Standard Remote ID emiten localmente por radiofrecuencia Bluetooth y/o Wi-Fi (Broadcast) hasta unos cientos de metros o un par de kilómetros, sin necesidad de tarjeta SIM ni datos móviles."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-imprescindibles-dron",
+    "accesorios-sunnylife-startrc-drones",
+    "mando-dji-rc-2-vs-dji-rc-n2",
+    "mejores-helices-landing-pad-protectores-dron",
+    "mejores-baterias-cargadores-hubs-drones"
+  ]
+}

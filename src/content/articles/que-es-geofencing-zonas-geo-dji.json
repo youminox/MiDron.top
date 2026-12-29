@@ -1,0 +1,258 @@
+{
+  "id": 236,
+  "slug": "que-es-geofencing-zonas-geo-dji",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "drones-camara-ultraligeros",
+  "title": "Qué Es el Geofencing (Zonas GEO) en Drones y Cómo Desbloquear Autorizaciones",
+  "metaDescription": "Guía práctica en español sobre que es geofencing zonas geo dji: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "que es geofencing zonas geo dji",
+  "secondaryKeywords": [
+    "dji mini 4 pro",
+    "autel evo nano+",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre que es geofencing zonas geo dji para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Mini 4 Pro",
+    "Autel EVO Nano+"
+  ],
+  "droneSpecBadge": {
+    "category": "Normativa y Seguridad Aérea (GEO / ENAIRE)",
+    "weight": "Aplica a C0–C4 (<250 g a 25 kg)",
+    "camera": "No afecta a la óptica, sí al bloqueo de despegue",
+    "flightTime": "Requiere reserva previa de 24–72 h en zonas rojas",
+    "regulationAlert": "El sistema GEO de DJI es independiente de ENAIRE Drones (España) o AFAC/Aerocivil (Latam): debes cumplir ambos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "wordCount": 1838,
+  "readTime": "9 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El geofencing (sistema GEO 2.0 en DJI) es una barrera virtual basada en GPS que impide o limita el despegue de un dron cerca de aeropuertos, helipuertos, prisiones o infraestructuras críticas. Las zonas de Autorización (azules) se desbloquean al instante desde la app DJI Fly verificando tu cuenta, mientras que las Zonas Restringidas (rojas) exigen un desbloqueo personalizado en FlySafe adjuntando el permiso oficial de ENAIRE, AESA o la autoridad aeronáutica local.",
+  "comparisonTable": {
+    "caption": "Clasificación oficial de Zonas GEO en DJI FlySafe y requisitos de desbloqueo",
+    "headers": [
+      "Tipo de Zona GEO",
+      "Color en mapa DJI",
+      "Comportamiento del dron",
+      "Cómo se desbloquea"
+    ],
+    "rows": [
+      [
+        "Zona Restringida",
+        "Rojo",
+        "Bloqueo total de motores; no despega",
+        "Solicitud Custom Unlock en FlySafe + permiso oficial (AESA/AFAC)"
+      ],
+      [
+        "Zona de Autorización",
+        "Azul",
+        "Bloqueo por defecto; permite desbloqueo rápido",
+        "Autodesbloqueo (Self-Unlock) en DJI Fly con SMS o tarjeta"
+      ],
+      [
+        "Zona de Altitud",
+        "Gris",
+        "Limita la altura máxima (ej. 60 m o 15 m)",
+        "No se desbloquea sin autorización aeronáutica expresa"
+      ],
+      [
+        "Zona de Advertencia Mejorada",
+        "Naranja",
+        "Muestra aviso en pantalla; exige marcar casilla",
+        "Confirmación directa de responsabilidad en la pantalla del mando"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "Referencia con FlySafe GEO 2.0",
+      "bestFor": "Pilotos que operan en entornos periurbanos con control preciso de zonas aéreas",
+      "category": "Ultraligero C0",
+      "flightTime": "34 min nominales (25–27 min reales)",
+      "cameraSpec": "CMOS 1/1.3\" · 48 MP · 4K/60fps HDR · D-Log M 10-bit",
+      "rangeSpec": "OcuSync O4: hasta 10 km CE / 20 km FCC",
+      "weightClass": "249 g (Clase C0)",
+      "priceRange": "799 € – 1.129 € / 759 $ – 1.099 $",
+      "keySpecs": [
+        "Base de datos FlySafe integrada con actualización directa desde DJI Fly",
+        "Sincronización de licencias de desbloqueo por número de serie del controlador de vuelo",
+        "Detección omnidireccional 360° y retorno al punto de origen (RTH) avanzado",
+        "Compatible con transmisión de identificación remota directa (Remote ID) si se activa"
+      ],
+      "pros": [
+        "Evita incursiones accidentales en CTR de aeropuertos gracias a avisos tempranos",
+        "Proceso de autodesbloqueo azul en menos de 60 segundos con conexión móvil",
+        "Mantiene peso sub-250 g (C0) que facilita permisos en zonas urbanas residenciales"
+      ],
+      "cons": [
+        "Sin conexión a internet en campo no puedes descargar una licencia nueva no precargada",
+        "La base de datos GEO no sustituye la consulta obligatoria en ENAIRE o DroneDeploy"
+      ],
+      "analysis": "El DJI Mini 4 Pro integra la arquitectura FlySafe GEO 2.0 directamente en su firmware. Cuando enciendes la aeronave cerca de un aeródromo o una zona azul de autorización, el sistema compara las coordenadas GNSS con la base de datos interna antes de armar los motores. Su ventaja práctica frente a modelos antiguos es la rapidez con la que importa certificados de desbloqueo personalizados directamente en la memoria interna del dron, permitiéndote despegar en localizaciones sin cobertura móvil si gestionaste la licencia previamente desde casa.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    },
+    {
+      "name": "Autel EVO Nano+",
+      "badge": "Alternativa sin Bloqueo Rígido",
+      "bestFor": "Pilotos certificados que operan con permisos legales y prefieren avisos sin bloqueo de firmware",
+      "category": "Ultraligero 249 g",
+      "flightTime": "28 min nominales (21–23 min reales)",
+      "cameraSpec": "CMOS 1/1.28\" RYYB · 50 MP · f/1.9 · 4K/30fps",
+      "rangeSpec": "SkyLink: hasta 10 km FCC / 5 km CE",
+      "weightClass": "249 g",
+      "priceRange": "649 € – 799 € / 649 $ – 799 $",
+      "keySpecs": [
+        "Sistema de avisos de espacio aéreo sin bloqueo rígido de motores en la mayoría de zonas",
+        "Sensor RYYB de gran tamaño con excelente rendimiento en baja luz",
+        "Sensores anticolisión tridireccionales (frontal, trasero e inferior)",
+        "Peso exacto de 249 gramos para mantener exenciones de categoría abierta"
+      ],
+      "pros": [
+        "No deja el dron inmovilizado en tierra por desajustes entre el mapa del fabricante y el oficial",
+        "Excelente nitidez nocturna gracias a la matriz de color RYYB",
+        "Autonomía real estable para vuelos de inspección rápida"
+      ],
+      "cons": [
+        "Menor ecosistema de accesorios y repuestos que DJI en España y Latinoamérica",
+        "Exige mayor disciplina del piloto para verificar mapas oficiales antes de despegar"
+      ],
+      "analysis": "El Autel EVO Nano+ adopta una filosofía distinta al geofencing estricto: informa al piloto mediante alertas en la aplicación Autel Sky sobre proximidad a aeropuertos, pero traslada la responsabilidad legal de no despegar al operador certificado. Esto resulta muy valorado por profesionales con autorizaciones de torre de control que no quieren depender de un servidor privado para liberar los motores en campo.",
+      "queryES": "Autel EVO Nano+",
+      "queryUS": "Autel EVO Nano+"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona técnicamente el geofencing en un dron moderno",
+      "level": 2,
+      "paragraphs": [
+        "El geofencing combina la posición satelital del dron (GPS, Galileo y GLONASS) con una base de datos geográfica almacenada en el controlador de vuelo y en la aplicación de control. Antes de permitir el armado de los rotores, el firmware verifica si las coordenadas actuales intersectan algún polígono de restricción tridimensional, evaluando tanto la latitud y longitud como la altitud barométrica máxima permitida.",
+        "Cuando un dron en vuelo se aproxima al límite de una zona roja desde el exterior, el sistema reduce progresivamente la velocidad y detiene la aeronave como si chocara contra un muro invisible. En versiones recientes de DJI FlySafe, el mapa de polígonos se divide en capas por colores que responden a niveles de riesgo distintos alrededor de pistas de aterrizaje, corredores de aproximación y edificios gubernamentales."
+      ],
+      "bullets": [
+        "El bloqueo reside en el firmware del dron, no únicamente en el teléfono o mando.",
+        "Las actualizaciones de FlySafe añaden restricciones temporales (NOTAM) por eventos o incendios.",
+        "En interiores sin señal GNSS, un dron en modo ATTI puede armar motores pero queda limitado al perder referencia."
+      ]
+    },
+    {
+      "heading": "Diferencia crítica entre Zonas GEO de DJI y mapas oficiales (ENAIRE, AFAC, Aerocivil)",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más graves entre pilotos novatos es asumir que si el mapa de DJI Fly aparece limpio, el vuelo es legal. El sistema GEO de DJI es una herramienta de seguridad privada del fabricante, no un mapa aeronáutico oficial. Existen cientos de espacios protegidos —como parques nacionales, zonas ZEPA de aves, instalaciones militares o helipuertos hospitalarios— que no figuran como zona roja en FlySafe pero sí están prohibidos por AESA en España, AFAC en México, Aerocivil en Colombia o ANAC en Argentina.",
+        "También ocurre el caso inverso: tener un permiso oficial firmado por el proveedor de servicios de navegación aérea (como ENAIRE o SENEAM) y descubrir en el lugar del rodaje que el dron no arranca porque el firmware mantiene una zona azul o roja activa."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de cada rodaje",
+        "text": "Consulta siempre ENAIRE Drones (España) o el mapa oficial de tu país al menos 48 horas antes. El permiso aeronáutico manda sobre la ley; el desbloqueo en DJI FlySafe solo libera el bloqueo mecánico del dron."
+      }
+    },
+    {
+      "heading": "Paso a paso: cómo hacer un autodesbloqueo (Self-Unlock) en Zona Azul",
+      "level": 2,
+      "paragraphs": [
+        "Las Zonas de Autorización (color azul) suelen rodear aeródromos secundarios o áreas periféricas de un CTR donde el vuelo recreativo o profesional es viable bajo ciertas condiciones. Para liberarlas necesitas una cuenta DJI verificada y conexión a internet en el momento de solicitar la licencia.",
+        "El proceso tarda menos de dos minutos y puedes realizarlo directamente desde la app DJI Fly en el campo, o planificarlo desde el portal web fly-safe.dji.com para una fecha concreta si sabes que en la ubicación final no habrá cobertura 4G."
+      ],
+      "bullets": [
+        "Enciende el mando y el dron en la zona azul; aparecerá el aviso de Zona de Autorización.",
+        "Pulsa en 'Desbloquear zona GEO' e inicia sesión con tu cuenta DJI verificada.",
+        "Introduce el código de verificación enviado por SMS a tu número de teléfono.",
+        "Acepta la declaración de responsabilidad legal; la licencia se cargará en el dron durante 24 horas."
+      ]
+    },
+    {
+      "heading": "Cómo solicitar un Desbloqueo Personalizado (Custom Unlock) en Zona Roja",
+      "level": 2,
+      "paragraphs": [
+        "Cuando necesitas operar dentro de una Zona Restringida roja —por ejemplo, una inspección de tejado dentro de un CTR con coordinación de torre de control— el autodesbloqueo rápido no está disponible. Debes tramitar un Custom Unlock en el portal web de DJI FlySafe con antelación.",
+        "El equipo de revisión de DJI suele aprobar las solicitudes en un plazo de 1 a 24 horas si la documentación es legible. Asegúrate de copiar exactamente el número de serie del controlador de vuelo (Flight Controller SN), que no coincide con el número de serie impreso en la caja del dron."
+      ],
+      "table": {
+        "caption": "Datos obligatorios para tramitar un Custom Unlock en DJI FlySafe",
+        "headers": [
+          "Dato requerido",
+          "Dónde encontrarlo",
+          "Error frecuente a evitar"
+        ],
+        "rows": [
+          [
+            "Flight Controller SN",
+            "DJI Fly > Ajustes > Acerca de",
+            "Escribir el número de serie de la pegatina del chasis o batería"
+          ],
+          [
+            "Documento de permiso oficial",
+            "PDF de AESA, ENAIRE, AFAC o torre de control",
+            "Subir capturas de pantalla sin firma, fecha ni coordenadas"
+          ],
+          [
+            "Polígono y altitud",
+            "Dibujo en mapa de FlySafe (radio o vértices)",
+            "Dejar margen demasiado justo respecto al punto de despegue"
+          ],
+          [
+            "Rango de fechas",
+            "Calendario del portal (hasta varios días)",
+            "No contemplar días de reserva por lluvia o viento fuerte"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Errores comunes al importar licencias sin cobertura en campo",
+      "level": 2,
+      "paragraphs": [
+        "Una situación habitual en rodajes rurales o costeros es aprobar el Custom Unlock en casa, llegar al punto de despegue sin cobertura móvil y descubrir que el dron sigue bloqueado. La licencia aprobada en la web de DJI no viaja automáticamente al dron hasta que conectas el mando a internet y la descargas dentro de la pestaña 'Desbloqueo de zonas GEO' en DJI Fly.",
+        "Para evitar contratiempos, realiza la sincronización en tu oficina o domicilio el día previo: enciende dron y mando con Wi-Fi, entra en Perfil > Ajustes > Desbloqueo de zonas GEO, descarga la licencia al avión y activa el interruptor correspondiente."
+      ],
+      "callout": {
+        "label": "Nota técnica sobre DJI GEO en Europa (EASA)",
+        "text": "Desde 2024 DJI ha adaptado parte de sus mapas GEO en Europa a la normativa de zonas geográficas UAS oficiales, reduciendo bloqueos redundantes en áreas de bajo riesgo, pero los entornos aeroportuarios siguen exigiendo licencia."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir dron si trabajas habitualmente cerca de zonas restringidas",
+    "paragraphs": [
+      "Si tus proyectos se concentran en ciudades, polígonos industriales o zonas costeras próximas a aeropuertos, elige siempre un dron con sincronización offline de licencias FlySafe o sistemas de aviso abiertos. Un ultraligero de 249 gramos como el DJI Mini 4 Pro reduce drásticamente la carga burocrática en categoría abierta A1, aunque sigue sujeto al cumplimiento estricto de los espacios aéreos controlados (CTR) y zonas de seguridad.",
+      "Por otro lado, si realizas inspecciones técnicas recurrentes con autorizaciones aeronáuticas de larga duración y necesitas cero fricción de firmware en campo, valorar plataformas con avisos no bloqueantes como la serie Autel EVO o la gama Enterprise con modo local sin conexión te ahorrará retrasos críticos en jornadas con ventana meteorológica ajustada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El geofencing de DJI impide volar dentro de una propiedad privada?",
+      "answer": "Sí. Si tu finca o nave industrial se encuentra dentro de una zona roja o azul del mapa GEO, el dron bloqueará el despegue aunque estés en terreno privado. El espacio aéreo es público y está regulado por la autoridad aeronáutica del país, por lo que deberás tramitar la autorización correspondiente o el autodesbloqueo si la zona es azul."
+    },
+    {
+      "question": "¿Desbloquear una zona azul en DJI Fly significa que ya tengo permiso legal?",
+      "answer": "No. El autodesbloqueo en DJI Fly únicamente desactiva la barrera de software del fabricante tras verificar tu identidad. Sigues estando obligado a comprobar en ENAIRE Drones, AESA, AFAC o Aerocivil si ese espacio aéreo requiere coordinación previa, NOTAM o está completamente prohibido para vuelos recreativos."
+    },
+    {
+      "question": "¿Cuánto tiempo dura activa una licencia de desbloqueo personalizado?",
+      "answer": "Las licencias Self-Unlock (azules) suelen caducar a las 24 o 72 horas según la zona. En cambio, un Custom Unlock (rojo) dura exactamente el rango de fechas que figure en el documento oficial de autorización que hayas adjuntado en la solicitud de FlySafe, pudiendo abarcar desde un día hasta varios meses."
+    },
+    {
+      "question": "¿Qué hago si el mapa de DJI Fly muestra una zona roja donde antes no había nada?",
+      "answer": "Actualiza la base de datos FlySafe desde la app DJI Fly con conexión Wi-Fi para comprobar si se trata de una restricción temporal por un evento, visita oficial o incendio activo. Si la zona permanente es errónea respecto a las cartas aeronáuticas oficiales, puedes enviar una solicitud de corrección cartográfica desde el portal FlySafe."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-flip-analisis-opiniones",
+    "dji-mini-4-pro-opiniones-analisis",
+    "dji-mini-4k-analisis-opiniones",
+    "dji-neo-analisis-opiniones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

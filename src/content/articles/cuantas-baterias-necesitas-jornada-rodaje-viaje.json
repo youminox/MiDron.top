@@ -1,0 +1,229 @@
+{
+  "id": 184,
+  "slug": "cuantas-baterias-necesitas-jornada-rodaje-viaje",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "baterias-carga-energia",
+  "title": "Cuántas Baterías Necesitas Realmente para un Viaje o Jornada de Fotografía",
+  "metaDescription": "Guía práctica en español sobre cuantas baterias dron necesito viaje: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "cuantas baterias dron necesito viaje",
+  "secondaryKeywords": [
+    "dji mini 4 pro fly more combo",
+    "jackery explorer 300 plus",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre cuantas baterias dron necesito viaje para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Mini 4 Pro Fly More Combo",
+    "Jackery Explorer 300 Plus"
+  ],
+  "droneSpecBadge": {
+    "category": "Planificación Energética de Vuelo",
+    "weight": "Autonomía real = ~70–75 % de la cifra oficial",
+    "camera": "Margen de seguridad al aterrizar: 20 % restante",
+    "flightTime": "3 baterías = 65–85 min útiles de vuelo",
+    "regulationAlert": "En vuelos comerciales, cada batería extra suele viajar únicamente en equipaje de mano."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "wordCount": 980,
+  "readTime": "5 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para la mayoría de viajes y salidas de fotografía aérea necesitas 3 baterías (el estándar de un pack Fly More Combo), que proporcionan entre 65 y 85 minutos reales de vuelo útil. Con una sola batería apenas dispones de 18–22 minutos efectivos tras descontar el despegue, el retorno y el margen del 20 %. Para rodajes profesionales de día completo o zonas sin enchufes, necesitarás 4 a 6 baterías o una estación portátil.",
+  "comparisonTable": {
+    "caption": "Cálculo real de baterías necesarias según tipo de escapada o trabajo",
+    "headers": [
+      "Escenario de uso",
+      "Baterías recomendadas",
+      "Tiempo real en el aire",
+      "Sistema de recarga ideal",
+      "Peso aprox. en baterías"
+    ],
+    "rows": [
+      [
+        "Vuelo casual / Parque cercano",
+        "1 – 2 baterías",
+        "20 – 45 minutos",
+        "Cargador USB-C doméstico 30 W",
+        "80 – 160 g (Mini)"
+      ],
+      [
+        "Viaje turístico o trekking de día",
+        "3 baterías (Fly More)",
+        "65 – 85 minutos",
+        "Hub bidireccional + Power Bank 65 W",
+        "240 – 450 g"
+      ],
+      [
+        "Rodaje inmobiliario / Boda / Evento",
+        "4 – 5 baterías",
+        "90 – 125 minutos",
+        "Hub rápido 65–100 W o cargador coche",
+        "350 – 800 g"
+      ],
+      [
+        "Expedición varios días sin red",
+        "5 – 6 baterías + estación",
+        "120+ min renovables",
+        "Estación LiFePO4 (Jackery 300 Plus) + solar",
+        "Estación 3,75 kg en coche"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4 Pro Fly More Combo",
+      "badge": "El Punto Dulce de 3 Baterías",
+      "bestFor": "Viajeros que quieren resolver desde el primer día autonomía, carga y transporte",
+      "category": "Pack Dron + 3 Baterías + Hub",
+      "flightTime": "3x 34 min nominales (~75 min reales combinados)",
+      "cameraSpec": "Sensor 1/1.3\" 4K/60fps HDR + mando DJI RC 2",
+      "rangeSpec": "Incluye Centro de Carga Bidireccional USB-C",
+      "weightClass": "Dron < 249 g | Batería 80,5 g c/u",
+      "priceRange": "1.129 € / 1.099 $",
+      "keySpecs": [
+        "Incluye 3 baterías inteligentes de 2590 mAh (18,9 Wh cada una)",
+        "Centro de carga secuencial para las 3 baterías en ~3 horas (30 W)",
+        "Bolsa bandolera acolchada a medida y 3 pares de hélices extra",
+        "Mando DJI RC 2 con pantalla integrada de 700 nits"
+      ],
+      "pros": [
+        "Ahorra entre un 20 % y un 25 % frente a comprar baterías y hub sueltos",
+        "Tres baterías cubren perfectamente amanecer, mediodía y atardecer en viaje",
+        "Las baterías de 18,9 Wh cumplen sobradamente las normas de aerolíneas"
+      ],
+      "cons": [
+        "No incluye el adaptador de pared USB-C de 30 W/65 W en la caja",
+        "Desembolso inicial más alto que el pack básico de 1 batería"
+      ],
+      "analysis": "Casi todos los pilotos que compran un dron con una sola batería acaban adquiriendo dos más y el hub de carga antes de su primer viaje, pagando mucho más por separado. El DJI Mini 4 Pro Fly More Combo resuelve esa ecuación de raíz: tres baterías te permiten esperar a la luz correcta al amanecer, repetir un plano que salió movido y aún tener energía reservada para el atardecer sin depender de un enchufe durante todo el día.",
+      "queryES": "DJI Mini 4 Pro Fly More Combo",
+      "queryUS": "DJI Mini 4 Pro Fly More Combo"
+    },
+    {
+      "name": "Jackery Explorer 300 Plus",
+      "badge": "Autonomía Total en Campo",
+      "bestFor": "Rodajes en furgoneta, acampadas o producciones lejos de la red eléctrica",
+      "category": "Estación de Energía Portátil LiFePO4",
+      "flightTime": "288 Wh de capacidad (recarga ~12 baterías de Mini o 4 de Air 3S)",
+      "cameraSpec": "2x USB-C PD 100 W + salida CA 300 W onda pura",
+      "rangeSpec": "Batería LiFePO4 con más de 3.000 ciclos de vida",
+      "weightClass": "3,75 kg",
+      "priceRange": "299 € / 299 $",
+      "keySpecs": [
+        "Dos puertos USB-C de hasta 100 W directos para hubs DJI sin usar inversor",
+        "Química LiFePO4 segura y estable frente a altas temperaturas en coche",
+        "Carga rápida de 0 a 100 % en 2 horas desde enchufe o coche",
+        "Admite panel solar plegable de 40 W o 100 W"
+      ],
+      "pros": [
+        "Permite cargar baterías de dron, mando, portátil y cámaras a la vez en campo",
+        "El USB-C de 100 W evita pérdidas de conversión frente a enchufes AC",
+        "Compacta y ligera comparada con estaciones de 1000 Wh"
+      ],
+      "cons": [
+        "Demasiado pesada (3,75 kg) para llevar en mochila de senderismo",
+        "No se puede subir a aviones comerciales por superar el límite de 160 Wh"
+      ],
+      "analysis": "Cuando trabajas en rodajes de día completo en localizaciones remotas o viajas en camper, comprar seis o siete baterías de dron resulta carísimo y poco práctico. Una estación portátil LiFePO4 como la Jackery Explorer 300 Plus de 288 Wh te permite ir rotando un set de 3 baterías: mientras vuelas con una, las otras dos se recargan en el coche a 65–100 W por USB-C directo sin descargar la batería de arranque del vehículo.",
+      "queryES": "Jackery Explorer 300 Plus",
+      "queryUS": "Jackery Explorer 300 Plus"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué 34 minutos oficiales significan 22–24 minutos reales",
+      "level": 2,
+      "paragraphs": [
+        "Las cifras de autonomía que anuncian los fabricantes (34 minutos en Mini 4 Pro, 45 minutos en Air 3S o 23 minutos en Avata 2) se obtienen en condiciones ideales de laboratorio: vuelo estacionario o avance constante a velocidad óptima, sin viento, a nivel del mar y descargando la batería prácticamente hasta el 0 %.",
+        "En el mundo real, siempre debes restar un 20 % de reserva obligatoria al aterrizar para no dañar las celdas ni arriesgarte a un aterrizaje forzoso sobre agua o árboles. Si sumamos el viento, los ascensos verticales y las grabaciones en 4K/60fps, la autonomía efectiva útil es aproximadamente el 70–75 % del dato comercial: unos 22–24 minutos por batería en un Mini y unos 30–33 minutos en un Air 3S."
+      ],
+      "bullets": [
+        "Reserva de aterrizaje recomendada: 20 % (nunca apures por debajo del 10 %)",
+        "Descuento por viento moderado y maniobras: ~10–15 %",
+        "Resultado útil: ~22–24 min reales en baterías de 34 min nominales"
+      ]
+    },
+    {
+      "heading": "Por qué una sola batería arruina la experiencia en viaje",
+      "level": 2,
+      "paragraphs": [
+        "Con una única batería, cada vuelo se convierte en una carrera contrarreloj. Entre que despliegas el dron, esperas los satélites GPS, asciendes hasta el encuadre y ajustas la exposición o colocas un filtro ND, ya has consumido 4 o 5 minutos.",
+        "Si el primer intento de plano sale con un coche cruzando o un cambio de luz, te quedas sin margen para repetir la toma o capturar fotografías RAW en vertical tras terminar el vídeo. Además, en viajes turísticos rara vez puedes esperar dos horas junto a un enchufe en un mirador para volver a volar."
+      ],
+      "callout": {
+        "type": "tip",
+        "label": "La regla de las 3 baterías",
+        "text": "Tres baterías es el mínimo funcional para viajar tranquilo: una para explorar la localización y hacer pruebas de luz, otra para grabar los planos principales con calma y una tercera de reserva para el momento mágico del atardecer."
+      }
+    },
+    {
+      "heading": "Cómo calcular tus baterías según tu flujo de trabajo y carga",
+      "level": 2,
+      "paragraphs": [
+        "El número ideal de baterías depende tanto del tiempo que quieras volar como de tu capacidad de recarga entre sesiones. Si viajas en hotel con acceso a corriente cada noche, 3 baterías junto a un cargador GaN de 65 W y un hub secuencial bastan: tardan unas 2,5 a 3 horas en quedar listas mientras cenas.",
+        "En cambio, si haces un rodaje comercial de arquitectura o eventos donde grabas sin pausa durante cuatro horas seguidas, 3 baterías pueden quedarse cortas porque el hub oficial carga de una en una. En ese escenario conviene llevar 4 o 5 baterías y un inversor o estación portátil como la Jackery 300 Plus para ir recargando las gastadas en paralelo."
+      ]
+    },
+    {
+      "heading": "Límites de baterías en avión y transporte seguro",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a viajar en avión, el límite no lo pone tu mochila sino la normativa IATA de mercancías peligrosas. Todas las baterías de litio de drones deben ir obligatoriamente en el equipaje de mano (cabina), nunca facturadas en bodega.",
+        "Las baterías de drones de consumo (18 Wh en Mini 4 Pro, 62 Wh en Air 3S o 77 Wh en Mavic 3) están muy por debajo del límite estándar de 100 Wh por unidad, por lo que casi todas las aerolíneas permiten llevar entre 4 y 10 unidades sin permiso especial, siempre protegidas en bolsas ignífugas LiPo Safe Bag o con sus terminales cubiertos."
+      ],
+      "callout": {
+        "type": "warning",
+        "label": "Atención en drones FPV y estaciones",
+        "text": "Recuerda que las estaciones portátiles como la Jackery Explorer 300 Plus (288 Wh) superan el límite aéreo de 160 Wh y NO pueden subirse a aviones comerciales; están pensadas exclusivamente para viajes en coche o camper."
+      }
+    },
+    {
+      "heading": "Cómo alargar la vida útil rotando tus baterías por igual",
+      "level": 2,
+      "paragraphs": [
+        "Un fallo habitual cuando tienes 3 o 4 baterías es usar siempre las dos primeras y dejar la tercera casi intacta en el fondo de la bolsa durante meses. Esa desigualdad acelera la degradación química de la batería olvidada.",
+        "Numera tus baterías con pequeñas etiquetas adhesivas (1, 2, 3...) y rótalas en orden cíclico en cada salida. Así todas acumularán un número similar de ciclos de carga y mantendrán una resistencia interna homogénea durante años."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen práctico para equiparte sin gastar de más",
+    "paragraphs": [
+      "Si estás a punto de comprar tu primer dron, elige directamente el paquete Fly More Combo de 3 baterías. El ahorro respecto a comprar el dron básico y sumar baterías sueltas después suele cubrir el coste del hub de carga y la bolsa de transporte.",
+      "Si ya tienes un Fly More Combo y notas que te falta energía en escapadas de fin de semana, antes de comprar una cuarta y quinta batería valora adquirir una buena Power Bank USB-C PD de 65 W (20.000 mAh): pesa menos, cuesta la mitad y te sirve también para el móvil y el mando."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántas baterías incluye un pack Fly More Combo de DJI?",
+      "answer": "Prácticamente todos los paquetes Fly More Combo de DJI (Mini 4 Pro, Air 3S, Mavic 3, Avata 2 y Neo) incluyen 3 baterías inteligentes en total (una en el dron y dos adicionales) junto a un centro de carga bidireccional."
+    },
+    {
+      "question": "¿Cuánto tarda en cargar 3 baterías el centro de carga oficial?",
+      "answer": "Como los hubs de DJI cargan de forma secuencial (de una en una, empezando por la que tiene más carga), completar 3 baterías desde cero suele llevar entre 2 horas y 45 minutos y 3 horas y 30 minutos usando un cargador USB-C PD de 30 W a 65 W."
+    },
+    {
+      "question": "¿Puedo usar una Power Bank normal para cargar baterías de dron en la mochila?",
+      "answer": "Solo si tu Power Bank soporta salida USB-C Power Delivery (PD) de al menos 30 W (ideal 45–65 W). Las baterías portátiles antiguas de 5 V / 2 A cargan tan lento que apenas recuperan un 15 % por hora."
+    },
+    {
+      "question": "¿Cuántas baterías de dron puedo llevar en el equipaje de mano del avión?",
+      "answer": "La normativa IATA permite llevar baterías de litio de menos de 100 Wh en cabina sin aprobación previa (normalmente hasta un máximo razonable de uso personal, aunque algunas aerolíneas fijan un tope de 2 a 4 o hasta 10 unidades según compañía). Consulta siempre la política específica de tu aerolínea."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baterias-cargadores-hubs-drones",
+    "bateria-inteligente-dji-mini-4-pro-mini-3",
+    "centro-carga-bidireccional-dji-mini-4-pro",
+    "mejores-estaciones-energia-bolsas-lipo-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

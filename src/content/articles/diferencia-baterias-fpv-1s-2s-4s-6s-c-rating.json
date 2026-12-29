@@ -1,0 +1,258 @@
+{
+  "id": 136,
+  "slug": "diferencia-baterias-fpv-1s-2s-4s-6s-c-rating",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "drones-fpv-inmersivos",
+  "title": "Baterías FPV Explicadas (1S, 2S, 4S, 6S, LiHV y Tasa C): Guía para Principiantes",
+  "metaDescription": "Guía práctica en español sobre baterias lipo fpv 1s 2s 4s 6s significado: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "baterias lipo fpv 1s 2s 4s 6s significado",
+  "secondaryKeywords": [
+    "betafpv cetus x",
+    "zeee lipo safe bag",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre baterias lipo fpv 1s 2s 4s 6s significado para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "BetaFPV Cetus X",
+    "Zeee LiPo Safe Bag"
+  ],
+  "droneSpecBadge": {
+    "category": "Energía y Electrónica FPV",
+    "weight": "Celdas 3.7 V / 3.8 V (1S a 6S)",
+    "camera": "Aplica a Tinywhoops, Cinewhoops y Freestyle 5\"",
+    "flightTime": "3–8 min en FPV acrobático según voltaje y peso",
+    "regulationAlert": "Nunca descargues una celda LiPo por debajo de 3,3 V–3,5 V en reposo ni la almacenes cargada al 100% más de 48 horas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "wordCount": 1599,
+  "readTime": "8 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En baterías FPV, el número acompañado de la letra 'S' (1S, 2S, 4S, 6S) indica cuántas celdas de polímero de litio están conectadas en serie, multiplicando el voltaje total: desde 3,7 V nominales en 1S (micro drones indoor) hasta 22,2 V en 6S (drones freestyle de 5 pulgadas). La tasa 'C' mide la capacidad máxima de descarga instantánea sin dañar la batería, mientras que 'LiHV' identifica celdas de alto voltaje que cargan hasta 4,35 V por celda en lugar de 4,20 V.",
+  "comparisonTable": {
+    "caption": "Tabla técnica de voltajes, conectores y usos habituales en baterías LiPo FPV",
+    "headers": [
+      "Configuración",
+      "Voltaje nominal",
+      "Voltaje máx. (LiPo / LiHV)",
+      "Conector típico",
+      "Tipo de dron FPV"
+    ],
+    "rows": [
+      [
+        "1S (1 celda)",
+        "3,7 V / 3,8 V",
+        "4,20 V / 4,35 V",
+        "BT2.0 / PH2.0 / A30",
+        "Tinywhoops 65–75 mm (interiores)"
+      ],
+      [
+        "2S (2 celdas)",
+        "7,4 V / 7,6 V",
+        "8,40 V / 8,70 V",
+        "XT30 / BT2.0 doble",
+        "Whoops 85 mm y toothpick ligeros"
+      ],
+      [
+        "4S (4 celdas)",
+        "14,8 V",
+        "16,80 V",
+        "XT60 / XT30",
+        "Cinewhoops 2.5\"–3.5\" y Freestyle clásico"
+      ],
+      [
+        "6S (6 celdas)",
+        "22,2 V",
+        "25,20 V",
+        "XT60",
+        "Drones 5\" modernos, Long Range y Cinelifter"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BetaFPV Cetus X",
+      "badge": "Ejemplo Práctico 2S",
+      "bestFor": "Iniciarse en FPV con configuración 2S (dos baterías 1S en serie) muy segura y potente",
+      "category": "Kit FPV Brushless 2S",
+      "flightTime": "5 min reales por par de baterías 1S 450 mAh",
+      "cameraSpec": "Cámara C04 FPV analógica · VTX M04 25–400 mW",
+      "rangeSpec": "ELRS 2.4 GHz hasta 800 m+",
+      "weightClass": "55 g (sin baterías)",
+      "priceRange": "249 € – 289 € (Kit completo RTF)",
+      "keySpecs": [
+        "Usa dos baterías 1S LiHV con conector BT2.0 conectadas en serie (2S)",
+        "Motores brushless 1103 de 11.000 KV con potencia para exteriores",
+        "Incluye emisora LiteRadio 3 ELRS y gafas VR03"
+      ],
+      "pros": [
+        "Permite volar en casa suave o salir al parque gracias al empuje 2S",
+        "El conector BT2.0 reduce la caída de tensión (voltage sag) frente al PH2.0 antiguo",
+        "Incluye cargador y probador de voltaje en la caja"
+      ],
+      "cons": [
+        "Requiere cargar y emparejar baterías 1S de dos en dos con desgaste similar",
+        "Vuelo puramente analógico, no HD digital"
+      ],
+      "analysis": "El BetaFPV Cetus X es un ejemplo perfecto de cómo funciona la arquitectura de celdas en FPV. En lugar de usar una batería 2S con cable de balanceo aparte, su placa conecta en serie dos baterías 1S LiHV de 450 mAh mediante conectores BT2.0, logrando 7,6 V nominales (8,7 V a carga completa). Eso le da el doble de voltaje y empuje que un micro whoop 1S básico, permitiéndole defenderse frente a brisas suaves en parques manteniendo la seguridad de un chasis con protecciones.",
+      "queryES": "BetaFPV Cetus X",
+      "queryUS": "BetaFPV Cetus X"
+    },
+    {
+      "name": "Zeee LiPo Safe Bag",
+      "badge": "Seguridad Obligatoria",
+      "bestFor": "Cargar, transportar y almacenar baterías LiPo 1S–6S reduciendo el riesgo de incendio",
+      "category": "Bolsa Ignífuga LiPo",
+      "flightTime": "N/A",
+      "cameraSpec": "Fibra de vidrio ignífuga + revestimiento PVC resistente al calor",
+      "rangeSpec": "Capacidad para 8–12 packs 4S/6S o decenas de 1S",
+      "weightClass": "~240 g",
+      "priceRange": "14 € – 19 €",
+      "keySpecs": [
+        "Doble cierre con cremallera y solapa de velcro",
+        "Asa de transporte reforzada y puerto lateral para cables de carga",
+        "Resiste temperaturas extremas en caso de fuga térmica de una celda"
+      ],
+      "pros": [
+        "Imprescindible en casa y en el maletero del coche durante viajes",
+        "Aislamiento muy superior a guardar baterías sueltas en una caja de plástico",
+        "Precio mínimo frente al daño potencial de una celda perforada"
+      ],
+      "cons": [
+        "No apaga el humo denso si una LiPo entra en combustión (hay que ventilar)",
+        "No sustituye la vigilancia presencial durante la carga"
+      ],
+      "analysis": "A diferencia de las baterías inteligentes de DJI que se autodescargan solas y llevan carcasa rígida con BMS, las baterías FPV son celdas desnudas sin electrónica de protección. Un golpe en un aterrizaje o una sobrecarga pueden perforar el separador interno y provocar una reacción exotérmica violenta. Guardar y cargar tus packs dentro de una bolsa ignífuga como la Zeee LiPo Safe Bag contiene las llamas iniciales y te da margen para actuar con seguridad.",
+      "queryES": "Zeee LiPo Safe Bag",
+      "queryUS": "Zeee LiPo Safe Bag"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué significa 1S, 2S, 4S y 6S: el voltaje manda en la potencia",
+      "level": 2,
+      "paragraphs": [
+        "La 'S' viene de 'Series' (en serie). Cada celda estándar de polímero de litio (LiPo) tiene un voltaje nominal de 3,7 V, alcanza 4,20 V cuando está cargada al 100% y nunca debería bajar de 3,5 V en reposo tras volar.",
+        "Al conectar celdas en serie sumamos sus voltajes manteniendo la misma capacidad (mAh). Así, una batería 4S suma 4 x 3,7 V = 14,8 V nominales (16,8 V cargada), y una 6S suma 6 x 3,7 V = 22,2 V nominales (25,2 V cargada). A mayor voltaje, los motores necesitan menos amperios para generar la misma potencia en vatios (P = V x I), lo que se traduce en vuelos más eficientes y menos caída de tensión al dar gas a fondo."
+      ],
+      "bullets": [
+        "1S (3,7 V): ideal para volar dentro de casa con drones de menos de 40 g.",
+        "2S–3S (7,4–11,1 V): micro drones exteriores de 2 a 3 pulgadas.",
+        "4S (14,8 V): estándar clásico para cinewhoops y drones de 3 a 5 pulgadas.",
+        "6S (22,2 V): estándar actual en drones freestyle de 5\" y largo alcance por su entrega lineal."
+      ]
+    },
+    {
+      "heading": "La tasa C (C-Rating): cuánta corriente puedes pedir sin hinchar la batería",
+      "level": 2,
+      "paragraphs": [
+        "En la etiqueta de cualquier batería FPV verás un número como '1300mAh 100C'. La capacidad (1300 mAh = 1,3 Ah) indica cuánta energía cabe en el tanque, mientras que la tasa C indica a qué velocidad puedes vaciar ese tanque de forma segura.",
+        "Matemáticamente, la corriente máxima teórica se calcula multiplicando la capacidad en amperios-hora por la tasa C: 1,3 Ah x 100C = 130 Amperios continuos. Aunque muchos fabricantes inflan las cifras de C en la etiqueta, elegir baterías de 75C a 120C de marcas fiables evita el temido 'voltage sag' (caída brusca de voltaje en el OSD al hacer un golpe de gas) y previene que la batería acabe hinchada y caliente."
+      ],
+      "callout": {
+        "type": "info",
+        "label": "No confundas tasa C de descarga con tasa C de carga",
+        "text": "Que una batería sea de 100C para descargar en vuelo NO significa que puedas cargarla a 100C. La regla segura universal es cargar siempre a 1C (por ejemplo, una batería de 1300 mAh se carga a 1,3 A)."
+      }
+    },
+    {
+      "heading": "LiPo estándar (4,20 V) vs LiHV (4,35 V): ventajas y desgaste",
+      "level": 2,
+      "paragraphs": [
+        "Las baterías LiHV (Lithium High Voltage) son muy populares en formato 1S y 2S para tinywhoops porque permiten cargarse hasta 4,35 V por celda en lugar de los 4,20 V tradicionales. Ese 0,15 V extra por celda aporta más empuje en los primeros segundos de vuelo y unos 30–45 segundos adicionales de autonomía.",
+        "Su contrapartida es la longevidad: las celdas LiHV suelen degradarse un poco más rápido si se dejan cargadas a 4,35 V varios días. Si buscas máxima vida útil en packs 4S o 6S grandes, las LiPo estándar de 4,20 V siguen siendo las más consistentes."
+      ]
+    },
+    {
+      "heading": "Cómo leer el voltaje en las gafas FPV y evitar dañar las celdas",
+      "level": 2,
+      "paragraphs": [
+        "En tus gafas FPV verás dos lecturas posibles en el OSD: el voltaje total de la batería o el voltaje medio por celda (muy recomendable configurarlo por celda en Betaflight). Bajo carga intensa (acelerando fuerte), es normal que el voltaje caiga momentáneamente hasta 3,3 V–3,4 V por celda.",
+        "El momento de aterrizar llega cuando el voltaje medio por celda en vuelo crucero suave se sitúa entre 3,5 V y 3,55 V. Al aterrizar y quitar carga, la batería rebotará sola hasta unos 3,7 V–3,75 V en reposo, dejándola sana para cientos de ciclos."
+      ],
+      "table": {
+        "caption": "Valores de referencia por celda LiPo estándar (4,20 V) para cuidar tus baterías",
+        "headers": [
+          "Voltaje por celda",
+          "Estado de la batería",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "4,20 V",
+            "100% cargada (LiPo estándar)",
+            "Lista para volar hoy (no guardar así >48 h)"
+          ],
+          [
+            "3,80 V – 3,85 V",
+            "Voltaje de almacenamiento (Storage)",
+            "Punto ideal para guardar semanas sin degradar"
+          ],
+          [
+            "3,50 V (en vuelo suave)",
+            "Momento de aterrizar",
+            "Volver y aterrizar de inmediato"
+          ],
+          [
+            "< 3,00 V en reposo",
+            "Sobredescarga crítica",
+            "Daño químico probable; vigilar temperatura al cargar"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Reglas de oro de carga y almacenamiento (Storage a 3,8 V)",
+      "level": 2,
+      "paragraphs": [
+        "Dejar una batería LiPo cargada al 100% (4,20 V/celda) durante una semana entera provoca oxidación interna, aumenta la resistencia interna (IR) y hace que la batería pierda nervio y se hinche. Si planeas no volar en los próximos dos días, usa la función 'Storage' de tu cargador inteligente para llevar todas las celdas a 3,80 V–3,85 V.",
+        "Nunca conectes una batería de 6S en un dron diseñado exclusivamente para motores y controladora 4S a menos que verifiques que los componentes soportan 25,2 V; quemarías los ESC o el transmisor de vídeo en un segundo."
+      ],
+      "callout": {
+        "type": "warning",
+        "label": "Cuidado con las baterías golpeadas",
+        "text": "Si tras un choque fuerte una batería LiPo presenta olor dulce químico, está abollada en una esquina o se calienta sin estar conectada, llévala al exterior sobre cemento y descárgala de forma controlada antes de desecharla en un punto limpio."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tus primeras baterías FPV sin equivocarte",
+    "paragraphs": [
+      "Antes de comprar baterías en Amazon o tiendas FPV, comprueba tres datos en la ficha técnica de tu dron: número de celdas admitido (por ejemplo 4S o 6S), tipo de conector (BT2.0, XT30 o XT60) y peso recomendado en gramos.",
+      "Es mucho mejor tener cuatro baterías de calidad con resistencia interna baja y un buen cargador con modo Storage que ocho baterías baratas hinchadas en dos meses."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar una batería 6S en un dron FPV 4S?",
+      "answer": "No sin comprobar antes las especificaciones de la controladora de vuelo, los ESC y los KV de los motores. Conectar 6S (25,2 V) a electrónica limitada a 4S (16,8 V) quemará los reguladores instantáneamente."
+    },
+    {
+      "question": "¿Qué pasa si uso una batería 4S en un dron preparado para 6S?",
+      "answer": "La electrónica no se quemará porque recibe menos voltaje, pero el dron tendrá mucha menos potencia y empuje, volando lento y pesado salvo que cambies hélices o limites el gas."
+    },
+    {
+      "question": "¿Cuánto dura la vida útil de una batería LiPo FPV?",
+      "answer": "Si respetas no bajar de 3,5 V por celda, cargas a 1C y las guardas en modo Storage a 3,8 V cuando no vuelas, una buena batería dura entre 80 y 150 ciclos manteniendo buen rendimiento."
+    },
+    {
+      "question": "¿Para qué sirve el cable blanco pequeño con varios hilos de las baterías 2S–6S?",
+      "answer": "Es el cable de balanceo (JST-XH). Permite que el cargador mida el voltaje individual de cada celda y las equilibre para que todas terminen exactamente a 4,20 V."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-avata-2-analisis-opiniones",
+    "mejores-drones-fpv-listos-para-volar",
+    "mejores-drones-betafpv",
+    "mejores-gafas-mandos-fpv-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

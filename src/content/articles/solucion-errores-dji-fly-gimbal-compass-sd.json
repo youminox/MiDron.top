@@ -1,0 +1,210 @@
+{
+  "id": 76,
+  "slug": "solucion-errores-dji-fly-gimbal-compass-sd",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "helices-repuestos-seguridad",
+  "title": "Solución a los Errores Más Buscados de DJI Fly: Gimbal Overloaded, Compass y SD Slow",
+  "metaDescription": "Guía práctica en español sobre errores dji fly soluciones gimbal compass: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "errores dji fly soluciones gimbal compass",
+  "secondaryKeywords": [
+    "sandisk extreme microsdxc",
+    "hélices originales dji",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre errores dji fly soluciones gimbal compass para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "SanDisk Extreme microSDXC",
+    "Hélices Originales DJI"
+  ],
+  "droneSpecBadge": {
+    "category": "Diagnóstico y Mantenimiento DJI Fly",
+    "weight": "Códigos frecuentes: Gimbal, Compass, IMU, SD Slow",
+    "camera": "Compatible con DJI Mini, Air, Mavic y Avata",
+    "flightTime": "Resolución en campo en menos de 3 minutos",
+    "regulationAlert": "Nunca despegues con error de brújula o IMU activo: el dron puede entrar en modo ATTI y derivar sin control."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "wordCount": 980,
+  "readTime": "5 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los tres avisos más comunes en la app DJI Fly —Gimbal Motor Overloaded, Compass Interference y SD Card Slow— tienen solución inmediata sin pasar por servicio técnico en la mayoría de casos. Revisa que no hayas dejado puesto el protector de cámara ni haya arena en el eje del gimbal, aléjate al menos 5 metros de hormigón armado o coches para recalibrar la brújula, y formatea desde el propio dron una tarjeta microSD certificada U3/V30.",
+  "comparisonTable": {
+    "caption": "Guía de diagnóstico rápido para los avisos críticos de DJI Fly",
+    "headers": [
+      "Mensaje de Error",
+      "Causa Más Habitual",
+      "Acción Correctiva Inmediata",
+      "¿Es Seguro Despegar?"
+    ],
+    "rows": [
+      [
+        "Gimbal Motor Overloaded (40002)",
+        "Protector puesto, hierba atrapada o golpe en eje",
+        "Retirar protector, limpiar eje con aire y recalibrar gimbal",
+        "No (puede dañar el motor)"
+      ],
+      [
+        "Compass Redundancy / Interference",
+        "Despegue sobre hierro, ferralla, tapas de alcantarilla o coche",
+        "Mover el dron 5–10 m y recalibrar brújula lejos de metales",
+        "No (riesgo de flyaway)"
+      ],
+      [
+        "SD Card Slow / Write Speed Low",
+        "Tarjeta U1/Clase 10 lenta o sistema de archivos fragmentado",
+        "Formatear desde DJI Fly o cambiar a tarjeta V30/A2",
+        "Sí, pero cortará el vídeo 4K"
+      ],
+      [
+        "Motor Speed Error / Esc",
+        "Hélice deformada, tornillo suelto o motor bloqueado",
+        "Sustituir el par de hélices con tornillos nuevos",
+        "No (riesgo de caída en vuelo)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SanDisk Extreme microSDXC",
+      "badge": "Cura Definitiva para SD Card Slow",
+      "bestFor": "Grabar vídeo 4K/60fps o 4K/100fps a 100–150 Mbps sin cortes ni avisos de escritura lenta",
+      "category": "Almacenamiento V30 A2",
+      "flightTime": "Escritura sostenida de hasta 90–130 MB/s",
+      "cameraSpec": "Certificación UHS-I U3, V30 y A2",
+      "rangeSpec": "Capacidades ideales: 64 GB, 128 GB y 256 GB",
+      "weightClass": "0,5 g",
+      "priceRange": "18 € / 18 $ (128 GB)",
+      "keySpecs": [
+        "Velocidad de escritura sostenida superior a 30 MB/s garantizada por sello V30",
+        "Resistente a temperaturas extremas (-25 °C a 85 °C) y golpes",
+        "Compatibilidad verificada en toda la gama DJI Mini, Air 3/3S y Avata 2"
+      ],
+      "pros": [
+        "Elimina el aviso 'SD Card Slow' y los archivos de vídeo corruptos al aterrizar",
+        "Descarga rápida de clips 4K al ordenador mediante lector USB 3.0"
+      ],
+      "cons": [
+        "Conviene comprarla vendida directamente por Amazon para evitar falsificaciones"
+      ],
+      "analysis": "El 95% de los avisos 'SD Card Slow' o detenciones repentinas de grabación en DJI Fly ocurren por usar tarjetas microSD genéricas U1 que prometen buena velocidad de lectura pero caen por debajo de 15 MB/s en escritura continua. La SanDisk Extreme V30 A2 de 128 GB sostiene sin esfuerzo los 100–150 Mbps de los drones actuales.",
+      "queryES": "SanDisk Extreme microSD 128GB V30",
+      "queryUS": "SanDisk Extreme microSDXC 128GB V30"
+    },
+    {
+      "name": "Hélices Originales DJI",
+      "badge": "Solución a Errores de Motor y Vibración",
+      "bestFor": "Resolver avisos de 'Motor Speed Error' o 'Aircraft Vibrating' tras un toque leve",
+      "category": "Repuestos Originales",
+      "flightTime": "Equilibrado exacto de fábrica",
+      "cameraSpec": "Incluye tornillos nuevos con fijador azul",
+      "rangeSpec": "Modelos específicos por serie (Mini, Air, Avata)",
+      "weightClass": "Juego de repuesto",
+      "priceRange": "15 € / 15 $",
+      "keySpecs": [
+        "Material y perfil aerodinámico calibrado para los ESC del dron",
+        "Tornillos de acero con pasta fijadora para evitar que se aflojen por vibración"
+      ],
+      "pros": [
+        "Previene descompensaciones de empuje que disparan alertas de motor",
+        "Mantiene el nivel acústico original del dron"
+      ],
+      "cons": [
+        "No reutilices tornillos viejos pasados de rosca al cambiarlas"
+      ],
+      "analysis": "Cuando DJI Fly lanza una advertencia de velocidad de motor o potencia insuficiente al despegar, suele haber una pala ligeramente doblada o un tornillo flojo tras un aterrizaje en hierba. Instalar un juego de hélices originales DJI restaura la simetría de empuje al instante.",
+      "queryES": "Helices originales DJI",
+      "queryUS": "DJI Original Propellers"
+    }
+  ],
+  "sections": [
+    {
+      "id": "error-gimbal-motor-overloaded",
+      "heading": "Error 'Gimbal Motor Overloaded' (Código 40002): Causas y Arreglo",
+      "level": 2,
+      "paragraphs": [
+        "El aviso de sobrecarga en el motor del estabilizador aparece cuando uno de los tres motores sin escobillas del gimbal encuentra resistencia física al intentar centrar la cámara durante el encendido. El motivo más frecuente y sencillo es encender el dron habiendo olvidado retirar el protector plástico transparente.",
+        "Si el protector ya está quitado, apaga el dron y mueve suavemente la cámara con el dedo en los tres ejes (cabeceo, alabeo y guiñada) para notar si hay algún grano de arena, polvo o fibra de hierba atrapada. Sopla con aire a presión suave (nunca aire comprimido muy fuerte de taller que pueda dañar los rodamientos), comprueba que las gomas amortiguadoras estén en su sitio y ejecuta una 'Calibración automática del gimbal' en el menú Seguridad de DJI Fly."
+      ],
+      "bullets": [
+        "Nunca fuerces el gimbal girándolo más allá de sus topes mecánicos.",
+        "Si el error persiste tras una caída y ves el cable plano coaxial rasgado, requiere reemplazo en soporte técnico."
+      ]
+    },
+    {
+      "id": "error-compass-interference-y-calibracion",
+      "heading": "Error 'Compass Interference' y Cómo Calibrar la Brújula Bien",
+      "level": 2,
+      "paragraphs": [
+        "El magnetómetro (brújula) del dron es extremadamente sensible a los campos magnéticos locales. Si intentas despegar desde el capó de un coche, sobre un puente metálico, cerca de vías de tren o encima de una losa de hormigón con malla de acero en su interior, DJI Fly mostrará 'Magnetic Interference' o 'Compass Redundancy Switch'.",
+        "La solución en el 90% de los casos no es calibrar en el mismo sitio, sino levantar el dron en la mano y caminar 5 o 10 metros hacia una zona de tierra o césped despejada. Si la alerta desaparece sola, ya puedes despegar; si persiste, entra en Ajustes > Seguridad > Brújula > Calibrar, quítate relojes metálicos o el móvil del bolsillo y realiza los dos giros de 360 grados (horizontal y con la nariz hacia abajo)."
+      ],
+      "callout": {
+        "type": "warning",
+        "label": "Regla de oro de la brújula",
+        "text": "Jamás calibres la brújula dentro de casa ni sobre hormigón armado: estarás enseñando al dron una lectura magnética distorsionada que puede provocar vuelos erráticos (toilet bowling) al alejarse."
+      }
+    },
+    {
+      "id": "error-sd-card-slow-y-formateo",
+      "heading": "Error 'SD Card Slow' y Fallos de Escritura en Vídeo 4K",
+      "level": 2,
+      "paragraphs": [
+        "Este mensaje indica que el flujo de datos del vídeo (entre 100 y 150 Mbps en 4K) supera la velocidad sostenida que la tarjeta microSD está logrando escribir en ese momento. Puede ocurrir por usar una tarjeta antigua Clase 10/U1 o porque la tarjeta lleva meses borrando archivos sueltos desde el ordenador sin formatearse.",
+        "Antes de comprar otra tarjeta, realiza un formateo completo desde el propio menú de DJI Fly (Ajustes > Cámara > Almacenamiento > Formatear), ya que el dron crea el sistema de archivos exFAT con el tamaño de clúster óptimo. Si el aviso vuelve a salir a los pocos segundos de grabar, necesitas una tarjeta certificada V30."
+      ]
+    },
+    {
+      "id": "error-imu-calibration-required",
+      "heading": "Cuándo Calibrar la IMU y Cómo Hacerlo en Superficie Nivelada",
+      "level": 2,
+      "paragraphs": [
+        "La Unidad de Medición Inercial (IMU) combina acelerómetros y giroscopios para mantener el dron nivelado. DJI Fly solo pide calibrar la IMU tras una actualización importante de firmware, un golpe fuerte o un cambio brusco de temperatura ambiental.",
+        "Para calibrarla correctamente, apoya el dron sobre una mesa perfectamente horizontal en un lugar sin vibraciones, quita las hélices si es posible y sigue paso a paso las 5 o 6 orientaciones que muestra la pantalla de la app sin mover el dron mientras la barra de progreso avanza."
+      ]
+    },
+    {
+      "id": "error-bateria-comunicacion-y-firmware",
+      "heading": "Alertas de 'Inconsistent Firmware' y 'Battery Signal Error'",
+      "level": 2,
+      "paragraphs": [
+        "Si compras una batería adicional nueva y al insertarla DJI Fly muestra 'Inconsistent Firmware Found', basta con deslizar el aviso para actualizar el chip BMS de esa batería en unos dos minutos usando la propia app. Por otro lado, si aparece 'Battery Signal Error', apaga el dron, sopla los pines dorados de contacto tanto de la batería como de la bahía y vuelve a encajarla hasta escuchar el clic firme."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Kit Básico de Prevención de Errores en Campo",
+    "paragraphs": [
+      "Llevar una pista de aterrizaje (landing pad) plegable evita el 80% de los errores de gimbal por arena y de brújula por ferralla oculta en el suelo, mientras que tener una segunda tarjeta microSD V30 formateada en la funda te salva cualquier rodaje."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Con qué frecuencia debo calibrar la brújula de mi dron DJI?",
+      "answer": "Solo cuando la app lo solicite explícitamente o cuando viajes cientos de kilómetros a una nueva región geográfica. Calibrarla en cada vuelo innecesariamente no aporta beneficios y aumenta el riesgo de hacerlo cerca de interferencias."
+    },
+    {
+      "question": "¿Puedo volar si DJI Fly marca 'Weak GPS Signal'?",
+      "answer": "Sí puedes, pero el dron entrará en modo ATTI (sin freno automático por posición) y será arrastrado por el viento. Si estás en exteriores, espera 30–60 segundos en el suelo hasta que supere los 10–12 satélites antes de despegar."
+    },
+    {
+      "question": "¿Qué hago si el gimbal queda torcido después de un pequeño golpe?",
+      "answer": "Entra en Ajustes > Control > Gimbal > Calibración automática y, si sigue ligeramente inclinado unos grados, usa la opción 'Ajuste manual del gimbal' para nivelar el horizonte con precisión de 0,1 grados."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-imprescindibles-dron",
+    "accesorios-sunnylife-startrc-drones",
+    "mando-dji-rc-2-vs-dji-rc-n2",
+    "mejores-helices-landing-pad-protectores-dron",
+    "mejores-baterias-cargadores-hubs-drones"
+  ]
+}

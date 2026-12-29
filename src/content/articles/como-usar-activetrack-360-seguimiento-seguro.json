@@ -1,0 +1,223 @@
+{
+  "id": 174,
+  "slug": "como-usar-activetrack-360-seguimiento-seguro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "drones-principiantes-iniciacion",
+  "title": "Cómo Configurar ActiveTrack 360° para Seguimiento Fluido sin Chocar con Ramas",
+  "metaDescription": "Guía práctica en español sobre como usar activetrack seguimiento dron: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "como usar activetrack seguimiento dron",
+  "secondaryKeywords": [
+    "dji mini 4 pro",
+    "dji flip",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre como usar activetrack seguimiento dron para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Mini 4 Pro",
+    "DJI Flip"
+  ],
+  "droneSpecBadge": {
+    "category": "Seguimiento Autónomo IA",
+    "weight": "Modos: Trace, Parallel, ActiveTrack 360°",
+    "camera": "Sensores omnidireccionales recomendados",
+    "flightTime": "Velocidad máx. seguimiento: ~40–50 km/h",
+    "regulationAlert": "Los sensores de visión no detectan ramas secas finas ni cables eléctricos; supervisa siempre la ruta."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "wordCount": 1355,
+  "readTime": "7 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para usar ActiveTrack 360° de forma segura sin chocar contra ramas, configura la altura mínima de seguimiento por encima de las copas de los árboles cercanos, activa el modo de evasión de obstáculos 'Esquivar' (Bypass) en lugar de 'Frenar' si vuelas en senderos claros, y recuerda que los sensores de visión no ven cables ni ramas finas sin hojas. Mantén siempre el mando accesible para pulsar Pausa al instante.",
+  "comparisonTable": {
+    "caption": "Diferencias entre los modos de seguimiento inteligente FocusTrack / ActiveTrack",
+    "headers": [
+      "Modo de seguimiento",
+      "Comportamiento del dron",
+      "Riesgo frente a obstáculos",
+      "Mejor escenario de uso"
+    ],
+    "rows": [
+      [
+        "ActiveTrack 360° (Rueda)",
+        "Permite mover el dron en 360° alrededor del sujeto mientras avanza",
+        "Medio-Alto en bosque (cambia de ángulo rápido)",
+        "Deportes, ciclismo o coches en pistas despejadas"
+      ],
+      [
+        "Trace (Seguimiento trasero/frontal)",
+        "Sigue detrás o delante del sujeto a distancia fija",
+        "Moderado (ruta más predecible)",
+        "Senderos anchos, esquí, kayak o running"
+      ],
+      [
+        "Parallel (Paralelo)",
+        "Vuela al lado del sujeto manteniendo el encuadre lateral",
+        "Alto (vuela de lado; exige sensores laterales)",
+        "Playas, carreteras abiertas y praderas"
+      ],
+      [
+        "Spotlight",
+        "El dron flota o lo manejas tú, y la cámara gira sola para enfocar",
+        "Bajo (tú controlas la trayectoria del dron)",
+        "Bosques cerrados donde el vuelo autónomo es arriesgado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "Referencia ActiveTrack 360°",
+      "bestFor": "Deportistas y creadores que necesitan seguimiento automático en 360° con sensores omnidireccionales",
+      "category": "Dron Ultraligero Sub-250 g (C0)",
+      "flightTime": "34 min nominales",
+      "cameraSpec": "4K/60fps HDR con encuadre vertical u horizontal",
+      "rangeSpec": "Rueda táctil ActiveTrack 360° en DJI Fly",
+      "weightClass": "249 g",
+      "priceRange": "799 – 999 € / $",
+      "keySpecs": [
+        "Sensores de visión omnidireccionales gran angular + sensor inferior",
+        "Interfaz ActiveTrack 360° para variar ángulo y distancia en tiempo real",
+        "Sistema APAS 5.0 que rodea troncos y obstáculos con fluidez",
+        "Seguimiento fiable de personas, bicicletas y vehículos hasta ~43 km/h"
+      ],
+      "pros": [
+        "Es el dron más pequeño con detección omnidireccional completa real",
+        "La rueda táctil permite pasar de seguimiento trasero a lateral con un dedo",
+        "Retoma el seguimiento si el sujeto pasa brevemente tras un árbol"
+      ],
+      "cons": [
+        "No detecta ramas secas muy finas ni cables a contraluz",
+        "Con poca luz nocturna los sensores de visión reducen su eficacia"
+      ],
+      "analysis": "El DJI Mini 4 Pro estrenó la interfaz ActiveTrack 360°, permitiendo dibujar en una rueda en pantalla la posición exacta desde la que quieres que te siga el dron mientras caminas o pedaleas. Gracias a sus sensores omnidireccionales y al algoritmo APAS 5.0, esquiva árboles grandes y señales de tráfico de forma muy natural, aunque nunca debe usarse sin supervisión en bosques cerrados.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    },
+    {
+      "name": "DJI Flip",
+      "badge": "Seguimiento sin Mando",
+      "bestFor": "Vlogging, senderismo y grabaciones rápidas cerca del cuerpo con protectores integrados",
+      "category": "Dron Plegable con Jaulas Integradas (C0)",
+      "flightTime": "31 min nominales",
+      "cameraSpec": "Sensor 1/1.3\" 4K/60fps HDR",
+      "rangeSpec": "Seguimiento por IA activable desde el propio dron",
+      "weightClass": "249 g",
+      "priceRange": "439 € / 439 $",
+      "keySpecs": [
+        "Protectores de hélices integrados de fibra de carbono",
+        "Seguimiento de sujeto por IA sin necesidad de llevar el mando en la mano",
+        "Sensor infrarrojo 3D frontal para frenado automático",
+        "Despegue y aterrizaje directo en la palma de la mano"
+      ],
+      "pros": [
+        "Mucho más seguro si roza una rama ligera gracias a los protectores de serie",
+        "Comodísimo para ciclistas o senderistas que no quieren mirar una pantalla",
+        "Calidad de vídeo 4K/60fps excelente en menos de 249 g"
+      ],
+      "cons": [
+        "No tiene sensores laterales ni traseros completos como el Mini 4 Pro",
+        "Diseñado para seguimiento cercano a velocidad moderada"
+      ],
+      "analysis": "El DJI Flip simplifica el seguimiento al máximo: pulsas el botón lateral, despega de tu mano y te sigue por el sendero sin que tengas que sujetar ningún mando. Sus protectores de hélices integrados perdonan pequeños roces con arbustos que derribarían a un dron convencional.",
+      "queryES": "DJI Flip Dron",
+      "queryUS": "DJI Flip Drone"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo Activar ActiveTrack 360° Paso a Paso",
+      "level": 2,
+      "paragraphs": [
+        "Despega el dron en una zona despejada a unos 3–5 metros de altura y encuadra al sujeto (tú mismo, un ciclista o un coche). En la pantalla de DJI Fly, dibuja un recuadro con el dedo alrededor del objetivo o pulsa el icono verde '+' si el reconocimiento por IA ya lo ha detectado.",
+        "Aparecerá el menú FocusTrack abajo: selecciona ActiveTrack 360°. Verás una rueda concéntrica alrededor de un punto central; desliza el punto azul por el anillo interior (cerca) o exterior (lejos) para decidir si el dron te sigue por detrás, por delante o en ángulo lateral mientras avanzas."
+      ]
+    },
+    {
+      "heading": "Configuración Clave en Seguridad: Frenar vs Esquivar (APAS)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de iniciar un seguimiento en movimiento, entra en Ajustes > Seguridad > Acción ante obstáculos. Si seleccionas 'Frenar', el dron se detendrá en seco ante el primer tronco y perderá el plano; si seleccionas 'Esquivar' (Bypass en modo Normal o Nifty), rodeará el obstáculo suavemente y volverá a colocarse en trayectoria.",
+        "Ten en cuenta una regla fundamental: en modo 'Nifty' (Ágil), el dron pasa más cerca de los obstáculos para priorizar la estética del vídeo, aumentando el riesgo en zonas con ramas salientes. Para bosques o parques, deja el modo Bypass en estándar."
+      ],
+      "bullets": [
+        "Activa 'Mostrar mapa de radar' para ver en pantalla qué sensores detectan cercanía.",
+        "Usa ropa que contraste con el fondo (por ejemplo, chaqueta clara sobre bosque oscuro) para que la IA no pierda el objetivo."
+      ]
+    },
+    {
+      "heading": "Por Qué los Sensores Fallan con Ramas Finas y Cables",
+      "level": 2,
+      "paragraphs": [
+        "Los drones como el Mini 4 Pro o Mavic 3 utilizan cámaras estereoscópicas de visión para medir la profundidad, no un radar militar. Estas cámaras necesitan contraste y grosor suficiente para distinguir un objeto sólido del cielo o del fondo.",
+        "Por debajo de 1–2 centímetros de grosor —como cables eléctricos, antenas, cuerdas o ramas secas sin hojas en invierno—, los sensores ópticos son prácticamente ciegos. Por eso, volar en ActiveTrack por debajo de la altura de las copas en invierno es la receta más rápida para un choque."
+      ],
+      "callout": {
+        "type": "warning",
+        "label": "Altura Mínima Segura",
+        "text": "Si el camino tiene árboles a los lados, sube el ángulo de seguimiento de ActiveTrack por encima de las copas (a 12–15 metros de altura) en lugar de volar a la altura de los ojos."
+      }
+    },
+    {
+      "heading": "Spotlight: La Alternativa Segura en Bosques Cerrados",
+      "level": 2,
+      "paragraphs": [
+        "Cuando necesites grabar en un bosque frondoso o bajo arboleda cerrada, desactiva ActiveTrack y selecciona el modo Spotlight. En Spotlight, la inteligencia artificial se encarga únicamente de girar el dron y el gimbal para mantenerte centrado en el plano, pero eres tú quien pilota manualmente la trayectoria con los sticks.",
+        "De este modo obtienes un encuadre fluido idéntico al seguimiento automático, pero con el 100% del control para esquivar ramas bajas."
+      ],
+      "callout": {
+        "type": "tip",
+        "label": "Control con Mando en Bici",
+        "text": "Si vas en bicicleta o moto usando ActiveTrack 360°, nunca sueltes el manillar para mirar la pantalla; lleva el mando en un soporte fijo o usa un dron con seguimiento autónomo sin pantalla como el DJI Flip."
+      }
+    },
+    {
+      "heading": "Límites Legales del Seguimiento Autónomo (Follow Me)",
+      "level": 2,
+      "paragraphs": [
+        "Tanto en España (AESA) como en Latinoamérica, el modo 'Sígame' (Follow Me) está permitido en categoría abierta siempre que el dron vuele a un máximo de 50 metros de distancia del piloto (según norma europea para modos Follow Me) y mantengas la capacidad de retomar el control de inmediato.",
+        "Evita usar ActiveTrack en carreteras abiertas al tráfico con otros vehículos cerca o en parques concurridos donde un desvío de evasión pueda acercar el dron a terceras personas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen Rápido para Configurar ActiveTrack sin Sustos",
+    "paragraphs": [
+      "Haz una primera prueba caminando despacio en un descampado amplio antes de lanzarte en bicicleta o coche. Comprueba la respuesta del botón Pausa en el mando para detener el seguimiento al instante.",
+      "Si tu prioridad es grabarte practicando deporte en solitario por senderos con vegetación baja, valora drones con protectores integrados como el DJI Flip o drones con sensores omnidireccionales completos como el Mini 4 Pro."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El DJI Mini 4K tiene ActiveTrack 360°?",
+      "answer": "No. El DJI Mini 4K y el Mini 2 SE solo incluyen QuickShots (Dronie, Cohete, Órbita, Hélice y Boomerang), pero no tienen seguimiento activo de sujetos en movimiento porque carecen de sensores de obstáculos."
+    },
+    {
+      "question": "¿A qué velocidad máxima puede seguirme el DJI Mini 4 Pro en ActiveTrack?",
+      "answer": "En condiciones sin viento fuerte ni obstáculos densos, el DJI Mini 4 Pro mantiene el seguimiento hasta unos 40–45 km/h aproximadamente (suficiente para correr, esquiar o ir en bicicleta)."
+    },
+    {
+      "question": "¿Qué pasa si el dron me pierde detrás de un árbol en ActiveTrack?",
+      "answer": "La IA estima tu dirección y velocidad durante unos 2 o 3 segundos para reengancharte al salir por el otro lado del árbol. Si no vuelve a verte, el dron se detiene en vuelo estacionario esperando tus órdenes."
+    },
+    {
+      "question": "¿Funciona ActiveTrack 360° de noche?",
+      "answer": "No de forma segura. En ausencia de luz solar, las cámaras de visión de la mayoría de drones se desactivan y ActiveTrack queda deshabilitado por seguridad (salvo modelos con LiDAR como el Air 3S en condiciones concretas)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-drones-baratos-buenos-amazon",
+    "mejores-drones-para-principiantes",
+    "mejores-drones-deerc-snaptain-syma",
+    "mejores-drones-holy-stone",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

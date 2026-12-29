@@ -1,0 +1,334 @@
+{
+  "id": 305,
+  "slug": "mejores-drones-dji-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "drones-camara-ultraligeros",
+  "title": "Mejores Drones DJI: Comparativa de Toda la Gama Actual y Cuál Elegir",
+  "metaDescription": "Guía de mejores drones dji comparativa: comparamos DJI Mini 4 Pro y DJI Mini 4K y los mejores modelos reales en Amazon España y USA/Latam con pros, contras y precios.",
+  "primaryKeyword": "mejores drones dji comparativa",
+  "secondaryKeywords": [
+    "dji mini 4 pro",
+    "dji mini 4k",
+    "dji flip",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) centrada en mejores drones dji comparativa con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "DJI Mini 4 Pro",
+    "DJI Mini 4K",
+    "DJI Flip",
+    "DJI Neo",
+    "DJI Air 3S",
+    "DJI Mavic 3 Pro",
+    "DJI Avata 2"
+  ],
+  "droneSpecBadge": {
+    "category": "Catálogo Oficial DJI",
+    "weight": "135 g (Neo) a 958 g (Mavic 3 Pro)",
+    "camera": "4K/30fps hasta 5.1K/50fps Apple ProRes",
+    "flightTime": "18 min (Neo) a 45 min (Air 3S)",
+    "regulationAlert": "Modelos < 250 g (C0) vuelan sin examen A1/A3 en Europa; gamas Air, Mavic y Avata (C1/C2) sí exigen licencia."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "wordCount": 2181,
+  "readTime": "11 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro de la gama actual de DJI en Amazon, el DJI Mini 4 Pro es el mejor dron equilibrado para la mayoría de usuarios (249 g, sensores 360° y 4K/60fps vertical). Si buscas gastar lo mínimo con calidad real, elige el DJI Mini 4K (299 €); para vlogs sin mando destaca el DJI Flip; para fotografía profesional con doble cámara, el DJI Air 3S; para cine, el Mavic 3 Pro; y para inmersión FPV, el DJI Avata 2.",
+  "comparisonTable": {
+    "caption": "Comparativa completa de la gama actual de drones DJI disponibles en Amazon",
+    "headers": [
+      "Modelo DJI",
+      "Peso / Clase",
+      "Sensor y Vídeo Máx.",
+      "Sensores Obstáculos",
+      "Autonomía",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "DJI Neo",
+        "135 g (C0)",
+        "1/2\" · 4K/30fps",
+        "No (jaula integral)",
+        "18 min",
+        "199 € – 349 €"
+      ],
+      [
+        "DJI Mini 4K",
+        "246 g (C0)",
+        "1/2.3\" · 4K/30fps",
+        "Solo inferior",
+        "31 min",
+        "299 € – 439 €"
+      ],
+      [
+        "DJI Flip",
+        "249 g (C0)",
+        "1/1.3\" · 4K/60fps HDR",
+        "Frontal + protectores",
+        "31 min",
+        "439 € – 639 €"
+      ],
+      [
+        "DJI Mini 4 Pro",
+        "249 g (C0)",
+        "1/1.3\" · 4K/60fps + vertical",
+        "Omnidireccional 360°",
+        "34 min",
+        "759 € – 999 €"
+      ],
+      [
+        "DJI Avata 2",
+        "377 g (C1)",
+        "1/1.3\" · 4K/60fps 155° FPV",
+        "Trasero e inferior",
+        "23 min",
+        "999 € – 1.199 €"
+      ],
+      [
+        "DJI Air 3S",
+        "724 g (C1)",
+        "1\" + Tele 70mm · 4K/120fps",
+        "LiDAR + Visión 360°",
+        "45 min",
+        "1.099 € – 1.599 €"
+      ],
+      [
+        "DJI Mavic 3 Pro",
+        "958 g (C2)",
+        "4/3\" Hasselblad + 2 Teles · 5.1K",
+        "Omnidireccional 360°",
+        "43 min",
+        "2.099 € – 2.799 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "Mejor Dron Global",
+      "bestFor": "Viajeros, creadores de contenido y aficionados avanzados que quieren todas las funciones Pro en menos de 250 g",
+      "category": "Ultraligero Avanzado C0",
+      "flightTime": "34 min por batería",
+      "cameraSpec": "CMOS 1/1.3\" 48 MP, 4K/60fps HDR, D-Log M 10 bits, vertical 90°",
+      "rangeSpec": "Transmisión O4 hasta 20 km (FCC) / 10 km (CE)",
+      "weightClass": "249 g",
+      "priceRange": "759 € – 999 €",
+      "keySpecs": [
+        "Detección omnidireccional de obstáculos en 360° con ActiveTrack 360°",
+        "Rotación física del gimbal para vídeo vertical 4K real sin recortes",
+        "Modo Waypoints para programar rutas aéreas repetitivas",
+        "Peso de 249 g con certificación C0 (vuelo sin examen en UE)"
+      ],
+      "pros": [
+        "El dron más completo que existe por debajo de 250 gramos",
+        "Calidad de vídeo de 10 bits y excelente rendimiento nocturno f/1.7",
+        "Fácil de transportar y permitido en casi cualquier destino de viaje"
+      ],
+      "cons": [
+        "Precio elevado para principiantes ocasionales",
+        "Menor resistencia al viento fuerte que la serie Air 3S"
+      ],
+      "analysis": "El DJI Mini 4 Pro ocupa el centro neurálgico del catálogo de DJI porque resuelve el 90% de las necesidades de cualquier piloto sin superar la barrera legal de los 250 gramos. Integra la última transmisión O4, sensores anticolisión en todas direcciones, seguimiento inteligente ActiveTrack 360° y una cámara de 1/1.3 pulgadas capaz de girar físicamente para entregar vídeo vertical 4K nativo. Si solo puedes tener un dron para viajar, crear contenido para redes sociales y hacer fotografía aérea de alta calidad con mínimas restricciones legales, este es el modelo a elegir.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    },
+    {
+      "name": "DJI Mini 4K",
+      "badge": "Mejor Relación Calidad-Precio",
+      "bestFor": "Principiantes que quieren un dron DJI auténtico con gimbal de 3 ejes y 4K real al precio más bajo",
+      "category": "Ultraligero de Iniciación C0",
+      "flightTime": "31 min por batería",
+      "cameraSpec": "CMOS 1/2.3\" 12 MP, 4K/30fps en gimbal 3 ejes",
+      "rangeSpec": "Transmisión O2 hasta 10 km (FCC) / 6 km (CE)",
+      "weightClass": "246 g",
+      "priceRange": "299 € – 439 €",
+      "keySpecs": [
+        "Estabilizador mecánico de 3 ejes que entrega tomas fluidas sin vibraciones",
+        "Grabación 4K/30fps real y fotografía RAW (DNG)",
+        "Autonomía de 31 minutos y resistencia al viento nivel 5 (38 km/h)",
+        "Modos automáticos QuickShots (Dronie, Espiral, Órbita, Cohete)"
+      ],
+      "pros": [
+        "Precio imbatible (299 €) para entrar al ecosistema DJI con estabilidad real",
+        "Muy fiable en GPS y retorno automático RTH para aprender sin miedo"
+      ],
+      "cons": [
+        "Sin sensores de evasión de obstáculos ni seguimiento ActiveTrack",
+        "Sensor más pequeño (1/2.3\") con menor rendimiento nocturno que el Mini 4 Pro"
+      ],
+      "analysis": "El DJI Mini 4K es la puerta de entrada más sensata al mundo de los drones con cámara. Por menos de 300 euros ofrece lo que ninguna marca barata logra igualar a ese precio: un gimbal mecánico real de 3 ejes, enlace de radio OcuSync O2 sólido sin cortes Wi-Fi, 31 minutos de autonomía y resistencia al viento de nivel 5. Renuncia a los sensores de obstáculos y al seguimiento automático para mantener el precio bajo, pero si miras siempre dónde vuelas, entrega vídeos 4K nítidos y estables desde el primer día.",
+      "queryES": "DJI Mini 4K",
+      "queryUS": "DJI Mini 4K"
+    },
+    {
+      "name": "DJI Flip",
+      "badge": "Mejor Híbrido Autónomo < 250 g",
+      "bestFor": "Vloggers, deportistas y viajeros que quieren protección de hélices plegable y despegue sin mando",
+      "category": "Dron Plegable con Protectores C0",
+      "flightTime": "31 min por batería",
+      "cameraSpec": "CMOS 1/1.3\" 4K/60fps HDR 10-bit D-Log M",
+      "rangeSpec": "Autónomo sin mando o O4 hasta 13 km",
+      "weightClass": "249 g",
+      "priceRange": "439 € – 639 €",
+      "keySpecs": [
+        "Protectores de hélices de fibra de carbono plegables integrados",
+        "Despegue en la palma de la mano y seguimiento IA sin sacar el teléfono",
+        "Mismo sensor 1/1.3\" de 4K/60fps que modelos Pro superiores",
+        "Compatible con mando tradicional O4 y DJI RC 2"
+      ],
+      "pros": [
+        "Seguridad máxima para volar cerca de ti o en rutas con vegetación",
+        "Calidad de imagen de gama alta en un formato híbrido muy práctico"
+      ],
+      "cons": [
+        "No gira la cámara 90° físicamente (vertical en 2.7K recortado)",
+        "Solo cuenta con sensor de frenado frontal"
+      ],
+      "analysis": "El DJI Flip combina lo mejor de dos mundos: la facilidad instantánea de un dron selfie que despega de tu mano sin mando y la potencia óptica de un dron de cámara con sensor 1/1.3\" y enlace O4. Sus arcos protectores plegables hacen que no dé miedo volarlo cerca de personas o en senderos estrechos, convirtiéndose en el favorito de creadores en solitario que quieren gran calidad de imagen por unos 439 €.",
+      "queryES": "DJI Flip",
+      "queryUS": "DJI Flip"
+    },
+    {
+      "name": "DJI Air 3S",
+      "badge": "Mejor Semiprofesional",
+      "bestFor": "Fotógrafos avanzados, videógrafos de bodas/eventos y pilotos en zonas de viento fuerte",
+      "category": "Doble Cámara Profesional C1",
+      "flightTime": "45 min por batería",
+      "cameraSpec": "Principal 1\" 50 MP + Tele 70 mm 48 MP, 4K/120fps",
+      "rangeSpec": "Transmisión O4 hasta 20 km",
+      "weightClass": "724 g",
+      "priceRange": "1.099 € – 1.599 €",
+      "keySpecs": [
+        "Doble cámara: angular 24 mm de 1 pulgada + teleobjetivo 70 mm (zoom óptico 3x)",
+        "Sensor LiDAR frontal para evitar obstáculos incluso de noche",
+        "45 minutos de batería y resistencia al viento de 43,2 km/h",
+        "42 GB de almacenamiento interno y 14 pasos de rango dinámico"
+      ],
+      "pros": [
+        "El teleobjetivo de 70 mm abre posibilidades cinematográficas imposibles en la serie Mini",
+        "Aplomo en viento y autonomía real muy superiores a cualquier ultraligero"
+      ],
+      "cons": [
+        "Peso de 724 g (Clase C1) que exige examen A1/A3 en Europa",
+        "Más grande y pesado para llevar en rutas largas de montaña"
+      ],
+      "analysis": "Si la gama Mini se te queda corta en viento, rango dinámico o versatilidad focal, el DJI Air 3S es el salto profesional más equilibrado. Su cámara principal de 1 pulgada capta cielos y sombras con 14 pasos de rango dinámico, mientras su lente secundaria de 70 mm permite comprimir montañas, monumentos o sujetos en movimiento desde lejos sin invadir su espacio. Sumado al LiDAR frontal nocturno y 45 minutos de vuelo, es la herramienta predilecta de creadores comerciales.",
+      "queryES": "DJI Air 3S",
+      "queryUS": "DJI Air 3S"
+    },
+    {
+      "name": "DJI Mavic 3 Pro",
+      "badge": "Tope de Gama Cine 4/3",
+      "bestFor": "Productoras audiovisuales, cineastas y fotógrafos comerciales sin compromiso de presupuesto",
+      "category": "Dron Triple Cámara Hasselblad C2",
+      "flightTime": "43 min por batería",
+      "cameraSpec": "Hasselblad 4/3\" 5.1K/50fps + Tele 70 mm + Tele 166 mm",
+      "rangeSpec": "Transmisión O3+ hasta 15 km",
+      "weightClass": "958 g",
+      "priceRange": "2.099 € – 2.799 €",
+      "keySpecs": [
+        "Tres cámaras reales: 24 mm Hasselblad 4/3\", 70 mm 3x y 166 mm 7x",
+        "Apertura variable física f/2.8–f/11 en la lente principal",
+        "Grabación 5.1K/50fps y Apple ProRes 422 HQ (en versión Cine 1 TB)",
+        "43 minutos de vuelo y sensores omnidireccionales"
+      ],
+      "pros": [
+        "Único dron de consumo con sensor Micro Cuatro Tercios y apertura física variable",
+        "Tres distancias focales integradas que sustituyen vuelos de aproximación peligrosos"
+      ],
+      "cons": [
+        "Precio superior a 2.000 € y peso de 958 g (Clase C2, más restrictiva)",
+        "Utiliza O3+ en lugar del protocolo O4 más reciente"
+      ],
+      "analysis": "El DJI Mavic 3 Pro sigue siendo el estándar de la industria para producciones publicitarias y documentales. Su sensor Hasselblad 4/3 con apertura variable permite controlar la profundidad de campo y el desenfoque de movimiento con total precisión óptica, y sus dos teleobjetivos integrados (70 mm y 166 mm) ofrecen un abanico de planos digno de un equipo de rodaje completo.",
+      "queryES": "DJI Mavic 3 Pro",
+      "queryUS": "DJI Mavic 3 Pro"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo se divide actualmente la gama DJI por familias",
+      "level": 2,
+      "paragraphs": [
+        "El catálogo de DJI está segmentado con precisión según el peso, la autonomía de vuelo y el tipo de cámara. En la base se sitúan los drones ultraligeros autónomos y de bolsillo (< 250 g): DJI Neo (135 g, puro dron selfie económico), DJI Mini 4K (246 g, iniciación 4K con mando), DJI Flip (249 g, híbrido con protectores) y DJI Mini 4 Pro (249 g, tope de gama compacto).",
+        "Por encima de la barrera de los 250 gramos aparecen los drones especializados: el DJI Avata 2 (377 g, vuelo inmersivo FPV con gafas), el DJI Air 3S (724 g, doble cámara profesional de 1 pulgada) y el DJI Mavic 3 Pro (958 g, triple cámara Hasselblad para cine)."
+      ]
+    },
+    {
+      "heading": "La barrera de los 250 gramos: C0 frente a C1 y C2 en normativa",
+      "level": 2,
+      "paragraphs": [
+        "Antes de decidirte por un Air 3S o un Mavic 3 Pro por sus especificaciones, ten en cuenta dónde vas a volar. Los modelos de menos de 250 g con sello C0 (Neo, Mini 4K, Flip, Mini 4 Pro) permiten volar en Europa en subcategoría A1 sin examen teórico obligatorio y con gran libertad cerca de zonas urbanas.",
+        "Al pasar a los 724 g del Air 3S (C1) debes aprobar el examen A1/A3. Y si subes a los 958 g del Mavic 3 Pro (C2), necesitas además el certificado presencial/práctico A2 para acercarte a 30 metros (o 5 m en modo baja velocidad) de personas no participantes."
+      ],
+      "callout": {
+        "label": "Nota sobre mandos: RC-N2/N3 frente a DJI RC 2",
+        "text": "Siempre que el presupuesto lo permita, elige el pack con el mando DJI RC 2 (pantalla integrada de 700 nits). Despegarás en 20 segundos sin gastar la batería de tu móvil ni sufrir reflejos al sol."
+      }
+    },
+    {
+      "heading": "Qué pack comprar: versión estándar frente a Fly More Combo",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico al comprar tu primer DJI en Amazon es adquirir el paquete básico de una sola batería para ahorrar 150 euros. Cuando estás en una localización bonita, 25–30 minutos de vuelo se esfuman en un abrir y cerrar de ojos.",
+        "Los kits 'Fly More Combo' o 'Vuela Más' incluyen 3 baterías, un centro de carga múltiple secuencial, una bandolera de transporte a medida y hélices de repuesto. Comprar esos accesorios por separado más adelante suele costar casi el doble."
+      ]
+    },
+    {
+      "heading": "Modelos especializados: DJI Neo vs DJI Avata 2",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas un dron para grabarte corriendo o haciendo vlogs rápidos por 199 €, el DJI Neo es insuperable en relación diversión-precio. En cambio, si buscas la experiencia inmersiva de pilotar con gafas FPV a alta velocidad y hacer acrobacias, el DJI Avata 2 es una categoría aparte que no compite con los drones de cámara estabilizada."
+      ]
+    },
+    {
+      "heading": "¿Merece la pena comprar modelos DJI antiguos como el Mini 2 SE o Mini 3?",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon siguen encontrándose unidades del DJI Mini 3 (excelente si buscas vídeo vertical 4K barato por ~379 €) y del Mini 2 SE. Sin embargo, para la mayoría de compradores nuevos, el DJI Mini 4K (299 €) ya sustituye con ventaja al Mini 2 SE al ofrecer resolución 4K real al mismo precio."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido: qué DJI elegir según tu presupuesto",
+    "paragraphs": [
+      "Presupuesto mínimo (200–300 €): DJI Neo si quieres vuelos autónomos rápidos sin mando, o DJI Mini 4K si buscas vídeo aéreo 4K estable con emisora clásica. Presupuesto medio (440–800 €): DJI Flip si valoras la protección de hélices y vlogs en solitario, o DJI Mini 4 Pro si quieres el paquete completo de sensores 360° y 4K/60 vertical.",
+      "Presupuesto avanzado (> 1.000 €): DJI Avata 2 para inmersión FPV, DJI Air 3S para doble cámara de 1 pulgada en cualquier clima, o Mavic 3 Pro si trabajas profesionalmente en cine y publicidad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el mejor dron DJI calidad-precio en Amazon?",
+      "answer": "El DJI Mini 4K (alrededor de 299 €) es la mejor opción económica para empezar con gimbal de 3 ejes y 4K real. En gama media-alta, el DJI Mini 4 Pro ofrece la mejor relación prestaciones-portabilidad del catálogo."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el DJI Mini 4K y el DJI Mini 4 Pro?",
+      "answer": "Son mundos distintos: el Mini 4K pesa 246 g, graba a 4K/30fps sin sensores de obstáculos ni seguimiento. El Mini 4 Pro añade sensor más grande (1/1.3\"), 4K/60fps de 10 bits, rotación vertical real, sensores 360°, ActiveTrack 360° y transmisión O4."
+    },
+    {
+      "question": "¿Puedo volar cualquier dron DJI sin licencia?",
+      "answer": "No. Solo los drones de menos de 250 gramos con clase C0 (Neo, Mini 4K, Flip, Mini 4 Pro) están exentos de examen teórico A1/A3 en la Unión Europea, aunque siguen requiriendo registro de operador en AESA. Modelos como Avata 2, Air 3S y Mavic 3 Pro sí exigen formación."
+    },
+    {
+      "question": "¿Merece la pena comprar el kit Fly More Combo?",
+      "answer": "Sí, casi siempre. Incluye dos baterías extra (triplicando tu tiempo de vuelo por sesión), el hub de carga múltiple y una bolsa de transporte con un ahorro importante frente a comprar las piezas sueltas."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-flip-analisis-opiniones",
+    "dji-mini-4-pro-opiniones-analisis",
+    "dji-mini-4k-analisis-opiniones",
+    "dji-neo-analisis-opiniones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

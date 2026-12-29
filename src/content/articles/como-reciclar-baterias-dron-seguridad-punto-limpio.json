@@ -1,0 +1,217 @@
+{
+  "id": 256,
+  "slug": "como-reciclar-baterias-dron-seguridad-punto-limpio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "baterias-carga-energia",
+  "title": "Cómo Descargar y Reciclar de Forma Segura Baterías de Dron Viejas o Dañadas",
+  "metaDescription": "Guía práctica en español sobre como reciclar baterias lipo dron: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "como reciclar baterias lipo dron",
+  "secondaryKeywords": [
+    "zeee lipo safe bag",
+    "sunnylife lipo guard",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre como reciclar baterias lipo dron para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "Zeee LiPo Safe Bag",
+    "Sunnylife LiPo Guard"
+  ],
+  "droneSpecBadge": {
+    "category": "Seguridad Energética · Gestión de Residuos LiPo/Li-ion",
+    "weight": "Baterías de 80 g a 450 g según plataforma",
+    "camera": "Descarga controlada por debajo de 3,0 V/celda + aislamiento de bornes",
+    "flightTime": "Vida útil media: 200–300 ciclos o al aparecer hinchazón",
+    "regulationAlert": "Nunca tires una batería de dron al contenedor gris ni de pilas domésticas sin aislar bornes; debe ir a Punto Limpio."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "wordCount": 980,
+  "readTime": "5 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para reciclar una batería de dron vieja o hinchada de forma segura, primero debes descargarla lentamente hasta un voltaje seguro (en baterías inteligentes DJI, déjala volar o usar un adaptador USB hasta que no encienda; en LiPo FPV usa un descargador hasta 0 V), cubrir todos los contactos metálicos con cinta aislante gruesa, guardarla en una bolsa ignífuga LiPo y entregarla en el área de residuos peligrosos de un Punto Limpio municipal.",
+  "comparisonTable": {
+    "caption": "Protocolo de actuación según el estado de la batería de dron",
+    "headers": [
+      "Estado de la batería",
+      "Nivel de riesgo",
+      "Descarga previa",
+      "Almacenamiento temporal",
+      "Destino final"
+    ],
+    "rows": [
+      [
+        "Degradada (baja autonomía, sin hinchar)",
+        "Bajo",
+        "Descargar en el dron o hub USB",
+        "Bolsa ignífuga a temperatura ambiente",
+        "Punto Limpio / Tienda reciclaje"
+      ],
+      [
+        "Ligeramente hinchada (blanda al tacto)",
+        "Medio-Alto",
+        "Solo descarga lenta por bombilla o descargador",
+        "Bolsa LiPo Safe + cubo con arena seca",
+        "Punto Limpio (avisa al operario)"
+      ],
+      [
+        "Golpeada / perforada / olor dulce",
+        "Crítico (riesgo de fuego)",
+        "NO intentar descargar ni cargar",
+        "Exterior ventilado dentro de cubo de arena",
+        "Punto Limpio urgente o bomberos si humea"
+      ],
+      [
+        "Batería FPV LiPo clásica (<3 V/celda)",
+        "Medio",
+        "Descargador resistivo o bombilla 12 V",
+        "Bolsa LiPo Safe + cinta en conector XT60",
+        "Punto Limpio / Punto de reciclaje"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Zeee LiPo Safe Bag",
+      "badge": "Estándar Ignífugo Económico",
+      "bestFor": "Guardar y transportar con seguridad baterías degradadas o en espera de llevar al Punto Limpio",
+      "category": "Bolsa Ignífuga de Fibra de Vidrio",
+      "flightTime": "Capacidad para 4–6 baterías de dron o packs FPV",
+      "cameraSpec": "Tejido interior de fibra de vidrio resistente al fuego con recubrimiento ignífugo",
+      "rangeSpec": "Cierre de doble solapa con velcro industrial y asa reforzada",
+      "weightClass": "180 g",
+      "priceRange": "12 € – 17 €",
+      "keySpecs": [
+        "Soporta temperaturas puntuales de hasta 500 °C para contener llamas iniciales",
+        "Costuras reforzadas que reducen la salida de chispas en caso de fuga térmica",
+        "Tamaño generoso (215 x 165 x 145 mm) compatible con baterías Air, Mavic y FPV",
+        "Plegable cuando no se utiliza para ocupar poco espacio"
+      ],
+      "pros": [
+        "Precio muy accesible para evitar riesgos graves dentro de casa o del coche",
+        "Sirve tanto para almacenar baterías activas como para transportar las dañadas",
+        "Fácil de limpiar y muy resistente al desgaste"
+      ],
+      "cons": [
+        "No bloquea el humo tóxico en caso de combustión; solo contiene la llama directa",
+        "El cierre de velcro no es hermético al agua"
+      ],
+      "analysis": "La bolsa ignífuga Zeee LiPo Safe Bag es una medida de contención básica imprescindible si acumulas baterías de dron con más de dos años o alguna celda hinchada pendiente de reciclar. Su estructura multicapa de fibra de vidrio actúa como barrera térmica, dándote margen para sacar el paquete al exterior si una celda dañada entrara en combustión espontánea. Al trasladar baterías viejas en el maletero del coche hacia el punto de reciclaje, meterlas dentro de esta bolsa evita cortocircuitos con herramientas o llaves.",
+      "queryES": "Zeee LiPo Safe Bag bolsa ignifuga",
+      "queryUS": "Zeee LiPo Safe Bag fireproof"
+    },
+    {
+      "name": "Sunnylife LiPo Guard",
+      "badge": "Ajuste Específico DJI",
+      "bestFor": "Pilotos de DJI Mini, Air o Mavic que buscan compartimentos individuales para cada batería",
+      "category": "Funda Ignífuga Compartimentada",
+      "flightTime": "Versiones para 1, 2 o 3 baterías inteligentes DJI",
+      "cameraSpec": "Fibra de vidrio ignífuga interior y acabado exterior antiestático",
+      "rangeSpec": "Ideal para vuelos en avión y transporte de baterías retiradas",
+      "weightClass": "75 g – 130 g",
+      "priceRange": "11 € – 18 €",
+      "keySpecs": [
+        "Diseño compacto a medida de las baterías DJI Mini 4 Pro, Air 3S o Mavic 3",
+        "Cierre de velcro de alta adherencia que impide aperturas accidentales",
+        "Cumple las recomendaciones habituales de aerolíneas para equipaje de mano",
+        "Aísla los contactos traseros de golpes y humedad"
+      ],
+      "pros": [
+        "Evita que las baterías golpeen entre sí durante el traslado al punto de reciclaje",
+        "Muy ligera y fácil de meter en cualquier mochila",
+        "Acabado limpio sin soltar pelusas de fibra de vidrio"
+      ],
+      "cons": [
+        "Cada talla se ajusta a un modelo concreto de batería DJI",
+        "No admite baterías LiPo grandes de drones de carreras 6S"
+      ],
+      "analysis": "Las fundas Sunnylife LiPo Guard están pensadas específicamente para la geometría de las baterías inteligentes de DJI. Cuando retiras una batería porque ha superado los 250 ciclos o muestra un ligero abombamiento en la carcasa plástica, guardarla en su compartimento individual evita que presione a las baterías sanas y facilita el transporte seguro hasta el punto limpio o la tienda especializada.",
+      "queryES": "Sunnylife LiPo Guard bolsa bateria DJI",
+      "queryUS": "Sunnylife LiPo Safe Bag DJI"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-retirar-bateria-dron",
+      "heading": "Señales claras de que debes retirar y reciclar una batería",
+      "level": 2,
+      "paragraphs": [
+        "Las baterías de polímero de litio (LiPo) y de iones de litio de alta densidad (Li-ion) utilizadas en los drones tienen una vida útil finita, habitualmente entre 200 y 300 ciclos de carga completos. Insistir en volar con una batería agotada o dañada es la causa número uno de caídas repentinas por caída brusca de voltaje.",
+        "Retira de servicio inmediatamente cualquier batería que presente alguno de estos síntomas:"
+      ],
+      "bullets": [
+        "Hinchazón visible: la carcasa plástica se abomba o no encaja suavemente en la bahía del dron.",
+        "Caída súbita de porcentaje: pasa del 40 % al 10 % en cuestión de segundos al acelerar.",
+        "Desequilibrio de celdas: en la app DJI Fly o en el cargador aparece una diferencia superior a 0,15 V entre celdas.",
+        "Impacto físico tras un accidente: grietas en la carcasa, olor dulce a disolvente o temperatura anómala."
+      ]
+    },
+    {
+      "id": "como-descargar-antes-de-reciclar",
+      "heading": "Cómo descargar la batería de forma segura antes de reciclarla",
+      "level": 2,
+      "paragraphs": [
+        "El riesgo de incendio de una batería de litio es proporcional a la energía almacenada en su interior. Una batería al 100 % que sufre un cortocircuito libera una reacción violenta; una batería descargada por completo apenas tiene energía para generar calor.",
+        "Si es una batería inteligente DJI sin daños físicos, la forma más sencilla es dejar el dron encendido en tierra (sin hélices o sin armar motores) en una habitación fresca, o conectarla al hub bidireccional funcionando como powerbank para cargar el móvil hasta que el BMS corte por seguridad. En baterías LiPo de FPV con conector XT60, utiliza un descargador específico o una bombilla halógena de 12 V al aire libre hasta llegar a 0 V."
+      ],
+      "callout": {
+        "label": "Olvida el mito del agua con sal",
+        "text": "Durante años circuló el consejo de sumergir baterías LiPo en agua con sal durante días. Hoy está desaconsejado: la electrólisis corroe las pestañas metálicas antes de descargar del todo las celdas internas, dejando energía atrapada y generando residuos químicos contaminantes."
+      }
+    },
+    {
+      "id": "aislar-bornes-cinta",
+      "heading": "Aislamiento de terminales para evitar cortocircuitos en el transporte",
+      "level": 2,
+      "paragraphs": [
+        "Una vez descargada, el paso más importante antes de salir de casa es cubrir por completo los terminales metálicos o el conector con cinta aislante eléctrica de PVC o cinta Kapton. Si depositas la batería en un contenedor de reciclaje junto a otras pilas o restos metálicos sin proteger los contactos, un roce fortuito puede provocar un chispazo.",
+        "En baterías inteligentes DJI, coloca varias vueltas de cinta cubriendo toda la regleta de pines traseros. En baterías FPV, tapa por separado el conector principal (XT30/XT60) y el conector blanco de balanceo."
+      ]
+    },
+    {
+      "id": "donde-entregar-baterias-espana-latam",
+      "heading": "Dónde reciclar baterías de dron en España y Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "Nunca arrojes una batería de dron a la basura orgánica ni al contenedor amarillo. Aunque algunas tiendas de electrónica disponen de pequeños buzones para pilas AA/AAA, muchas baterías de dron superan el peso o formato estándar y deben entregarse en instalaciones preparadas.",
+        "En España, acude al Punto Limpio municipal (fijo o móvil) e indica al operario que entregas baterías de litio de aeromodelismo/drones. En México (centros de acopio SEDEMA o tiendas especializadas), Colombia (puntos Posconsumo Pilas con el Ambiente), Argentina (Puntos Verdes) y Chile (Puntos Limpios municipales), el procedimiento de entrega asistida es equivalente."
+      ]
+    },
+    {
+      "id": "emergencia-bateria-humeando",
+      "heading": "Qué hacer si una batería golpeada empieza a calentarse o humear",
+      "level": 2,
+      "paragraphs": [
+        "Si tras un accidente fuerte notas que la batería silba, se calienta rápido o desprende humo blanco con olor acre, sácala inmediatamente de casa o del coche (usando guantes gruesos o una pala) hacia una superficie de cemento o tierra al aire libre, lejos de materiales inflamables. No intentes apagar una fuga térmica de litio con poca agua: cúbrela con arena seca o un extintor de polvo ABC si es necesario y espera a que se enfríe por completo antes de manipularla."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo seguir volando una batería DJI ligeramente hinchada si la app no da error?",
+      "answer": "No es recomendable bajo ningún concepto. El hinchamiento indica descomposición química del electrolito por gasificación interna; la resistencia interna sube bruscamente y puede provocar un apagón total del dron en pleno vuelo."
+    },
+    {
+      "question": "¿Sirven los contenedores de pilas de los supermercados para baterías de dron?",
+      "answer": "Solo para baterías muy pequeñas (como pilas 1S de TinyWhoop) con bornes bien encintados. Para baterías inteligentes de Mini, Air o Mavic es mucho más seguro acudir a un Punto Limpio municipal para evitar que queden aplastadas en el vaciado."
+    },
+    {
+      "question": "¿Puedo perforar una batería vieja para descargarla antes de tirarla?",
+      "answer": "Jamás perfores, dobles ni cortes una batería de litio. Perforar el separador interno provoca un cortocircuito instantáneo entre ánodo y cátodo con llamarada violenta en menos de dos segundos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baterias-cargadores-hubs-drones",
+    "bateria-inteligente-dji-mini-4-pro-mini-3",
+    "centro-carga-bidireccional-dji-mini-4-pro",
+    "mejores-estaciones-energia-bolsas-lipo-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

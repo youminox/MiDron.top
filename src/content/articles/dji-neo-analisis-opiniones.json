@@ -1,0 +1,299 @@
+{
+  "id": 6,
+  "slug": "dji-neo-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "drones-camara-ultraligeros",
+  "title": "DJI Neo: Análisis, Vuelo Autónomo sin Mando y Opiniones",
+  "metaDescription": "Análisis técnico de DJI Neo: cámara, autonomía real, peso y comparativa frente a HOVERAir X1 en Amazon España y USA/Latam.",
+  "primaryKeyword": "dji neo opiniones",
+  "secondaryKeywords": [
+    "dji neo",
+    "hoverair x1",
+    "dji flip",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en dji neo opiniones con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "DJI Neo",
+    "HOVERAir X1",
+    "DJI Flip"
+  ],
+  "droneSpecBadge": {
+    "category": "Micro Dron Vlog Autónomo (Clase C0)",
+    "weight": "135 g",
+    "camera": "1/2\" CMOS 12 MP · 4K/30fps · Gimbal 1 eje + RockSteady",
+    "flightTime": "18 min nominales (12–14 min reales)",
+    "regulationAlert": "Clase C0 (135 g): exento de examen A1/A3 en Europa; registro obligatorio en AESA por llevar cámara."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "wordCount": 1390,
+  "readTime": "7 min de lectura",
+  "requiresImage": true,
+  "image": "/images/articles/dji-neo-analisis-opiniones.webp",
+  "imageAlt": "Micro dron DJI Neo con hélices protegidas flotando sobre un paseo marítimo a la altura del rostro",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El DJI Neo es el dron más ligero (135 g) y barato (199 €) de DJI, diseñado para despegar desde la palma de la mano sin mando ni teléfono mediante modos autónomos de seguimiento por IA. Además, permite pilotarse con el móvil por Wi-Fi, con mando OcuSync O4 o incluso en FPV con DJI Goggles 3. Su punto débil es una autonomía real de 12–14 minutos, un gimbal de solo un eje y menor estabilidad con viento fuerte que el DJI Flip.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del DJI Neo frente a HOVERAir X1 y DJI Flip en Amazon",
+    "headers": [
+      "Modelo",
+      "Peso / Clase",
+      "Cámara y Gimbal",
+      "Control compatible",
+      "Autonomía real",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "DJI Neo",
+        "135 g (C0)",
+        "1/2\" · 4K/30fps · 1 eje + EIS",
+        "Autónomo, App, Mando O4 y Goggles 3",
+        "12–14 min (18 min nom.)",
+        "199 € / 199 $"
+      ],
+      [
+        "HOVERAir X1",
+        "125 g (Plegable)",
+        "2.7K/30fps · 1 eje + EIS",
+        "Autónomo y App Wi-Fi (sin mando)",
+        "9–11 min (11,5 min nom.)",
+        "329 € / 299 $"
+      ],
+      [
+        "DJI Flip",
+        "249 g (C0)",
+        "1/1.3\" · 4K/60fps · Gimbal 3 ejes",
+        "Autónomo, App y Mando O4",
+        "23–25 min (31 min nom.)",
+        "439 € / 439 $"
+      ],
+      [
+        "DJI Mini 4K",
+        "246 g (C0)",
+        "1/2.3\" · 4K/30fps · Gimbal 3 ejes",
+        "Solo Mando OcuSync O2",
+        "23–25 min (31 min nom.)",
+        "299 € / 299 $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Neo",
+      "badge": "Análisis Principal · Mejor Dron de Bolsillo",
+      "bestFor": "Creadores de redes sociales, ciclistas, corredores y principiantes absolutos",
+      "category": "Micro Vlog C0",
+      "flightTime": "18 min nominales (12–14 min reales)",
+      "cameraSpec": "CMOS 1/2\" · 12 MP · 4K/30fps · Gimbal mecánico 1 eje + RockSteady / HorizonBalancing",
+      "rangeSpec": "50 m (Wi-Fi móvil) / hasta 6 km CE con mando RC-N3",
+      "weightClass": "135 g (Clase C0)",
+      "priceRange": "199 € (Solo dron) / 349 € (Fly More RC-N3)",
+      "keySpecs": [
+        "135 gramos con jaula protectora integral de hélices para despegue en la mano",
+        "6 modos autónomos con botón físico (Follow, Dronie, Órbita, Cohete, Spotlight, Custom)",
+        "22 GB de memoria interna (sin ranura microSD) y grabación de audio vía app en móvil",
+        "Compatible con mando RC-N3, RC 2, RC Motion 3 y DJI Goggles 3"
+      ],
+      "pros": [
+        "Precio imbatible de 199 € para empezar sin comprar mando ni accesorios",
+        "Versatilidad única: pasa de cámara selfie autónoma a dron FPV con Goggles 3",
+        "Muy resistente a caídas leves y seguro para volar cerca de personas"
+      ],
+      "cons": [
+        "Autonomía corta de 12–14 minutos reales y sin ranura para ampliar con microSD",
+        "Sin sensores de obstáculos y ruido agudo de hélices pequeñas en vuelo rápido"
+      ],
+      "analysis": "El DJI Neo redefine lo que cuesta tener un dron fiable. Con 135 gramos y protectores cerrados alrededor de sus cuatro hélices de 2 pulgadas, no intimida ni en una plaza ni en un sendero de montaña. Su mayor acierto es la independencia total: pulsas el botón superior, seleccionas el modo de seguimiento por voz o icono, extiendes la mano y despega en cuatro segundos para grabarte caminando, corriendo o en bicicleta a un máximo de unos 28 km/h en modo Follow. La calidad en 4K/30fps es nítida con buena luz diurna, apoyada por RockSteady y nivelación de horizonte electrónica, aunque el sensor de 1/2 pulgada muestra limitaciones al atardecer y el almacenamiento fijo de 22 GB obliga a descargar clips al móvil tras cada par de sesiones.",
+      "queryES": "DJI Neo",
+      "queryUS": "DJI Neo"
+    },
+    {
+      "name": "HOVERAir X1",
+      "badge": "Rival Plegable Ultraligero",
+      "bestFor": "Quien busca un dron aún más plano que quepa en el bolsillo sin intención de usar mando",
+      "category": "Cámara Volante Autónoma",
+      "flightTime": "11,5 min nominales (9–10 min reales)",
+      "cameraSpec": "2.7K/30fps · 12 MP · Gimbal 1 eje + EIS",
+      "rangeSpec": "30 m por Wi-Fi móvil (sin soporte de mando físico)",
+      "weightClass": "125 g",
+      "priceRange": "329 € / 299 $",
+      "keySpecs": [
+        "Chasis plegable por la mitad que cabe en el bolsillo del pantalón",
+        "32 GB de almacenamiento interno y seguimiento estable a baja velocidad",
+        "Despegue instantáneo en 3 segundos desde la palma"
+      ],
+      "pros": [
+        "Formato plegable más compacto y plano que el DJI Neo",
+        "Seguimiento en interiores ligeramente más suave a paso lento"
+      ],
+      "cons": [
+        "Resolución máxima de 2.7K frente al 4K del Neo y menor autonomía (10 min)",
+        "Cuesta unos 130 € más y no admite mando a distancia ni gafas FPV"
+      ],
+      "analysis": "El HOVERAir X1 fue el pionero de esta categoría antes de que DJI lanzara el Neo. Aunque su bisagra plegable lo hace más fácil de guardar en un bolsillo plano y sus modos Hover/Zoom Out están muy pulidos, el DJI Neo lo supera en precio (199 € frente a 329 €), resolución (4K frente a 2.7K), autonomía y, sobre todo, en escalabilidad al permitir conectar mandos OcuSync O4 y gafas FPV.",
+      "queryES": "HOVERAir X1",
+      "queryUS": "HOVERAir X1"
+    },
+    {
+      "name": "DJI Flip",
+      "badge": "Alternativa Superior en Imagen",
+      "bestFor": "Creadores que quieren despegue en la mano pero exigen 4K/60fps HDR y 24 min reales",
+      "category": "Ultraligero C0 Híbrido",
+      "flightTime": "31 min nominales (23–25 min reales)",
+      "cameraSpec": "1/1.3\" CMOS · 48 MP · 4K/60fps HDR · D-Log M 10-bit",
+      "rangeSpec": "OcuSync O4 hasta 8 km CE / 13 km FCC",
+      "weightClass": "249 g (Clase C0)",
+      "priceRange": "439 € / 439 $",
+      "keySpecs": [
+        "Gimbal mecánico de 3 ejes completo y sensor profesional de 1/1.3\"",
+        "Sensor infrarrojo 3D frontal para frenado ante obstáculos",
+        "Protectores integrales plegables de fibra de carbono"
+      ],
+      "pros": [
+        "Salto abismal en calidad de vídeo, luz baja y estabilización de 3 ejes",
+        "Dobla la autonomía real del DJI Neo por batería"
+      ],
+      "cons": [
+        "Cuesta más del doble que el DJI Neo básico (439 € frente a 199 €)",
+        "Más voluminoso en la mochila"
+      ],
+      "analysis": "Si te atrae el concepto de dron autónomo con protectores del DJI Neo pero planeas usarlo para YouTube, viajes importantes o grabaciones al atardecer, el DJI Flip es el siguiente escalón lógico. Por 439 euros pasas a un sensor grande de 1/1.3 pulgadas, gimbal mecánico real de 3 ejes, ranura microSD y casi el doble de tiempo en el aire.",
+      "queryES": "DJI Flip",
+      "queryUS": "DJI Flip"
+    }
+  ],
+  "sections": [
+    {
+      "id": "modos-autonomos-y-seguimiento",
+      "heading": "Cómo funciona el vuelo autónomo sin mando del DJI Neo",
+      "level": 2,
+      "paragraphs": [
+        "La magia del DJI Neo reside en eliminar la fricción previa al vuelo. Con un solo botón en la parte superior alternas entre Seguimiento (Follow), Dronie, Órbita, Cohete, Spotlight y Dirección Personalizada. Al mantenerlo pulsado tres segundos mientras lo sostienes en la palma abierta, sus sensores inferiores detectan tu mano y despega solo.",
+        "Durante el seguimiento, el Neo utiliza algoritmos de visión por computadora para mantenerte centrado a unos 3–5 metros de distancia. Si la ruta gira suavemente, adapta su rumbo sin necesidad de GPS continuo, y al terminar basta colocar la palma abierta debajo para que aterrice suavemente."
+      ],
+      "bullets": [
+        "Follow: te sigue por detrás o en ángulo lateral mientras caminas, corres o pedaleas hasta ~28 km/h.",
+        "Control por voz en español/inglés mediante la app DJI Fly ('Hey Fly') usando los micrófonos del móvil.",
+        "Cancelación automática de ruido de hélices al grabar audio desde el teléfono o DJI Mic 2."
+      ]
+    },
+    {
+      "id": "calidad-camara-y-22gb-internos",
+      "heading": "Cámara 4K/30fps, gimbal de 1 eje y almacenamiento de 22 GB",
+      "level": 2,
+      "paragraphs": [
+        "Para mantener el peso en 135 gramos, DJI prescindió del gimbal mecánico de 3 ejes y montó uno de un solo eje (inclinación vertical) apoyado en estabilización electrónica RockSteady y HorizonBalancing. Con buena luz natural y movimientos suaves, el resultado en 4K/30fps es sorprendentemente fluido para redes sociales.",
+        "Eso sí, al activar la estabilización horizontal, el sensor recorta ligeramente el encuadre y el vídeo vertical se limita a 1080p/60fps. Tampoco hay ranura para tarjeta microSD: sus 22 GB internos almacenan unos 40 minutos en 4K/30fps, tras los cuales debes vaciar archivos al móvil por Wi-Fi QuickTransfer."
+      ],
+      "callout": {
+        "label": "Limitación en luz baja y viento",
+        "text": "Con vientos superiores a 25 km/h (Nivel 4), el DJI Neo se inclina con fuerza y el algoritmo electrónico lucha por mantener el horizonte nivelado. Es un dron pensado para días tranquilos o entornos algo resguardados."
+      }
+    },
+    {
+      "id": "escalabilidad-mando-y-fpv",
+      "heading": "De dron autónomo a dron tradicional o FPV con Goggles 3",
+      "level": 2,
+      "paragraphs": [
+        "Lo que separa al DJI Neo de cualquier otro dron de bolsillo es que crece contigo. Si el primer mes solo usas el modo autónomo o los joysticks virtuales en la pantalla del teléfono (alcance de 50 metros por Wi-Fi), más adelante puedes añadir el mando DJI RC-N3 para desbloquear transmisión OcuSync O4 de hasta 6 km en Europa.",
+        "Más sorprendente aún es su compatibilidad nativa con las DJI Goggles 3 y el mando RC Motion 3 (o FPV Controller 3): el Neo se convierte en un mini cinewhoop FPV de 135 gramos con el que practicar en parques sin miedo a romper nada."
+      ],
+      "table": {
+        "caption": "Capacidades del DJI Neo según el sistema de control elegido",
+        "headers": [
+          "Método de control",
+          "Alcance efectivo",
+          "Modos disponibles",
+          "Coste estimado"
+        ],
+        "rows": [
+          [
+            "Sin mando (Botón en dron)",
+            "5–15 m alrededor del sujeto",
+            "6 QuickShots autónomos",
+            "199 € (Dron básico)"
+          ],
+          [
+            "App DJI Fly (Wi-Fi móvil)",
+            "Hasta 50 m",
+            "Joysticks virtuales + voz",
+            "199 € (Dron básico)"
+          ],
+          [
+            "Mando RC-N3 / RC 2 (O4)",
+            "Hasta 6 km CE / 10 km FCC",
+            "Vuelo manual completo + foto RAW/JPG",
+            "349 € (Fly More Combo)"
+          ],
+          [
+            "DJI Goggles 3 + Motion 3",
+            "Hasta 6 km CE / 10 km FCC",
+            "Vuelo inmersivo FPV + Easy ACRO",
+            "~529 € (Motion Fly More)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pack-199-vs-fly-more-combo",
+      "heading": "Versión básica (199 €) vs Fly More Combo (349 €): cuál elegir",
+      "level": 2,
+      "paragraphs": [
+        "La versión estándar de 199 euros incluye el dron, una batería y cable USB-C. Es perfecta si solo quieres probar los modos automáticos de seguimiento en vacaciones y no te importa cargar el dron con un power bank entre paradas (unos 12–14 minutos de vuelo real por carga).",
+        "Sin embargo, si quieres volar alto para hacer planos de paisaje, el DJI Neo Fly More Combo (349 €) es una compra mucho más redonda: añade el mando RC-N3, tres baterías en total (unos 40 minutos acumulados) y un hub de carga paralela que recarga las tres a la vez en 60 minutos."
+      ]
+    },
+    {
+      "id": "normativa-135g-espana-latam",
+      "heading": "Normativa de los 135 gramos en España y Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "Aunque pese apenas 135 gramos, el DJI Neo lleva cámara y certificación de clase C0, lo que en España y la Unión Europea implica registrarse gratuitamente como operador de UAS en AESA y colocar la pegatina con tu número de registro. No necesitas hacer examen A1/A3 y puedes volar en categoría abierta A1 lejos de concentraciones de personas y zonas prohibidas de ENAIRE.",
+        "En Latinoamérica (México AFAC, Colombia Aerocivil, Argentina ANAC), su peso pluma y las hélices totalmente protegidas lo sitúan en la franja recreativa más libre para vuelos diurnos en línea visual."
+      ],
+      "callout": {
+        "label": "No tiene sensores de obstáculos",
+        "text": "Recuerda que el DJI Neo no detecta ramas ni cables mientras te sigue. En rutas por bosque o cerca de farolas, comprueba que el pasillo de vuelo detrás o al lado de ti esté despejado antes de activar el modo Follow."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Para quién merece la pena el DJI Neo (y quién debe evitarlo)",
+    "paragraphs": [
+      "Compra el DJI Neo si quieres un dron ultraeconómico, sin complicaciones técnicas, para grabarte haciendo deporte, paseando en familia o creando Reels rápidos sin llevar un maletín grande. La versión básica de 199 euros es un acierto seguro como primer contacto o como cámara secundaria de viaje.",
+      "Evítalo y elige directamente el DJI Mini 4K (299 €) si lo que buscas es fotografiar paisajes desde 100 metros de altura en días con brisa, o da el salto al DJI Flip (439 €) si quieres el mismo despegue en la mano pero con vídeo 4K/60fps de calidad profesional y el doble de autonomía."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto dura realmente la batería del DJI Neo?",
+      "answer": "La marca anuncia 18 minutos en laboratorio, pero en condiciones reales con seguimiento automático o algo de brisa ofrece entre 12 y 14 minutos efectivos por batería. Por eso conviene comprar una o dos baterías extra si planeas sesiones largas."
+    },
+    {
+      "question": "¿El DJI Neo necesita tarjeta microSD para grabar?",
+      "answer": "No lleva ranura para tarjetas microSD. En su lugar integra 22 GB de memoria interna rápida, suficientes para unos 40 minutos de vídeo en 4K/30fps o 55 minutos en 1080p antes de tener que transferirlos al móvil."
+    },
+    {
+      "question": "¿Es resistente al agua o puede volar sobre el mar?",
+      "answer": "No es impermeable. Aunque puedes volarlo sobre la orilla con calma total, al ser tan ligero (135 g) y tener solo 12–14 minutos de batería, una racha de viento costero puede arrastrarlo con facilidad. Evita alejarlo sobre el agua."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el DJI Neo y el DJI Mini 4K?",
+      "answer": "El DJI Neo pesa 135 g, tiene protectores integrados y despega desde tu mano sin mando, pero solo vuela 12–14 min y lleva gimbal de 1 eje. El Mini 4K pesa 246 g, requiere mando siempre, pero ofrece gimbal de 3 ejes, 24 min reales y mucha mejor resistencia al viento."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-flip-analisis-opiniones",
+    "dji-mini-4-pro-opiniones-analisis",
+    "dji-mini-4k-analisis-opiniones",
+    "mejores-drones-calidad-precio",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

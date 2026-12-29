@@ -1,0 +1,257 @@
+{
+  "id": 238,
+  "slug": "como-programar-dron-educativo-scratch-python",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "drones-principiantes-iniciacion",
+  "title": "Cómo Enseñar Programación a Niños y Estudiantes con Drones en Scratch y Python",
+  "metaDescription": "Guía práctica en español sobre programar dron scratch python educacion: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "programar dron scratch python educacion",
+  "secondaryKeywords": [
+    "ryze tello",
+    "holy stone hs210",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre programar dron scratch python educacion para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "Ryze Tello",
+    "Holy Stone HS210"
+  ],
+  "droneSpecBadge": {
+    "category": "Robótica Educativa STEM (Scratch / Python)",
+    "weight": "80 g (Con protectores de hélices)",
+    "camera": "720p HD con flujo óptico inferior (VPS)",
+    "flightTime": "10–13 min por batería",
+    "regulationAlert": "Al pesar menos de 250 g y volar en interiores (aulas/gimnasios), está exento de normativa aérea exterior."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "wordCount": 1633,
+  "readTime": "8 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para enseñar programación con drones en el aula se utilizan microdrones estables por flujo óptico equipados con SDK abierto por Wi-Fi, enviando comandos UDP en bloques (Scratch / DroneBlocks) para primaria o scripts en Python (librería djitellopy) para secundaria. El estándar educativo sigue siendo la arquitectura Ryze Tello, mientras que modelos como el Holy Stone HS210 sirven para practicar pilotaje manual previo en clase.",
+  "comparisonTable": {
+    "caption": "Comparativa de entornos de programación educativa con drones por nivel académico",
+    "headers": [
+      "Entorno / Lenguaje",
+      "Edad recomendada",
+      "Protocolo técnico",
+      "Conceptos STEM trabajados"
+    ],
+    "rows": [
+      [
+        "Scratch 3.0 / DroneBlocks",
+        "8 a 12 años (Primaria)",
+        "Bloques visuales -> UDP Wi-Fi",
+        "Secuencias, bucles, geometría y ángulos de giro"
+      ],
+      [
+        "Python (djitellopy)",
+        "13 a 18 años (Secundaria/Bach.)",
+        "Sockets UDP puerto 8889/8890",
+        "Variables, funciones, telemetría y visión artificial (OpenCV)"
+      ],
+      [
+        "Tello EDU / Enjambre",
+        "14+ años y Universidad",
+        "Modo AP Router Wi-Fi compartido",
+        "Sincronización multiagente y coordenadas 3D (Mission Pads)"
+      ],
+      [
+        "Vuelo manual previo",
+        "6+ años (Iniciación)",
+        "Radio 2.4 GHz directa",
+        "Orientación espacial, ejes Roll/Pitch/Yaw y seguridad"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ryze Tello",
+      "badge": "Estándar Mundial STEM y Python",
+      "bestFor": "Colegios, academias de robótica y familias que buscan programar vuelos autónomos reales",
+      "category": "Microdron Programable (80 g)",
+      "flightTime": "13 min nominales (10–11 min reales)",
+      "cameraSpec": "5 MP · Vídeo 720p/30fps · Sensor VPS inferior por flujo óptico",
+      "rangeSpec": "Wi-Fi 2.4 GHz: hasta 100 m (ideal 15 m en aula)",
+      "weightClass": "80 g (Exento C0)",
+      "priceRange": "109 € – 149 € / 99 $ – 139 $ (Reacondicionado / Stock)",
+      "keySpecs": [
+        "Procesador Intel Movidius Myriad 2 con SDK oficial abierto por UDP",
+        "Compatible nativo con Scratch, DroneBlocks, Swift Playgrounds y Python (djitellopy)",
+        "Estabilidad estacionaria milimétrica en interiores sin GPS gracias al sensor óptico",
+        "Protectores de hélices ligeros y parada automática ante colisión"
+      ],
+      "pros": [
+        "Inmensa documentación gratuita en español, ejercicios resueltos y librerías Python activas",
+        "Mantiene la posición en el aula sin derivar hacia las paredes si hay buena luz",
+        "Permite leer telemetría real (batería, altura, inclinación) y vídeo en tiempo real"
+      ],
+      "cons": [
+        "Descatalogado oficialmente por DJI/Ryze; su stock nuevo es escaso y más caro",
+        "Sensible a suelos muy oscuros o sin textura donde el flujo óptico pierde referencia"
+      ],
+      "analysis": "Aunque Ryze dejó de fabricar unidades nuevas recientemente, el ecosistema Tello (y su variante Tello EDU) sigue siendo la referencia absoluta en institutos y universidades para enseñar robótica aérea. Su arquitectura permite que cualquier portátil con Python se conecte a su red Wi-Fi y envíe comandos de texto plano como 'takeoff', 'forward 100' o 'cw 90' mediante sockets UDP en menos de cinco líneas de código. Con la librería djitellopy los estudiantes pueden incluso procesar el flujo de vídeo 720p mediante OpenCV para que el dron siga rostros o aterrice sobre marcas de colores.",
+      "queryES": "Ryze Tello",
+      "queryUS": "Ryze Tello"
+    },
+    {
+      "name": "Holy Stone HS210",
+      "badge": "Mejor Entrenador Manual de Aula",
+      "bestFor": "Talleres iniciales de seguridad, coordinación motora y control de ejes antes de programar",
+      "category": "Mini Dron Seguro (22 g)",
+      "flightTime": "7 min por batería (3 incluidas = 21 min)",
+      "cameraSpec": "Sin cámara (enfoque 100 % vuelo manual)",
+      "rangeSpec": "2.4 GHz: hasta 50 m en interiores",
+      "weightClass": "22 g",
+      "priceRange": "35 € – 45 € / 35 $ – 45 $",
+      "keySpecs": [
+        "Jaula protectora integral de 360 grados alrededor de las cuatro hélices",
+        "Incluye 3 baterías modulares para rotar grupos de alumnos sin esperas",
+        "Tres modos de velocidad y función de mantenimiento de altitud barométrica",
+        "Peso pluma de 22 gramos completamente inofensivo en impactos dentro de clase"
+      ],
+      "pros": [
+        "Precio muy económico para equipar un aula completa con varios equipos",
+        "Indestructible frente a golpes contra pupitres, sillas o pizarras",
+        "Enseña el control de alabeo, cabeceo y guiñada antes de pasar a código"
+      ],
+      "cons": [
+        "No es programable mediante Scratch ni Python (no dispone de SDK ni Wi-Fi abierto)",
+        "Motores brushed de escobillas con vida útil limitada tras decenas de horas de uso"
+      ],
+      "analysis": "Antes de que un estudiante escriba su primer algoritmo de vuelo, necesita comprender físicamente cómo responde un cuadricóptero en los ejes X, Y y Z y qué ocurre cuando pierde orientación. El Holy Stone HS210 cumple a la perfección esa fase previa de entrenamiento manual: su peso de apenas 22 gramos y sus protectores envolventes permiten que niños desde los 7 años practiquen despegues, aterrizajes de precisión y giros sin riesgo de lesiones ni daños materiales.",
+      "queryES": "Holy Stone HS210",
+      "queryUS": "Holy Stone HS210"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué programar drones mejora el aprendizaje STEM frente a robots terrestres",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un robot con ruedas que se mueve sobre un plano bidimensional, un dron obliga al estudiante a razonar en tres dimensiones (ejes X, Y y Z) y a gestionar variables físicas reales como la deriva por corrientes de aire, la autonomía limitada de la batería y la latencia de las comunicaciones inalámbricas.",
+        "Cuando un alumno escribe un bucle en Scratch para dibujar un triángulo equilátero en el aire, un error de cálculo en el ángulo de giro se visualiza de inmediato en la trayectoria física de la aeronave. Esa retroalimentación tangible dispara la motivación en matemáticas, geometría y pensamiento computacional."
+      ],
+      "bullets": [
+        "Trigonometría aplicada: cálculo de distancias diagonales y ángulos exteriores (120° en triángulos, 90° en cuadrados).",
+        "Gestión de excepciones: programar aterrizajes de emergencia si la batería cae por debajo del 20 %.",
+        "Telemetría en vivo: lectura de barómetro, temperatura interna y acelerómetro."
+      ]
+    },
+    {
+      "heading": "Primeros pasos en Scratch 3.0 y DroneBlocks (Primaria)",
+      "level": 2,
+      "paragraphs": [
+        "Para edades entre 8 y 12 años, la programación por bloques elimina los errores de sintaxis y permite centrarse en la lógica secuencial. Aplicaciones gratuitas como DroneBlocks (disponible para iPad, Android y Chrome) o extensiones de Scratch 3.0 conectan el ordenador directamente a la red Wi-Fi del dron.",
+        "Un ejercicio clásico de primera sesión consiste en despegar, subir 50 centímetros, avanzar 100 centímetros, girar 90 grados a la derecha y repetir el bloque cuatro veces mediante un bucle 'repetir 4' para completar un cuadrado perfecto antes de aterrizar."
+      ],
+      "callout": {
+        "label": "Tip de configuración en el aula",
+        "text": "Si tienes varios portátiles y drones en la misma clase, renombra el SSID Wi-Fi de cada dron con una etiqueta física visible (ej. DRON-01, DRON-02) para evitar que un alumno tome el control del equipo de otro grupo."
+      }
+    },
+    {
+      "heading": "Salto a Python: control por sockets UDP y librería djitellopy (Secundaria)",
+      "level": 2,
+      "paragraphs": [
+        "A partir de los 13 años, el salto a Python abre la puerta a la programación profesional real. El dron actúa como un servidor UDP escuchando en la IP 192.168.10.1 y el puerto 8889. Aunque los alumnos pueden enviar cadenas de texto crudas usando el módulo estándar 'socket', la librería comunitaria 'djitellopy' simplifica el código en métodos limpios como tello.takeoff(), tello.move_forward(100) o tello.rotate_clockwise(90).",
+        "En cursos avanzados de Bachillerato o Formación Profesional, activar el flujo de vídeo mediante tello.streamon() permite capturar fotogramas con OpenCV, detectar códigos QR o seguir objetos de un color determinado de forma completamente autónoma."
+      ],
+      "table": {
+        "caption": "Comandos esenciales de Python (djitellopy) para prácticas de clase",
+        "headers": [
+          "Instrucción Python",
+          "Acción física del dron",
+          "Parámetro y rango seguro"
+        ],
+        "rows": [
+          [
+            "tello.connect()",
+            "Inicia modo SDK y verifica enlace",
+            "Sin parámetros (comprueba batería)"
+          ],
+          [
+            "tello.takeoff()",
+            "Despegue automático a ~80 cm",
+            "Asegurar 1,5 m libres alrededor"
+          ],
+          [
+            "tello.move_forward(x)",
+            "Avanza en línea recta",
+            "x en cm (rango 20 a 500 cm)"
+          ],
+          [
+            "tello.rotate_clockwise(deg)",
+            "Giro sobre su eje vertical (Yaw)",
+            "deg en grados (1 a 360)"
+          ],
+          [
+            "tello.land()",
+            "Descenso controlado y apagado",
+            "Ejecutar siempre dentro de bloque try/finally"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Condiciones de iluminación y suelo para no estrellar el dron en clase",
+      "level": 2,
+      "paragraphs": [
+        "Los microdrones educativos carecen de GPS en interiores y dependen al 100 % de su sensor inferior de flujo óptico (una pequeña cámara que analiza el desplazamiento del patrón del suelo). Si el aula tiene poca luz, un suelo demasiado brillante que refleje los fluorescentes o un pavimento completamente liso y monocromo, el dron perderá referencia y empezará a derivar lateralmente.",
+        "Para garantizar vuelos precisos, coloca alfombrillas con patrones geométricos o cinta de carrocero formando una cuadrícula en el suelo, apaga los ventiladores de techo y mantén una zona de seguridad de al menos tres metros cuadrados por aeronave."
+      ]
+    },
+    {
+      "heading": "Qué hacer si no encuentras stock de Ryze Tello para tu centro",
+      "level": 2,
+      "paragraphs": [
+        "Ante la retirada gradual del Ryze Tello original del mercado minorista, muchos docentes buscan alternativas programables. En el segmento educativo especializado han surgido plataformas como CoDrone EDU (Robolink) o Crazyflie 2.1, diseñadas específicamente para programación en Python y Blockly con sensores de rango láser integrados.",
+        "También es posible combinar un dron manual económico como el Holy Stone HS210 para las primeras semanas de física del vuelo y reservar una o dos unidades de Tello EDU reacondicionadas exclusivamente para ejecutar por turnos el código validado previamente en simuladores."
+      ],
+      "callout": {
+        "label": "Seguridad obligatoria en código Python",
+        "text": "Enseña desde el día uno a envolver el script dentro de una estructura 'try ... except KeyboardInterrupt: tello.land()' para que pulsar Ctrl+C en el teclado fuerce el aterrizaje inmediato."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo equipar un taller o regalo educativo de programación con drones",
+    "paragraphs": [
+      "Si compras para un niño de 7 a 10 años que nunca ha volado, empieza con un microdron seguro con protectores integrales y tres baterías como el Holy Stone HS210; aprenderá orientación espacial sin frustraciones ni roturas.",
+      "Si el objetivo directo es programar en Scratch o Python en casa o en el instituto, busca un kit con SDK abierto por Wi-Fi (como Ryze Tello con baterías extra y cargador múltiple) o plataformas STEM dedicadas como CoDrone EDU, acompañadas siempre de al menos dos baterías adicionales para no interrumpir las pruebas de depuración de código."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se necesita licencia o permiso de AESA/AFAC para volar drones educativos en el colegio?",
+      "answer": "No. La normativa aeronáutica (tanto EASA en Europa como las autoridades de Latinoamérica) regula exclusivamente el espacio aéreo exterior. Al volar dentro de un gimnasio, pasillo o aula cerrada con un microdron de 80 gramos, el vuelo queda fuera del ámbito aeronáutico y no exige registro ni seguro obligatorio."
+    },
+    {
+      "question": "¿Puedo programar un DJI Mini 4K o Mini 4 Pro directamente con Python?",
+      "answer": "No de forma sencilla. La gama de consumo DJI Mini no admite comandos directos por UDP en Python ni extensiones de Scratch. Para programar drones DJI de consumo necesitarías desarrollar aplicaciones móviles nativas en Android con el Mobile SDK oficial, lo cual excede el nivel escolar."
+    },
+    {
+      "question": "¿Qué versión de Python se recomienda para programar con djitellopy?",
+      "answer": "Funciona de manera estable con Python 3.8 hasta Python 3.12 en Windows, macOS y Linux. Basta con instalar la librería ejecutando 'pip install djitellopy' en la terminal y conectar el ordenador a la red Wi-Fi abierta que emite el dron al encenderse."
+    },
+    {
+      "question": "¿Cuánto dura la batería mientras se depura código en clase?",
+      "answer": "Cada batería ofrece entre 10 y 12 minutos de vuelo real. Sin embargo, mientras el dron está encendido en la mesa recibiendo el script y realizando pruebas cortas de 20 segundos, el procesador Wi-Fi también consume energía, por lo que conviene disponer de 3 baterías por equipo para cubrir una clase de 50 minutos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-drones-baratos-buenos-amazon",
+    "mejores-drones-para-principiantes",
+    "mejores-drones-deerc-snaptain-syma",
+    "mejores-drones-holy-stone",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

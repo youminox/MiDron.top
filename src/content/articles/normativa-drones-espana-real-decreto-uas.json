@@ -1,0 +1,247 @@
+{
+  "id": 63,
+  "slug": "normativa-drones-espana-real-decreto-uas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "drones-profesionales-fotografia",
+  "title": "Normativa de Drones en España (AESA / RD UAS): Clases, Límites y Multas",
+  "metaDescription": "Guía práctica en español sobre normativa drones espana aesa: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "normativa drones espana aesa",
+  "secondaryKeywords": [
+    "dji mini 4 pro",
+    "dji mini 4k",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre normativa drones espana aesa para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Mini 4 Pro",
+    "DJI Mini 4K"
+  ],
+  "droneSpecBadge": {
+    "category": "Legislación UAS España",
+    "weight": "RD 517/2024 + Reglamento (UE) 2019/947",
+    "camera": "Registro AESA obligatorio con cámara",
+    "flightTime": "Consulta obligatoria en ENAIRE Drones",
+    "regulationAlert": "Volar en entorno urbano en España exige comunicación previa al Ministerio del Interior con 5 días de antelación (salvo excepciones concretas)."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "wordCount": 1393,
+  "readTime": "7 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La normativa de drones en España combina el marco europeo EASA (Reglamento 2019/947) con el Real Decreto 517/2024 (RD UAS). Para volar cualquier dron con cámara (incluso de menos de 250 gramos) es obligatorio registrarse gratis como operador en AESA, colocar el número de operador en el dron, respetar el techo de 120 metros en alcance visual (VLOS) y consultar las zonas restringidas en ENAIRE Drones antes de cada despegue.",
+  "comparisonTable": {
+    "caption": "Obligaciones legales en España según el peso y clase del dron (RD 517/2024)",
+    "headers": [
+      "Tipo de dron",
+      "Registro Operador AESA",
+      "Examen teórico AESA",
+      "Seguro RC obligatorio",
+      "Comunicación Interior (ciudad)"
+    ],
+    "rows": [
+      [
+        "C0 (<250 g con cámara, ej. Mini 4 Pro)",
+        "Sí (gratuito)",
+        "No obligatorio (sí recomendable)",
+        "No obligatorio en RD 517/2024 (<250 g)*",
+        "Sí, 5 días antes (entorno urbano)"
+      ],
+      [
+        "C1 (<900 g, ej. Air 3S)",
+        "Sí (gratuito)",
+        "Examen online A1/A3",
+        "Obligatorio en Categoría Abierta*",
+        "Sí, 5 días antes (entorno urbano)"
+      ],
+      [
+        "C2 (<4 kg, ej. Mavic 3 Pro)",
+        "Sí (gratuito)",
+        "A1/A3 + Autopráctica + A2",
+        "Obligatorio en Categoría Abierta*",
+        "Sí, 5 días antes (entorno urbano)"
+      ],
+      [
+        "Juguete (<250 g sin cámara)",
+        "No requerido",
+        "No requerido",
+        "No obligatorio",
+        "Exento si cumple Directiva Juguetes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4 Pro (Etiqueta C0 — 249 g)",
+      "badge": "Máxima agilidad legal en España",
+      "bestFor": "Volar legalmente con mínimos trámites y detección omnidireccional",
+      "flightTime": "34 min máximos",
+      "cameraSpec": "4K/60fps HDR 10-bit D-Log M, grabación vertical real",
+      "rangeSpec": "O4 hasta 10 km CE",
+      "weightClass": "249 g — Clase C0",
+      "priceRange": "799 € – 1.129 € / $759 – $1.099 USD",
+      "keySpecs": [
+        "Exento de examen A1/A3 y de Remote ID al pesar menos de 250 g (C0)",
+        "Límite de altura a 120 m integrado conforme al Reglamento UE",
+        "Sensores omnidireccionales para mayor seguridad cerca de obstáculos",
+        "Compacto y discreto para operar en entornos permitidos"
+      ],
+      "pros": [
+        "Solo necesitas el registro gratuito de operador AESA para empezar",
+        "Exento de seguro obligatorio estatal bajo el RD 517/2024 (aunque recomendable)",
+        "Permite grabar en formato profesional 10-bit con peso pluma"
+      ],
+      "cons": [
+        "Sigue necesitando permiso de ENAIRE/gestor en zonas CTR o ZEPA",
+        "La comunicación al Ministerio del Interior en ciudad sigue aplicando si pesa >0 g y tiene cámara"
+      ],
+      "analysis": "El DJI Mini 4 Pro es el dron más cómodo para cumplir al dedillo la normativa española sin renunciar a funciones profesionales. Al contar con marcado de clase C0 oficial y pesar 249 gramos, queda exento del examen teórico A1/A3 y del módulo obligatorio de identificación remota directa (Remote ID). Además, el Real Decreto 517/2024 exime de seguro obligatorio de responsabilidad civil a los drones de menos de 250 gramos en categoría abierta, aunque contratar una póliza anual económica sigue siendo muy recomendable para cubrir cualquier accidente accidental.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    },
+    {
+      "name": "DJI Mini 4K (246 g)",
+      "badge": "Puerta de entrada legal económica",
+      "bestFor": "Iniciarse cumpliendo normativa en subcategoría A1 sin grandes gastos",
+      "flightTime": "31 min por batería",
+      "cameraSpec": "4K/30fps estabilizado en gimbal de 3 ejes",
+      "rangeSpec": "O2 hasta 6 km CE",
+      "weightClass": "246 g — Subcategoría A1",
+      "priceRange": "299 € – 439 € / $299 – $449 USD",
+      "keySpecs": [
+        "Peso de 246 g que permite operar en subcategoría A1",
+        "Regreso automático al punto de origen (RTH) con GPS",
+        "Resistencia al viento nivel 5 (hasta 38 km/h)",
+        "Fácil colocación de la placa ignífuga o pegatina de operador AESA"
+      ],
+      "pros": [
+        "No requiere examen A1/A3 al mantenerse por debajo de 250 gramos",
+        "Precio muy contenido para vuelos recreativos legales en campo abierto",
+        "Calidad 4K real estabilizada mecánicamente"
+      ],
+      "cons": [
+        "Carece de sensores de obstáculos, exige mayor atención en vuelo VLOS",
+        "No cuenta con etiqueta C0 en unidades de transición (sigue en A1 como legado)"
+      ],
+      "analysis": "Con 246 gramos en orden de vuelo, el DJI Mini 4K ofrece la forma más económica de entrar en la fotografía aérea en España sin complicarse con licencias A2 ni zonas A3 alejadas. Basta con tramitar el alta gratuita como operador de UAS en la sede electrónica de AESA e imprimir tu código de registro en una etiqueta adherida al cuerpo del dron. Como carece de sensores anticolisión, es fundamental respetar siempre la regla del vuelo dentro del alcance visual directo (VLOS).",
+      "queryES": "DJI Mini 4K",
+      "queryUS": "DJI Mini 4K"
+    }
+  ],
+  "sections": [
+    {
+      "level": 2,
+      "heading": "Qué cambió exactamente con el Real Decreto 517/2024 (RD UAS)",
+      "paragraphs": [
+        "En junio de 2024 entró en vigor el Real Decreto 517/2024, que actualiza la normativa nacional española de drones y sustituye al antiguo RD 1036/2017. Este decreto adapta las reglas europeas de EASA a las particularidades del espacio aéreo español, simplificando trámites para el vuelo recreativo en campo abierto pero manteniendo controles estrictos en zonas urbanas y espacio aéreo controlado.",
+        "Uno de los cambios más celebrados por los pilotos es la eliminación de la obligación legal de contratar un seguro de responsabilidad civil para drones de menos de 250 gramos en categoría abierta (siempre que la póliza siga siendo obligatoria para drones de 250 g o más, o en categoría específica). Asimismo, la edad mínima general para ser piloto a distancia en España quedó unificada en 16 años (o 14 años en determinados supuestos con supervisión)."
+      ],
+      "callout": {
+        "label": "Aclaración sobre el seguro",
+        "text": "Aunque el RD 517/2024 exima de seguro obligatorio a los drones <250 g en categoría abierta, las compañías y ayuntamientos pueden exigirlo en eventos, y tú sigues siendo civilmente responsable de cualquier daño que causes."
+      }
+    },
+    {
+      "level": 2,
+      "heading": "Los 4 pasos obligatorios antes de tu primer vuelo en España",
+      "paragraphs": [
+        "Incluso si vuelas un dron de 249 gramos por puro ocio, debes completar una lista de comprobación legal sencilla y gratuita antes de despegar. La mayoría de sanciones en España se producen por desconocer el paso de registro o por volar dentro del radio de un aeropuerto sin consultar el mapa oficial.",
+        "Tramitar el registro de operador en la web oficial de AESA lleva unos diez minutos con certificado digital o Cl@ve. Una vez obtenido tu identificador único (formato ESPxxxxxxxxxxxx), debes pegarlo de forma visible en el exterior del dron."
+      ],
+      "bullets": [
+        "1. Regístrate como operador UAS en la sede electrónica de AESA (gratis).",
+        "2. Saca el certificado online A1/A3 en AESA si tu dron pesa 250 g o más (gratis).",
+        "3. Coloca tu número de operador en el fuselaje del dron (y cárgalo en Remote ID si es C1/C2).",
+        "4. Consulta siempre el mapa oficial de ENAIRE Drones antes de despegar."
+      ]
+    },
+    {
+      "level": 2,
+      "heading": "Cómo interpretar el mapa de ENAIRE Drones sin errores",
+      "paragraphs": [
+        "ENAIRE Drones (drones.enaire.es) es la única fuente oficial válida en España para saber dónde puedes volar; los mapas de la app DJI Fly son meramente orientativos y no reflejan zonas medioambientales ni helipuertos hospitalarios. Al marcar un punto en el mapa de ENAIRE, el sistema te mostrará avisos en rojo, amarillo o azul.",
+        "Las zonas más frecuentes son los CTR (espacio aéreo controlado alrededor de aeropuertos, donde en categoría abierta puedes volar hasta cierto límite o necesitas coordinación según el caso bajo el nuevo RD), las zonas ZEPA o Parques Nacionales (protección medioambiental que suele prohibir el vuelo sin permiso de la comunidad autónoma) y las zonas prohibidas por seguridad nacional o instalaciones militares."
+      ],
+      "table": {
+        "caption": "Tramos orientativos de sanciones en España según la Ley de Seguridad Aérea",
+        "headers": [
+          "Gravedad de la infracción",
+          "Ejemplos habituales",
+          "Rango de multa (uso recreativo / profesional)"
+        ],
+        "rows": [
+          [
+            "Leve",
+            "Volar sin etiqueta de operador o sin llevar certificados encima",
+            "60 € a 45.000 €"
+          ],
+          [
+            "Grave",
+            "Superar 120 m, volar en CTR sin coordinación o sobre aglomeraciones",
+            "45.001 € a 90.000 €"
+          ],
+          [
+            "Muy grave",
+            "Poner en peligro tráfico aéreo tripulado o causar accidente grave",
+            "90.001 € a 225.000 €"
+          ]
+        ]
+      }
+    },
+    {
+      "level": 2,
+      "heading": "Volar en ciudad: la comunicación al Ministerio del Interior",
+      "paragraphs": [
+        "Un aspecto exclusivo de la normativa española que sorprende a muchos viajeros europeos es la obligación de comunicar al Ministerio del Interior cualquier vuelo dentro de entorno urbano (edificios, calles, parques urbanos o zonas residenciales) con un mínimo de 5 días naturales de antelación (antes eran 10 días).",
+        "Esta comunicación previa se realiza telemáticamente y es independiente de que tu dron pese 249 gramos o tenga etiqueta C0. El RD 517/2024 solo exime de esta comunicación a operaciones muy concretas en recintos cerrados o vuelos recreativos específicos fuera de zonas edificadas según los requisitos de zonas UAS de seguridad ciudadana."
+      ]
+    },
+    {
+      "level": 2,
+      "heading": "Límites universales: 120 metros, VLOS y privacidad",
+      "paragraphs": [
+        "En toda la Categoría Abierta la altura máxima permitida es de 120 metros medidos desde el punto de la superficie terrestre más cercano al dron (AGL). Si despegas desde la cima de una montaña y vuelas hacia el valle, recuerda que el dron se aleja del suelo del valle y puede superar esos 120 metros aunque el mando marque menos altura respecto al punto de despegue.",
+        "Asimismo, debes mantener el dron siempre a la vista sin ayuda de prismáticos (VLOS) —o ir acompañado de un observador a tu lado si vuelas con gafas FPV— y respetar la Ley Orgánica de Protección de Datos: no grabes primeros planos identificables de personas sin su consentimiento ni captures imágenes del interior de viviendas o jardines privados."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir dron para volar tranquilo en España",
+    "paragraphs": [
+      "Si quieres disfrutar de paisajes naturales, playas vacías y montaña con la menor carga burocrática posible, apuesta por un dron de menos de 250 gramos con etiqueta C0 como el DJI Mini 4 Pro o el DJI Mini 4K. Solo tendrás que registrarte en AESA, pegar tu código y revisar ENAIRE Drones antes de despegar.",
+      "Si necesitas un dron más pesado (clase C1 o C2) para trabajos profesionales, dedica una tarde a aprobar los exámenes gratuitos online en la web de AESA y contrata una póliza anual de responsabilidad civil específica para UAS (suelen costar entre 35 € y 70 € al año)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito licencia para volar un dron de menos de 250 gramos en España?",
+      "answer": "No necesitas aprobar ningún examen de piloto para volar un dron C0 de menos de 250 gramos, pero sí es obligatorio registrarte gratis como operador en AESA si el dron lleva cámara y colocar tu número de operador en el fuselaje."
+    },
+    {
+      "question": "¿Puedo volar mi dron en la playa en España?",
+      "answer": "Depende de la ubicación y la afluencia. Si la playa no está dentro de una zona restringida en ENAIRE Drones (como un parque natural o un CTR de aeropuerto) y está vacía o con personas aisladas, puedes volar con un C0/C1. Si está llena de bañistas (concentración de personas), está terminantemente prohibido."
+    },
+    {
+      "question": "¿Es obligatorio el seguro de responsabilidad civil para un DJI Mini?",
+      "answer": "Con la entrada en vigor del Real Decreto 517/2024, los drones de menos de 250 gramos operados en categoría abierta están exentos de seguro obligatorio en España. No obstante, sigue siendo obligatorio para drones de 250 g o más, y es muy recomendable contratar uno económico igualmente."
+    },
+    {
+      "question": "¿Sirve el mapa de la app DJI Fly para saber si es legal volar?",
+      "answer": "No. El mapa de DJI solo indica geovallas de aeropuertos principales y zonas sensibles configuradas por el fabricante, pero omite parques naturales, zonas ZEPA, helipuertos y restricciones temporales (NOTAM). Debes consultar siempre ENAIRE Drones."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-air-3s-analisis-opiniones",
+    "mejores-drones-camara-4k-estabilizador",
+    "mejores-drones-profesionales-fotografia-aerea",
+    "mejores-drones-autel-robotics",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

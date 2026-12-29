@@ -1,0 +1,255 @@
+{
+  "id": 217,
+  "slug": "tarjeta-lexar-silver-plus-1066x-dron",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "filtros-optica-tarjetas-sd",
+  "title": "Lexar Professional Silver Plus / 1066x V30: Análisis para 4K/60 y RAW",
+  "metaDescription": "Análisis técnico de Lexar Silver Plus 1066x 256GB: cámara, autonomía real, peso y comparativa frente a SanDisk Extreme PRO en Amazon España y USA/Latam.",
+  "primaryKeyword": "lexar silver plus 1066x microsd dron",
+  "secondaryKeywords": [
+    "lexar silver plus 1066x 256gb",
+    "sandisk extreme pro",
+    "samsung pro plus",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en lexar silver plus 1066x microsd dron con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "Lexar Silver Plus 1066x 256GB",
+    "SanDisk Extreme PRO",
+    "Samsung PRO Plus"
+  ],
+  "droneSpecBadge": {
+    "category": "Almacenamiento UHS-I V30 A2",
+    "weight": "0,25 g (microSDXC con adaptador SD)",
+    "camera": "Lectura hasta 205 MB/s (Silver Plus) · Escritura hasta 150 MB/s",
+    "flightTime": "Soporta 4K/60, 4K/100 y ráfagas DNG sin cortes",
+    "regulationAlert": "Recomendada oficialmente para drones DJI Mini 4 Pro, Air 3S, Mavic 3 Pro y cámaras de acción."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "wordCount": 1479,
+  "readTime": "8 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Lexar Professional Silver Plus (evolución de la serie 1066x) de 256 GB ofrece hasta 205 MB/s de lectura y 150 MB/s de escritura con certificación U3, V30 y A2, posicionándose como una de las tarjetas microSD más rápidas del estándar UHS-I en Amazon. Graba sin interrupciones vídeo 4K/60, 4K/100 en cámara lenta y secuencias Hyperlapse RAW en drones DJI y Autel.",
+  "comparisonTable": {
+    "caption": "Comparativa de tarjetas microSDXC UHS-I de alto rendimiento para drones (256 GB)",
+    "headers": [
+      "Modelo (256 GB)",
+      "Lectura máx.",
+      "Escritura máx.",
+      "Clase",
+      "Resistencia",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Lexar Silver Plus (1066x)",
+        "205 MB/s (160 en 1066x)",
+        "150 MB/s (120 en 1066x)",
+        "U3 · V30 · A2",
+        "IPX7, golpes, rayos X, térmica",
+        "24 € – 31 €"
+      ],
+      [
+        "SanDisk Extreme PRO",
+        "200 MB/s",
+        "140 MB/s",
+        "U3 · V30 · A2",
+        "Agua, golpes, rayos X, -25–85 °C",
+        "32 € – 42 €"
+      ],
+      [
+        "Samsung PRO Plus",
+        "180 MB/s",
+        "130 MB/s",
+        "U3 · V30 · A2",
+        "6 protecciones, -25–85 °C",
+        "23 € – 29 €"
+      ],
+      [
+        "Lexar Gold / 1800x (UHS-II)",
+        "280 MB/s",
+        "205 MB/s",
+        "U3 · V60 · A1",
+        "Para cámaras cine (no necesaria en drones)",
+        "65 € – 85 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lexar Silver Plus 1066x 256GB",
+      "badge": "Máxima Velocidad UHS-I",
+      "bestFor": "Pilotos que graban en 4K/60, 4K/100 o Hyperlapse en DNG y quieren volcar archivos al ordenador en menos tiempo",
+      "category": "Tarjeta microSDXC UHS-I",
+      "flightTime": "Hasta ~4,5 horas de vídeo 4K a 120–130 Mbps",
+      "cameraSpec": "Hasta 205 MB/s lectura · 150 MB/s escritura (Silver Plus)",
+      "rangeSpec": "Clasificación IPX7 sumergible y resistente a vibraciones",
+      "weightClass": "0,25 g",
+      "priceRange": "24 € – 31 €",
+      "keySpecs": [
+        "Velocidades de hasta 205 MB/s lectura y 150 MB/s escritura en la nueva versión Silver Plus (160/120 MB/s en 1066x clásica)",
+        "Certificación U3, V30 y A2 para flujo continuo de vídeo 4K y 5.1K sin caída de fotogramas",
+        "Compatibilidad verificada con DJI, GoPro, Insta360 y sistemas FPV digitales",
+        "Protección IPX7 frente a humedad, caídas, imanes y temperaturas extremas"
+      ],
+      "pros": [
+        "Más económica que la SanDisk Extreme PRO ofreciendo velocidades pico ligeramente superiores",
+        "Excelente rendimiento en ráfagas rápidas de fotografía RAW de 48 MP y Hyperlapse",
+        "Incluye herramienta de recuperación de datos Lexar Recovery Tool descargable"
+      ],
+      "cons": [
+        "Para superar los 104 MB/s al pasar vídeos al PC exige un lector UHS-I compatible con DDR200/Lexar",
+        "Conviene distinguir en Amazon entre la 1066x antigua (160/120 MB/s) y la nueva Silver Plus (205/150 MB/s)"
+      ],
+      "analysis": "Lexar renovó su conocida gama 1066x Silver Series con el apellido Silver Plus, llevando el estándar UHS-I hasta los 205 MB/s en lectura y 150 MB/s en escritura. En un dron moderno como el DJI Air 3S o el Mini 4 Pro, esa reserva de escritura sostenida elimina por completo el cuello de botella al disparar intervalos cortos de 2 segundos en formato RAW durante un Hyperlapse o al grabar clips largos en 4K a 100 fps en 10 bits. Su precio en Amazon suele situarse por debajo de la SanDisk Extreme PRO, convirtiéndola en una compra muy inteligente.",
+      "queryES": "Lexar Silver Plus 256GB microSD",
+      "queryUS": "Lexar Silver Plus 256GB microSD"
+    },
+    {
+      "name": "SanDisk Extreme PRO",
+      "badge": "Referencia de Marca Premium",
+      "bestFor": "Creadores que buscan el estándar más extendido en productoras con software RescuePRO incluido",
+      "category": "Tarjeta microSDXC UHS-I",
+      "flightTime": "~4,5 horas de 4K a 120 Mbps",
+      "cameraSpec": "Hasta 200 MB/s lectura · 140 MB/s escritura",
+      "rangeSpec": "Tecnología SanDisk QuickFlow",
+      "weightClass": "0,25 g",
+      "priceRange": "32 € – 42 €",
+      "keySpecs": [
+        "Rendimiento U3 V30 A2 hasta 200 MB/s lectura y 140 MB/s escritura",
+        "Soporte térmico y contra golpes probado en entornos profesionales",
+        "Incluye licencia de recuperación RescuePRO Deluxe"
+      ],
+      "pros": [
+        "Fiabilidad contrastada en todo tipo de cámaras y drones",
+        "Velocidad de escritura muy estable incluso cuando queda menos del 15% libre"
+      ],
+      "cons": [
+        "Cuesta entre 8 y 12 euros más que la Lexar Silver Plus en 256 GB",
+        "En vuelo el dron no nota diferencia frente a tarjetas V30 más baratas"
+      ],
+      "analysis": "La SanDisk Extreme PRO de 256 GB es una tarjeta sobresaliente, pero su sobreprecio frente a la Lexar Silver Plus o la Samsung PRO Plus solo se justifica si ya utilizas lectores SanDisk QuickFlow o prefieres específicamente su garantía y software RescuePRO.",
+      "queryES": "SanDisk Extreme PRO 256GB microSDXC",
+      "queryUS": "SanDisk Extreme PRO 256GB microSDXC"
+    },
+    {
+      "name": "Samsung PRO Plus",
+      "badge": "Mejor Alternativa Económica",
+      "bestFor": "Pilotos que buscan gastar lo mínimo posible manteniendo fiabilidad total en 4K60",
+      "category": "Tarjeta microSDXC UHS-I",
+      "flightTime": "~4,5 horas de 4K a 120 Mbps",
+      "cameraSpec": "Hasta 180 MB/s lectura · 130 MB/s escritura",
+      "rangeSpec": "6 protecciones ambientales",
+      "weightClass": "0,25 g",
+      "priceRange": "23 € – 29 €",
+      "keySpecs": [
+        "Certificación U3, V30 y A2 con excelente control térmico",
+        "Disponible frecuentemente en pack con lector USB Samsung",
+        "10 años de garantía oficial"
+      ],
+      "pros": [
+        "Suele encontrarse en oferta por debajo de 25 euros en 256 GB",
+        "Muy baja tasa de errores o corrupción de archivos"
+      ],
+      "cons": [
+        "Ligeramente por debajo de la Lexar Silver Plus en lectura pico (180 vs 205 MB/s)",
+        "Sin software de recuperación incluido"
+      ],
+      "analysis": "La Samsung PRO Plus compite euro a euro con la Lexar Silver Plus. En la práctica ambas graban 4K/60 y RAW con total solvencia dentro del dron; elige la que esté mejor de precio el día de tu compra o el pack de Samsung si necesitas lector USB.",
+      "queryES": "Samsung PRO Plus microSDXC 256GB",
+      "queryUS": "Samsung PRO Plus microSDXC 256GB"
+    }
+  ],
+  "sections": [
+    {
+      "level": 2,
+      "heading": "Diferencia entre Lexar 1066x Silver y la nueva Silver Plus",
+      "paragraphs": [
+        "Al buscar este modelo en Amazon es fácil encontrar dos generaciones conviviendo en el catálogo. La generación anterior se denomina 'Lexar Professional 1066x Silver Series' y ofrece velocidades de hasta 160 MB/s de lectura y 120 MB/s de escritura.",
+        "La versión actualizada se llama 'Lexar Professional Silver Plus' y eleva el techo hasta 205 MB/s de lectura y 150 MB/s de escritura manteniendo el mismo estándar V30/A2. Ambas cumplen sobradamente con las exigencias de cualquier dron 4K actual, pero si cuestan lo mismo merece la pena elegir la Silver Plus."
+      ],
+      "bullets": [
+        "1066x Silver clásica: hasta 160 MB/s lectura y 120 MB/s escritura",
+        "Silver Plus actual: hasta 205 MB/s lectura y 150 MB/s escritura",
+        "Ambas garantizan un mínimo sostenido de 30 MB/s (V30) requerido para 4K60"
+      ]
+    },
+    {
+      "level": 2,
+      "heading": "Rendimiento en 4K/60, 4K/100 y ráfagas de fotos RAW (DNG)",
+      "paragraphs": [
+        "Aunque el vídeo 4K a 60 fps en un dron consume entre 15 y 19 MB/s, el momento más exigente para una microSD ocurre al disparar un Hyperlapse en formato RAW o una ráfaga AEB de 5 fotografías de 48 megapíxeles. Cada archivo DNG ronda los 50–90 MB, por lo que el dron necesita vaciar su memoria intermedia cuanto antes.",
+        "Gracias a sus 150 MB/s de escritura máxima y a la clase A2, la Lexar Silver Plus vacía el búfer con rapidez, permitiéndote encadenar disparos cada 2 segundos sin que la aplicación bloquee el obturador."
+      ],
+      "callout": {
+        "label": "Por qué no necesitas una tarjeta V60 o V90 UHS-II",
+        "text": "Las ranuras microSD de drones DJI Mini, Air, Avata y Mavic 3 utilizan contactos UHS-I (una sola fila de pines). Si compras una tarjeta UHS-II V60/V90 mucho más cara, el dron la limitará automáticamente a velocidad UHS-I."
+      }
+    },
+    {
+      "level": 2,
+      "heading": "Capacidad recomendada y consumo real por minuto de vuelo",
+      "paragraphs": [
+        "Con una tasa de bits típica de 130 Mbps (códec H.265 10-bit), una hora de grabación ocupa alrededor de 58 GB. En la versión de 256 GB podrás almacenar unas 4 horas de metraje 4K más cientos de fotografías RAW.",
+        "Si vuelas drones con cámara dual como el DJI Air 3S o Mavic 3 Pro y grabas en 4K/60 de forma intensiva en viajes largos, la versión de 512 GB o llevar dos tarjetas de 256 GB te evitará tener que ir con un portátil a cuestas cada tarde."
+      ]
+    },
+    {
+      "level": 2,
+      "heading": "Cómo exprimir los 205 MB/s al pasar vídeos al ordenador",
+      "paragraphs": [
+        "Como sucede con todas las tarjetas UHS-I que superan la barrera teórica de 104 MB/s, un lector SD estándar de portátil solo leerá la Lexar Silver Plus a unos 90–95 MB/s.",
+        "Para alcanzar los 180–205 MB/s reales al volcar 100 GB de vídeo hacia tu SSD, necesitas un lector USB-C 3.2 compatible con el modo propietario DDR200 (como el lector USB-C de Lexar o lectores multitarjeta modernos compatibles con UHS-I overclockeado)."
+      ]
+    },
+    {
+      "level": 2,
+      "heading": "Mantenimiento y prevención de archivos corruptos",
+      "paragraphs": [
+        "Para evitar el temido mensaje de 'Archivo dañado' si el dron se apaga de golpe tras un aterrizaje forzoso o batería agotada, vuelve a encender el dron con una batería cargada durante 30 segundos sin despegar: la cámara suele reparar automáticamente la cabecera del último archivo MP4 sin cerrar.",
+        "Formatea la tarjeta desde el menú del dron después de haber copiado y verificado tus vídeos en dos discos duros distintos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos para comprar la Lexar Silver Plus en Amazon",
+    "paragraphs": [
+      "Comprueba que el vendedor sea Amazon directamente o la tienda oficial de Lexar, y selecciona la capacidad de 256 GB por ser la de mejor relación precio-gigabyte.",
+      "Si el dron que usas es un modelo antiguo limitado a 128 GB (como ciertos drones económicos Ruko o Holy Stone), verifica primero el manual del fabricante antes de comprar tarjetas de 256 GB o 512 GB."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve la Lexar Silver Plus 256GB para el DJI Mini 4 Pro y el DJI Avata 2?",
+      "answer": "Sí, es totalmente compatible con ambos modelos y soporta sus máximos bitrates de grabación en 4K/60, 4K/100 y perfiles de color de 10 bits D-Log M."
+    },
+    {
+      "question": "¿Cuál es mejor para drones: Lexar Silver Plus o SanDisk Extreme PRO?",
+      "answer": "En rendimiento dentro del dron son prácticamente indistinguibles porque ambos superan con creces lo que exige la cámara. La Lexar Silver Plus suele ser más económica en Amazon y ofrece velocidades pico ligeramente superiores."
+    },
+    {
+      "question": "¿Incluye adaptador a SD estándar?",
+      "answer": "Sí, la mayoría de referencias de Lexar Silver Plus y 1066x en Amazon incluyen un adaptador SD de tamaño completo en el blister, aunque conviene confirmarlo en la imagen del producto si tu ordenador solo tiene ranura SD grande."
+    },
+    {
+      "question": "¿Qué pasa si uso una tarjeta V10 antigua en lugar de esta V30?",
+      "answer": "Al grabar en 4K el dron llenará el búfer en pocos segundos, mostrará el aviso 'Tarjeta SD lenta' en pantalla y detendrá la grabación automáticamente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-nd-polarizados-drones",
+    "mejores-tarjetas-microsd-drones-4k",
+    "filtros-freewell-drones-dji",
+    "filtros-kf-concept-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

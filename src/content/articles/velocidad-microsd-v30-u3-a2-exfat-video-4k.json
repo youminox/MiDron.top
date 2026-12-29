@@ -1,0 +1,219 @@
+{
+  "id": 114,
+  "slug": "velocidad-microsd-v30-u3-a2-exfat-video-4k",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-optica-tarjetas-sd",
+  "title": "Qué Significan V30, U3, A2 y exFAT al Elegir una Tarjeta MicroSD para Vídeo 4K",
+  "metaDescription": "Guía práctica en español sobre que tarjeta microsd necesita dron 4k: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "que tarjeta microsd necesita dron 4k",
+  "secondaryKeywords": [
+    "sandisk extreme microsdxc 256gb",
+    "samsung pro plus microsdxc",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre que tarjeta microsd necesita dron 4k para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "SanDisk Extreme microSDXC 256GB",
+    "Samsung PRO Plus microSDXC"
+  ],
+  "droneSpecBadge": {
+    "category": "Almacenamiento y Tarjetas MicroSD",
+    "weight": "Clase mínima obligatoria: V30 / U3 (30 MB/s)",
+    "camera": "Formato óptimo: exFAT (64 GB a 512 GB)",
+    "flightTime": "Soporta bitrates 4K de 100 a 200 Mbps",
+    "regulationAlert": "Usar tarjetas U1 / V10 lentas provoca cortes de grabación, archivos corruptos o avisos en vuelo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "wordCount": 1693,
+  "readTime": "9 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para grabar vídeo 4K sin cortes ni errores de escritura en un dron moderno, necesitas obligatoriamente una tarjeta microSDXC con certificación V30 y U3, que garantizan una velocidad mínima sostenida de escritura de 30 MB/s (equivalente a 240 Mbps). La etiqueta A2 indica alto rendimiento en lectura aleatoria útil para descargas rápidas y apps, mientras que exFAT es el sistema de archivos estándar para tarjetas de más de 32 GB sin el límite de 4 GB por vídeo.",
+  "comparisonTable": {
+    "caption": "Guía de nomenclatura impresa en tarjetas microSD para drones 4K",
+    "headers": [
+      "Símbolo / Sigla",
+      "Significado técnico",
+      "Velocidad mínima garantizada",
+      "¿Sirve para dron 4K?"
+    ],
+    "rows": [
+      [
+        "V30 (Video Speed Class 30)",
+        "Escritura secuencial mínima sostenida",
+        "30 MB/s (240 Mbps)",
+        "Sí (Obligatoria para 4K/60fps y 10-bit)"
+      ],
+      [
+        "U3 (UHS Speed Class 3)",
+        "Estándar UHS de escritura mínima",
+        "30 MB/s (240 Mbps)",
+        "Sí (Equivalente práctico a V30)"
+      ],
+      [
+        "U1 / Class 10 / V10",
+        "Estándar básico antiguo",
+        "10 MB/s (80 Mbps)",
+        "No (Falla en bitrates de 100–150 Mbps)"
+      ],
+      [
+        "A2 (Application Class 2)",
+        "Operaciones por segundo (IOPS)",
+        "4000 IOPS lectura / 2000 escritura",
+        "Recomendable (acelera transferencias)"
+      ],
+      [
+        "exFAT (microSDXC)",
+        "Sistema de archivos (> 32 GB)",
+        "Sin límite de archivo de 4 GB",
+        "Sí (Estándar en DJI, Autel y FIMI)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SanDisk Extreme microSDXC 256GB",
+      "badge": "Estándar Oficial Recomendado",
+      "bestFor": "Cualquier dron 4K/60fps o 5.1K (DJI Mini 4 Pro, Air 3S, Avata 2, FIMI Mini 3)",
+      "category": "Tarjeta MicroSDXC V30 U3 A2",
+      "flightTime": "Escritura hasta 130 MB/s · Lectura hasta 190 MB/s",
+      "cameraSpec": "Certificada V30 / U3 / A2 · Resistente a agua y rayos X",
+      "rangeSpec": "256 GB (~4 horas de vídeo 4K a 130 Mbps)",
+      "weightClass": "0,5 g",
+      "priceRange": "27 € / 25 $",
+      "keySpecs": [
+        "Velocidad de escritura secuencial sostenida muy por encima de los 30 MB/s exigidos",
+        "Certificación V30, U3 y A2 compatible oficialmente en las listas de DJI",
+        "Soporta temperaturas extremas de -25 °C a 85 °C en vuelos invernales o verano",
+        "Incluye adaptador SD y licencia de software RescuePRO Deluxe"
+      ],
+      "pros": [
+        "Fiabilidad probada al 100% sin avisos de 'Tarjeta SD lenta' en bitrates de 150 Mbps",
+        "Capacidad de 256 GB ideal para viajes largos sin estar borrando clips"
+      ],
+      "cons": [
+        "Cuidado con las falsificaciones en vendedores externos no verificados",
+        "Para aprovechar los 190 MB/s de lectura necesitas el lector USB-C propio de SanDisk"
+      ],
+      "analysis": "La SanDisk Extreme microSDXC de 256 GB (la tarjeta roja y dorada) es la referencia universal en el mundo de los drones. Cumple con las certificaciones V30, U3 y A2 y entrega velocidades de escritura reales cercanas a 90–130 MB/s, ofreciendo un margen amplísimo incluso frente a los 150 Mbps del DJI Mini 4 Pro o los 200 Mbps del DJI Mavic 3 Pro en ProRes/D-Log. Sus 256 GB permiten grabar varias jornadas completas de viaje sin preocuparse por el espacio, y su tolerancia térmica evita fallos cuando el chasis del dron se calienta grabando en verano.",
+      "queryES": "SanDisk Extreme microSDXC 256GB V30 A2",
+      "queryUS": "SanDisk Extreme 256GB microSDXC"
+    },
+    {
+      "name": "Samsung PRO Plus microSDXC",
+      "badge": "Alternativa Igual de Fiable",
+      "bestFor": "Quienes buscan máxima durabilidad frente a agua, imanes y ciclos de borrado",
+      "category": "Tarjeta MicroSDXC V30 U3 A2",
+      "flightTime": "Escritura hasta 130 MB/s · Lectura hasta 180 MB/s",
+      "cameraSpec": "Certificada V30 / U3 / A2 · Protección 6-proof",
+      "rangeSpec": "Disponible en 128 GB, 256 GB y 512 GB",
+      "weightClass": "0,5 g",
+      "priceRange": "25 € / 24 $ (256 GB)",
+      "keySpecs": [
+        "Velocidad de escritura real sostenida excelente para 4K/60fps y ráfagas RAW",
+        "Protección contra agua, temperaturas extremas, rayos X, imanes y caídas",
+        "Muy baja tasa de errores de bloques defectuosos tras miles de horas de uso",
+        "Suele venir acompañada de lector USB Samsung en determinados packs"
+      ],
+      "pros": [
+        "Rendimiento prácticamente idéntico a SanDisk Extreme con precio a menudo algo menor",
+        "Excelente consistencia de escritura cuando la tarjeta ya está al 80% de capacidad"
+      ],
+      "cons": [
+        "El color azul puede confundirse con la serie EVO Plus (asegúrate de que sea PRO Plus)",
+        "También requiere lector USB 3.0 UHS-I avanzado para máxima velocidad de volcado"
+      ],
+      "analysis": "La Samsung PRO Plus microSDXC compite de tú a tú con la SanDisk Extreme en fiabilidad y velocidad real. Con certificación V30, U3 y A2, mantiene tasas de escritura estables incluso en sesiones largas de grabación continua en 4K HDR o en modo Hyperlapse donde el dron dispara cientos de fotos RAW DNG seguidas. Su resistencia a rayos X (aeropuertos) y temperaturas extremas la convierte en una apuesta totalmente segura para cualquier dron de consumo o profesional.",
+      "queryES": "Samsung PRO Plus microSDXC 256GB",
+      "queryUS": "Samsung PRO Plus 256GB microSDXC"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El error de mirar solo la velocidad de lectura anunciada en grande",
+      "level": 2,
+      "paragraphs": [
+        "Cuando buscas una tarjeta en Amazon, lo primero que ves impreso en letras enormes en el envase es una cifra como '190 MB/s' o '160 MB/s'. Ese número corresponde siempre a la velocidad máxima de LECTURA (es decir, lo rápido que copias los vídeos al ordenador), pero no dice nada sobre la velocidad mínima sostenida de ESCRITURA que necesita tu dron en el aire.",
+        "Un dron grabando en 4K a 60 fps con perfil de 10 bits genera un flujo constante de datos de entre 100 y 150 megabits por segundo (Mbps), lo que equivale a unos 12,5 a 18,75 megabytes por segundo (MB/s) sin interrupción. Si una tarjeta barata tiene picos altos pero cae por debajo de 15 MB/s al calentarse, el búfer de la cámara se llena, aparece el mensaje 'Tarjeta SD lenta' en pantalla y la grabación se detiene o corrompe el archivo."
+      ],
+      "bullets": [
+        "1 Byte (B) = 8 bits (b): un bitrate de 120 Mbps necesita 15 MB/s reales constantes.",
+        "Nunca compres tarjetas sin el logotipo V30 o U3 para un dron 4K.",
+        "Evita tarjetas genéricas 'Ultra' (U1 / V10) pensadas solo para música o fotos de móvil."
+      ]
+    },
+    {
+      "heading": "Diferencia exacta entre V30, U3 y A2",
+      "level": 2,
+      "paragraphs": [
+        "Las siglas V30 (Video Speed Class 30) y U3 (UHS Speed Class 3) significan en la práctica lo mismo para un piloto de drones: el fabricante certifica que la tarjeta es capaz de mantener una velocidad de escritura secuencial mínima garantizada de 30 MB/s (240 Mbps) en todo momento. Esa cifra cubre con holgura cualquier dron de consumo como DJI Mini 4 Pro, Air 3S, Avata 2 o FIMI Mini 3.",
+        "Por su parte, la etiqueta A2 (Application Performance Class 2) mide las operaciones de lectura y escritura aleatoria por segundo (IOPS), pensadas originalmente para ejecutar aplicaciones en smartphones. Aunque un dron graba archivos de vídeo secuenciales, elegir una tarjeta A2 frente a una A1 suele implicar controladoras flash más modernas que aceleran la creación de miniaturas y la descarga rápida de clips por Wi-Fi."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Para evitar falsificaciones que imprimen logos V30 falsos, compra siempre tarjetas vendidas y enviadas directamente por Amazon o tiendas oficiales de fotografía, nunca gangas sospechosas de 1 TB por 10 euros."
+      }
+    },
+    {
+      "heading": "Por qué exFAT es obligatorio frente a FAT32 en tarjetas modernas",
+      "level": 2,
+      "paragraphs": [
+        "El formato del sistema de archivos define cómo se organizan los vídeos dentro de la tarjeta. Las tarjetas antiguas de hasta 32 GB (microSDHC) utilizan de fábrica el formato FAT32, el cual tiene una limitación histórica: ningún archivo individual puede superar los 4 GB de tamaño. En 4K a 130 Mbps, 4 GB se llenan en apenas 4 minutos, obligando al dron a cortar y crear un archivo nuevo cada pocos minutos.",
+        "Las tarjetas de 64 GB, 128 GB, 256 GB y 512 GB (microSDXC) utilizan el estándar exFAT. Este formato elimina el límite de los 4 GB por archivo (permitiendo clips largos continuos sin cortes artificiales si el dron lo soporta) y reduce la fragmentación de datos."
+      ]
+    },
+    {
+      "heading": "Cómo formatear correctamente la tarjeta dentro del propio dron",
+      "level": 2,
+      "paragraphs": [
+        "Un hábito técnico muy recomendable es no formatear la tarjeta microSD en Windows o Mac antes de volar, sino hacerlo directamente desde los ajustes de cámara de la aplicación del dron (DJI Fly > Ajustes > Cámara > Formatear). Al formatear desde el dron, la cámara crea automáticamente la estructura exacta de carpetas (`DCIM/100MEDIA`) y ajusta el tamaño de clúster óptimo en exFAT para su controlador interno.",
+        "Haz esto cada vez que hayas copiado todos tus archivos al ordenador y vayas a empezar un proyecto nuevo, evitando simplemente borrar los vídeos desde el PC (lo que deja residuos ocultos en la papelera de la tarjeta)."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Nunca saques la tarjeta microSD del dron mientras esté encendido o justo tras detener una grabación 4K: espera a que el indicador rojo de grabación desaparezca y apaga el dron antes de extraerla para evitar corromper el archivo MP4."
+      }
+    },
+    {
+      "heading": "Qué capacidad elegir: 64 GB, 128 GB o 256 GB",
+      "level": 2,
+      "paragraphs": [
+        "Una hora de vídeo 4K a 100–130 Mbps ocupa aproximadamente entre 45 GB y 60 GB. Por tanto, una tarjeta de 64 GB se llena rápido si grabas con 3 baterías del pack Fly More y haces fotos en formato RAW DNG (que pesan unos 25–45 MB cada una).",
+        "El punto dulce actual en relación precio-capacidad está en 128 GB y especialmente en 256 GB. Con 256 GB puedes almacenar más de 4 horas de grabación 4K de alta tasa de bits y cientos de fotografías RAW sin tener que preocuparte por quedarte sin espacio a mitad de un viaje."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar una tarjeta microSD de 512 GB o 1 TB en mi DJI Mini 4 Pro o Air 3S?",
+      "answer": "Sí, tanto el DJI Mini 4 Pro como el Air 3S, Mavic 3 y Avata 2 admiten oficialmente tarjetas microSDXC de hasta 512 GB (y en muchos casos 1 TB) siempre que cumplan la especificación V30 / U3 en formato exFAT."
+    },
+    {
+      "question": "¿Por qué me sale el aviso 'Tarjeta SD lenta' si mi tarjeta pone 100 MB/s en el paquete?",
+      "answer": "Porque esos 100 MB/s son de lectura máxima, pero probablemente sea una tarjeta de clase U1 / V10 cuya escritura sostenida cae por debajo de 10 MB/s. Debes sustituirla por una tarjeta certificada V30 / U3."
+    },
+    {
+      "question": "¿Qué diferencia hay entre SanDisk Extreme y SanDisk Extreme PRO para drones?",
+      "answer": "Para drones convencionales que graban hasta 150–200 Mbps, la SanDisk Extreme normal (V30/A2) va sobrada y es más barata. La Extreme PRO ofrece un poco más de lectura máxima en PC, útil solo si vuelcas cientos de gigas diarios."
+    },
+    {
+      "question": "¿Es mejor usar la memoria interna del dron o una tarjeta microSD?",
+      "answer": "Siempre es mejor usar una tarjeta microSD V30 y dejar la pequeña memoria interna del dron (2 GB a 42 GB según modelo) únicamente como respaldo de emergencia por si algún día olvidas la tarjeta en casa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-nd-polarizados-drones",
+    "mejores-tarjetas-microsd-drones-4k",
+    "filtros-freewell-drones-dji",
+    "filtros-kf-concept-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

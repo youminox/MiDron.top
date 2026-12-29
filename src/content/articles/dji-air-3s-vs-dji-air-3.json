@@ -1,0 +1,271 @@
+{
+  "id": 329,
+  "slug": "dji-air-3s-vs-dji-air-3",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "drones-profesionales-fotografia",
+  "title": "DJI Air 3S vs DJI Air 3: Sensor de 1 Pulgada, LiDAR Nocturno y Novedades",
+  "metaDescription": "Comparativa directa DJI Air 3S vs DJI Air 3: tabla de autonomía, cámara 4K, alcance, normativa y cuál comprar en Amazon.",
+  "primaryKeyword": "dji air 3s vs dji air 3",
+  "secondaryKeywords": [
+    "dji air 3s",
+    "dji air 3",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en dji air 3s vs dji air 3 con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "DJI Air 3S",
+    "DJI Air 3"
+  ],
+  "droneSpecBadge": {
+    "category": "Gama Media-Alta · Doble Cámara C1",
+    "weight": "724 g (Air 3S) vs 720 g (Air 3) · Clase C1",
+    "camera": "1\" CMOS 50MP + Tele 70mm (Air 3S) vs Dual 1/1.3\" (Air 3)",
+    "flightTime": "45 minutos (Air 3S) vs 46 minutos (Air 3)",
+    "regulationAlert": "Ambos tienen etiqueta de clase C1: requieren certificado A1/A3 y registro de operador en AESA/EASA."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-24",
+  "publishedAt": "2027-04-24",
+  "updatedAt": "2027-04-24",
+  "wordCount": 1310,
+  "readTime": "7 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El DJI Air 3S es superior al DJI Air 3 si grabas con poca luz, necesitas mayor rango dinámico (14 pasos) gracias a su nuevo sensor principal de 1 pulgada o vuelas de noche con seguridad apoyado en su sensor LiDAR frontal. Sin embargo, el DJI Air 3 sigue siendo una compra excelente si lo encuentras rebajado más de 250 € en Amazon y trabajas principalmente a plena luz del día.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: DJI Air 3S vs DJI Air 3",
+    "headers": [
+      "Especificación",
+      "DJI Air 3S",
+      "DJI Air 3"
+    ],
+    "rows": [
+      [
+        "Cámara Gran Angular (24 mm)",
+        "CMOS 1 pulgada · 50 MP · f/1.8",
+        "CMOS 1/1.3\" · 48 MP · f/1.7"
+      ],
+      [
+        "Teleobjetivo Medio (70 mm)",
+        "CMOS 1/1.3\" · 48 MP · f/2.8 (3×)",
+        "CMOS 1/1.3\" · 48 MP · f/2.8 (3×)"
+      ],
+      [
+        "Rango dinámico y vídeo",
+        "14 pasos · 4K/120fps · 10-bit D-Log M",
+        "Menor rango · 4K/100fps · 10-bit D-Log M"
+      ],
+      [
+        "Sensores nocturnos",
+        "Omnidireccional + LiDAR frontal",
+        "Omnidireccional visual (sin LiDAR)"
+      ],
+      [
+        "Almacenamiento interno",
+        "42 GB integrados",
+        "8 GB integrados"
+      ],
+      [
+        "Peso y Clase UE",
+        "724 g (Clase C1)",
+        "720 g (Clase C1)"
+      ],
+      [
+        "Autonomía / Transmisión",
+        "45 min · O4 (20 km FCC / 10 km CE)",
+        "46 min · O4 (20 km FCC / 10 km CE)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Air 3S",
+      "badge": "Mejor Calidad Nocturna y Sensor de 1 Pulgada",
+      "bestFor": "Creadores profesionales, inmobiliaria, bodas al atardecer y rodajes en baja iluminación",
+      "category": "Doble Cámara · Clase C1",
+      "flightTime": "45 minutos nominales (35–38 minutos reales)",
+      "cameraSpec": "Principal 1\" CMOS 50 MP (24 mm) + Tele 1/1.3\" 48 MP (70 mm) · 4K/60fps HDR y 4K/120fps",
+      "rangeSpec": "Hasta 20 km FCC / 10 km CE con transmisión DJI O4",
+      "weightClass": "724 g (Clase C1)",
+      "priceRange": "1.099 € – 1.599 € (Fly More RC 2)",
+      "keySpecs": [
+        "Sensor principal de 1 pulgada con 14 pasos de rango dinámico y mejor rendimiento en ISO altos",
+        "LiDAR frontal + sensores infrarrojos inferiores para esquivar obstáculos incluso de noche",
+        "Retorno Inteligente RTH sin GPS memorizando rutas visuales de vuelo",
+        "42 GB de almacenamiento interno integrado para grabar sin tarjeta microSD",
+        "Panorámica Libre personalizada seleccionando el área exacta de captura"
+      ],
+      "pros": [
+        "Salto notable en atardeceres, amaneceres y escenas nocturnas frente al Air 3",
+        "El LiDAR frontal y el RTH sin GPS aportan un nivel de seguridad inédito en la gama Air",
+        "42 GB internos de serie y cámara lenta en 4K a 120 fps en ambos sensores"
+      ],
+      "cons": [
+        "Precio de salida superior y baterías antiguas del Air 3 incompatibles con funciones de carga inversa",
+        "Solo añade 4 gramos pero mantiene la misma etiqueta C1 (requiere examen A1/A3)"
+      ],
+      "analysis": "El DJI Air 3S corrige la principal crítica que recibió el Air 3 original al mantener un sensor de 1/1.3 pulgadas en lugar de dar el salto a 1 pulgada. Con su nueva cámara gran angular de 1 pulgada y 50 MP, el Air 3S captura hasta 14 pasos de rango dinámico, recuperando detalles en sombras profundas y cielos quemados que el Air 3 no logra retener. Además, es el primer dron de consumo de DJI en integrar un módulo LiDAR frontal: a diferencia de las cámaras visuales tradicionales que quedan ciegas al caer la noche, el LiDAR mide distancias por láser en oscuridad casi total, habilitando un retorno automático seguro incluso en entornos sin señal GPS.",
+      "queryES": "DJI Air 3S",
+      "queryUS": "DJI Air 3S drone"
+    },
+    {
+      "name": "DJI Air 3",
+      "badge": "Mejor Relación Calidad-Precio si Está Rebajado",
+      "bestFor": "Pilotos que graban mayoritariamente de día y buscan doble cámara O4 a precio reducido",
+      "category": "Doble Cámara · Clase C1",
+      "flightTime": "46 minutos nominales (36–39 minutos reales)",
+      "cameraSpec": "Dual CMOS 1/1.3\" 48 MP (24 mm f/1.7 + 70 mm f/2.8) · 4K/60fps HDR y 4K/100fps",
+      "rangeSpec": "Hasta 20 km FCC / 10 km CE con DJI O4",
+      "weightClass": "720 g (Clase C1)",
+      "priceRange": "899 € – 1.299 € (según ofertas en Amazon)",
+      "keySpecs": [
+        "Doble cámara con sensores idénticos de 1/1.3\" para color uniforme entre 24 mm y 70 mm",
+        "Transmisión O4 de 1080p/60fps muy estable frente a interferencias urbanas",
+        "Detección omnidireccional APAS 5.0 en condiciones diurnas",
+        "Perfiles HLG y D-Log M de 10 bits en ambas lentes",
+        "Mismo chasis aerodinámico con resistencia al viento de 12 m/s (43 km/h)"
+      ],
+      "pros": [
+        "El teleobjetivo de 70 mm (3×) es idéntico en sensor al del Air 3S",
+        "Un minuto más de autonomía nominal (46 min) y excelente estabilidad frente al viento",
+        "Descuentos frecuentes en Amazon que lo hacen mucho más accesible"
+      ],
+      "cons": [
+        "Sin LiDAR frontal: los sensores anticolisión pierden eficacia al anochecer",
+        "Solo 8 GB de memoria interna frente a los 42 GB del Air 3S"
+      ],
+      "analysis": "A pesar de la llegada de su sucesor, el DJI Air 3 conserva intactos los pilares que lo convirtieron en un éxito de ventas: un chasis sólido de 720 gramos capaz de aguantar rachas de 43 km/h, la transmisión O4 con mando DJI RC 2 y una autonomía real cercana a los 38 minutos. A plena luz del día, las diferencias entre el sensor de 1/1.3\" del Air 3 y el de 1\" del Air 3S en 4K/60fps son sutiles para el ojo no entrenado, especialmente si utilizas el teleobjetivo de 70 mm, cuyo hardware óptico es prácticamente idéntico en ambos modelos.",
+      "queryES": "DJI Air 3",
+      "queryUS": "DJI Air 3 drone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sensor-1-pulgada-vs-1-1-3",
+      "level": 2,
+      "heading": "Sensor de 1 Pulgada vs 1/1.3\": ¿Cuándo Se Nota de Verdad?",
+      "paragraphs": [
+        "Sobre el papel, pasar de un sensor de 1/1.3 pulgadas (Air 3) a uno de 1 pulgada (Air 3S) supone casi duplicar la superficie de captación de luz en la cámara principal de 24 mm. En rodajes al mediodía con buena luz, ambos drones entregan archivos 4K en D-Log M de 10 bits muy nítidos y fáciles de etalonar.",
+        "La brecha aparece en la llamada 'hora azul', en escenas urbanas nocturnas o en paisajes con alto contraste entre nubes brillantes y bosques en sombra. El Air 3S aguanta ISO 1600–3200 con mucho menos ruido digital y ofrece 14 pasos de rango dinámico reales, mientras que en el teleobjetivo de 70 mm (3×) ambos comparten exactamente el mismo sensor de 1/1.3 pulgadas."
+      ],
+      "bullets": [
+        "Día soleado: calidad visual muy pareja entre ambos en 4K/60fps.",
+        "Atardecer y noche: clara ventaja en limpieza de imagen y detalle en sombras para el DJI Air 3S.",
+        "Cámara lenta: el Air 3S sube a 4K/120fps frente a los 4K/100fps del Air 3."
+      ]
+    },
+    {
+      "id": "lidar-frontal-y-rth-nocturno",
+      "level": 2,
+      "heading": "LiDAR Frontal y Retorno a Casa de Nueva Generación",
+      "paragraphs": [
+        "Una de las innovaciones más importantes del DJI Air 3S no está en la cámara, sino en su morro: el sensor LiDAR orientado hacia delante, acompañado de sensores infrarrojos inferiores. Los sistemas visuales convencionales del Air 3 necesitan luz ambiental para 'ver' cables, árboles o fachadas.",
+        "Gracias al LiDAR, el Air 3S escanea obstáculos en completa oscuridad y los esquiva de forma activa. Además, su sistema de Retorno a Casa inteligente memoriza el entorno en tiempo real mientras vuela, permitiendo volver al punto de despegue incluso si pierdes la cobertura GPS en cañones estrechos o cerca de edificios altos."
+      ],
+      "callout": {
+        "type": "info",
+        "label": "Compatibilidad de Accesorios",
+        "text": "Aunque las baterías del Air 3 y Air 3S encajan físicamente, los filtros ND, hélices y el hub de carga con función de acumulación de energía del Air 3S presentan diferencias específicas; verifica la referencia exacta antes de comprar repuestos."
+      }
+    },
+    {
+      "id": "memoria-interna-y-flujo-trabajo",
+      "level": 2,
+      "heading": "42 GB Internos, Offload Apagado y Panorámica Libre",
+      "paragraphs": [
+        "Quien haya llegado a una localización olvidándose la tarjeta microSD en el lector del ordenador agradecerá la mejora del Air 3S: pasa de unos testimoniales 8 GB internos en el Air 3 a 42 GB integrados de alta velocidad, suficientes para salvar una jornada completa de grabación en 4K.",
+        "También añade transferencia rápida QuickTransfer con el dron apagado (el Air 3S despierta solo en modo de bajo consumo para pasar clips al móvil vía Wi-Fi) y el modo Free Panorama, que permite seleccionar con el dedo el área exacta que quieres coser en alta resolución tanto en 24 mm como en 70 mm."
+      ],
+      "table": {
+        "caption": "Mejoras prácticas de flujo de trabajo en el DJI Air 3S",
+        "headers": [
+          "Aspecto",
+          "DJI Air 3",
+          "DJI Air 3S"
+        ],
+        "rows": [
+          [
+            "Memoria interna",
+            "8 GB",
+            "42 GB"
+          ],
+          [
+            "QuickTransfer apagado",
+            "No (requiere encendido)",
+            "Sí (hasta 12 horas tras apagar)"
+          ],
+          [
+            "ActiveTrack 360°",
+            "Sí",
+            "Mejorado (manteniendo enfoque en sujeto oculto)"
+          ],
+          [
+            "Free Panorama",
+            "No (solo modos fijos)",
+            "Sí (selección libre de encuadre)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "autonomia-viento-y-normativa-c1",
+      "level": 2,
+      "heading": "Autonomía, Resistencia al Viento y Normativa Clase C1",
+      "paragraphs": [
+        "En el apartado aeronáutico prácticamente empatan. El Air 3S declara 45 minutos de vuelo frente a los 46 minutos del Air 3, lo que en condiciones reales de montaña o costa se traduce en unos 35 a 38 minutos útiles aterrizando con margen de seguridad. Ambos resisten vientos de hasta 12 m/s gracias a sus brazos robustos.",
+        "Respecto a la normativa en España y la Unión Europea, los dos portan etiqueta de clase C1 (menos de 900 gramos). Esto habilita el vuelo en subcategoría A1 (incluso sobre zonas residenciales evitando concentraciones de personas), siempre que obtengas el certificado gratuito A1/A3 de AESA y registres tu número de operador."
+      ],
+      "callout": {
+        "type": "warning",
+        "label": "Vuelo Nocturno en España y Latam",
+        "text": "Aunque el LiDAR del Air 3S facilita volar de noche con seguridad, recuerda que en AESA es obligatorio encender la luz verde intermitente de posición y en varios países de Latinoamérica el vuelo nocturno requiere autorización expresa."
+      }
+    },
+    {
+      "id": "relacion-precio-amazon",
+      "level": 2,
+      "heading": "Diferencia de Precio en Amazon: Cuándo Merece la Pena el Salto",
+      "paragraphs": [
+        "Si comparas ambos packs Fly More Combo con el mando con pantalla DJI RC 2 en Amazon, la diferencia habitual suele oscilar entre 200 y 300 euros dependiendo de las promociones vigentes sobre el Air 3. Para un profesional que factura trabajos audiovisuales, amortizar 250 euros extra a cambio de un sensor de 1 pulgada y LiDAR nocturno es una decisión obvia.",
+        "En cambio, para un aficionado avanzado que vuela los fines de semana con buena luz natural, el ahorro del DJI Air 3 permite financiar filtros ND, tarjetas microSD V30 y una mochila técnica sin renunciar a la doble cámara ni al enlace O4."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión de Compra: ¿DJI Air 3S o DJI Air 3?",
+    "paragraphs": [
+      "Compra el DJI Air 3S si buscas el dron todo-terreno más completo bajo los 900 gramos: su sensor de 1 pulgada mejora notablemente el rango dinámico y el rendimiento nocturno, mientras que el LiDAR frontal y los 42 GB internos aportan tranquilidad en cada rodaje.",
+      "Elige el DJI Air 3 únicamente si lo encuentras con un descuento importante (al menos 250 € más barato que el Air 3S) y sabes que el 90% de tus vuelos serán diurnos, donde su doble sensor de 1/1.3\" y su autonomía de 46 minutos siguen rindiendo a nivel profesional."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirven las baterías del DJI Air 3 en el DJI Air 3S?",
+      "answer": "Sí, las baterías de vuelo inteligente del DJI Air 3 son físicamente compatibles con el DJI Air 3S y permiten volar sin problemas. Sin embargo, la función avanzada de transferencia de energía entre baterías en el nuevo centro de carga solo está optimizada para las baterías del Air 3S."
+    },
+    {
+      "question": "¿El teleobjetivo de 70 mm mejora en el DJI Air 3S respecto al Air 3?",
+      "answer": "El hardware del sensor teleobjetivo es el mismo CMOS de 1/1.3 pulgadas y 48 MP en ambos modelos. No obstante, el Air 3S mejora el procesamiento de imagen, el rango dinámico por software y eleva la cámara lenta a 4K/120fps."
+    },
+    {
+      "question": "¿Qué licencia necesito para volar el DJI Air 3S o el Air 3 en España?",
+      "answer": "Al estar certificados como clase C1 (<900 g), puedes volarlos en categoría abierta A1 obteniendo gratuitamente el certificado teórico A1/A3 en la web de AESA y registrándote como operador de UAS."
+    },
+    {
+      "question": "¿Es compatible el mando DJI RC 2 con ambos drones?",
+      "answer": "Sí. Tanto el DJI Air 3S como el DJI Air 3 utilizan el sistema de transmisión DJI O4 y funcionan con los mandos DJI RC 2 (con pantalla integrada) y DJI RC-N2 / RC-N3."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-air-3s-analisis-opiniones",
+    "mejores-drones-camara-4k-estabilizador",
+    "mejores-drones-profesionales-fotografia-aerea",
+    "mejores-drones-autel-robotics",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

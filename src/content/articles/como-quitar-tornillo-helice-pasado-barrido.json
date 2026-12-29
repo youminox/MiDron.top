@@ -1,0 +1,253 @@
+{
+  "id": 132,
+  "slug": "como-quitar-tornillo-helice-pasado-barrido",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "helices-repuestos-seguridad",
+  "title": "Cómo Quitar un Tornillo de Hélice Barrido en un Dron Mini sin Romper el Brazo",
+  "metaDescription": "Guía práctica en español sobre como sacar tornillo helice dron barrido: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "como sacar tornillo helice dron barrido",
+  "secondaryKeywords": [
+    "ifixit essential electronics kit",
+    "hélices originales dji mini 4 pro",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre como sacar tornillo helice dron barrido para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "iFixit Essential Electronics Kit",
+    "Hélices Originales DJI Mini 4 Pro"
+  ],
+  "droneSpecBadge": {
+    "category": "Mantenimiento y Mecánica de Vuelo",
+    "weight": "Tornillos M1.6 / M2 (microtornillería)",
+    "camera": "Aplica a DJI Mini 2, Mini 3, Mini 4 Pro y drones sub-250g",
+    "flightTime": "Seguridad crítica antes del despegue",
+    "regulationAlert": "Nunca vueles con una hélice fisurada o con un tornillo flojo; un desprendimiento en vuelo provoca caída libre inmediata."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "wordCount": 1645,
+  "readTime": "8 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para sacar un tornillo de hélice barrido en un dron Mini sin dañar el brazo, primero apoya el motor sobre una superficie firme y prueba una punta PH000 o Torx T4 de acero templado con una goma elástica plana entre la punta y la cabeza. Si gira en vacío, aplica calor localizado de 5 segundos con la punta de un soldador sobre el tornillo para ablandar el fijador de roscas (Loctite) azul y usa unos alicates de precisión tras cortar la pala plástica.",
+  "comparisonTable": {
+    "caption": "Métodos seguros para extraer un tornillo de hélice pasado en drones ultraligeros",
+    "headers": [
+      "Método",
+      "Nivel de riesgo para el brazo",
+      "Herramienta necesaria",
+      "Cuándo usarlo"
+    ],
+    "rows": [
+      [
+        "Punta PH000 de calidad + goma elástica",
+        "Muy bajo",
+        "Destornillador de precisión (iFixit PH000) + banda de látex",
+        "Cuando la cabeza aún conserva algo de huella"
+      ],
+      [
+        "Punta Torx T4 / T5 a presión",
+        "Bajo",
+        "Punta Torx ligeramente mayor y presión axial firme",
+        "Cuando la cruz Phillips está redondeada"
+      ],
+      [
+        "Calor puntual con soldador (5 s)",
+        "Medio (cuidado con plástico)",
+        "Soldador de estaño fino a 300 °C",
+        "Cuando el fijador de roscas bloquea el giro"
+      ],
+      [
+        "Cortar pala vieja + alicate de punta",
+        "Medio-bajo",
+        "Alicate de corte fino y alicate de mordaza dentada",
+        "Cuando la cabeza está totalmente lisa y hay hélice rota"
+      ],
+      [
+        "Taladro / Dremel con broca de 1 mm",
+        "Alto (solo último recurso)",
+        "Minitaladro con fresa fina y máxima precaución",
+        "Solo si el tornillo está partido a ras del rotor"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "iFixit Essential Electronics Kit",
+      "badge": "Herramienta Imprescindible",
+      "bestFor": "Evitar barrer tornillos M1.6 en drones DJI Mini gracias a puntas de acero S2 exactas",
+      "category": "Kit de Precisión",
+      "flightTime": "N/A",
+      "cameraSpec": "16 puntas de precisión (PH000, PH00, Torx T4/T5, etc.)",
+      "rangeSpec": "Pinzas angulares y palancas incluidas para mantenimiento",
+      "weightClass": "250 g el estuche",
+      "priceRange": "24 € – 30 €",
+      "keySpecs": [
+        "Puntas magnéticas de acero S2 endurecido que no se deforman",
+        "Incluye PH000 y PH00 de ajuste milimétrico para tornillos DJI",
+        "Estuche imantado con bandeja clasificadora en la tapa"
+      ],
+      "pros": [
+        "Elimina el 90% de los problemas causados por el destornillador blando de serie",
+        "Cabezal giratorio superior que permite aplicar presión axial recta",
+        "Útil también para mandos, gafas FPV y electrónica doméstica"
+      ],
+      "cons": [
+        "No incluye extractores cónicos inversos para tornillos rotos",
+        "Precio superior a kits genéricos de bazar"
+      ],
+      "analysis": "El motivo número uno por el que los tornillos de los DJI Mini 2, Mini 3 y Mini 4 Pro terminan barridos es el destornillador metálico diminuto que incluye la caja original. Su punta suele ser ligeramente más estrecha o de acero blando, patinando sobre el fijador de roscas azul que trae cada tornillo de fábrica. El iFixit Essential Electronics Kit ofrece puntas PH000 y Torx en acero S2 de tolerancia exacta con un mango ergonómico que permite hacer fuerza hacia abajo mientras giras sin que la punta salte.",
+      "queryES": "iFixit Essential Electronics Kit",
+      "queryUS": "iFixit Essential Electronics Kit"
+    },
+    {
+      "name": "Hélices Originales DJI Mini 4 Pro",
+      "badge": "Recambio Oficial con Fijador",
+      "bestFor": "Reemplazar palas dañadas usando tornillos nuevos con sellador preaplicado",
+      "category": "Repuestos Originales",
+      "flightTime": "Máxima eficiencia aerodinámica y menor ruido",
+      "cameraSpec": "Equilibradas de fábrica por pares (CW / CCW)",
+      "rangeSpec": "Incluye 12 tornillos nuevos con fijador azul",
+      "weightClass": "0,9 g por pala",
+      "priceRange": "12 € – 15 €",
+      "keySpecs": [
+        "Tornillos nuevos incluidos con pasta fijadora azul preaplicada",
+        "Polímero equilibrado de fábrica para evitar vibraciones en el gimbal",
+        "Marcas claras para distinguir sentido horario y antihorario"
+      ],
+      "pros": [
+        "Incluyen tornillos nuevos para no reutilizar los desgastados",
+        "Evitan errores de paso y vibraciones de alta frecuencia",
+        "Precio muy económico frente al coste de reparar un motor"
+      ],
+      "cons": [
+        "Se venden por pares y conviene cambiar siempre las dos palas del mismo motor",
+        "No traen destornillador de calidad en el blíster"
+      ],
+      "analysis": "Cada vez que cambies una hélice en un dron Mini debes sustituir también los tornillos. Reutilizar tornillos que ya han sido apretados y aflojados debilita la huella Phillips y pierde el fijador de roscas necesario para que la vibración del motor brushless no los suelte en el aire. Los paquetes de hélices originales DJI incluyen los tornillos nuevos exactamente calibrados en peso y longitud para no tocar los bobinados de cobre del motor.",
+      "queryES": "Hélices Originales DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro Propellers"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué se barren tan fácil los tornillos de las hélices en drones Mini",
+      "level": 2,
+      "paragraphs": [
+        "Los tornillos que sujetan las palas de un DJI Mini 2, Mini 3 o Mini 4 Pro son de métrica diminuta (M1.6) fabricados en metal relativamente blando y vienen de fábrica con un compuesto fijador de roscas azul (similar al Loctite 242). Ese sellador impide que las revoluciones del motor aflojen la hélice en pleno vuelo, pero exige un par inicial alto para despegarlo.",
+        "Cuando intentas aflojarlos con el destornillador plano-cruz incluido en la caja o sujetando el brazo del dron en el aire, la punta no entra recta y termina comiéndose las cuatro aristas de la cabeza en apenas dos giros."
+      ],
+      "bullets": [
+        "Nunca sujetes el brazo en el aire: apoya la base del motor sobre una mesa firme con un paño suave.",
+        "Aplica el 70% de la fuerza hacia abajo (presión axial) y el 30% en giro antihorario.",
+        "Usa siempre una punta PH000 o PH00 de acero endurecido en buen estado."
+      ]
+    },
+    {
+      "heading": "Paso a paso sin riesgo: goma elástica y punta Torx de agarre",
+      "level": 2,
+      "paragraphs": [
+        "Si la cabeza del tornillo todavía tiene algo de profundidad, detente de inmediato antes de redondearla del todo. Coloca una banda elástica plana (como las de oficina) sobre la cabeza del tornillo y presiona firmemente la punta PH000 encima. El látex rellena los huecos desgastados y multiplica la fricción.",
+        "Si la goma se rompe sin mover el tornillo, prueba con una punta Torx T4 o T5 (estrella de 6 puntas). Al introducirla con presión firme hacia abajo sobre una cruz Phillips barrida, las aristas del Torx muerden el metal lateral y suelen permitir ese primer cuarto de vuelta que rompe el fijador."
+      ],
+      "callout": {
+        "type": "warning",
+        "label": "Protege el brazo plegable",
+        "text": "Los brazos traseros y delanteros de los drones sub-250g tienen paredes de plástico muy finas. Si presionas hacia abajo sin apoyar directamente la parte inferior del cilindro del motor sobre una superficie sólida, puedes fisurar la bisagra del brazo."
+      }
+    },
+    {
+      "heading": "El truco térmico: cómo ablandar el fijador de roscas sin derretir la hélice",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el tornillo está literalmente soldado por el compuesto fijador, la fuerza bruta solo empeorará las cosas. El fijador azul se reblandece por encima de los 120–150 °C. Si dispones de un soldador de estaño de punta fina, caliéntalo y apoya la punta exactamente sobre el centro metálico de la cabeza del tornillo durante 4 o 5 segundos.",
+        "Es fundamental no tocar la pala de plástico ni el cuerpo del motor. El calor viajará por el eje del tornillo y ablandará el sellador en la rosca. Retira el soldador y, en los 5 segundos siguientes, gira con tu destornillador de precisión."
+      ]
+    },
+    {
+      "heading": "Qué hacer cuando la cabeza está completamente lisa (sacrificar la hélice vieja)",
+      "level": 2,
+      "paragraphs": [
+        "Si estás cambiando la hélice porque ya está rota o picada, no necesitas salvar el plástico. Usa un alicate de corte fino para cortar con cuidado la base plástica de la hélice alrededor del tornillo (sin tocar la carcasa metálica del motor). Al retirar el plástico, quedará expuesta la caña del tornillo sobresaliendo unos 2 milímetros sobre la campana del motor.",
+        "Con el vástago al aire, sujeta firmemente la cabeza con unos alicates de punta fina dentados (o pinza de presión pequeña) en posición vertical y gira poco a poco en sentido contrario a las agujas del reloj. Es el método con mayor tasa de éxito cuando la huella superior ya no existe."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido según el estado visual de la cabeza del tornillo",
+        "headers": [
+          "Estado del tornillo",
+          "Acción recomendada",
+          "Error que debes evitar"
+        ],
+        "rows": [
+          [
+            "Cruz ligeramente desgastada",
+            "Punta PH000 nueva + banda de goma + presión axial",
+            "Seguir insistiendo con el destornillador de serie"
+          ],
+          [
+            "Cruz redondeada pero profunda",
+            "Punta Torx T4/T5 + calor 4 segundos con soldador",
+            "Aplicar pegamento instantáneo (suele pegar el motor)"
+          ],
+          [
+            "Cabeza lisa o sin huella",
+            "Cortar plástico de hélice vieja + alicate de punta fina",
+            "Golpear con martillo o usar brocas sin experiencia"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Precauciones tras extraer el tornillo y montaje seguro",
+      "level": 2,
+      "paragraphs": [
+        "Una vez extraído el tornillo dañado, inspecciona la rosca hembra del motor con una linterna para asegurarte de que no quedan virutas metálicas ni restos de plástico que puedan entrar entre los imanes del rotor. Si usaste alicates o limaste algo, sopla con aire comprimido suave y limpia con un bastoncillo seco.",
+        "Instala siempre el par completo de hélices nuevas (ambas palas del mismo motor) utilizando los tornillos nuevos del blíster. Aprieta hasta notar tope firme más un leve ajuste final: si aprietas en exceso, aplastarás el cuello de la hélice impidiendo que las palas pivoten libremente por fuerza centrífuga."
+      ],
+      "callout": {
+        "type": "tip",
+        "label": "Evita usar Loctite líquido directamente",
+        "text": "Nunca apliques fijador de roscas líquido directamente dentro del agujero del motor; si rebosa y toca el plástico de la hélice lo volverá quebradizo y puede partirla en pleno vuelo. Usa tornillos con sellador seco preaplicado."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Kit básico de taller para evitar volver a barrer un tornillo",
+    "paragraphs": [
+      "Invertir en un buen juego de destornilladores de precisión como el iFixit Essential Electronics Kit es mucho más barato que sustituir un motor brushless o un brazo completo en el servicio técnico. Lleva siempre una punta PH000 imantada en tu mochila de vuelo junto a un juego de hélices originales con tornillos de repuesto.",
+      "Recuerda comprobar antes de cada jornada que las palas giran con suavidad sobre su eje sin holgura vertical excesiva y guarda el dron en un estuche rígido donde las hélices no queden dobladas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funciona el truco del pegamento instantáneo (Super Glue) en el tornillo?",
+      "answer": "Es muy arriesgado y no se recomienda. En tornillos M1.6 tan diminutos, una gota excesiva de cianoacrilato puede colarse entre la hélice y la campana del motor, bloqueando el rotor o cristalizando el plástico de la pala."
+    },
+    {
+      "question": "¿Qué medida de destornillador usan las hélices de DJI Mini 3 y Mini 4 Pro?",
+      "answer": "Utilizan tornillos Phillips de precisión medida PH000 (1,5 mm). Usar un destornillador PH0 o PH1 más grande destruirá las aristas en el primer intento."
+    },
+    {
+      "question": "¿Puedo volar con un solo tornillo en una hélice mientras compro repuestos?",
+      "answer": "No. Cada pala se sujeta de forma independiente con un único tornillo (dos palas por motor). Si un tornillo está barrido o flojo, esa pala saldrá despedida a miles de revoluciones por minuto y el dron caerá."
+    },
+    {
+      "question": "¿Las hélices de DJI Mini 3 sirven para el DJI Mini 4 Pro?",
+      "answer": "Comparten diámetro, pero DJI especifica referencias distintas para optimizar la rigidez y el ruido en cada modelo. Utiliza siempre hélices originales correspondientes a tu modelo exacto y cambia los tornillos en cada reemplazo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-imprescindibles-dron",
+    "accesorios-sunnylife-startrc-drones",
+    "mando-dji-rc-2-vs-dji-rc-n2",
+    "mejores-helices-landing-pad-protectores-dron",
+    "mejores-baterias-cargadores-hubs-drones"
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "id": 301,
+  "slug": "dji-avata-2-vs-dji-mini-4-pro",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "drones-fpv-inmersivos",
+  "title": "DJI Avata 2 vs DJI Mini 4 Pro: ¿Vuelo Inmersivo FPV o Cámara Estabilizada?",
+  "metaDescription": "Comparativa directa DJI Avata 2 vs DJI Mini 4 Pro: tabla de autonomía, cámara 4K, alcance, normativa y cuál comprar en Amazon.",
+  "primaryKeyword": "dji avata 2 vs dji mini 4 pro",
+  "secondaryKeywords": [
+    "dji avata 2",
+    "dji mini 4 pro",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en dji avata 2 vs dji mini 4 pro con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "DJI Avata 2",
+    "DJI Mini 4 Pro"
+  ],
+  "droneSpecBadge": {
+    "category": "Comparativa FPV vs Estabilizado",
+    "weight": "377 g (Clase C1) vs 249 g (Clase C0)",
+    "camera": "Ambos 1/1.3\" 4K/60fps 10-bit D-Log M (155° EIS vs Gimbal 3 ejes)",
+    "flightTime": "23 min (Avata 2) vs 34 min (Mini 4 Pro)",
+    "regulationAlert": "Avata 2 (377 g, C1) exige examen A1/A3 y observador si vuelas con gafas FPV; Mini 4 Pro (249 g, C0) vuela sin examen."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "wordCount": 1851,
+  "readTime": "9 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El DJI Mini 4 Pro es mejor si buscas fotografía aérea nítida, grabación vertical nativa 9:16, vuelo silencioso, 34 minutos de autonomía y menos trámites legales gracias a sus 249 g (C0). El DJI Avata 2 gana si priorizas la adrenalina inmersiva con gafas FPV, vuelos dinámicos en interiores o entre árboles con hélices protegidas y tomas de acción ultra gran angular de 155°. Ambos comparten el sensor 1/1.3\" de 10 bits.",
+  "comparisonTable": {
+    "caption": "Especificaciones técnicas cara a cara: DJI Avata 2 frente a DJI Mini 4 Pro",
+    "headers": [
+      "Característica",
+      "DJI Avata 2",
+      "DJI Mini 4 Pro"
+    ],
+    "rows": [
+      [
+        "Peso y Clase EASA",
+        "377 g (Clase C1)",
+        "249 g (Clase C0)"
+      ],
+      [
+        "Sensor y vídeo máximo",
+        "1/1.3\" 4K/60fps HDR (155° ultra angular)",
+        "1/1.3\" 4K/60fps HDR + 4K/100fps slow-mo"
+      ],
+      [
+        "Estabilización",
+        "Gimbal 1 eje + RockSteady / HorizonSteady",
+        "Gimbal mecánico de 3 ejes (rotación vertical 90°)"
+      ],
+      [
+        "Fotografía / Vertical",
+        "12 MP JPEG (sin RAW ni vertical físico)",
+        "48 MP RAW (DNG) + Vertical nativo 4K"
+      ],
+      [
+        "Autonomía real",
+        "23 minutos",
+        "34 minutos (45 min batería Plus)"
+      ],
+      [
+        "Sensores obstáculos",
+        "Inferior y trasero (sin frontal)",
+        "Omnidireccional 360° + ActiveTrack 360°"
+      ],
+      [
+        "Sonido y discreción",
+        "Agudo y ruidoso (~81 dB)",
+        "Muy silencioso y discreto (~70 dB)"
+      ],
+      [
+        "Precio kit base",
+        "999 € (con Goggles 3 + RC Motion 3)",
+        "759 € (con mando RC-N2) / 999 € (DJI RC 2)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Avata 2",
+      "badge": "Rey de la Inmersión FPV",
+      "bestFor": "Creadores de acción, tours inmobiliarios dinámicos en interiores y pilotos que quieren sentir que vuelan dentro del dron",
+      "category": "Dron Cinewhoop FPV Digital O4",
+      "flightTime": "23 min nominales (~18–20 min en acción)",
+      "cameraSpec": "CMOS 1/1.3\" 4K/60fps 10-bit D-Log M, FOV 155°, RockSteady 3.0+",
+      "rangeSpec": "Transmisión O4 hasta 13 km (FCC) / 10 km (CE)",
+      "weightClass": "377 g (C1)",
+      "priceRange": "999 € – 1.199 €",
+      "keySpecs": [
+        "Pack completo con DJI Goggles 3 (Micro-OLED 1080p) y controlador intuitivo RC Motion 3",
+        "Protectores de hélices integrados resistentes a roces en interiores y ramas",
+        "Modo Easy ACRO para hacer flips, rolls y derrapes de 180° con un botón",
+        "46 GB de almacenamiento interno y compatibilidad con modo Acro manual (FPV Controller 3)"
+      ],
+      "pros": [
+        "Sensación de vuelo en primera persona insuperable, inmersiva y fácil con el mando de movimiento",
+        "Sensor mejorado de 1/1.3\" con 10 bits D-Log M que iguala en color al Mini 4 Pro",
+        "Chasis cinewhoop que aguanta pequeños golpes sin romper hélices al instante"
+      ],
+      "cons": [
+        "No hace fotos RAW, no graba vertical nativo y no tiene gimbal de 3 ejes para inclinación lateral fluida",
+        "Exige volar acompañado de un observador visual legalmente cuando llevas las gafas puestas",
+        "Su zumbido agudo llama mucho la atención en parques públicos o entornos tranquilos"
+      ],
+      "analysis": "El DJI Avata 2 transforma la experiencia de pilotar en pura inmersión sensorial. Con las Goggles 3 puestas y el mando RC Motion 3 en la mano, cualquier principiante puede trazar vuelos rasantes entre árboles, entrar por ventanas o hacer picados rápidos por laderas con una curva de aprendizaje de apenas diez minutos. Su salto en calidad de imagen respecto al primer Avata es enorme: hereda un sensor de 1/1.3 pulgadas capaz de grabar en 4K a 60 fps con perfil plano D-Log M de 10 bits y estabilización electrónica RockSteady 3.0+. Sin embargo, es un dron especializado en dinamismo y velocidad: no está pensado para sacar fotografías de paisajes de larga exposición ni para mantener un encuadre estático mirando 90 grados hacia abajo con el viento en contra.",
+      "queryES": "DJI Avata 2",
+      "queryUS": "DJI Avata 2"
+    },
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "Más Versátil y Legal",
+      "bestFor": "Viajeros, fotógrafos aéreos, creadores de Reels/TikTok y quienes buscan máxima portabilidad sin examen obligatorio",
+      "category": "Dron Cámara Ultraligero < 250 g",
+      "flightTime": "34 min por batería",
+      "cameraSpec": "CMOS 1/1.3\" f/1.7, 48 MP RAW, 4K/60fps HDR + 4K/100fps, vertical 90°",
+      "rangeSpec": "Transmisión O4 hasta 20 km (FCC) / 10 km (CE)",
+      "weightClass": "249 g (C0)",
+      "priceRange": "759 € – 999 €",
+      "keySpecs": [
+        "Gimbal mecánico real de 3 ejes que rota 90° para vídeo vertical 4K nativo",
+        "Detección de obstáculos omnidireccional en 360° con evasión automática APAS",
+        "ActiveTrack 360° y Waypoints programables para tomas repetitivas de precisión",
+        "Peso exacto de 249 g con certificación C0 europea (sin examen A1/A3 obligatorio)"
+      ],
+      "pros": [
+        "Fotografía profesional de 48 MP en formato DNG RAW y planos hiperestables incluso con viento",
+        "Mucho más discreto, silencioso y ligero de transportar en cualquier bolsillo o mochila",
+        "Batería de larga duración (34 min) y capacidad de volar solo sin observador visual"
+      ],
+      "cons": [
+        "Sus brazos finos y hélices expuestas no toleran roces contra ramas o paredes",
+        "Menor adrenalina y velocidad punta en vuelos rasantes comparado con un dron FPV"
+      ],
+      "analysis": "El DJI Mini 4 Pro es el estándar de oro para fotografía y vídeo aéreo polivalente. Frente al Avata 2, ofrece tres ventajas técnicas decisivas para el trabajo audiovisual tradicional: un gimbal mecánico de 3 ejes capaz de mirar completamente hacia abajo en cenital o girar 90 grados para entregar vídeo vertical 4K nativo sin recorte; fotografía RAW de 48 MP ideal para ampliar paisajes nocturnos o arquitectónicos; y sensores de obstáculos en todas direcciones que permiten que el dron te siga solo mientras caminas o pedaleas. Además, al pesar 249 gramos con sello C0, viaja en el bolsillo de un abrigo y evita las restricciones de observador obligatorio que afectan a las gafas FPV.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Estilo de plano: cine aéreo estabilizado frente a adrenalina FPV",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre el DJI Avata 2 y el DJI Mini 4 Pro depende ante todo del tipo de planos que quieras ver en tu pantalla. El Mini 4 Pro es un trípode volador de precisión: sirve para revelar paisajes lentamente, hacer órbitas suaves alrededor de un monumento, capturar timelapses (Hyperlapse) al atardecer y encuadrar fotografías nítidas con el horizonte perfectamente nivelado.",
+        "El Avata 2, en cambio, es una cámara de acción con alas. Sus planos transmiten velocidad, inclinación en las curvas y proximidad extrema al terreno o a objetos en movimiento. Aunque incluye estabilización HorizonSteady para mantener el horizonte recto, su ángulo ultra amplio de 155° está diseñado para sumergir al espectador en el movimiento."
+      ],
+      "callout": {
+        "label": "Curiosidad de compatibilidad O4",
+        "text": "Gracias al sistema DJI O4, las DJI Goggles 3 y el mando RC Motion 3 que vienen en el kit del Avata 2 también son compatibles vía actualización de firmware con el DJI Mini 4 Pro para vivir vuelos panorámicos en primera persona."
+      }
+    },
+    {
+      "heading": "Comparativa de cámara: mismo sensor 1/1.3\", resultados muy distintos",
+      "level": 2,
+      "paragraphs": [
+        "Sobre el papel ambos montan un sensor CMOS de 1/1.3 pulgadas con grabación 4K/60fps y perfil de color D-Log M de 10 bits, pero su óptica y estabilización los separan por completo. El Mini 4 Pro usa una lente equivalente a 24 mm f/1.7 libre de distorsión ojo de pez, apoyada en un gimbal mecánico de tres ejes que permite exposiciones fotográficas de varios segundos sin trepidación.",
+        "El Avata 2 utiliza una lente fija ultra gran angular de 155° (equivalente a unos 12 mm) sin enfoque manual, con un gimbal de un solo eje (inclinación vertical) que delega el alabeo y el guiñada a la estabilización electrónica RockSteady. Además, el Avata 2 solo dispara fotografías en JPEG de 12 MP y carece de rotación física vertical para TikTok o Reels."
+      ]
+    },
+    {
+      "heading": "Seguridad, resistencia a golpes y sensores de obstáculos",
+      "level": 2,
+      "paragraphs": [
+        "En este apartado hay una paradoja interesante: el Mini 4 Pro tiene sensores en 360 grados para esquivar obstáculos automáticamente, pero si choca contra una rama porque no la vio (por ejemplo, una rama fina sin hojas), es muy probable que parta un brazo o dañe el delicado gimbal.",
+        "El Avata 2 carece de sensores frontales (solo tiene traseros e inferiores), pero sus cuatro hélices están encerradas en un robusto chasis cinewhoop. Si rozas una pared en interiores o tocas un arbusto a baja velocidad, el dron rebota y continúa volando o activa el modo Tortuga si cae boca abajo."
+      ],
+      "bullets": [
+        "Avata 2: ideal para volar cerca de objetos, bajo puentes o dentro de naves industriales.",
+        "Mini 4 Pro: ideal para vuelos limpios en altura, costa, montaña y seguimiento autónomo ActiveTrack."
+      ]
+    },
+    {
+      "heading": "Normativa legal (C1 vs C0) y el requisito del observador FPV",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia de peso y formato tiene un impacto directo en la ley aeronáutica de España, Europa y Latinoamérica. El DJI Mini 4 Pro pesa 249 gramos con certificado C0: en España/UE puedes volarlo en subcategoría A1 sin haber aprobado el examen teórico A1/A3 (solo requiere registro de operador en AESA) y puedes sobrevolar zonas urbanas respetando las distancias y evitando aglomeraciones.",
+        "El DJI Avata 2 pesa 377 gramos y lleva etiqueta C1, por lo que exige aprobar el examen online gratuito A1/A3. Más importante aún: la normativa prohíbe volar con gafas FPV en solitario sin contacto visual directo; legalmente necesitas llevar a un observador a tu lado que mantenga la vista puesta en el dron en todo momento."
+      ]
+    },
+    {
+      "heading": "Ruido, discreción en viajes y autonomía real",
+      "level": 2,
+      "paragraphs": [
+        "Si viajas con frecuencia en avión o te gusta sacar el dron en miradores turísticos sin molestar a nadie, el Mini 4 Pro gana por goleada. Sus hélices grandes giran a bajas revoluciones con un zumbido grave muy discreto que desaparece por completo a 40 metros de altura, y sus 34 minutos de batería dan mucha tranquilidad.",
+        "Las hélices pequeñas de 3 pulgadas del Avata 2 giran a altísimas revoluciones produciendo un sonido agudo característico que llama la atención al instante, y su batería real en vuelo dinámico ronda los 18 a 20 minutos efectivos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál comprar en Amazon según tu perfil de piloto",
+    "paragraphs": [
+      "Compra el DJI Mini 4 Pro si es tu primer dron serio, si quieres hacer fotografía aérea de calidad, grabar vídeos verticales para redes sociales o viajar ligero sin depender de un observador legal ni cargar con unas gafas voluminosas.",
+      "Elige el DJI Avata 2 si ya tienes un dron estabilizado tradicional o si tu prioridad absoluta es la diversión inmersiva de volar en primera persona, grabar planos dinámicos en interiores o seguir vehículos y deportistas a ras de suelo con total protección de hélices."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es mejor para principiantes, el DJI Avata 2 o el DJI Mini 4 Pro?",
+      "answer": "Ambos son muy fáciles de volar gracias al GPS, pero el DJI Mini 4 Pro es mejor como primer dron único porque ofrece más autonomía (34 min), evita obstáculos en 360°, pesa menos de 250 g y sirve tanto para foto como para vídeo horizontal y vertical."
+    },
+    {
+      "question": "¿El DJI Avata 2 puede usarse para grabar vídeo vertical para Reels o TikTok?",
+      "answer": "No de forma nativa sin recorte. A diferencia del Mini 4 Pro, cuya cámara gira 90° físicamente, el Avata 2 graba en 16:9 o 4:3 y tendrías que recortar la imagen en postproducción para obtener formato 9:16."
+    },
+    {
+      "question": "¿Puedo volar el DJI Avata 2 sin llevar a nadie conmigo?",
+      "answer": "Legalmente en España, Europa (EASA) y Estados Unidos (FAA), cuando vuelas con gafas FPV pierdes la visión directa del entorno y debes ir acompañado de un observador visual situado junto a ti que mantenga el dron a la vista."
+    },
+    {
+      "question": "¿Se puede usar el DJI Avata 2 para fotografía inmobiliaria o paisajes?",
+      "answer": "No es lo recomendable. Su lente de 155° deforma mucho las líneas rectas en los bordes (efecto ojo de pez), no guarda archivos RAW DNG y su sensor de 12 MP ofrece menos detalle que los 48 MP del Mini 4 Pro."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-avata-2-analisis-opiniones",
+    "mejores-drones-fpv-listos-para-volar",
+    "mejores-drones-betafpv",
+    "mejores-gafas-mandos-fpv-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

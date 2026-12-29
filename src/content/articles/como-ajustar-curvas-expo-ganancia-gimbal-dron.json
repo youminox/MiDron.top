@@ -1,0 +1,230 @@
+{
+  "id": 158,
+  "slug": "como-ajustar-curvas-expo-ganancia-gimbal-dron",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "drones-principiantes-iniciacion",
+  "title": "Cómo Ajustar Curvas EXPO y Suavidad del Gimbal para Movimientos Cinematográficos",
+  "metaDescription": "Guía práctica en español sobre ajustar curvas expo suavidad gimbal dron: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "ajustar curvas expo suavidad gimbal dron",
+  "secondaryKeywords": [
+    "dji mini 4 pro",
+    "dji air 3s",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre ajustar curvas expo suavidad gimbal dron para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Mini 4 Pro",
+    "DJI Air 3S"
+  ],
+  "droneSpecBadge": {
+    "category": "Técnica de Vuelo Cinematográfico",
+    "weight": "Ajustes en modo Cine (C) y Normal (N)",
+    "camera": "Curvas EXPO: 0,15 – 0,25 | Suavidad Gimbal: 15 – 30",
+    "flightTime": "Velocidad angular Yaw recomendada: 25°/s – 40°/s",
+    "regulationAlert": "Configura siempre estos ajustes por separado en modo Cine y deja Normal más ágil para esquivar imprevistos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "wordCount": 1394,
+  "readTime": "7 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr movimientos cinematográficos fluidos sin tirones en tu dron, debes entrar en el menú Control > Ajustes de Ganancia y EXPO de la aplicación de vuelo (como DJI Fly) y suavizar tanto la respuesta de los sticks en modo Cine (bajando el EXPO de guiñada y cabeceo a valores entre 0,15 y 0,25) como la suavidad de arranque y frenado del gimbal (Pitch Smoothness entre 15 y 25), logrando aceleraciones y paradas progresivas tipo grúa.",
+  "comparisonTable": {
+    "caption": "Valores recomendados de Ganancia, EXPO y Gimbal para modo Cine en DJI Fly",
+    "headers": [
+      "Parámetro en App",
+      "Valor de Fábrica",
+      "Ajuste Cinematográfico",
+      "Efecto en la Toma"
+    ],
+    "rows": [
+      [
+        "EXPO de Rotación (Yaw)",
+        "0,30 – 0,40",
+        "0,15 – 0,20",
+        "Giros horizontales ultrafinos al inicio del stick"
+      ],
+      [
+        "Velocidad Angular Máxima (Yaw)",
+        "60°/s – 90°/s",
+        "25°/s – 35°/s",
+        "Evita barridos rápidos que marean en 24/30 fps"
+      ],
+      [
+        "Velocidad Máxima de Gimbal (Pitch)",
+        "30°/s",
+        "10°/s – 15°/s",
+        "Inclinación lenta y constante en revelaciones"
+      ],
+      [
+        "Suavidad del Gimbal (Smoothness)",
+        "5 – 10",
+        "20 – 30",
+        "Frenado progresivo al soltar la rueda del mando"
+      ],
+      [
+        "Sensibilidad de Freno (Brake)",
+        "100% – 130%",
+        "60% – 80%",
+        "El dron desliza suave al soltar el stick sin cabecear"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "Precisión Sub-250g",
+      "bestFor": "Practicar movimientos cinematográficos suaves con control total en modo Cine",
+      "category": "Dron Ultraligero Avanzado",
+      "flightTime": "34 min nominales (26–28 min reales)",
+      "cameraSpec": "1/1,3\" 48 MP | 4K60 HDR + D-Log M 10 bits",
+      "rangeSpec": "Mando DJI RC 2 con dial de gimbal progresivo",
+      "weightClass": "249 g (Clase C0)",
+      "priceRange": "759 € – 999 €",
+      "keySpecs": [
+        "Menú completo de Gain & EXPO independiente para Cine, Normal y Sport",
+        "Dial izquierdo del RC 2 sensible a la presión para inclinación suave",
+        "Modo Waypoints para automatizar curvas complejas repetibles",
+        "Control de crucero (Cruise Control) asignable a botón trasero"
+      ],
+      "pros": [
+        "Permite combinar Control de Crucero con ajustes EXPO finos",
+        "Frenado progresivo configurable que evita tirones en tomas de revelación",
+        "Muy fácil de controlar a baja velocidad en espacios estrechos"
+      ],
+      "cons": [
+        "Su bajo peso lo hace algo más sensible a rachas que un Air 3S",
+        "Los ajustes se guardan en el dron, conviene revisarlos tras actualizar firmware"
+      ],
+      "analysis": "El DJI Mini 4 Pro incluye exactamente el mismo menú profesional de curvas EXPO, ganancias y suavidad de frenado que los drones de gama superior. Al combinar un ajuste de EXPO de 0,18 en el modo Cine con la función de Control de Crucero (Cruise Control) en el botón C1, puedes fijar un avance constante hacia adelante sin tocar el stick y concentrar toda tu atención en rotar suavemente la rueda del gimbal.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    },
+    {
+      "name": "DJI Air 3S",
+      "badge": "Máximo Aplomo en Viento",
+      "bestFor": "Tomas cinematográficas con teleobjetivo 70mm donde cada vibración se nota el triple",
+      "category": "Dron Prosumer Clase C1",
+      "flightTime": "45 min nominales (35–38 min reales)",
+      "cameraSpec": "Dual 1\" 50 MP + Tele 70mm | 4K60 HDR",
+      "rangeSpec": "OcuSync O4 + LiDAR frontal",
+      "weightClass": "724 g (Clase C1)",
+      "priceRange": "1.099 € – 1.599 €",
+      "keySpecs": [
+        "Ajuste fino independiente para los tres modos de vuelo",
+        "En teleobjetivo 70mm la reducción de velocidad angular Yaw es crítica",
+        "Aplomo físico de 724 g que suaviza las microcorrecciones por viento",
+        "Waypoints y ActiveTrack 360° personalizables"
+      ],
+      "pros": [
+        "Su masa absorbe rachas de viento manteniendo trayectorias limpias",
+        "Imprescindible suavizar el Yaw para grabar fluidamente a 70 mm",
+        "Dial de control en el DJI RC 2 muy preciso al milímetro"
+      ],
+      "cons": [
+        "Requiere más distancia de frenado si bajas mucho la sensibilidad de freno",
+        "Peso y tamaño mayores para transportar en excursiones"
+      ],
+      "analysis": "Cuando grabas con el teleobjetivo de 70 mm del DJI Air 3S, cualquier movimiento brusco en el stick de giro horizontal (Yaw) se amplifica tres veces en pantalla. Configurar una curva EXPO baja (0,15) y limitar la velocidad angular máxima a 25°/s en modo Cine transforma por completo el aspecto de las órbitas a larga distancia, consiguiendo planos dignos de un helicóptero real con cámara Cineflex.",
+      "queryES": "DJI Air 3S",
+      "queryUS": "DJI Air 3S"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-curva-expo-dron",
+      "heading": "Qué es exactamente una curva EXPO y cómo cambia el tacto de tus pulgares",
+      "level": 2,
+      "paragraphs": [
+        "De fábrica, los sticks de un dron responden de manera casi lineal: si empujas la palanca un 20% de su recorrido, el dron gira o avanza aproximadamente al 20% de su velocidad máxima. Como el recorrido físico de un joystick es de apenas un par de centímetros, un milímetro de temblor en el pulgar provoca un salto visible en el vídeo.",
+        "La curva EXPO modifica esa proporción manteniendo la velocidad máxima al 100% del recorrido, pero aplanando drásticamente la zona central. Con un valor EXPO bajo (por ejemplo 0,15), el primer 40% del movimiento de tu dedo produce desplazamientos milimétricos y ultra suaves."
+      ]
+    },
+    {
+      "id": "donde-encontrar-menu-ganancia-expo",
+      "heading": "Dónde configurar Ganancia, EXPO y Gimbal paso a paso en DJI Fly",
+      "level": 2,
+      "paragraphs": [
+        "Enciende el dron y el mando en tierra (puedes hacerlo en casa con las hélices quitadas o sin armar motores) para que el menú completo esté activo. Entra en los tres puntos superiores derechos > pestaña Control > Ajustes de Ganancia y EXPO.",
+        "Verás tres pestañas independientes: Cine (C), Normal (N) y Sport (S). La regla de oro es modificar únicamente el modo Cine para tus planos cinematográficos y dejar los modos Normal y Sport con respuestas vivas para desplazarte rápido o reaccionar ante obstáculos."
+      ],
+      "bullets": [
+        "Velocidad de Yaw (giro sobre su eje): bájala a 25–35°/s en modo Cine.",
+        "Suavidad de Yaw (Yaw Smoothness): súbela a 20–25 para que el giro no pare en seco.",
+        "Sensibilidad de Freno (Brake Sensitivity): redúcela al 70% para evitar que el dron cabecee hacia atrás al soltar el stick."
+      ]
+    },
+    {
+      "id": "suavidad-e-inclinacion-gimbal",
+      "heading": "Ajuste de velocidad y suavidad del gimbal (Pitch Speed & Smoothness)",
+      "level": 2,
+      "paragraphs": [
+        "Igual de importante que los sticks es la rueda izquierda del mando que inclina la cámara hacia arriba y abajo. Si la velocidad de inclinación (Pitch Speed) está demasiado alta, las clásicas tomas de revelación (subir mirando al suelo e ir levantando la vista hacia el horizonte) salen a trompicones.",
+        "Dentro de Control > Ajustes Avanzados del Gimbal, fija la Velocidad de Inclinación en 10°/s – 15°/s y la Suavidad de Inclinación (Pitch Smoothness) entre 20 y 30. Ese valor añade un colchón de inercia electrónico: cuando sueltas la rueda, el gimbal sigue deslizando suavemente medio segundo hasta detenerse sin corte brusco."
+      ],
+      "callout": {
+        "type": "warning",
+        "label": "Precaución al Reducir el Freno",
+        "text": "Al bajar la sensibilidad de freno (Brake) al 60%–70% en modo Cine, el dron tarda un par de metros extra en detenerse por completo cuando sueltas los sticks. Tenlo muy en cuenta si vuelas cerca de árboles o paredes."
+      }
+    },
+    {
+      "id": "tecnica-fisica-manos-pulgares",
+      "heading": "Técnica física de pilotaje: el agarre en pinza y el truco de las gomas",
+      "level": 2,
+      "paragraphs": [
+        "El mejor ajuste de software no sirve de nada si apoyas solo la punta del pulgar de forma rígida sobre el stick. Muchos operadores de cámara aérea utilizan el agarre en pinza (sujetando la base de la palanca entre el pulgar y el índice) para multiplicar el control fino en giros combinados.",
+        "Además, los joysticks extensibles o de mayor longitud (como los sticks largos de aluminio disponibles en Amazon) aumentan el brazo de palanca, dándote mayor precisión mecánica en cada movimiento."
+      ]
+    },
+    {
+      "id": "combinar-movimientos-dos-ejes",
+      "heading": "Cómo encadenar tres ejes a la vez (Vuelo + Yaw + Gimbal)",
+      "level": 2,
+      "paragraphs": [
+        "El sello de un plano aéreo profesional es no mover nunca un solo eje aislado, sino combinar al menos dos o tres movimientos simultáneos: avanzar hacia un edificio mientras asciendes suavemente y bajas el ángulo del gimbal para mantener el sujeto centrado en el tercio inferior."
+      ],
+      "callout": {
+        "type": "tip",
+        "label": "Usa el Control de Crucero",
+        "text": "Asigna el Control de Crucero (Cruise Control) al botón C1 o C2 de tu mando. Al pulsarlo mientras avanzas a velocidad constante, el dron mantiene el rumbo solo y tú puedes concentrarte al 100% en girar suavemente el gimbal."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen práctico de configuración para llevar a campo",
+    "paragraphs": [
+      "Dedica diez minutos en casa a crear tu perfil de modo Cine en el DJI Mini 4 Pro o DJI Air 3S: EXPO en 0,18, velocidad máxima de Yaw en 30°/s, freno al 70% y suavidad de gimbal en 25.",
+      "Guarda estos valores y realiza una prueba en un parque abierto combinando avance, ascenso y paneo lento; notarás desde el primer segundo cómo desaparecen los tirones de principiante en tus vídeos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los ajustes de curvas EXPO se guardan en el mando o en el dron?",
+      "answer": "En la mayoría de modelos modernos de DJI, los parámetros de ganancia, EXPO y gimbal se almacenan en la memoria del propio dron. Si tienes varios drones o actualizas el firmware principal, conviene revisar el menú para confirmar que no se hayan restablecido."
+    },
+    {
+      "question": "¿Puedo usar curvas EXPO muy bajas si hay viento fuerte?",
+      "answer": "Sí, pero recuerda que si reduces demasiado las ganancias máximas en modo Cine, el dron se moverá muy despacio frente al viento. Por eso es fundamental dejar el modo Normal y el modo Sport con sus valores rápidos de fábrica para poder cambiar de modo con un clic si necesitas potencia."
+    },
+    {
+      "question": "¿Qué diferencia hay entre ajustar el EXPO y activar los modos QuickShots o Waypoints?",
+      "answer": "Las curvas EXPO suavizan tu pilotaje manual en tiempo real sobre cualquier escena imprevista, mientras que Waypoints programa trayectorias matemáticas automáticas entre puntos GPS fijos para lograr transiciones repetibles."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-drones-baratos-buenos-amazon",
+    "mejores-drones-para-principiantes",
+    "mejores-drones-deerc-snaptain-syma",
+    "mejores-drones-holy-stone",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

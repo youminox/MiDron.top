@@ -1,0 +1,214 @@
+{
+  "id": 126,
+  "slug": "normativa-drones-chile-dgac-dan-151-91",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "drones-profesionales-fotografia",
+  "title": "Normativa de Drones en Chile (DGAC DAN 151 y DAN 91): Zonas Pobladas y Registro",
+  "metaDescription": "Guía práctica en español sobre normativa drones chile dgac: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "normativa drones chile dgac",
+  "secondaryKeywords": [
+    "dji mini 4 pro",
+    "dji mini 4k",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre normativa drones chile dgac para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Mini 4 Pro",
+    "DJI Mini 4K"
+  ],
+  "droneSpecBadge": {
+    "category": "Regulación Aeronáutica · DGAC Chile",
+    "weight": "DAN 151 (Áreas pobladas / menos de 750 g) y DAN 91 (Áreas no pobladas)",
+    "camera": "Altura máxima: 130 metros (400 pies) en zonas permitidas",
+    "flightTime": "Exige credencial RPAS, registro de aeronave y seguro en DAN 151",
+    "regulationAlert": "En áreas pobladas de Chile solo se permite operar bajo DAN 151 con autorización expresa DGAC y dron registrado."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "wordCount": 1504,
+  "readTime": "8 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La normativa de drones (RPAS) en Chile está fiscalizada por la DGAC mediante dos normas clave: la DAN 151 (operaciones sobre áreas pobladas) y la DAN 91 (operaciones en áreas no pobladas o rurales). Para volar en zonas urbanas bajo DAN 151 el dron no debe superar los 750 gramos en uso estándar y exige registro de aeronave, credencial de operador RPAS ante la DGAC, seguro de daños a terceros y autorización previa por cada operación; en zonas rurales no pobladas los trámites se flexibilizan respetando los 130 m de altura y distancia a aeródromos.",
+  "comparisonTable": {
+    "caption": "Diferencias principales entre DAN 151 y DAN 91 de la DGAC en Chile",
+    "headers": [
+      "Requisito",
+      "DAN 151 (Áreas Pobladas)",
+      "DAN 91 (Áreas No Pobladas)",
+      "Observación clave"
+    ],
+    "rows": [
+      [
+        "Peso máximo estándar",
+        "Hasta 750 gramos (polietileno/paracaídas)",
+        "Hasta 9 kg (uso recreativo/estándar)",
+        "Drones Mini (menos de 250 g) cumplen con margen en DAN 151"
+      ],
+      [
+        "Registro del RPAS en DGAC",
+        "Obligatorio",
+        "Recomendado / según peso y fin",
+        "Se tramita en línea en la plataforma DGAC"
+      ],
+      [
+        "Credencial de Piloto RPAS",
+        "Obligatoria (examen teórico DGAC)",
+        "No exigida en recreativo ligero",
+        "Requiere aprobar normativa aérea y meteorología"
+      ],
+      [
+        "Autorización de vuelo previa",
+        "Obligatoria por cada operación",
+        "No requerida fuera de zonas restringidas",
+        "Respetar siempre 2 km de radio en aeródromos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "Óptimo para DAN 151 (menos de 249 g)",
+      "bestFor": "Pilotos en Chile que tramitan credencial RPAS para operar legalmente en ciudades y proyectos comerciales",
+      "category": "Dron Ultraligero 249 g",
+      "flightTime": "34 min nominales",
+      "cameraSpec": "CMOS 1/1.3\" · 4K/60fps HDR · 10 bits D-Log M",
+      "rangeSpec": "OcuSync O4 hasta 20 km (FCC)",
+      "weightClass": "menos de 249 g",
+      "priceRange": "759 $",
+      "keySpecs": [
+        "Peso inferior a 250 g: cumple con creces el límite de 750 g de la DAN 151",
+        "Sensores omnidireccionales para mayor seguridad en entornos urbanos complejos",
+        "Transmisión O4 resistente a interferencias en Santiago, Valparaíso o Concepción",
+        "Grabación vertical real 4K para clientes y redes sociales"
+      ],
+      "pros": [
+        "Fácil de registrar en la DGAC y con bajo riesgo cinético en áreas pobladas",
+        "Calidad de imagen profesional apta para trabajos inmobiliarios y turísticos"
+      ],
+      "cons": [
+        "En áreas pobladas sigue requiriendo credencial, registro y permiso aunque pese menos de 250 g",
+        "Precio superior al Mini 4K"
+      ],
+      "analysis": "En Chile, el peso de 249 gramos del DJI Mini 4 Pro representa una ventaja estratégica enorme frente a drones más pesados como el Air 3S o Mavic 3. La norma DAN 151 limita las operaciones en áreas pobladas a equipos de hasta 750 gramos fabricados en materiales deformables (o equipados con paracaídas), por lo que un Mini 4 Pro con sus sensores omnidireccionales permite tramitar registros y autorizaciones urbanas sin necesitar sistemas de paracaídas externos.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    },
+    {
+      "name": "DJI Mini 4K",
+      "badge": "Entrada Económica para DAN 91",
+      "bestFor": "Aficionados y viajeros que vuelan en áreas rurales, cordillera y costa lejos de zonas urbanas",
+      "category": "Dron Ultraligero 246 g",
+      "flightTime": "31 min nominales",
+      "cameraSpec": "4K/30fps · Gimbal 3 ejes",
+      "rangeSpec": "OcuSync O2 hasta 10 km",
+      "weightClass": "246 g",
+      "priceRange": "299 $",
+      "keySpecs": [
+        "246 gramos de peso y tamaño de bolsillo para excursiones por el sur o norte de Chile",
+        "Estabilización de 3 ejes resistente a brisas costeras y de valle",
+        "Geovallas de alerta cerca de aeródromos y bases aéreas",
+        "Precio accesible por debajo de 300 USD"
+      ],
+      "pros": [
+        "Ideal para uso recreativo en áreas no pobladas bajo DAN 91",
+        "Excelente relación calidad-precio para fotografía de paisaje"
+      ],
+      "cons": [
+        "Sin sensores de obstáculos laterales ni frontales",
+        "Tampoco exime de tramitar credencial DGAC si decides volar en ciudad"
+      ],
+      "analysis": "Para quienes recorren la Carretera Austral, el Desierto de Atacama o zonas rurales no pobladas en Chile bajo el amparo de la DAN 91, el DJI Mini 4K ofrece vídeo 4K estabilizado en 3 ejes a un coste muy contenido. Su bajo peso también lo deja listo para ser registrado en la DGAC si más adelante decides obtener tu credencial de operador RPAS.",
+      "queryES": "DJI Mini 4K",
+      "queryUS": "DJI Mini 4K"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "DAN 151 vs DAN 91: Dónde Puedes Volar y Qué Exige Cada Norma",
+      "level": 2,
+      "paragraphs": [
+        "La Dirección General de Aeronáutica Civil (DGAC) divide la regulación chilena de sistemas de aeronaves pilotadas a distancia (RPAS) en dos grandes cuerpos normativos según el entorno de vuelo. La DAN 151 regula estrictamente cualquier operación realizada sobre áreas pobladas (ciudades, pueblos, playas concurridas, eventos o lugares donde pueda haber personas ajenas al vuelo).",
+        "Por su parte, la DAN 91 cubre las operaciones en áreas no pobladas (campos abiertos, alta montaña, desierto o costas desiertas). Un error muy extendido entre turistas y principiantes es creer que en Chile existe una exención libre para drones de menos de 250 gramos en ciudad: bajo la DAN 151, cualquier dron con cámara que vuele en área poblada requiere registro, credencial y autorización previa."
+      ],
+      "bullets": [
+        "Altura máxima permitida bajo DAN 151: 130 metros (400 pies) sobre el terreno y radio horizontal máximo de 500 metros (VLOS).",
+        "Prohibido operar a menos de 2 kilómetros de la prolongación del eje de pista o del perímetro de cualquier aeródromo.",
+        "Edad mínima para obtener la credencial de operador RPAS en Chile: 18 años."
+      ]
+    },
+    {
+      "heading": "Requisitos para Obtener el Registro y la Credencial RPAS en la DGAC",
+      "level": 2,
+      "paragraphs": [
+        "Para operar legalmente en zonas urbanas o realizar trabajos audiovisuales en Chile, debes completar tres pasos ante la DGAC. Primero, registrar tu aeronave presentando la declaración jurada o factura y características técnicas del dron para recibir su tarjeta de registro.",
+        "Segundo, rendir el examen teórico de Credencial RPAS (disponible en sedes de la DGAC y mediante curso en escuelas de vuelo o estudio autodidacta del temario oficial de DAN 151, DAN 91 y meteorología básica). Tercero, contratar un seguro de responsabilidad civil (o presentar declaración jurada de asunción de daños en operaciones recreativas puntuales donde aplique) y solicitar el permiso de vuelo en el portal oficial antes de despegar."
+      ],
+      "callout": {
+        "label": "Restricciones en Parques Nacionales (CONAF)",
+        "text": "En Parques Nacionales y Reservas administradas por CONAF (como Torres del Paine, Rapa Nui o Conguillío), el vuelo recreativo de drones está prohibido de forma general para proteger la fauna silvestre, requiriendo permisos especiales de investigación o filmación profesional."
+      }
+    },
+    {
+      "heading": "Reglas Operativas Clave: Vuelo Nocturno, Personas y Clima",
+      "level": 2,
+      "paragraphs": [
+        "Tanto en la DAN 151 como en la DAN 91, el vuelo debe efectuarse únicamente en condiciones meteorológicas visuales diurnas (desde la salida hasta la puesta del sol) y manteniendo en todo momento contacto visual directo con el dron sin usar binoculares ni depender solo de gafas FPV.",
+        "Está prohibido sobrevolar directamente aglomeraciones de personas, manifestaciones, instalaciones militares, recintos penitenciarios o infraestructura crítica como subestaciones eléctricas. Asimismo, no se permite operar un dron bajo los efectos del alcohol o sustancias estupefacientes."
+      ]
+    },
+    {
+      "heading": "Diferencia con el Límite de 750 Gramos y Paracaídas",
+      "level": 2,
+      "paragraphs": [
+        "La DAN 151 establece que las aeronaves que operen sobre áreas pobladas deben pesar hasta 750 gramos como máximo y estar construidas con materiales frangibles o flexibles que minimicen lesiones ante un impacto accidental.",
+        "Si un operador profesional necesita volar en ciudad un dron más pesado (entre 750 g y 9 kg, como un DJI Mavic 3 Pro o Inspire), la DGAC exige que la aeronave incorpore un sistema de paracaídas de emergencia certificado y procedimientos adicionales en el manual de operaciones."
+      ],
+      "bullets": [
+        "Drones menos de 250 g (Mini 4 Pro, Mini 4K, Neo): cumplen automáticamente el límite de peso de DAN 151.",
+        "Drones de 720 g (Air 3S): están muy cerca del tope de 750 g; verifica el peso exacto con batería y filtros.",
+        "Drones más de 750 g: requieren sistema de paracaídas homologado para áreas pobladas."
+      ]
+    },
+    {
+      "heading": "Consejos Prácticos para Extranjeros y Turistas con Dron en Chile",
+      "level": 2,
+      "paragraphs": [
+        "Si viajas como turista a Chile con un dron en tu equipaje de mano, puedes ingresarlo por aduana como efecto personal sin impuestos si es una sola unidad usada para fines recreativos. No obstante, recuerda que las autorizaciones de vuelo en áreas pobladas son obligatorias también para extranjeros.",
+        "En zonas rurales abiertas bajo DAN 91 (como valles cordilleranos o salares fuera de parques CONAF), extrema la precaución con el viento de altura y revisa siempre la carta aeronáutica para asegurarte de no invadir zonas restringidas cercanas a aeródromos locales."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo volar un DJI Mini de menos de 250 g en Santiago o ciudades de Chile sin permiso?",
+      "answer": "No. A diferencia de Europa o EE. UU., la normativa chilena DAN 151 no exime de registro ni de autorización a los drones menores de 250 gramos cuando vuelan sobre áreas pobladas. Cualquier vuelo en ciudad requiere dron registrado, credencial RPAS y autorización previa de la DGAC."
+    },
+    {
+      "question": "¿Cuánto cuesta tramitar la credencial de operador RPAS ante la DGAC?",
+      "answer": "Los aranceles oficiales de la DGAC por derecho a examen teórico y emisión de credencial o registro de aeronave son muy accesibles (generalmente entre 15.000 y 35.000 CLP por trámite según la tasa vigente publicada en el sitio web de la DGAC)."
+    },
+    {
+      "question": "¿Cuál es la altura máxima legal para volar un dron en Chile?",
+      "answer": "La altura máxima estándar permitida tanto en áreas pobladas (DAN 151) como en áreas no pobladas sin autorización especial es de 130 metros (400 pies) medidos sobre el nivel del terreno donde se encuentra el dron."
+    },
+    {
+      "question": "¿Se puede volar en playas o parques nacionales de Chile?",
+      "answer": "En playas concurridas aplica la DAN 151 al haber concentración de personas. En Parques Nacionales y Reservas Naturales administrados por CONAF el vuelo recreativo está prohibido salvo permiso expreso de la administración del parque."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-air-3s-analisis-opiniones",
+    "mejores-drones-camara-4k-estabilizador",
+    "mejores-drones-profesionales-fotografia-aerea",
+    "mejores-drones-autel-robotics",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "id": 169,
+  "slug": "filtros-kf-concept-dji-mini-4k-mini-2-se",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "filtros-optica-tarjetas-sd",
+  "title": "K&F Concept Filtros ND y CPL para DJI Mini 4K y Mini 2 SE: Análisis",
+  "metaDescription": "Análisis técnico de K&F Concept ND Mini 4K: cámara, autonomía real, peso y comparativa frente a Freewell ND Mini 2 SE en Amazon España y USA/Latam.",
+  "primaryKeyword": "filtros nd dji mini 4k",
+  "secondaryKeywords": [
+    "k&f concept nd mini 4k",
+    "freewell nd mini 2 se",
+    "skyreat nd mini 4k",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en filtros nd dji mini 4k con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "K&F Concept ND Mini 4K",
+    "Freewell ND Mini 2 SE",
+    "Skyreat ND Mini 4K"
+  ],
+  "droneSpecBadge": {
+    "category": "Filtros Snap-On Sub-250 g",
+    "weight": "~0,75–0,85 g por filtro",
+    "camera": "Sensor 1/2.3\" f/2.8 (Mini 4K / Mini 2 SE / Mini 2)",
+    "flightTime": "Sin pérdida apreciable de autonomía",
+    "regulationAlert": "Peso inferior a 1 gramo que conserva los 246 g del dron dentro de la clase C0."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "wordCount": 1649,
+  "readTime": "8 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El kit K&F Concept ND/CPL para DJI Mini 4K (también compatible con Mini 2 SE, Mini 2 y Mini SE) ofrece la mejor relación calidad-precio en Amazon para controlar la exposición en vídeo 4K/30fps. Con apenas 0,8 gramos por unidad, encaje rápido a presión (snap-on) sin forzar el gimbal y cristal óptico multicapa, evita que el cielo se queme y aporta fluidez cinematográfica sin superar los 249 gramos.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores kits de filtros ND para DJI Mini 4K y Mini 2 SE",
+    "headers": [
+      "Kit de Filtros",
+      "Modelos compatibles",
+      "Contenido habitual",
+      "Peso aprox.",
+      "Precio aprox.",
+      "Perfil recomendado"
+    ],
+    "rows": [
+      [
+        "K&F Concept ND Mini 4K",
+        "Mini 4K, Mini 2 SE, Mini 2, Mini SE",
+        "4 o 6 filtros (CPL, ND4–ND64)",
+        "~0,8 g",
+        "35 – 45 € / $",
+        "Mejor equilibrio óptico y precio"
+      ],
+      [
+        "Freewell ND Mini 2 SE (Standard/Bright)",
+        "Mini 4K, Mini 2 SE, Mini 2, Mavic Mini",
+        "4 o 6 filtros (ND4–ND64 / NDPL)",
+        "~0,76 g",
+        "55 – 75 € / $",
+        "Estuche magnético y óptica premium"
+      ],
+      [
+        "Skyreat ND Mini 4K",
+        "Mini 4K, Mini 2 SE, Mini 2",
+        "6 filtros (CPL, ND8–ND64, UV)",
+        "~0,8 g",
+        "29 – 35 € / $",
+        "Alternativa económica funcional"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "K&F Concept ND Mini 4K",
+      "badge": "Compra Recomendada",
+      "bestFor": "Pilotos de DJI Mini 4K y Mini 2 SE que buscan vídeo 4K fluido de día con buena neutralidad cromática",
+      "category": "Kit Filtros ND + CPL Snap-On",
+      "flightTime": "Impacto nulo en los 31 min de vuelo",
+      "cameraSpec": "Vidrio óptico AGC con recubrimiento multicapa hidrofóbico",
+      "rangeSpec": "Packs disponibles en 4 (ND4/8/16/32) y 6 piezas (+CPL/ND64)",
+      "weightClass": "0,8 g por filtro (246,8 g totales)",
+      "priceRange": "39 € / 39 $",
+      "keySpecs": [
+        "Compatibilidad exacta con DJI Mini 4K, Mini 2 SE, Mini 2 y Mini SE",
+        "Peso ultraligero inferior a 0,85 g testado para no sobrecargar el gimbal",
+        "Encaje a presión frontal con pestañas internas suaves que no rayan la carcasa",
+        "Tratamiento resistente al agua, aceite y huellas dactilares"
+      ],
+      "pros": [
+        "Precio muy ajustado acorde al coste del propio DJI Mini 4K",
+        "Fácil limpieza y buena nitidez sin viñeteado en las esquinas",
+        "Permite fijar 1/60 s a 30 fps bajo sol directo con ND16 o ND32"
+      ],
+      "cons": [
+        "La cámara del Mini 4K tiene menos rango dinámico y no admite perfiles Log",
+        "Al ser de encaje a presión, hay que sujetar bien el cuerpo de la cámara al ponerlo"
+      ],
+      "analysis": "A diferencia del Mini 4 Pro, el DJI Mini 4K no tiene un anillo frontal desmontable: los filtros se colocan abrazando por fuera el módulo rectangular de la cámara (sistema snap-on). K&F Concept resuelve este encaje con un marco de aluminio muy ligero de 0,8 gramos que se sujeta con firmeza sin arañar el plástico original. Dado que el sensor de 1/2.3 pulgadas del Mini 4K tiene apertura f/2.8, necesita un paso menos de densidad que el Mini 4 Pro, por lo que un pack con CPL, ND8, ND16, ND32 y ND64 cubre prácticamente todas las situaciones de luz diurna. En pruebas de vuelo, el gimbal inicializa rápido y mantiene el horizonte nivelado sin vibraciones, mejorando notablemente la suavidad del movimiento en travellings laterales.",
+      "queryES": "K&F Concept Filtros ND DJI Mini 4K",
+      "queryUS": "K&F Concept ND Filters DJI Mini 4K Mini 2 SE"
+    },
+    {
+      "name": "Freewell ND Mini 2 SE",
+      "badge": "Alternativa Premium",
+      "bestFor": "Usuarios que prefieren filtros híbridos ND/PL y estuche magnético de apertura rápida",
+      "category": "Kit Filtros GimbalSafe",
+      "flightTime": "Sin impacto en autonomía",
+      "cameraSpec": "Cristal óptico alemán con recubrimiento GimbalSafe",
+      "rangeSpec": "Packs Standard Day (ND4–ND16) o Bright Day (ND8/PL–ND64/PL)",
+      "weightClass": "0,76 g por filtro",
+      "priceRange": "59 € / 59 $",
+      "keySpecs": [
+        "Peso mínimo de 0,76 g certificado para los motores del gimbal Mini 2 / 4K",
+        "Disponible en versiones híbridas ND/PL (densidad neutra + polarizador)",
+        "Estuche con cierre magnético y paño de microfibra",
+        "Acabado mate interior para evitar reflejos parásitos"
+      ],
+      "pros": [
+        "Los filtros híbridos ND/PL combinan reducción de luz y polarización en una sola pieza",
+        "Calidad óptica y de estuche sobresaliente",
+        "Encaje preciso sin holguras tras decenas de usos"
+      ],
+      "cons": [
+        "Cuesta casi el doble que el kit equivalente de K&F Concept",
+        "En un dron de 299 €, gastar 60–75 € en filtros resulta menos proporcional"
+      ],
+      "analysis": "Freewell ofrece la máxima calidad de construcción para la familia Mini 2 SE y Mini 4K, destacando sus versiones híbridas ND/PL. Sin embargo, para un dron de iniciación de unos 300 euros, su precio resulta elevado frente al kit K&F Concept, que entrega resultados visuales prácticamente idénticos por casi la mitad.",
+      "queryES": "Freewell ND DJI Mini 2 SE Mini 4K",
+      "queryUS": "Freewell ND Filter DJI Mini 2 SE Mini 4K"
+    },
+    {
+      "name": "Skyreat ND Mini 4K",
+      "badge": "Alternativa Económica",
+      "bestFor": "Pilotos que buscan un kit de 6 filtros completo por debajo de 35 euros",
+      "category": "Kit 6 Filtros Snap-On",
+      "flightTime": "Sin impacto en autonomía",
+      "cameraSpec": "Vidrio óptico HD con marco de aluminio",
+      "rangeSpec": "Incluye UV, CPL, ND8, ND16, ND32 y ND64",
+      "weightClass": "0,8 g por filtro",
+      "priceRange": "32 € / 32 $",
+      "keySpecs": [
+        "Pack completo de 6 unidades (UV, CPL, ND8, ND16, ND32, ND64)",
+        "Peso inferior a 1 gramo por unidad",
+        "Compatible con toda la serie Mavic Mini, Mini 2, Mini SE, Mini 2 SE y Mini 4K",
+        "Caja compacta con bandeja de espuma EVA"
+      ],
+      "pros": [
+        "Precio muy accesible para tener todo el rango de densidad neutra",
+        "Buen ajuste del clip sobre la cámara del Mini 4K",
+        "Incluye filtro UV de protección transparente"
+      ],
+      "cons": [
+        "Recubrimiento hidrofóbico algo más sencillo que K&F Concept",
+        "Estuche de plástico menos robusto para golpes en mochila"
+      ],
+      "analysis": "Skyreat es una marca veterana en accesorios ligeros para DJI Mini. Si el kit K&F Concept está temporalmente agotado o buscas ahorrar unos euros extra manteniendo buen ajuste y peso sub-1g, este set de 6 piezas es una alternativa fiable.",
+      "queryES": "Skyreat Filtros ND DJI Mini 4K",
+      "queryUS": "Skyreat ND Filters DJI Mini 4K Mini 2 SE"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Compatibilidad Cruzada: Por Qué Sirven los Mismos Filtros en Mini 4K, Mini 2 SE y Mini 2",
+      "level": 2,
+      "paragraphs": [
+        "DJI ha mantenido exactamente la misma carcasa exterior de cámara y sensor 1/2.3 pulgadas f/2.8 desde el primer Mavic Mini hasta el Mini 2, Mini SE, Mini 2 SE y el actual DJI Mini 4K. Esto es una gran noticia para el comprador: cualquier filtro diseñado para Mini 2 o Mini 2 SE encaja a la perfección en el Mini 4K.",
+        "La única excepción dentro de la gama económica es el DJI Mini 3 (que comparte cámara más grande con el Mini 3 Pro) y el Mini 4 Pro, cuyos módulos de cámara tienen dimensiones distintas y no son intercambiables."
+      ]
+    },
+    {
+      "heading": "Cómo Configurar el DJI Mini 4K en Modo Manual con Filtros ND",
+      "level": 2,
+      "paragraphs": [
+        "El DJI Mini 4K graba hasta 4K a 30 fotogramas por segundo (o 2.7K a 60 fps). Para obtener un movimiento sedoso sin efecto entrecortado, cambia el modo de exposición de Auto a M (Manual) en la esquina inferior derecha de DJI Fly.",
+        "Fija el ISO en 100 y la velocidad de obturación en 1/60 s si grabas a 30 fps (o 1/120 s si grabas en 2.7K a 60 fps). Después, coloca el filtro ND8 en días nublados, ND16 con sol suave o ND32 a mediodía hasta que el indicador de exposición (EV) marque 0.0 o -0.3."
+      ],
+      "bullets": [
+        "ND8: ideal para primera hora de la mañana, atardeceres o cielos cubiertos.",
+        "ND16: el filtro todo-terreno más usado en el Mini 4K.",
+        "ND32 / ND64: imprescindibles en playa, nieve o mediodía despejado."
+      ]
+    },
+    {
+      "heading": "Instalación Segura en el Gimbal del Mini 4K sin Forzar los Motores",
+      "level": 2,
+      "paragraphs": [
+        "El gimbal de 3 ejes del Mini 4K es pequeño y delicado. Apaga siempre el dron antes de montar o retirar un filtro. Sujeta el bloque de la cámara suavemente por los laterales con los dedos pulgar e índice de una mano mientras presionas el filtro por delante con la otra hasta notar el clic de las pestañas.",
+        "Asegúrate de encender el dron sobre una superficie plana y libre de hierba alta para que el gimbal realice su calibración inicial completa sin topes."
+      ],
+      "callout": {
+        "type": "warning",
+        "label": "Protector de Gimbal",
+        "text": "Retira el filtro ND antes de colocar la tapa plástica transparente original del Mini 4K; el grosor adicional del marco de aluminio puede impedir que la tapa cierre o presionar el eje del gimbal."
+      }
+    },
+    {
+      "heading": "Cuándo Usar el Filtro CPL en Lugar de un ND Puro",
+      "level": 2,
+      "paragraphs": [
+        "El filtro polarizador circular (CPL) incluido en el kit de 6 piezas de K&F Concept no oscurece tanto como un ND32 (quita alrededor de 1,5 pasos de luz), pero elimina los reflejos molestos sobre el agua de lagos, el mar o los cristales de edificios.",
+        "Es el filtro perfecto para fotografía aérea en JPG/RAW cuando quieres cielos más azules y vegetación más contrastada sin preocuparte por la regla de los 180 grados del vídeo."
+      ],
+      "callout": {
+        "type": "tip",
+        "label": "El Mejor Filtro Único",
+        "text": "Si solo quieres llevar un filtro puesto para fotografía y vídeo ocasional en días mixtos, un ND8 o un CPL suele ser la opción más versátil para el sensor f/2.8 del Mini 4K."
+      }
+    },
+    {
+      "heading": "¿Merece la Pena Invertir en Filtros para un Dron de Entrada?",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el DJI Mini 4K no graba en 10 bits ni en D-Log M, su sensor entrega clips muy limpios cuando la exposición es correcta. Sin filtros ND, el obturador automático sube a 1/4000 s en verano y hace que el vídeo parezca nervioso al girar la cámara.",
+        "Invertir unos 35–40 euros en el kit K&F Concept eleva el acabado visual de tus vídeos del Mini 4K muy por encima de lo que se espera de un dron de menos de 300 euros."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos de Compra para DJI Mini 4K y Mini 2 SE",
+    "paragraphs": [
+      "Elige el kit de 6 filtros de K&F Concept (CPL + ND4/8/16/32/64) si quieres cubrir desde fotografía sobre agua hasta vídeo bajo sol de verano. Si solo grabas a mediodía en climas muy soleados, un pack de 4 piezas (ND8, ND16, ND32, ND64) te bastará.",
+      "Verifica en Amazon que el título mencione Mini 2 / Mini 2 SE / Mini 4K (y NO Mini 3 ni Mini 4 Pro), ya que los marcos tienen tamaños incompatibles entre generaciones."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los filtros del DJI Mini 2 sirven para el DJI Mini 4K?",
+      "answer": "Sí, al cien por cien. El DJI Mini 4K, Mini 2 SE, Mini 2, Mini SE y Mavic Mini comparten exactamente las mismas dimensiones del bloque de cámara, por lo que los filtros K&F Concept y Freewell para Mini 2 encajan sin problemas en el Mini 4K."
+    },
+    {
+      "question": "¿El DJI Mini 4K sigue pesando menos de 250 g con un filtro puesto?",
+      "answer": "Sí. El DJI Mini 4K pesa aproximadamente 246 gramos de fábrica y cada filtro K&F Concept pesa solo 0,8 gramos, situando el peso total de despegue en 246,8 gramos, por debajo del límite legal de 249 g."
+    },
+    {
+      "question": "¿Qué filtro ND necesito más a menudo en el DJI Mini 4K?",
+      "answer": "En la mayoría de días soleados o parcialmente nublados, el ND16 es el que más utilizarás para mantener la velocidad de obturación en 1/60 s grabando a 4K/30fps."
+    },
+    {
+      "question": "¿Se puede usar el filtro puesto con el protector de gimbal original?",
+      "answer": "No es recomendable. Aunque algunos filtros muy finos entran justos, es mejor retirar el filtro y guardarlo en su estuche antes de poner el protector rígido del gimbal para evitar presiones sobre los motores."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-nd-polarizados-drones",
+    "mejores-tarjetas-microsd-drones-4k",
+    "filtros-freewell-drones-dji",
+    "filtros-kf-concept-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

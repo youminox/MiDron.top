@@ -1,0 +1,215 @@
+{
+  "id": 38,
+  "slug": "aerolineas-politica-drones-iberia-ryanair-latam",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maletines-mochilas-transporte",
+  "title": "Política de Drones en Iberia, Ryanair, Vueling, Air Europa, LATAM y Aeroméxico",
+  "metaDescription": "Guía práctica en español sobre llevar dron ryanair iberia vueling latam: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "llevar dron ryanair iberia vueling latam",
+  "secondaryKeywords": [
+    "zeee lipo safe bag",
+    "sunnylife bolsa combo",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre llevar dron ryanair iberia vueling latam para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "Zeee LiPo Safe Bag",
+    "Sunnylife Bolsa Combo"
+  ],
+  "droneSpecBadge": {
+    "category": "Transporte Aéreo y Normativa IATA",
+    "weight": "Baterías LiPo/Li-ion obligatorias en cabina",
+    "camera": "Límite estándar: < 100 Wh por batería",
+    "flightTime": "Máximo habitual: 2 a 4 baterías de repuesto",
+    "regulationAlert": "Nunca factures baterías de litio en la bodega del avión; es una infracción grave de seguridad aérea IATA."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "wordCount": 1232,
+  "readTime": "6 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí puedes llevar tu dron en Iberia, Ryanair, Vueling, Air Europa, LATAM y Aeroméxico, siempre que las baterías de litio viajen contigo en el equipaje de mano dentro de cabina y no superen los 100 Wh de capacidad individual. El chasis del dron y la emisora pueden ir en cabina o facturados en bodega (sin batería instalada), pero proteger las baterías en bolsas ignífugas LiPo al 20%–30% de carga y consultar la normativa de drones del país de destino evita retenciones en aduana.",
+  "comparisonTable": {
+    "caption": "Resumen de políticas de transporte de drones y baterías en las principales aerolíneas",
+    "headers": [
+      "Aerolínea",
+      "Chasis del dron",
+      "Baterías de litio (<100 Wh)",
+      "Límite orientativo y nota clave"
+    ],
+    "rows": [
+      [
+        "Iberia",
+        "Cabina o bodega (apagado)",
+        "Solo equipaje de mano",
+        "Hasta 100 Wh sin permiso; 100–160 Wh con aprobación previa (máx. 2)"
+      ],
+      [
+        "Ryanair",
+        "Cabina (respetando medidas) o bodega",
+        "Solo equipaje de mano",
+        "Máx. 20 baterías <100 Wh; exige terminales protegidos"
+      ],
+      [
+        "Vueling",
+        "Cabina o bodega",
+        "Solo equipaje de mano",
+        "Máx. 100 Wh por batería; recomienda bolsa protectora individual"
+      ],
+      [
+        "Air Europa",
+        "Cabina o bodega",
+        "Solo equipaje de mano",
+        "Regla IATA: <100 Wh libre, 100–160 Wh previa autorización"
+      ],
+      [
+        "LATAM Airlines",
+        "Cabina o bodega (sin batería)",
+        "Solo equipaje de mano",
+        "Máx. 15 dispositivos electrónicos o 20 baterías <100 Wh"
+      ],
+      [
+        "Aeroméxico",
+        "Cabina o bodega",
+        "Solo equipaje de mano",
+        "Baterías <100 Wh en cabina; drones >250 g con registro AFAC en México"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Zeee LiPo Safe Bag",
+      "badge": "Seguridad en cabina",
+      "bestFor": "Aislar baterías de dron en el equipaje de mano y cumplir controles de seguridad aeroportuarios",
+      "flightTime": "Capacidad para 4 a 6 baterías estándar",
+      "cameraSpec": "Fibra de vidrio ignífuga retardante al fuego",
+      "rangeSpec": "Cierre doble de cremallera y velcro",
+      "weightClass": "180 g",
+      "priceRange": "14 – 20 €/$",
+      "keySpecs": [
+        "Protege los terminales eléctricos de cortocircuitos con llaves o cargadores",
+        "Tejido ignífugo que facilita el visto bueno en el arco de seguridad",
+        "Ligera y flexible para adaptarse a cualquier mochila de cabina"
+      ],
+      "pros": [
+        "Evita discusiones en el control de rayos X al mostrar las baterías ordenadas",
+        "Protege frente a golpes térmicos y compresión en cabina"
+      ],
+      "cons": [
+        "No protege frente a aplastamiento mecánico extremo (poner en mochila rígida)"
+      ],
+      "analysis": "Viajar con baterías de litio sueltas dentro de la mochila es el motivo más frecuente de inspección secundaria en los filtros de aeropuerto. La Zeee LiPo Safe Bag agrupa todas tus baterías en un compartimento ignífugo cerrado que los agentes de seguridad reconocen al instante. Al reducir el riesgo de cortocircuito accidental contra objetos metálicos, te permite embarcar con tranquilidad en cualquier aerolínea europea o americana.",
+      "queryES": "Zeee LiPo Safe Bag",
+      "queryUS": "Zeee LiPo Safe Bag"
+    },
+    {
+      "name": "Sunnylife Bolsa Combo",
+      "badge": "Transporte compacto",
+      "bestFor": "Llevar el dron plegado, mando y 3 baterías dentro de la mochila de mano en Ryanair o Vueling",
+      "flightTime": "Estuche semirrígido moldeado a medida",
+      "cameraSpec": "Protección antigolpes para gimbal y joysticks",
+      "rangeSpec": "Compatible con cabina bajo asiento (40×20×25 cm)",
+      "weightClass": "350 – 480 g",
+      "priceRange": "25 – 35 €/$",
+      "keySpecs": [
+        "Interior moldeado que inmoviliza el dron y evita daños en los brazos",
+        "Cabe dentro de una mochila estándar de tarifa básica sin pagar equipaje extra",
+        "Bolsillo de malla para hélices de repuesto y cables"
+      ],
+      "pros": [
+        "Tamaño reducido compatible con mochilas bajo asiento de aerolíneas low-cost",
+        "Protege el gimbal frente a presiones en el compartimento superior"
+      ],
+      "cons": [
+        "No es sumergible ni apta para facturar en bodega sin maleta rígida externa"
+      ],
+      "analysis": "En aerolíneas de bajo coste como Ryanair o Vueling, la tarifa básica solo permite un bulto pequeño bajo el asiento delantero. Un maletín rígido grande suele exceder esas medidas. La Sunnylife Bolsa Combo protege el dron y el mando con un perfil compacto que se desliza dentro de tu mochila personal junto a un portátil y una bolsa ignífuga para las baterías.",
+      "queryES": "Sunnylife estuche combo DJI Mini",
+      "queryUS": "Sunnylife combo carrying case DJI"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Regla de oro IATA: por qué las baterías siempre van en cabina",
+      "level": 2,
+      "paragraphs": [
+        "Todas las aerolíneas comerciales miembros de IATA (incluidas Iberia, Ryanair, Vueling, Air Europa, LATAM y Aeroméxico) aplican la misma norma de mercancías peligrosas para baterías de iones de litio y polímero de litio (LiPo): están estrictamente prohibidas en el equipaje facturado de bodega.",
+        "La razón es técnica: si una batería sufre una fuga térmica, la tripulación en cabina cuenta con extintores de halón y bolsas de contención térmica para sofocar el incidente en segundos, mientras que en la bodega presurizada un incendio de litio es mucho más difícil de controlar."
+      ],
+      "bullets": [
+        "Retira siempre la batería del cuerpo del dron antes de entrar al aeropuerto.",
+        "Lleva todas las baterías contigo en la mochila o maleta de cabina.",
+        "El límite estándar sin autorización especial es de 100 Wh por batería (un DJI Mini 4 Pro tiene ~19 Wh; un Air 3S ~62 Wh; un Mavic 3 ~77 Wh)."
+      ]
+    },
+    {
+      "heading": "A qué porcentaje de carga viajar y cómo proteger los contactos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la norma IATA no fija un porcentaje obligatorio para baterías de consumo por debajo de 100 Wh, los fabricantes y expertos en seguridad aérea recomiendan transportarlas descargadas entre el 20% y el 30% (o máximo 40%). Menor carga significa menor energía química acumulada en caso de golpe.",
+        "Además, Ryanair y otras compañías exigen que los terminales metálicos estén protegidos contra cortocircuitos. Coloca cinta aislante sobre los pines si no tienes fundas individuales, o guarda cada batería en una bolsa ignífuga LiPo con separadores."
+      ],
+      "callout": {
+        "label": "Precaución en el control de rayos X",
+        "text": "Saca el dron y la bolsa de baterías de la mochila en la bandeja del escáner exactamente igual que un ordenador portátil. Mostrarlo abiertamente evita que abran todo tu equipaje."
+      }
+    },
+    {
+      "heading": "Particularidades en España/Europa vs Latinoamérica (aduanas)",
+      "level": 2,
+      "paragraphs": [
+        "Superar el control de la aerolínea en origen es solo la mitad del viaje. Al aterrizar en ciertos países de Latinoamérica o fuera de la Unión Europea, el problema no es la aerolínea sino la aduana del país de destino.",
+        "En México (AFAC), los drones importados por turistas de más de 250 g pueden estar sujetos a restricciones operativas o declaración si llevas varios equipos comerciales. En países como Cuba, Marruecos, Nicaragua o Egipto, la entrada de drones está prohibida o requiere permiso previo militar y te los confiscarán en aduana al llegar."
+      ]
+    },
+    {
+      "heading": "Cómo embalar el dron si decides facturar el chasis en bodega",
+      "level": 2,
+      "paragraphs": [
+        "Si viajas con un dron voluminoso (como un Autel EVO II o un Mavic 3 con maletín rígido) y no tienes espacio en cabina para el fuselaje, puedes facturar el dron y la emisora en tu maleta rígida de bodega, siempre que retires absolutamente todas las baterías.",
+        "Asegúrate de colocar el protector de plástico original del gimbal, sujetar las hélices con una cinta de velcro para que no se doblen y rodear el estuche con ropa blanda en el centro de la maleta para absorber golpes de los operarios de pista."
+      ]
+    },
+    {
+      "heading": "Checklist rápida 24 horas antes de volar en avión",
+      "level": 2,
+      "paragraphs": [
+        "Preparar el equipo la noche anterior evita olvidos de última hora en la puerta de embarque. Comprueba que las baterías están al 20%–30% y verifica los vatios-hora (Wh) impresos en la etiqueta de cada batería para tenerlos localizados si un agente te pregunta.",
+        "Si vuelas con baterías de más de 100 Wh (por ejemplo, DJI Inspire o baterías de estación portátil), recuerda que debes solicitar autorización por escrito a la aerolínea con al menos 48 horas de antelación y nunca superar los 160 Wh."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo llevar un DJI Mini 4 Pro en la mochila gratuita bajo el asiento de Ryanair?",
+      "answer": "Sí. Un DJI Mini 4 Pro plegado con su mando y tres baterías en un estuche compacto (como el Sunnylife Combo) ocupa menos de un tercio de una mochila estándar de 40×20×25 cm, cumpliendo sin problemas la tarifa básica de Ryanair y Vueling."
+    },
+    {
+      "question": "¿Cuántas baterías de dron puedo llevar en cabina con Iberia o LATAM?",
+      "answer": "Para baterías estándar de drones de consumo inferiores a 100 Wh (como DJI Mini, Air 3S o Mavic 3), tanto Iberia como LATAM permiten llevar baterías de repuesto para uso personal en cabina (habitualmente hasta 15–20 unidades como máximo global de dispositivos de litio). Llevar 3 a 6 baterías nunca suele dar problemas."
+    },
+    {
+      "question": "¿Debo llevar el certificado de operador de AESA o la factura del dron?",
+      "answer": "Es muy recomendable llevar una copia digital o impresa de la factura de compra (para demostrar en aduanas al regreso que no lo compraste en el extranjero) y tu certificado de operador AESA/EASA o registro local por si las autoridades del aeropuerto solicitan acreditación."
+    },
+    {
+      "question": "¿Se puede facturar la emisora (mando con pantalla) en la maleta de bodega?",
+      "answer": "Aunque muchos mandos tienen baterías internas de litio pequeñas (<20 Wh), la recomendación IATA es llevar todos los dispositivos con batería de litio en cabina. Si necesitas facturar el mando, debe ir completamente apagado, protegido contra encendido accidental y sin superar el límite de Wh."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maletines-rigidos-estuches-drones",
+    "mejores-mochilas-transporte-dron-camara",
+    "accesorios-pgytech-drones",
+    "maletines-lykus-titan-lekufee-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

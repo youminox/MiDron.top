@@ -1,0 +1,278 @@
+{
+  "id": 325,
+  "slug": "drones-inmobiliaria-inspeccion-tejados",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "drones-profesionales-fotografia",
+  "title": "Mejores Drones para Fotografía Inmobiliaria, Obras e Inspección de Tejados",
+  "metaDescription": "Guía de drones para inmobiliaria e inspeccion: comparamos DJI Mini 4 Pro y DJI Air 3S y los mejores modelos reales en Amazon España y USA/Latam con pros, contras y precios.",
+  "primaryKeyword": "drones para inmobiliaria e inspeccion",
+  "secondaryKeywords": [
+    "dji mini 4 pro",
+    "dji air 3s",
+    "dji avata 2",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en drones para inmobiliaria e inspeccion con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "DJI Mini 4 Pro",
+    "DJI Air 3S",
+    "DJI Avata 2",
+    "DJI Mavic 3 Classic"
+  ],
+  "droneSpecBadge": {
+    "category": "Inmobiliaria e Inspección Visual",
+    "weight": "249 g (C0) a 895 g (C1)",
+    "camera": "Sensor 1/1.3\" a 4/3\" + Teleobjetivo 70 mm",
+    "flightTime": "23 – 46 min nominales",
+    "regulationAlert": "En zonas urbanas (inmobiliaria), los drones C0 (<250 g) evitan trámites complejos en categoría abierta A1 frente a drones C1/C2."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-22",
+  "publishedAt": "2027-04-22",
+  "updatedAt": "2027-04-22",
+  "wordCount": 2028,
+  "readTime": "10 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para fotografía inmobiliaria en entornos urbanos, el DJI Mini 4 Pro (<249 g, Clase C0) es el mejor equipo por su facilidad legal para volar cerca de viviendas y su grabación vertical 4K nativa para portales y redes. Para inspección técnica de tejados, cubiertas industriales y seguimiento de obras, el DJI Air 3S (Clase C1) destaca gracias a su cámara principal de 1\" y su teleobjetivo óptico 70 mm que permite detectar tejas rotas o grietas sin acercar las hélices al edificio.",
+  "comparisonTable": {
+    "caption": "Comparativa de drones para uso inmobiliario, seguimiento de obra e inspección visual",
+    "headers": [
+      "Modelo",
+      "Clase / Peso",
+      "Sensor y Óptica",
+      "Uso Principal Recomendado",
+      "Precio Orientativo"
+    ],
+    "rows": [
+      [
+        "DJI Mini 4 Pro",
+        "C0 (< 249 g)",
+        "1/1.3\" 48 MP + Vertical 4K",
+        "Inmobiliaria urbana y redes sociales",
+        "799 € – 999 €"
+      ],
+      [
+        "DJI Air 3S",
+        "C1 (724 g)",
+        "1\" (24 mm) + 1/1.3\" (70 mm)",
+        "Inspección de tejados y fincas rústicas",
+        "1.099 € – 1.599 €"
+      ],
+      [
+        "DJI Avata 2",
+        "C1 (377 g)",
+        "1/1.3\" ultra gran angular 155°",
+        "Tours FPV en interiores de casas/naves",
+        "999 € – 1.199 €"
+      ],
+      [
+        "DJI Mavic 3 Classic",
+        "C1 (895 g)",
+        "4/3\" Hasselblad (24 mm, f/2.8–11)",
+        "Fotografía arquitectónica de lujo",
+        "1.499 € – 1.749 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "Rey de Inmobiliaria Urbana",
+      "bestFor": "Agencias inmobiliarias, chalets en urbanizaciones y contenido vertical 9:16 para portales",
+      "category": "Dron C0 Inmobiliario",
+      "flightTime": "34 min nominales (27 min reales)",
+      "cameraSpec": "1/1.3\" 48 MP RAW, 4K 60 fps HDR vertical/horizontal",
+      "rangeSpec": "O4 hasta 10 km CE",
+      "weightClass": "< 249 g (Clase C0)",
+      "priceRange": "799 € / 759 $",
+      "keySpecs": [
+        "Peso inferior a 250 g (C0) que simplifica operaciones en entornos residenciales",
+        "Gimbal rotatorio real para entregar vídeos verticales 4K de fachadas y jardines",
+        "Waypoints programables para repetir exactamente el mismo plano mensual en obras",
+        "Sensores omnidireccionales 360° para volar con seguridad entre árboles y pérgolas"
+      ],
+      "pros": [
+        "Máxima agilidad legal en ciudad (categoría A1 sin distancias rígidas a edificios)",
+        "Fotos RAW de 48 MP y horquillado AEB de 5 tomas para interiores/exteriores luminosos",
+        "Muy silencioso y discreto frente a vecinos durante sesiones rápidas"
+      ],
+      "cons": [
+        "Sin teleobjetivo óptico real para inspecciones de detalle a distancia",
+        "Menor estabilidad que un Air 3S si hay viento fuerte en cubiertas altas"
+      ],
+      "analysis": "En el sector inmobiliario urbano, el peso por debajo de 250 gramos marca la diferencia entre poder realizar una sesión rápida legalmente o enfrentarse a restricciones severas por proximidad a personas no participantes. El DJI Mini 4 Pro ofrece fotos en formato RAW DNG con modo AEB (horquillado automático de exposición) ideales para equilibrar tejados soleados y jardines en sombra, además de grabación vertical 4K nativa para los Reels de la agencia. Su función Waypoints resulta oro puro para constructoras que necesitan documentar el avance de una obra desde exactamente las mismas coordenadas cada mes.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    },
+    {
+      "name": "DJI Air 3S",
+      "badge": "Mejor para Inspección de Tejados",
+      "bestFor": "Peritos, arquitectos, instaladores solares e inspección de cubiertas y naves",
+      "category": "Dron C1 Inspección",
+      "flightTime": "45 min nominales (35–38 min reales)",
+      "cameraSpec": "Principal 1\" (24 mm) + Teleobjetivo 1/1.3\" (70 mm 3x)",
+      "rangeSpec": "O4 hasta 10 km CE",
+      "weightClass": "724 g (Clase C1)",
+      "priceRange": "1.099 € / 1.099 $",
+      "keySpecs": [
+        "Teleobjetivo óptico 70 mm (3x) para inspeccionar chimeneas, canalones y placas solares a distancia",
+        "Sensor principal de 1 pulgada con 14 pasos de rango dinámico en luz dura",
+        "Sensor LiDAR frontal para evitar colisiones con antenas o cables en cubiertas",
+        "Autonomía real superior a 35 minutos para inspeccionar grandes complejos"
+      ],
+      "pros": [
+        "Permite detectar fisuras y tejas movidas sin arriesgar las hélices cerca del tejado",
+        "Excelente resistencia al viento en cubiertas de edificios altos o parques eólicos",
+        "42 GB de almacenamiento interno por si olvidas la tarjeta microSD en oficina"
+      ],
+      "cons": [
+        "Clase C1 (724 g): requiere certificado A1/A3 y mantener distancia con personas ajenas",
+        "No gira físicamente el gimbal para 4K vertical nativo"
+      ],
+      "analysis": "Cuando el objetivo pasa de mostrar una casa bonita a realizar una inspección técnica de cubiertas, bajantes o paneles fotovoltaicos, acercar un dron a dos metros de una antena o chimenea con corrientes de aire ascendentes es arriesgado. El DJI Air 3S resuelve este problema con su teleobjetivo óptico de 70 mm (y zoom híbrido nítido): puedes mantener la aeronave a 15–20 metros de distancia segura y leer perfectamente el estado de las juntas, grietas o puntos de óxido en 48 megapíxeles. Su sensor LiDAR frontal añade una capa extra de frenado en fachadas en sombra.",
+      "queryES": "DJI Air 3S",
+      "queryUS": "DJI Air 3S Drone"
+    },
+    {
+      "name": "DJI Avata 2",
+      "badge": "Especialista en Tours Interiores FPV",
+      "bestFor": "Productoras inmobiliarias de lujo que realizan planos secuencia continuos interior-exterior",
+      "category": "Dron Cinewhoop FPV C1",
+      "flightTime": "23 min nominales (16–18 min reales)",
+      "cameraSpec": "Sensor 1/1.3\" ultra gran angular 155°, 4K 60 fps D-Log M",
+      "rangeSpec": "O4 hasta 10 km CE",
+      "weightClass": "377 g (Clase C1)",
+      "priceRange": "999 € / 999 $",
+      "keySpecs": [
+        "Protectores de hélices integrados seguros para cruzar puertas, pasillos y ventanas",
+        "Lente ultra gran angular de 155° que hace parecer amplias las estancias interiores",
+        "Estabilización RockSteady 3.0 + compatibilidad con Gyroflow para fluidez total",
+        "Modo Tortuga para enderezarse solo si roza un mueble o cae al suelo"
+      ],
+      "pros": [
+        "Crea planos secuencia espectaculares entrando desde la calle al salón sin cortes",
+        "Muy seguro frente a golpes en paredes, lámparas o cristales gracias a los conductos",
+        "Gran calidad en interiores con poca luz gracias al sensor 1/1.3\""
+      ],
+      "cons": [
+        "Requiere práctica previa para volar con precisión por pasillos estrechos",
+        "Autonomía real más corta (unos 16 minutos) y sonido más agudo en interiores"
+      ],
+      "analysis": "Los vídeos 'one-take' (plano secuencia continuo) que entran por la puerta principal de una villa, recorren la cocina y salen por la terraza hacia la piscina se han convertido en el estándar del marketing inmobiliario de alto nivel. Ese tipo de plano es imposible con un dron convencional de hélices expuestas, pero el DJI Avata 2 está construido exactamente para ello. Sus conductos protectores evitan dañar mobiliario caro ante un roce accidental, y su sensor de 1/1.3 pulgadas en D-Log M resiste bien el contraste brusco al cruzar de un salón oscuro a un jardín soleado.",
+      "queryES": "DJI Avata 2",
+      "queryUS": "DJI Avata 2"
+    },
+    {
+      "name": "DJI Mavic 3 Classic",
+      "badge": "Óptica Hasselblad 4/3\"",
+      "bestFor": "Fotografía arquitectónica de alto nivel, hoteles y grandes promociones",
+      "category": "Dron C1 Profesional",
+      "flightTime": "46 min nominales (36–40 min reales)",
+      "cameraSpec": "Sensor 4/3\" CMOS Hasselblad 20 MP, apertura variable f/2.8–f/11",
+      "rangeSpec": "O3+ hasta 8 km CE / 15 km FCC",
+      "weightClass": "895 g (Clase C1)",
+      "priceRange": "1.499 € / 1.599 $",
+      "keySpecs": [
+        "Sensor Micro Cuatro Tercios de 20 MP con apertura mecánica ajustable f/2.8–f/11",
+        "Perfil de color D-Log de 10 bits y HLG con ciencia de color Hasselblad HNCS",
+        "Autonomía líder de hasta 46 minutos nominales para cubrir grandes fincas",
+        "Detección omnidireccional APAS 5.0 de alta precisión"
+      ],
+      "pros": [
+        "Nitidez de esquina a esquina y rango dinámico de nivel cámara profesional",
+        "La apertura variable permite controlar la luz en días muy brillantes sin cambiar filtros",
+        "Clase C1 oficial que permite volar en categoría A1 con formación básica"
+      ],
+      "cons": [
+        "Carece de teleobjetivo dedicado (solo cámara angular de 24 mm)",
+        "Mayor tamaño y ruido que un dron de la serie Mini en entornos residenciales"
+      ],
+      "analysis": "Cuando un promotor inmobiliario o un estudio de arquitectura exige impresiones de gran formato, vallas publicitarias o fotografía crepuscular impecable, el sensor Micro Cuatro Tercios del DJI Mavic 3 Classic sigue siendo difícil de batir. Su apertura física variable (f/2.8 a f/11) permite cerrar el diafragma para lograr profundidad de campo y nitidez extrema en fachadas complejas, mientras que sus 46 minutos nominales permiten fotografiar urbanizaciones enteras en un solo despegue.",
+      "queryES": "DJI Mavic 3 Classic",
+      "queryUS": "DJI Mavic 3 Classic"
+    }
+  ],
+  "sections": [
+    {
+      "id": "normativa-inmobiliaria-espana-latam",
+      "heading": "Normativa clave para volar en entornos urbanos e inmobiliaria",
+      "level": 2,
+      "paragraphs": [
+        "El error más grave al iniciarse en fotografía inmobiliaria es comprar un dron grande sin revisar dónde vas a despegar. En España y la Unión Europea, los drones por debajo de 250 gramos (Clase C0, como el Mini 4 Pro) permiten volar en categoría abierta A1 en entorno urbano cumpliendo el registro de operador en AESA y comunicando al Ministerio del Interior si operas en zona urbana edificada (según el Real Decreto 517/2024).",
+        "Con drones de clase C1 (Air 3S, Avata 2, Mavic 3 Classic) sigues pudiendo operar en A1, pero necesitas el título oficial A1/A3 y debes evitar activamente el sobrevuelo de cualquier persona no participante. Además, comprueba siempre el mapa oficial ENAIRE Drones (o la autoridad local como AFAC/Aerocivil en Latam) por si la vivienda está bajo espacio aéreo controlado CTR de un aeropuerto."
+      ],
+      "callout": {
+        "label": "Privacidad y permiso de vecinos",
+        "text": "Aunque un dron C0 pueda volar legalmente sobre una calle, en trabajos inmobiliarios solicita siempre autorización por escrito del propietario del inmueble y evita grabar ventanas o jardines de viviendas colindantes por normativa de protección de datos."
+      }
+    },
+    {
+      "id": "flujo-inspeccion-tejados-seguro",
+      "heading": "Cómo realizar una inspección de tejados segura y rentable",
+      "level": 2,
+      "paragraphs": [
+        "En inspección de cubiertas, el objetivo no es la estética cinematográfica sino la nitidez diagnóstica. Los tejados suelen tener antenas de TV, cables tensores, chimeneas metálicas que interfieren la brújula y corrientes térmicas ascendentes.",
+        "Despega siempre desde una zona despejada en el suelo (nunca desde una azotea metálica) y realiza primero un barrido general cenital (cámara a -90°) para crear un mapa visual del tejado. Después, utiliza el teleobjetivo de 70 mm del Air 3S para inspeccionar puntos críticos como limahoyas, encuentros con chimeneas o placas solares a una distancia horizontal segura de al menos 8–10 metros."
+      ],
+      "bullets": [
+        "Usa velocidades de obturación rápidas (mínimo 1/500 s) en fotografía de inspección para evitar fotos movidas por el viento.",
+        "Activa la cuadrícula de tercios y dispara en RAW + JPEG para poder levantar sombras bajo aleros."
+      ]
+    },
+    {
+      "id": "seguimiento-de-obras-waypoints",
+      "heading": "Seguimiento de obras civiles con rutas Waypoints",
+      "level": 2,
+      "paragraphs": [
+        "Las constructoras valoran enormemente las comparativas mensuales del progreso de una obra. Tanto el DJI Mini 4 Pro como el DJI Air 3S incorporan la función Waypoints: grabas una ruta con puntos GPS exactos, altura y ángulo de inclinación del gimbal el primer día, y la guardas en el mando.",
+        "Cada mes vuelves al mismo punto, cargas la misión y el dron repite el recorrido milimétricamente de forma automática, permitiendo montar vídeos en transición temporal impecables."
+      ]
+    },
+    {
+      "id": "fotografia-aeb-y-hdr",
+      "heading": "Técnica fotográfica AEB para fachadas con alto contraste",
+      "level": 2,
+      "paragraphs": [
+        "Una vivienda blanca bajo el sol del mediodía con un jardín en sombra supera el rango dinámico de una sola exposición. Configura la cámara en modo Foto AEB (Auto Exposure Bracketing) de 5 disparos en formato RAW. El dron tomará cinco fotos seguidas con distinta luz que podrás fusionar en HDR en Lightroom en segundos, conservando tanto el azul del cielo como los detalles del porche."
+      ],
+      "callout": {
+        "label": "Seguro de Responsabilidad Civil profesional",
+        "text": "Si vas a facturar reportajes a inmobiliarias o constructoras, contrata un seguro específico de Responsabilidad Civil para drones (cubre daños a terceros o a los propios tejados) y exige a tu cliente el permiso de acceso a la finca."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué dron elegir según tu modelo de negocio",
+    "paragraphs": [
+      "Si tu foco principal son viviendas residenciales, chalets en ciudad y contenido vertical para redes sociales de agencias, el DJI Mini 4 Pro (en pack Fly More Combo con mando DJI RC 2) es la herramienta más rentable, ágil legalmente y rápida de amortizar.",
+      "Si tu trabajo incluye peritajes de tejados, cubiertas de naves industriales, placas solares o fincas amplias donde el teleobjetivo y la resistencia al viento son vitales, invierte en el DJI Air 3S. Y si quieres diferenciarte ofreciendo tours inmersivos por el interior de propiedades de lujo, añade un DJI Avata 2 a tu equipo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito licencia de piloto para hacer fotos a una casa con un DJI Mini 4 Pro?",
+      "answer": "En España y la Unión Europea, por pesar menos de 250 g (Clase C0), no necesitas examen teórico A1/A3, pero sí es obligatorio registrarte como operador de UAS en AESA, colocar tu número de operador en el dron y cumplir las comunicaciones urbanas o permisos de zona aérea CTR si corresponde."
+    },
+    {
+      "question": "¿Sirve un dron normal para detectar humedades o fallos en placas solares?",
+      "answer": "Un dron con cámara óptica RGB (como el Mini 4 Pro o Air 3S) sirve perfectamente para inspección visual: tejas rotas, acumulaciones de agua, fisuras, suciedad en paneles o corrosión. Para detectar fugas térmicas invisibles o celdas fotovoltaicas calientes necesitas un dron termográfico dedicado (como la serie DJI Mavic 3 Thermal)."
+    },
+    {
+      "question": "¿Es peligroso volar un dron FPV como el Avata 2 dentro de una casa amueblada?",
+      "answer": "El Avata 2 tiene hélices completamente protegidas que evitan daños graves en paredes o muebles ante roces suaves, pero genera un flujo de aire fuerte que puede mover cortinas, papeles o plantas ligeras. Practica primero en espacios amplios y retira objetos frágiles antes de grabar."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-air-3s-analisis-opiniones",
+    "mejores-drones-camara-4k-estabilizador",
+    "mejores-drones-profesionales-fotografia-aerea",
+    "mejores-drones-autel-robotics",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

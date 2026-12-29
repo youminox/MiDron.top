@@ -1,0 +1,243 @@
+{
+  "id": 288,
+  "slug": "que-es-escenario-estandar-sts-01-sts-02-drones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "drones-profesionales-fotografia",
+  "title": "Qué Son los Escenarios Estándar STS-01 y STS-02 para Operaciones Profesionales",
+  "metaDescription": "Guía práctica en español sobre escenarios estandar sts 01 sts 02 drones: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "escenarios estandar sts 01 sts 02 drones",
+  "secondaryKeywords": [
+    "dji mavic 3 pro",
+    "dji air 3s",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre escenarios estandar sts 01 sts 02 drones para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Mavic 3 Pro",
+    "DJI Air 3S"
+  ],
+  "droneSpecBadge": {
+    "category": "Normativa Profesional EASA / AESA",
+    "weight": "STS-01: Clase C5 | STS-02: Clase C6",
+    "camera": "Operaciones en Categoría Específica",
+    "flightTime": "VLOS urbano (STS-01) / BVLOS 2 km (STS-02)",
+    "regulationAlert": "Los escenarios STS-01 y STS-02 exigen drones con marcado de clase C5 o C6, declaración operacional ante AESA y certificado teórico-práctico STS."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "wordCount": 1451,
+  "readTime": "7 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los Escenarios Estándar europeos STS-01 y STS-02 permiten realizar operaciones profesionales con drones en Categoría Específica mediante una simple declaración operacional ante AESA (sin esperar meses por una autorización compleja). El STS-01 cubre vuelos visuales (VLOS) en entornos urbanos controlados con drones clase C5, mientras que el STS-02 permite vuelos más allá del alcance visual (BVLOS) hasta 2 km en zonas escasamente pobladas con drones clase C6.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas y operativas entre STS-01 y STS-02 (Normativa EASA)",
+    "headers": [
+      "Parámetro",
+      "Escenario STS-01",
+      "Escenario STS-02"
+    ],
+    "rows": [
+      [
+        "Tipo de entorno",
+        "Zona terrestre controlada (incluye entorno urbano)",
+        "Zona terrestre controlada escasamente poblada"
+      ],
+      [
+        "Alcance visual",
+        "VLOS obligatorio (máx. 120 m altura)",
+        "BVLOS hasta 1 km (o 2 km con observador de espacio aéreo)"
+      ],
+      [
+        "Marcado de clase exigido",
+        "Clase C5 (o C3 con kit de conversión C5)",
+        "Clase C6"
+      ],
+      [
+        "Sistema de terminación de vuelo (FTS)",
+        "Obligatorio (parada independiente o paracaídas)",
+        "Obligatorio + geocaging / limitación de volumen"
+      ],
+      [
+        "Formación del piloto",
+        "Teórico STS + evaluación práctica en entidad habilitada",
+        "Teórico STS + evaluación práctica en entidad habilitada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mavic 3 Pro",
+      "badge": "Referencia Profesional C2 (A2)",
+      "bestFor": "Operadores que buscan triple cámara profesional antes de escalar a plataformas C5/C6",
+      "category": "Dron Profesional Triple Cámara",
+      "flightTime": "43 min nominales",
+      "cameraSpec": "Hasselblad 4/3\" 5.1K + Tele 70 mm + Tele 166 mm",
+      "rangeSpec": "O3+ hasta 15 km (FCC)",
+      "weightClass": "958 g (Clase C2)",
+      "priceRange": "2.099 € / 2.199 $",
+      "keySpecs": [
+        "Marcado de clase C2 de fábrica para operar en Categoría Abierta A2 (30 m / 5 m baja velocidad)",
+        "Sensor principal Hasselblad CMOS 4/3\" con apertura variable f/2.8-f/11",
+        "Doble teleobjetivo óptico (3x y 7x) para inspecciones y cine aéreo sin acercarse",
+        "Compatible con kits de paracaídas homologados de terceros para conversión a C5"
+      ],
+      "pros": [
+        "Calidad cinematográfica y versatilidad focal insuperables por debajo de 1 kg",
+        "Permite trabajar legalmente en muchos entornos urbanos bajo A2 sin necesidad de STS-01"
+      ],
+      "cons": [
+        "De fábrica es C2 (no C5): para operar en STS-01 requiere kit de terminación de vuelo certificado",
+        "No cuenta con marcado C6 para BVLOS en STS-02"
+      ],
+      "analysis": "El DJI Mavic 3 Pro es la herramienta predilecta de productoras audiovisuales e inspectores técnicos gracias a su triple óptica (24 mm Hasselblad 4/3\", 70 mm y 166 mm). Aunque de serie cuenta con marcado de clase C2 —lo que ya permite operar en Categoría Abierta A2 en ciudad manteniendo las distancias reglamentarias—, muchos operadores profesionales lo utilizan como base mediante kits homologados de paracaídas y sistema de terminación de vuelo (FTS) para cumplir con los requisitos de conversión a clase C5 cuando un proyecto exige zona controlada bajo STS-01.",
+      "queryES": "DJI Mavic 3 Pro",
+      "queryUS": "DJI Mavic 3 Pro"
+    },
+    {
+      "name": "DJI Air 3S",
+      "badge": "Alternativa C1 Ágil",
+      "bestFor": "Trabajos audiovisuales ágiles en Categoría Abierta A1 con sensor de 1 pulgada",
+      "category": "Dron Profesional Compacto",
+      "flightTime": "45 min nominales",
+      "cameraSpec": "1\" CMOS 4K/60fps HDR + Tele 70 mm",
+      "rangeSpec": "O4 hasta 20 km (FCC)",
+      "weightClass": "724 g (Clase C1)",
+      "priceRange": "1.099 € / 1.099 $",
+      "keySpecs": [
+        "Marcado de clase C1 europeo para operar en A1 (incluso sobre personas no participantes de forma puntual)",
+        "Sensor LiDAR frontal para detección de obstáculos en baja luz",
+        "Autonomía de 45 minutos y carga rápida USB-C PD",
+        "Almacenamiento interno de 42 GB integrado"
+      ],
+      "pros": [
+        "Su clase C1 evita tener que pedir permisos STS en la mayoría de grabaciones urbanas ligeras",
+        "Doble cámara muy luminosa con perfil D-Log M de 10 bits"
+      ],
+      "cons": [
+        "No está certificado como C5 ni C6 para escenarios estándar STS-01/STS-02",
+        "Menor peso ante rachas extremas que un Mavic 3 o Matrice"
+      ],
+      "analysis": "Antes de invertir en certificaciones STS-01 y equipos C5 costosos, conviene analizar si tu trabajo realmente lo requiere. El DJI Air 3S con marcado de clase C1 permite volar legalmente en subcategoría A1 (entornos urbanos sin sobrevolar concentraciones de personas) con solo el certificado A1/A3 y la comunicación previa al Ministerio del Interior en España. Su sensor de 1 pulgada y el teleobjetivo de 70 mm resuelven el 80 % de los encargos inmobiliarios, corporativos y de eventos con una burocracia mínima.",
+      "queryES": "DJI Air 3S",
+      "queryUS": "DJI Air 3S"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué existen los escenarios STS-01 y STS-02 en Europa",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un trabajo profesional supera los límites de la Categoría Abierta (por ejemplo, volar en una calle con un dron de más de 900 g cerca de edificios sin mantener 30 metros, o inspeccionar una línea eléctrica fuera del alcance visual), el operador pasa a Categoría Específica.",
+        "Sin escenarios estándar, cada operación requeriría redactar un estudio de seguridad SORA complejo y esperar la aprobación expresa de AESA. Los escenarios STS-01 y STS-02 estandarizan las medidas de mitigación de riesgo para que el operador solo tenga que presentar una declaración responsable."
+      ],
+      "bullets": [
+        "Ahorran meses de tramitación frente a una autorización operacional SORA.",
+        "Exigen un Manual de Operaciones actualizado y evaluación de zona terrestre controlada.",
+        "Sustituyen definitivamente a los antiguos escenarios nacionales STS-ES-01 y STS-ES-02."
+      ]
+    },
+    {
+      "heading": "Requisitos clave del STS-01: vuelo VLOS en zona terrestre controlada",
+      "level": 2,
+      "paragraphs": [
+        "El escenario STS-01 está pensado para grabaciones urbanas, inspecciones de fachadas o trabajos en obras donde el dron debe operar en un área acotada. Es obligatorio establecer una 'zona terrestre controlada' de la que se haya excluido a toda persona ajena a la operación (mediante vallas, cinta o personal auxiliar).",
+        "La aeronave debe contar con marcado de clase C5 (lo que implica un sistema de terminación de vuelo FTS independiente del control de vuelo principal, modo de baja velocidad de máximo 5 m/s y peso inferior a 25 kg) y volar siempre dentro del alcance visual del piloto (VLOS) a una altura máxima de 120 metros."
+      ],
+      "callout": {
+        "type": "info",
+        "label": "Diferencia entre C5 nativo y kit de conversión",
+        "text": "Un dron de clase C3 (como un DJI Matrice 30 o Mavic 3 Enterprise con accesorio oficial) puede convertirse en clase C5 añadiendo un kit de paracaídas y corte de motores certificado por el fabricante."
+      }
+    },
+    {
+      "heading": "Requisitos clave del STS-02: operaciones BVLOS hasta 2 kilómetros",
+      "level": 2,
+      "paragraphs": [
+        "El escenario STS-02 abre la puerta a inspecciones de corredores lineales (tuberías, carreteras, cultivos extensos o parques eólicos) fuera del alcance visual directo del piloto (BVLOS). Solo puede ejecutarse sobre zonas terrestres controladas escasamente pobladas.",
+        "El límite operativo es de 1 kilómetro de distancia desde el piloto si vuela solo, ampliable hasta 2 kilómetros si cuenta con un observador del espacio aéreo situado a menos de 1 km del dron en comunicación constante. Exige drones con marcado de clase C6, dotados de geoconsciencia programable (geocaging) y sistema de terminación de vuelo."
+      ]
+    },
+    {
+      "heading": "Qué formación y trámites necesitas ante AESA para operar en STS",
+      "level": 2,
+      "paragraphs": [
+        "Para declararte en STS-01 o STS-02 en España necesitas haber superado el examen teórico específico STS convocado por AESA (además del A1/A3 previo) y completar la formación y evaluación práctica de habilidades en una entidad de formación reconocida o por un operador declarado.",
+        "Una vez tengas el certificado de piloto STS, el dron C5/C6 y tu Manual de Operaciones redactado, presentas la declaración operacional en la sede electrónica de AESA. Si además operas en entorno urbano (CTR o fuera), recuerda cumplir con la comunicación al Ministerio del Interior con al menos 5 días de antelación."
+      ],
+      "table": {
+        "caption": "Comparativa de trámites: Categoría Abierta vs Escenarios STS",
+        "headers": [
+          "Requisito",
+          "Categoría Abierta (A1/A2)",
+          "Escenarios STS-01 / STS-02"
+        ],
+        "rows": [
+          [
+            "Registro de operador UAS",
+            "Obligatorio",
+            "Obligatorio"
+          ],
+          [
+            "Formación práctica presencial",
+            "No (autopráctica en A2)",
+            "Sí (evaluación en entidad habilitada)"
+          ],
+          [
+            "Manual de Operaciones",
+            "No obligatorio",
+            "Obligatorio y adaptado al STS"
+          ],
+          [
+            "Declaración operacional AESA",
+            "No requiere",
+            "Sí (tasa y acuse de recibo)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cuándo NO necesitas STS-01 para trabajar profesionalmente",
+      "level": 2,
+      "paragraphs": [
+        "Existe mucha confusión en el sector: trabajar cobrando por tus vídeos o fotos con dron NO obliga automáticamente a tener el título STS. La normativa europea clasifica las operaciones por riesgo, no por si son comerciales o recreativas.",
+        "Si grabas con un dron C0 (menos de 250 g como el Mini 4 Pro) o un dron C1 (como el Air 3S) manteniendo el vuelo en VLOS, por debajo de 120 m y sin sobrevolar aglomeraciones, puedes facturar legalmente en Categoría Abierta A1 cumpliendo las coordinaciones de espacio aéreo (ENAIRE) y el aviso al Ministerio del Interior cuando corresponda."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo planificar tu salto a operaciones profesionales",
+    "paragraphs": [
+      "Analiza primero qué tipo de clientes atiendes: para inmobiliaria, bodas, turismo o seguimiento de obra en VLOS, un DJI Air 3S (clase C1) o un DJI Mavic 3 Pro (clase C2) en Categoría Abierta cubren la gran mayoría de trabajos sin necesidad de comprar kits FTS C5.",
+      "Solo cuando necesites acotar calles céntricas sin respetar los 30 metros de A2 o realizar mapeos BVLOS a 2 km de distancia deberás dar el paso hacia drones C5/C6 y certificarte en STS-01/STS-02."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un DJI Mini 4 Pro o Air 3S en el escenario STS-01?",
+      "answer": "No directamente, porque tienen marcado de clase C0 y C1 respectivamente, mientras que el STS-01 exige aeronaves con marcado de clase C5 (o C3 convertidas a C5). Sin embargo, al ser C0/C1 puedes volar legalmente en entornos urbanos en Categoría Abierta A1 sin necesidad de usar STS-01."
+    },
+    {
+      "question": "¿Qué es la zona terrestre controlada en STS-01?",
+      "answer": "Es el perímetro en tierra (zona de vuelo más zona de contingencia y colchón de riesgo) donde el operador garantiza mediante vallas, cintas o personal que no habrá personas ajenas a la operación durante el vuelo."
+    },
+    {
+      "question": "¿Siguen vigentes los antiguos escenarios nacionales STS-ES-01 y STS-ES-02?",
+      "answer": "No, los escenarios nacionales españoles dejaron paso a los escenarios estándar europeos STS-01 y STS-02, que exigen drones con marcado de clase C5 y C6 y tienen validez en todos los países miembros de EASA."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-air-3s-analisis-opiniones",
+    "mejores-drones-camara-4k-estabilizador",
+    "mejores-drones-profesionales-fotografia-aerea",
+    "mejores-drones-autel-robotics",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

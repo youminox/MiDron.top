@@ -1,0 +1,350 @@
+{
+  "id": 295,
+  "slug": "drones-plegables-compactos-viajar",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "drones-camara-ultraligeros",
+  "title": "Mejores Drones Plegables y Compactos para Viajar en Avión y Mochila",
+  "metaDescription": "Guía de mejores drones plegables para viajar: comparamos DJI Mini 4 Pro y DJI Flip y los mejores modelos reales en Amazon España y USA/Latam con pros, contras y precios.",
+  "primaryKeyword": "mejores drones plegables para viajar",
+  "secondaryKeywords": [
+    "dji mini 4 pro",
+    "dji flip",
+    "dji mini 4k",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en mejores drones plegables para viajar con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "DJI Mini 4 Pro",
+    "DJI Flip",
+    "DJI Mini 4K",
+    "DJI Neo",
+    "Potensic ATOM 4K"
+  ],
+  "droneSpecBadge": {
+    "category": "Drones Compactos de Viaje",
+    "weight": "135 g a 249 g (Clase C0)",
+    "camera": "4K/30fps a 4K/60fps HDR",
+    "flightTime": "18 a 34 minutos por batería",
+    "regulationAlert": "Todos pesan menos de 250 g para simplificar permisos internacionales y sus baterías (< 20 Wh) cumplen con las normas IATA en cabina."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "wordCount": 2080,
+  "readTime": "10 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para viajar en avión y mochila sin sufrir sobrecostes ni trabas legales, el dron ideal debe plegarse al tamaño de la palma de la mano y pesar menos de 250 gramos. El DJI Mini 4 Pro es el mejor modelo viajero por sus sensores 360° y cámara 4K/60fps HDR; el DJI Mini 4K es la compra más barata con gimbal de 3 ejes; el DJI Flip destaca por su carga rápida y hélices protegidas; y el Potensic ATOM 4K ofrece la mejor alternativa fuera de DJI.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores drones plegables y compactos para viajar en Amazon",
+    "headers": [
+      "Modelo",
+      "Peso / Clase",
+      "Tamaño plegado",
+      "Cámara",
+      "Autonomía real",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "DJI Mini 4 Pro",
+        "249 g (C0)",
+        "148 × 94 × 64 mm",
+        "4K/60fps HDR · 1/1.3\" · D-Log M",
+        "28–34 min",
+        "799 € / 759 $"
+      ],
+      [
+        "DJI Flip",
+        "249 g (C0)",
+        "136 × 62 × 165 mm",
+        "4K/60fps HDR · 1/1.3\"",
+        "26–31 min",
+        "439 € / 439 $"
+      ],
+      [
+        "DJI Mini 4K",
+        "246 g (C0)",
+        "138 × 81 × 58 mm",
+        "4K/30fps · 1/2.3\" · 3 ejes",
+        "25–31 min",
+        "299 € / 299 $"
+      ],
+      [
+        "DJI Neo",
+        "135 g (C0)",
+        "130 × 157 × 48 mm (sin plegar)",
+        "4K/30fps · 1/2\" · 1 eje + EIS",
+        "14–18 min",
+        "199 € / 199 $"
+      ],
+      [
+        "Potensic ATOM 4K",
+        "249 g (C0)",
+        "143 × 88 × 58 mm",
+        "4K/30fps · Sony 1/3\" · 3 ejes",
+        "26–32 min",
+        "299 € / 299 $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "Rey Absoluto de Viajes",
+      "bestFor": "Viajeros frecuentes que buscan máxima seguridad anticolisión y calidad de cine en 249 g",
+      "category": "Dron Plegable Sub-250g",
+      "flightTime": "34 min nominales",
+      "cameraSpec": "4K/60fps HDR · 1/1.3\" CMOS · Vertical real",
+      "rangeSpec": "O4 hasta 20 km (FCC) / 10 km (CE)",
+      "weightClass": "249 g (Clase C0)",
+      "priceRange": "799 € / 759 $",
+      "keySpecs": [
+        "Sensores omnidireccionales 360° para volar con tranquilidad entre acantilados o árboles",
+        "Plegado ultracompacto de 148 × 94 mm que cabe en cualquier compartimento de mochila",
+        "Grabación vertical nativa 4K/60fps y perfil de color D-Log M de 10 bits",
+        "Carga rápida USB-C PD en el hub bidireccional (también carga tu móvil como powerbank)"
+      ],
+      "pros": [
+        "El hub del pack Fly More permite recargar las baterías desde un powerbank en ruta",
+        "Resistencia al viento de nivel 5 (38 km/h) fiable en costas y puertos de montaña",
+        "La combinación de 249 g + sensores 360° es insuperable en viajes internacionales"
+      ],
+      "cons": [
+        "Precio elevado si le sumas el pack Fly More con mando con pantalla DJI RC 2",
+        "Las hélices requieren cuidar que no se doblen en mochilas muy apretadas"
+      ],
+      "analysis": "Si viajas por el mundo y quieres un único dron que no te falle en ningún paisaje, el DJI Mini 4 Pro es la referencia absoluta. Su chasis plegable ocupa menos que una botella de agua pequeña y mantiene los 249 gramos mágicos que te abren las puertas en la mayoría de países sin registros complejos. Además, sus sensores omnidireccionales te salvan de imprevistos cuando grabas en lugares desconocidos con viento lateral, y su cámara de 1/1.3 pulgadas en 10 bits conserva el detalle tanto en atardeceres volcánicos como en calles iluminadas.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    },
+    {
+      "name": "DJI Flip",
+      "badge": "Más Seguro en Espacios Reducidos",
+      "bestFor": "Mochileros y viajeros en solitario que quieren despegue en mano y 4K/60fps",
+      "category": "Dron Plegable con Aros",
+      "flightTime": "31 min nominales",
+      "cameraSpec": "4K/60fps HDR · 1/1.3\" f/1.7",
+      "rangeSpec": "O4 hasta 13 km (con mando)",
+      "weightClass": "249 g (Clase C0)",
+      "priceRange": "439 € / 439 $",
+      "keySpecs": [
+        "Protectores integrados de fibra de carbono que se pliegan en un paquete plano",
+        "Despegue y aterrizaje directo en la mano sin pista sobre rocas o arena",
+        "Sensor 1/1.3\" idéntico en tamaño al del Mini 4 Pro con 4K/60fps HDR",
+        "Modo autónomo sin mando para selfies rápidos en miradores concurridos"
+      ],
+      "pros": [
+        "No necesitas buscar suelo plano ni limpiar polvo: despega de tu mano en 5 segundos",
+        "Más económico que el Mini 4 Pro manteniendo el mismo sensor principal y enlace O4"
+      ],
+      "cons": [
+        "Ligeramente más ancho plegado que un Mini tradicional",
+        "Solo cuenta con sensor de obstáculos frontal/inferior"
+      ],
+      "analysis": "En muchos viajes, el mayor problema para volar no es el tamaño del dron, sino encontrar un suelo limpio donde despegar sin levantar arena ni polvo volcánico. El DJI Flip soluciona esto con sus protectores de carbono plegables que permiten lanzarlo y recogerlo directamente en la mano con total seguridad. Además, puedes dejar el mando en la mochila cuando solo quieres un plano rápido de seguimiento caminando por un sendero, o sacarlo para volar con enlace O4 completo.",
+      "queryES": "DJI Flip dron",
+      "queryUS": "DJI Flip drone"
+    },
+    {
+      "name": "DJI Mini 4K",
+      "badge": "Mejor Económico de Viaje (299 €/$)",
+      "bestFor": "Viajeros con presupuesto ajustado que quieren 4K estabilizado fiable",
+      "category": "Dron Plegable Iniciación",
+      "flightTime": "31 min nominales",
+      "cameraSpec": "4K/30fps · Sensor 1/2.3\" · Gimbal 3 ejes",
+      "rangeSpec": "O2 hasta 10 km (FCC)",
+      "weightClass": "246 g (Clase C0)",
+      "priceRange": "299 € / 299 $",
+      "keySpecs": [
+        "246 gramos de peso total y dimensiones mínimas plegado (138 × 81 × 58 mm)",
+        "Estabilizador mecánico de 3 ejes con vídeo 4K/30fps fluido",
+        "Resistencia al viento de nivel 5 (38 km/h) idéntica a modelos superiores",
+        "Transmisión O2 muy estable frente a enlaces WiFi económicos"
+      ],
+      "pros": [
+        "El dron plegable 4K con gimbal real más barato y fiable de Amazon",
+        "Muy robusto y discreto para llevar en cualquier mochila urbana"
+      ],
+      "cons": [
+        "No tiene sensores anticolisión ni seguimiento automático ActiveTrack",
+        "Menor rendimiento nocturno que el Mini 4 Pro o el Flip"
+      ],
+      "analysis": "Si quieres gastar menos de 300 €/$ en un dron de viaje que no te dé problemas en mitad de tus vacaciones, el DJI Mini 4K es una apuesta segura. Pesa 246 gramos, cabe en el bolsillo de un abrigo y resiste vientos de hasta 38 km/h manteniendo el horizonte nivelado gracias a su gimbal de 3 ejes. Aunque prescinde de sensores de obstáculos y modos de seguimiento automático, su fiabilidad de vuelo y enlace O2 lo sitúan años luz por encima de cualquier dron genérico barato.",
+      "queryES": "DJI Mini 4K",
+      "queryUS": "DJI Mini 4K"
+    },
+    {
+      "name": "DJI Neo",
+      "badge": "El Más Ligero (135 g)",
+      "bestFor": "Viajes ultraligeros de mochila de mano donde cada gramo cuenta",
+      "category": "Microdron Compacto",
+      "flightTime": "18 min nominales",
+      "cameraSpec": "4K/30fps · 1/2\" CMOS",
+      "rangeSpec": "Autónomo / App / O4 con mando",
+      "weightClass": "135 g (Clase C0)",
+      "priceRange": "199 € / 199 $",
+      "keySpecs": [
+        "Solo 135 gramos de peso y 22 GB de almacenamiento interno integrado",
+        "Carga directa por puerto USB-C en el cuerpo del dron sin cargadores extra",
+        "Funciona sin emisora para vlogs, Dronies y órbitas rápidas",
+        "Muy resistente a pequeños golpes gracias a sus protectores cerrados"
+      ],
+      "pros": [
+        "Elimina cables y tarjetas extra: un solo cable USB-C carga móvil y dron",
+        "Precio mínimo de 199 €/$"
+      ],
+      "cons": [
+        "No se pliega (es un bloque cuadrado plano) y dura unos 15 min reales",
+        "Sufre más con viento costero que los modelos de 249 g"
+      ],
+      "analysis": "Para viajeros minimalistas que vuelan con equipaje de cabina estricto bajo el asiento, el DJI Neo ocupa un espacio mínimo y ahorra el peso de la emisora si solo buscas recuerdos en 4K a media distancia. Se carga directamente con el mismo cargador USB-C de tu teléfono y guarda los vídeos en sus 22 GB internos.",
+      "queryES": "DJI Neo dron",
+      "queryUS": "DJI Neo drone"
+    },
+    {
+      "name": "Potensic ATOM 4K",
+      "badge": "Mejor Alternativa a DJI",
+      "bestFor": "Quienes prefieren un pack completo con carga paralela a precio contenido",
+      "category": "Dron Plegable Sub-250g",
+      "flightTime": "32 min nominales",
+      "cameraSpec": "4K/30fps · Sensor Sony 1/3\" · 3 ejes",
+      "rangeSpec": "PixSync 3.0 hasta 6 km",
+      "weightClass": "249 g (Clase C0)",
+      "priceRange": "299 € / 299 $ (Estándar)",
+      "keySpecs": [
+        "Diseño plegable idéntico en tamaño a un DJI Mini (143 × 88 × 58 mm)",
+        "Gimbal mecánico de 3 ejes y sensor Sony CMOS",
+        "Hub de carga rápida paralela en su versión Fly More",
+        "Retorno automático GPS preciso y resistencia al viento nivel 5"
+      ],
+      "pros": [
+        "Pack Fly More notablemente más barato que el equivalente de DJI",
+        "Baterías que se cargan las tres a la vez en 90 minutos en el hotel"
+      ],
+      "cons": [
+        "El mando requiere conectar siempre tu smartphone por cable",
+        "Rango dinámico algo menor a contraluz que el sensor 1/1.3\" de DJI"
+      ],
+      "analysis": "El Potensic ATOM 4K completa este listado como la alternativa más seria fuera del ecosistema DJI. Plegado mide prácticamente lo mismo que un Mini 4K, pesa 249 gramos e incluye un gimbal real de 3 ejes con sensor Sony. Su mayor ventaja viajera aparece en el pack Fly More: su hub paralelo carga las tres baterías a la vez mientras cenas en el hotel, evitando esperar cuatro horas de carga secuencial.",
+      "queryES": "Potensic ATOM 4K",
+      "queryUS": "Potensic ATOM 4K"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Normas de aerolíneas (IATA) para llevar un dron en avión sin problemas",
+      "level": 2,
+      "paragraphs": [
+        "Viajar en avión con un dron plegable es completamente legal en la gran mayoría de aerolíneas (Iberia, Ryanair, Vueling, LATAM, Avianca, Aeroméxico), pero exige cumplir una regla de oro internacional de la IATA: las baterías de litio (LiPo/Li-ion) deben ir SIEMPRE en el equipaje de mano dentro de la cabina, nunca facturadas en bodega.",
+        "Por suerte, las baterías de drones sub-250g tienen capacidades muy bajas (entre 10 Wh y 20 Wh), muy por debajo del límite habitual de 100 Wh por batería. Lleva las baterías descargadas por debajo del 30-50% para reducir riesgos térmicos y, si es posible, dentro de una bolsa ignífuga (LiPo Safe Bag)."
+      ],
+      "bullets": [
+        "Equipaje de mano obligatorio para todas las baterías y emisoras con batería integrada.",
+        "El cuerpo del dron puede ir en cabina o facturado (recomendado siempre en cabina junto a ti).",
+        "Protege los contactos de cada batería o usa estuches individuales para evitar cortocircuitos."
+      ]
+    },
+    {
+      "heading": "Por qué el límite de 250 gramos te ahorra problemas en aduanas y viajes",
+      "level": 2,
+      "paragraphs": [
+        "Superar los 250 gramos al viajar al extranjero suele complicar los permisos locales. En Japón, Canadá, Reino Unido, Estados Unidos y toda la Unión Europea, los drones de 249 gramos o menos disfrutan de categorías simplificadas o exenciones parciales de licencia frente a aeronaves pesadas.",
+        "No obstante, verifica siempre la normativa del país de destino antes de volar: países como Marruecos, Cuba o Egipto prohíben directamente la entrada de drones por aduana sin permiso militar previo, sin importar que pesen menos de 250 gramos."
+      ],
+      "callout": {
+        "type": "warning",
+        "label": "Revisa mapas y aduanas antes de embarcar",
+        "text": "Tener un dron de 249 g no te da permiso universal en todo el planeta. Consulta siempre las leyes de importación aduanera del país de destino y los mapas oficiales de zonas prohibidas (como ENAIRE en España o B4UFLY en EE. UU.)."
+      }
+    },
+    {
+      "heading": "Mando con pantalla integrada vs mando para el móvil en viaje",
+      "level": 2,
+      "paragraphs": [
+        "Al hacer la maleta, el tipo de emisora influye casi tanto como el dron. Los mandos tipo DJI RC-N2 / N3 son algo más finos y económicos, pero te obligan a sacar el teléfono, quitarle la funda gruesa, conectar el cable y gastar la batería del móvil mientras te quedas sin mapa ni cámara en tu teléfono.",
+        "Los mandos con pantalla integrada como el DJI RC 2 (disponible con DJI Mini 4 Pro y DJI Flip) ocupan un poco más de grosor, pero se encienden en 10 segundos con el brillo calibrado para sol intenso y dejan tu smartphone libre en el bolsillo."
+      ],
+      "table": {
+        "caption": "Checklist de equipaje para viajar con un dron plegable",
+        "headers": [
+          "Elemento",
+          "Dónde llevarlo",
+          "Motivo práctico"
+        ],
+        "rows": [
+          [
+            "Dron plegado + protector de gimbal",
+            "Mochila de cabina / Estuche",
+            "Evita golpes en el estabilizador"
+          ],
+          [
+            "2 o 3 baterías al 30–50%",
+            "Equipaje de mano en LiPo Safe Bag",
+            "Norma obligatoria de seguridad IATA"
+          ],
+          [
+            "Hub USB-C PD + cable corto",
+            "Mochila de cabina",
+            "Permite cargar con powerbank o adaptador de hotel"
+          ],
+          [
+            "2 tarjetas microSD V30 (128 GB)",
+            "Una en el dron, otra en la cartera",
+            "Respaldo inmediato si pierdes o llenas una"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Carga en ruta con powerbank y adaptadores de viaje",
+      "level": 2,
+      "paragraphs": [
+        "En viajes de carretera o trekking de varios días sin enchufes, prioriza drones cuyo cargador múltiple acepte entrada USB-C Power Delivery (PD) de 30W o superior, como los hubs del DJI Mini 4 Pro y DJI Flip.",
+        "De este modo podrás recargar baterías directamente desde el puerto USB-C de tu coche o desde una batería externa de 20.000 mAh dentro de la mochila mientras caminas hacia el siguiente mirador."
+      ]
+    },
+    {
+      "heading": "Mantenimiento rápido tras volar en playa, desierto o nieve",
+      "level": 2,
+      "paragraphs": [
+        "Los entornos viajeros más espectaculares son también los más agresivos para un dron plegable. La arena fina de playa y el polvo del desierto se cuelan fácilmente en los imanes de los motores brushless y en el gimbal.",
+        "Despega siempre desde la mano o sobre una pista plegable, lleva una pequeña pera de aire (soplador de cámara) en la mochila para limpiar las rendijas tras cada sesión y pasa un paño de microfibra seco por el chasis si volaste cerca de bruma marina."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué dron plegable meter en tu mochila según tu presupuesto",
+    "paragraphs": [
+      "Si buscas la mejor herramienta de viaje sin concesiones en calidad de imagen, seguridad nocturna y sensores 360°, el DJI Mini 4 Pro Fly More Combo con mando DJI RC 2 es la compra definitiva.",
+      "Si prefieres invertir alrededor de 300–440 €/$ y priorizar la ligereza, elige el DJI Flip (si quieres despegue en mano y 4K/60fps HDR) o el DJI Mini 4K (si buscas el equipo plegable con gimbal de 3 ejes más económico y fiable)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo llevar mi dron plegable en el equipaje de mano en Ryanair, Iberia o LATAM?",
+      "answer": "Sí. Todas las aerolíneas comerciales permiten llevar el dron en el equipaje de mano siempre que respete las dimensiones y peso de tu tarifa. Las baterías de litio deben ir obligatoriamente en cabina (nunca en la maleta facturada)."
+    },
+    {
+      "question": "¿Debo descargar las baterías del dron antes de subir al avión?",
+      "answer": "Las aerolíneas recomiendan transportar las baterías LiPo/Li-ion a un nivel de carga bajo o medio (idealmente por debajo del 30–50%) y con los terminales protegidos en una bolsa ignífuga o estuche individual."
+    },
+    {
+      "question": "¿Cuál es el dron plegable con mejor relación calidad-precio para un primer viaje?",
+      "answer": "El DJI Mini 4K (299 €/$) ofrece el mejor equilibrio por debajo de 300 euros gracias a su gimbal de 3 ejes y enlace O2, mientras que el DJI Flip (439 €/$) es el mejor salto si quieres seguimiento automático y sensor 1/1.3\"."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-flip-analisis-opiniones",
+    "dji-mini-4-pro-opiniones-analisis",
+    "dji-mini-4k-analisis-opiniones",
+    "dji-neo-analisis-opiniones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

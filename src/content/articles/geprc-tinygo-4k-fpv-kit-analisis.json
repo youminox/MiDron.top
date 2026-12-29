@@ -1,0 +1,248 @@
+{
+  "id": 231,
+  "slug": "geprc-tinygo-4k-fpv-kit-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "drones-fpv-inmersivos",
+  "title": "GEPRC TinyGO 4K FPV RTF: Análisis de Grabación 4K en Kit Listo para Volar",
+  "metaDescription": "Análisis técnico de GEPRC TinyGO 4K: cámara, autonomía real, peso y comparativa frente a BetaFPV Cetus X en Amazon España y USA/Latam.",
+  "primaryKeyword": "geprc tinygo 4k opiniones",
+  "secondaryKeywords": [
+    "geprc tinygo 4k",
+    "betafpv cetus x",
+    "dji avata 2",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en geprc tinygo 4k opiniones con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "GEPRC TinyGO 4K",
+    "BetaFPV Cetus X",
+    "DJI Avata 2"
+  ],
+  "droneSpecBadge": {
+    "category": "Kit Cinewhoop FPV RTF · Grabación 4K Onboard",
+    "weight": "54,8 g sin baterías / ~82 g con 2x 1S LiHV",
+    "camera": "Caddx Loris 4K 60 fps onboard + enlace analógico 5.8 GHz",
+    "flightTime": "5 – 6 minutos por par de baterías 1S 530 mAh",
+    "regulationAlert": "Al pesar ~82 g con protectores cerrados, entra en subcategoría A1 (<250 g); el vuelo FPV exige observador (spotter)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "wordCount": 1634,
+  "readTime": "8 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El GEPRC TinyGO 4K es uno de los pocos kits FPV listos para volar (RTF) bajo los 400 euros capaz de grabar vídeo 4K a 60 fps directamente en una microSD a bordo (gracias a la cámara Caddx Loris) mientras vuela en interiores o jardines con chasis protegido de 82 gramos. Frente al BetaFPV Cetus X aporta grabación 4K real de calidad muy superior al DVR, aunque mantiene gafas analógicas y requiere práctica previa.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del GEPRC TinyGO 4K frente a BetaFPV Cetus X y DJI Avata 2",
+    "headers": [
+      "Modelo FPV",
+      "Grabación de vídeo",
+      "Transmisión en gafas",
+      "Autonomía real",
+      "Peso en vuelo",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "GEPRC TinyGO 4K RTF",
+        "4K 60 fps en microSD (Caddx Loris)",
+        "Analógica 5.8 GHz (25–200 mW)",
+        "5 – 6 min (2x 1S 530 mAh)",
+        "82 g",
+        "329 € – 369 €"
+      ],
+      [
+        "BetaFPV Cetus X RTF",
+        "Solo DVR analógico en gafas",
+        "Analógica 5.8 GHz (hasta 400 mW)",
+        "5 min (2x 1S 450 mAh)",
+        "79 g",
+        "279 € – 319 €"
+      ],
+      [
+        "DJI Avata 2 (Fly More)",
+        "4K 60 fps HDR RockSteady/Gyroflow",
+        "Digital DJI O4 1080p 100 fps",
+        "23 min",
+        "377 g",
+        "999 € – 1.199 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "GEPRC TinyGO 4K",
+      "badge": "Análisis Principal · 4K Onboard en Kit RTF",
+      "bestFor": "Pilotos que desean iniciarse en cinewhoop FPV y obtener tomas 4K limpias en microSD sin gastar 1.000 € en un sistema digital",
+      "category": "Kit Cinewhoop FPV 2S con Cámara 4K",
+      "flightTime": "5 – 6 min por par de baterías (incluye 4 baterías 1S 530 mAh)",
+      "cameraSpec": "Caddx Loris 4K 60 fps / 2.7K 60 fps + salida analógica para gafas",
+      "rangeSpec": "300 – 500 m en campo abierto (VTX 200 mW)",
+      "weightClass": "82 g (con 2 baterías)",
+      "priceRange": "329 € – 369 €",
+      "keySpecs": [
+        "Cámara split Caddx Loris 4K integrada con ranura microSD para grabación HD real sin estática",
+        "Motores brushless GR1102 10000KV alimentados en serie 2S (dos baterías 1S 530 mAh)",
+        "Emisora GEPRC TinyRadio GR8 con gimbals suaves y soporte USB para simuladores",
+        "Gafas FPV RG1 con doble antena, batería interna y resolución 800x480",
+        "Incluye 4 baterías LiHV, cargador USB-C de 4 canales y maletín rígido de transporte"
+      ],
+      "pros": [
+        "Graba vídeo 4K 60 fps limpio y estabilizable posteriormente en Gyroflow o ReelSteady",
+        "Kit completísimo con 4 baterías, cargador cuádruple y estuche de protección",
+        "Chasis con conductos de espuma EVA que amortigua golpes en interiores y muebles"
+      ],
+      "cons": [
+        "La imagen que ves en vivo en las gafas sigue siendo analógica (baja resolución), solo el archivo en SD es 4K",
+        "No incluye sensores de vuelo estacionario asistido tan dóciles como el Aquila16"
+      ],
+      "analysis": "El GEPRC TinyGO 4K resuelve la mayor limitación de los kits FPV económicos: mientras casi todos los paquetes por debajo de 350 euros te obligan a conformarte con grabaciones DVR llenas de rayas e interferencias, el TinyGO integra una cámara Caddx Loris 4K directamente en el dron. Mientras pilotas a través de las gafas analógicas RG1 con latencia mínima, el módulo interno guarda un archivo MP4 4K a 60 fps en la tarjeta microSD con excelente detalle para planos inmobiliarios, vuelos entre árboles o clips creativos. Su alimentación 2S con motores 1102 ofrece empuje suficiente para vuelos suaves en exteriores sin viento y una agilidad muy divertida en interiores.",
+      "queryES": "GEPRC TinyGO 4K FPV RTF",
+      "queryUS": "GEPRC TinyGO 4K FPV RTF"
+    },
+    {
+      "name": "BetaFPV Cetus X",
+      "badge": "Alternativa Más Económica para Freestyle",
+      "bestFor": "Quienes solo buscan aprender acrobacias FPV y grabar DVR sin necesidad de vídeo 4K",
+      "category": "Kit Whoop FPV 2S ELRS",
+      "flightTime": "5 min",
+      "cameraSpec": "C04 analógica (sin grabación 4K a bordo)",
+      "rangeSpec": "400 m+ (VTX 400 mW)",
+      "weightClass": "79 g",
+      "priceRange": "279 € – 319 €",
+      "keySpecs": [
+        "Protocolo ExpressLRS 2.4 GHz moderno en emisora LiteRadio 3",
+        "VTX M04 con potencia hasta 400 mW para mayor penetración en parques",
+        "Gafas VR03 con grabación DVR en microSD",
+        "Controladora Betaflight completamente configurable"
+      ],
+      "pros": [
+        "Entre 40 € y 60 € más barato y con protocolo de radio ELRS más moderno",
+        "Mayor potencia de transmisión de vídeo (400 mW frente a 200 mW)"
+      ],
+      "cons": [
+        "No graba vídeo en HD ni 4K, solo señal analógica en las gafas"
+      ],
+      "analysis": "Si tu objetivo no es producir clips en 4K para publicar, sino entrenar reflejos y hacer freestyle barato en el parque, el BetaFPV Cetus X es una alternativa más económica y con mejor enlace de radio (ELRS). Sin embargo, en cuanto a resultado audiovisual final, el TinyGO 4K juega en otra liga al capturar vídeo 4K real a 60 fps.",
+      "queryES": "BetaFPV Cetus X FPV Kit",
+      "queryUS": "BetaFPV Cetus X FPV Kit"
+    },
+    {
+      "name": "DJI Avata 2",
+      "badge": "Salto a FPV Digital Profesional",
+      "bestFor": "Creadores que buscan visión HD en gafas, GPS con freno automático y 23 minutos de vuelo",
+      "category": "Cinewhoop FPV Digital DJI O4",
+      "flightTime": "23 min",
+      "cameraSpec": "4K 60 fps HDR Sensor 1/1.3 pulgadas + RockSteady",
+      "rangeSpec": "10 km CE / 13 km FCC",
+      "weightClass": "377 g",
+      "priceRange": "999 € – 1.199 €",
+      "keySpecs": [
+        "Transmisión digital DJI O4 en 1080p 100 fps dentro de las gafas Goggles 3",
+        "Freno de emergencia, vuelo estacionario por GPS y retorno automático (RTH)",
+        "Estabilización electrónica avanzada RockSteady y HorizonSteady sin postproducción",
+        "Autonomía de 23 minutos reales por batería"
+      ],
+      "pros": [
+        "Experiencia visual en las gafas infinitamente más nítida y segura que cualquier kit analógico",
+        "Vuelo asistido por GPS apto para cualquier usuario desde el minuto uno"
+      ],
+      "cons": [
+        "Cuesta el triple que el GEPRC TinyGO 4K y sus 377 g son menos aptos para pasillos estrechos"
+      ],
+      "analysis": "El DJI Avata 2 representa el estándar profesional del cinewhoop moderno, pero su precio triplica al del GEPRC TinyGO 4K. Si quieres validar si el vuelo inmersivo FPV es para ti y obtener tomas 4K en interiores por una fracción del presupuesto, el TinyGO 4K es el escalón intermedio más lógico.",
+      "queryES": "DJI Avata 2 Fly More Combo",
+      "queryUS": "DJI Avata 2 Fly More Combo"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona la cámara Caddx Loris 4K vs. la vista en gafas",
+      "level": 2,
+      "paragraphs": [
+        "Es importante aclarar un concepto clave antes de comprar el GEPRC TinyGO 4K: la cámara Caddx Loris es de tipo 'split' (dividida). Por un lado envía una señal analógica estándar (CVBS) al transmisor de vídeo de 5,8 GHz para que la veas en las gafas RG1 sin latencia perceptible; por otro lado, codifica y guarda en la tarjeta microSD del dron el archivo de vídeo en resolución 4K a 60 fps (o 2.7K a 60 fps).",
+        "Por tanto, dentro de las gafas verás la imagen analógica clásica (suficiente para esquivar obstáculos y encuadrar), pero al insertar la microSD en tu ordenador disfrutarás de vídeo 4K nítido, sin interferencias de radio ni líneas de estática."
+      ],
+      "callout": {
+        "label": "Truco para estabilizar el 4K",
+        "text": "Graba en 2.7K 60 fps o 4K 30/60 fps con una tarjeta microSD rápida (V30/U3) y pasa el archivo por el software gratuito Gyroflow si grabas datos de giroscopio, o aplica un ligero estabilizado en DaVinci Resolve para obtener tomas ultrafluidas."
+      }
+    },
+    {
+      "heading": "Diseño del chasis, protectores EVA y resistencia a impactos",
+      "level": 2,
+      "paragraphs": [
+        "El TinyGO 4K emplea un bastidor tipo cinewhoop de 79 mm entre ejes con conductos cerrados rodeados de una banda perimetral de espuma EVA. Esta gomaespuma absorbe los choques habituales contra paredes, marcos de puertas o ramas sin dañar la pintura ni romper las hélices de 4 palas.",
+        "Con 54,8 gramos en vacío y alrededor de 82 gramos con dos baterías colocadas, la inercia en colisiones leves es muy baja, reduciendo al mínimo las averías durante la curva de aprendizaje."
+      ]
+    },
+    {
+      "heading": "Sistema de baterías 2S (2x 1S 530 mAh) y cargador incluido",
+      "level": 2,
+      "paragraphs": [
+        "GEPRC incluye cuatro baterías LiHV de 1S 530 mAh (4,35 V por celda en carga completa) junto con un práctico cargador USB-C de 4 puertos independientes con pantalla de voltaje. El dron utiliza dos baterías conectadas en serie (configuración 2S) para entregar mayor potencia a los motores 1102 y alimentar la placa 4K.",
+        "En vuelo real tranquilo obtendrás entre 5 y 6 minutos por par de baterías, por lo que los dos pares incluidos en la caja te dan unos 11 minutos efectivos antes de volver a cargar."
+      ],
+      "bullets": [
+        "Usa siempre baterías emparejadas con el mismo nivel de carga en cada vuelo 2S.",
+        "No descargues las celdas por debajo de 3,5 V por celda en reposo para evitar degradación prematura.",
+        "El cargador incluido soporta carga estándar de 4,20 V (LiPo) y 4,35 V (LiHV)."
+      ]
+    },
+    {
+      "heading": "Emisora TinyRadio GR8 y modos de vuelo (Angle vs. Acro)",
+      "level": 2,
+      "paragraphs": [
+        "La emisora TinyRadio GR8 es compacta, funciona con dos baterías 18650 (a menudo no incluidas según lote, conviene verificar) y se enlaza de fábrica con el dron mediante protocolo propio de 2,4 GHz. Permite volar en modo Angle (autonivelado con límite de inclinación, ideal para principiantes), modo Horizon y modo Acro completo.",
+        "Aunque su alcance de radio supera el alcance del VTX de vídeo (200 mW, unos 300–400 metros en campo abierto), está pensada para vuelos de proximidad en jardines, naves o parques tranquilos."
+      ]
+    },
+    {
+      "heading": "Normativa de vuelo para el GEPRC TinyGO 4K en España y Latam",
+      "level": 2,
+      "paragraphs": [
+        "Con 82 gramos de peso total y hélices completamente protegidas, el GEPRC TinyGO 4K se beneficia de las máximas facilidades de la categoría abierta A1 (por debajo de 250 g) en España y la UE. Solo necesitas registrarte como operador en AESA al llevar cámara y respetar las zonas restringidas.",
+        "Recuerda que la normativa aeronáutica prohíbe volar en solitario con gafas FPV puestas en espacios públicos exteriores: debes estar acompañado por un observador que mantenga el dron a la vista en todo momento."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Vale la pena el GEPRC TinyGO 4K frente a un kit sin 4K?",
+    "paragraphs": [
+      "Si tu ilusión es volar FPV dentro de casa o en un jardín y conservar vídeos nítidos en 4K para editar o compartir en redes sociales sin gastar los 1.000 euros que cuesta un DJI Avata 2, el GEPRC TinyGO 4K es prácticamente único en su segmento.",
+      "Solo asegúrate de dedicar unas horas previas en simulador conectando la emisora al PC y recuerda comprar un par de baterías extra y una tarjeta microSD V30 de 64 GB desde el primer día."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El GEPRC TinyGO 4K incluye tarjetas microSD o pilas para la emisora?",
+      "answer": "La tarjeta microSD para grabar el vídeo 4K no suele venir incluida (necesitas una U3/V30 de 32 o 64 GB). Respecto a la emisora TinyRadio GR8, algunos lotes requieren adquirir aparte dos pilas recargables 18650."
+    },
+    {
+      "question": "¿Tiene vuelo estacionario automático por GPS o flujo óptico?",
+      "answer": "No. A diferencia del BetaFPV Aquila16 o el DJI Avata 2, el TinyGO 4K es un dron FPV tradicional basado en controladora Betaflight sin GPS ni sensor óptico: debes controlar continuamente la altura con el stick izquierdo del acelerador."
+    },
+    {
+      "question": "¿Puedo usar las gafas RG1 del kit con otros drones FPV analógicos?",
+      "answer": "Sí. Las gafas RG1 reciben en las bandas estándar de 5,8 GHz (48 canales), por lo que podrás sintonizar prácticamente cualquier otro tinywhoop o dron FPV analógico en el futuro."
+    },
+    {
+      "question": "¿Es difícil cambiar una hélice o motor si choco fuerte?",
+      "answer": "Cambiar una hélice es muy sencillo tirando suavemente con el extractor incluido. Los motores van atornillados al chasis y son fáciles de reemplazar si tienes un soldador básico, aunque el aro de espuma EVA absorbe la mayoría de golpes."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-avata-2-analisis-opiniones",
+    "mejores-drones-fpv-listos-para-volar",
+    "mejores-drones-betafpv",
+    "mejores-gafas-mandos-fpv-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

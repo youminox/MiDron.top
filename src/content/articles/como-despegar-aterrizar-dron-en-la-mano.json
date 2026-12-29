@@ -1,0 +1,229 @@
+{
+  "id": 190,
+  "slug": "como-despegar-aterrizar-dron-en-la-mano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "drones-principiantes-iniciacion",
+  "title": "Cómo Despegar y Aterrizar un Dron en la Palma de la Mano de Forma Segura",
+  "metaDescription": "Guía práctica en español sobre como despegar y aterrizar dron en la mano: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "como despegar y aterrizar dron en la mano",
+  "secondaryKeywords": [
+    "dji flip",
+    "dji neo",
+    "pgytech landing pad pro",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre como despegar y aterrizar dron en la mano para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Flip",
+    "DJI Neo",
+    "PGYTECH Landing Pad Pro"
+  ],
+  "droneSpecBadge": {
+    "category": "Técnica de Vuelo y Seguridad",
+    "weight": "Drones < 250 g a 900 g",
+    "camera": "Sensores ToF / VPS inferiores",
+    "flightTime": "Ahorro de polvo en motores",
+    "regulationAlert": "Mantén siempre la línea visual (VLOS) y desactiva la detección inferior solo cuando el protocolo lo requiera."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "wordCount": 1020,
+  "readTime": "5 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para despegar un dron desde la mano, sujétalo por la base con los dedos por debajo del plano de las hélices, espera a que fije señal GNSS, arma los motores con el botón o stick y suéltalo cuando alcance empuje ascendente. Para aterrizar, sitúa la palma plana a 50 cm bajo los sensores inferiores, mantén el stick de descenso pulsado 2 segundos y nunca agarres el chasis al vuelo.",
+  "comparisonTable": {
+    "caption": "Protocolo de despegue y aterrizaje en mano según tipo de dron",
+    "headers": [
+      "Categoría de dron",
+      "Despegue en mano",
+      "Aterrizaje en palma",
+      "Riesgo principal",
+      "Alternativa recomendada"
+    ],
+    "rows": [
+      [
+        "Drones con jaula (DJI Flip / Neo)",
+        "Nativo con botón Palm Takeoff",
+        "Automático al detectar palma",
+        "Viento lateral > 7 m/s",
+        "Pista portátil o suelo limpio"
+      ],
+      [
+        "Ultraligeros plegables (< 250 g)",
+        "Manual desde base inferior",
+        "Palma plana + stick abajo 2 s",
+        "Cierre de dedos hacia hélices",
+        "Landing Pad 55 cm"
+      ],
+      [
+        "Drones medianos (500–900 g)",
+        "Solo emergencia o barco",
+        "No recomendado sin práctica",
+        "Corte grave en dedos/muñeca",
+        "Landing Pad Pro con lastre"
+      ],
+      [
+        "Drones FPV / Cinewhoop",
+        "Prohibido sin modo estabilizado",
+        "Desarmar a 5 cm del suelo",
+        "Aceleración brusca en modo Acro",
+        "Superficie rígida nivelada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Flip",
+      "badge": "Mejor para Despegue en Mano",
+      "bestFor": "Pilotos que despegan desde la palma sin mando gracias a su jaula integral",
+      "category": "Ultraligero C0 (249 g)",
+      "flightTime": "31 min nominales (23–25 min reales)",
+      "cameraSpec": "1/1.3\" CMOS · 4K/60fps HDR · 10-bit",
+      "rangeSpec": "OcuSync O4: hasta 13 km FCC / 8 km CE",
+      "weightClass": "249 g (Clase C0)",
+      "priceRange": "439 € / 439 $",
+      "keySpecs": [
+        "Protectores de hélices plegables integrados en fibra de carbono",
+        "Despegue y aterrizaje autónomo en palma (Palm Control)",
+        "Sensor infrarrojo 3D frontal y sensores inferiores VPS"
+      ],
+      "pros": [
+        "Cero riesgo de corte accidental al sujetarlo por la parte inferior",
+        "Calidad de imagen idéntica al Mini 4 Pro en formato horizontal",
+        "Plegado ultracompacto que cabe en un bolsillo de chaqueta"
+      ],
+      "cons": [
+        "Mayor superficie lateral expuesta a rachas de viento fuerte",
+        "Sin sensores laterales ni traseros de evasión"
+      ],
+      "analysis": "El DJI Flip fue diseñado específicamente para eliminar el miedo al despegue y aterrizaje manual. Su estructura envolvente protege por completo las hélices de 249 gramos, permitiendo que un principiante extienda la palma en la playa, en una ruta de senderismo con hierba alta o sobre un bote y el dron despegue o regrese por sí solo tras reconocer el contorno de la mano.",
+      "queryES": "DJI Flip",
+      "queryUS": "DJI Flip"
+    },
+    {
+      "name": "PGYTECH Landing Pad Pro",
+      "badge": "Alternativa Segura al Suelo",
+      "bestFor": "Evitar arena, polvo y piedras cuando el viento desaconseja aterrizar en mano",
+      "category": "Accesorio de Despegue",
+      "flightTime": "No aplica (Plegable 50 cm)",
+      "cameraSpec": "Superficie de alto contraste para VPS",
+      "rangeSpec": "Material PU impermeable doble cara",
+      "weightClass": "350 g con funda",
+      "priceRange": "24 € / 24 $",
+      "keySpecs": [
+        "Diámetro de 50 x 50 cm desplegado y plegado rápido en segundos",
+        "No requiere piquetas gracias a su peso periférico integrado",
+        "Tejido lavable de poliuretano resistente a humedad y barro"
+      ],
+      "pros": [
+        "Protege el gimbal y los motores brushless de partículas ferrosas o arena",
+        "El patrón naranja/azul mejora la precisión del aterrizaje automático RTH",
+        "Más rápido de recoger que los pads clásicos de varillas con piquetas"
+      ],
+      "cons": [
+        "Ocupa algo más de espacio plano en mochilas pequeñas",
+        "Con rachas muy intensas (> 35 km/h) conviene pisar una esquina"
+      ],
+      "analysis": "Cuando el viento supera los 25 km/h o manejas un dron pesado como un Air 3S o Mavic, intentar cogerlo al vuelo multiplica el riesgo de lesión. El PGYTECH Landing Pad Pro resuelve el problema en cinco segundos: cae plano sobre nieve, gravilla o césped húmedo y ofrece una plataforma limpia para que los sensores inferiores fijen el punto de origen.",
+      "queryES": "PGYTECH Landing Pad Pro",
+      "queryUS": "PGYTECH Landing Pad Pro"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-despegar-desde-la-mano",
+      "heading": "Cuándo conviene despegar desde la mano y cuándo evitarlo",
+      "level": 2,
+      "paragraphs": [
+        "Despegar y aterrizar en la palma no es un truco de exhibición, sino una maniobra técnica pensada para terrenos donde apoyar el dron dañaría el gimbal o los rodamientos de los motores. La arena fina de playa, la hierba alta con rocío, el barro o la cubierta metálica de una embarcación en movimiento son los escenarios habituales donde el suelo no es seguro.",
+        "Sin embargo, esta técnica exige calma y ausencia de rachas imprevisibles. Si el viento supera los 25–30 km/h o te encuentras en una pendiente con turbulencias ascendentes, el dron corregirá su inclinación bruscamente al acercarse a tu brazo. En esas condiciones es obligatorio recurrir a una pista portátil o buscar una roca plana."
+      ],
+      "bullets": [
+        "Playa o dunas: evita que la sílice entre en los motores sin escobillas y raye la lente.",
+        "Nieve polvo o barro: impide que el flujo descendente hunda los brazos traseros.",
+        "Barcos en deriva: permite compensar el balanceo de la cubierta con tu propio cuerpo."
+      ]
+    },
+    {
+      "id": "pasos-despegue-seguro-mano",
+      "heading": "Paso a paso para despegar un dron desde la palma sin incidentes",
+      "level": 2,
+      "paragraphs": [
+        "Antes de armar los rotores, comprueba que el dron ha fijado al menos 12 satélites GNSS y que la brújula no marca interferencias magnéticas. Sujeta el chasis únicamente por su zona central inferior (el vientre de la batería o la panza) con el brazo completamente estirado hacia delante y ligeramente por encima de tu hombro, manteniendo la cara alejada del plano de giro.",
+        "En drones DJI o Potensic que requieren ambos sticks hacia el centro inferior para arrancar, resulta incómodo sostener la emisora con una mano. La solución más segura consiste en usar el botón táctil de despegue automático en pantalla con el pulgar libre, mantener el agarre firme medio segundo hasta notar la sustentación y abrir los dedos hacia abajo para que ascienda limpio."
+      ],
+      "callout": {
+        "label": "Regla de oro del agarre",
+        "text": "Nunca sujetes un dron por los laterales ni por la parte trasera de la batería si tus nudillos sobresalen por encima de la línea inferior del fuselaje. Un golpe de hélice gira a más de 10.000 RPM y provoca cortes profundos."
+      }
+    },
+    {
+      "id": "como-aterrizar-en-la-palma",
+      "heading": "Cómo aterrizar en la palma entendiendo los sensores inferiores (VPS)",
+      "level": 2,
+      "paragraphs": [
+        "Todos los drones modernos con cámara incorporan sensores de posicionamiento visual y tiempo de vuelo (ToF/VPS) en la panza. Cuando acercas el dron a 1,5 metros de altura frente a ti, esos sensores interpretan tu mano extendida como una superficie sólida y frenan el descenso automáticamente durante un instante para evaluar la distancia.",
+        "Para completar el aterrizaje sin que el dron rebote hacia arriba, coloca la palma totalmente abierta y rígida unos 40–50 centímetros justo debajo de la panza. Baja el stick izquierdo de forma continua hasta abajo y mantenlo ahí durante dos segundos: el dron descenderá suave, tocará tu mano y apagará los motores automáticamente."
+      ],
+      "bullets": [
+        "Orienta la cola del dron mirando hacia ti para que izquierda y derecha coincidan con tus controles.",
+        "No muevas la mano hacia arriba para 'cazar' el dron; deja que el dron baje hacia la palma quieta.",
+        "Retira correas sueltas, mangas anchas o gafas de la cabeza antes de acercar la aeronave."
+      ]
+    },
+    {
+      "id": "error-fatal-girar-dron-vuelo",
+      "heading": "Por qué nunca debes agarrar el dron y darle la vuelta para apagarlo",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más peligrosos popularizados en vídeos antiguos consiste en atrapar un dron en el aire por la panza y voltearlo 180 grados para forzar la parada de emergencia. Aunque algunas controladoras antiguas cortaban corriente al superar los 90 grados de inclinación, los algoritmos actuales interpretan ese giro como una ráfaga violenta.",
+        "Al detectar que lo inclinas, el controlador de vuelo acelera al máximo los motores opuestos para intentar recuperar la horizontalidad mientras tú lo sujetas. Eso genera tirones bruscos que pueden hacerte perder el agarre, proyectar las hélices contra tu antebrazo y sobrecargar los ESC (variadores electrónicos)."
+      ]
+    },
+    {
+      "id": "modelos-jaula-vs-abiertos",
+      "heading": "Diferencias entre drones con jaula (DJI Flip / Neo) y drones abiertos",
+      "level": 2,
+      "paragraphs": [
+        "Si despegar en mano forma parte de tu rutina diaria, el diseño físico marca la diferencia. Modelos como el DJI Flip o el DJI Neo integran protectores perimetrales que aíslan las palas del exterior y permiten activar el modo Palm Takeoff con un solo toque en el botón lateral sin ni siquiera encender el radiocontrol.",
+        "En drones abiertos como el DJI Mini 4 Pro, Air 3S o Potensic ATOM, las hélices quedan expuestas y carecen de protección lateral. En estos equipos conviene practicar primero en un parque despejado sin viento, con la batería por encima del 30 % para evitar aterrizajes forzados por voltaje crítico durante la maniobra."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipamiento recomendado para despegues y aterrizajes limpios",
+    "paragraphs": [
+      "Si vuelas con frecuencia en senderos estrechos, playas o embarcaciones, combina un dron con jaula como el DJI Flip para tomas rápidas sin mando con un pad plegable rígido como el PGYTECH Landing Pad Pro para días ventosos.",
+      "Añade siempre un juego de hélices de repuesto en tu mochila: una sola muesca en el borde de ataque tras rozar una rama reduce la eficiencia de sustentación y provoca vibraciones en el gimbal."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El dron me cortará si aterriza en mi palma abierta?",
+      "answer": "No, siempre que mantengas la palma plana, los dedos juntos y completamente por debajo del chasis. Los sensores inferiores detienen el dron unos centímetros antes y lo posan con suavidad al mantener el stick de descenso hacia abajo durante dos segundos."
+    },
+    {
+      "question": "¿Por qué mi dron sube solo cuando acerco la mano por debajo?",
+      "answer": "Es el comportamiento normal de la protección anticolisión inferior. Cuando metes la mano rápido bajo los sensores VPS, el dron interpreta que el suelo sube hacia él y asciende para mantener distancia. Mantén la mano quieta y fuerza el descenso con el stick izquierdo abajo."
+    },
+    {
+      "question": "¿Se puede despegar desde la mano en modo Sport?",
+      "answer": "No es aconsejable. En modo Sport los sensores de obstáculos suelen desactivarse y la respuesta de los sticks es mucho más agresiva. Realiza siempre el despegue y el aterrizaje en mano en modo Normal o Cine."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-drones-baratos-buenos-amazon",
+    "mejores-drones-para-principiantes",
+    "mejores-drones-deerc-snaptain-syma",
+    "mejores-drones-holy-stone",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

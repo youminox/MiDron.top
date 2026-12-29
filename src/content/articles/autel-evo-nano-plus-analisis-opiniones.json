@@ -1,0 +1,255 @@
+{
+  "id": 149,
+  "slug": "autel-evo-nano-plus-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "drones-camara-ultraligeros",
+  "title": "Autel EVO Nano+: Análisis del Sensor RYYB 50 MP en Menos de 249g",
+  "metaDescription": "Análisis técnico de Autel EVO Nano+: cámara, autonomía real, peso y comparativa frente a DJI Mini 4 Pro en Amazon España y USA/Latam.",
+  "primaryKeyword": "autel evo nano plus opiniones",
+  "secondaryKeywords": [
+    "autel evo nano+",
+    "dji mini 4 pro",
+    "dji mini 3",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en autel evo nano plus opiniones con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "Autel EVO Nano+",
+    "DJI Mini 4 Pro",
+    "DJI Mini 3"
+  ],
+  "droneSpecBadge": {
+    "category": "Ultraligero Prosumer (<250 g)",
+    "weight": "249 g (Clase C0 / Sub-250g)",
+    "camera": "Sensor CMOS 1/1,28\" RYYB 50 MP f/1.9 | 4K 30fps",
+    "flightTime": "Hasta 28 min teóricos (21–23 min reales)",
+    "regulationAlert": "Apto para categoría abierta A1 en España/EASA y exento de registro por peso en varios países de Latam."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "wordCount": 1648,
+  "readTime": "8 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Autel EVO Nano+ sigue siendo una alternativa sólida y sin geovallas restrictivas para quienes priorizan la fotografía nocturna y la ausencia de bloqueo por zonas de vuelo, gracias a su sensor RYYB de 1/1,28 pulgadas y apertura f/1.9. Sin embargo, frente al DJI Mini 4 Pro pierde en tasa de fotogramas (máximo 4K 30fps frente a 4K 60fps HDR), carece de detección lateral de obstáculos y ofrece un ecosistema de accesorios y soporte más limitado.",
+  "comparisonTable": {
+    "caption": "Autel EVO Nano+ frente a sus rivales directos sub-250g en Amazon",
+    "headers": [
+      "Modelo",
+      "Sensor y Apertura",
+      "Vídeo Máximo",
+      "Sensores Obstáculos",
+      "Autonomía Real"
+    ],
+    "rows": [
+      [
+        "Autel EVO Nano+",
+        "1/1,28\" RYYB 50 MP (f/1.9)",
+        "4K 30fps (8 bits)",
+        "Tridireccional (Delante/Atrás/Abajo)",
+        "21–23 min"
+      ],
+      [
+        "DJI Mini 4 Pro",
+        "1/1,3\" Quad Bayer 48 MP (f/1.7)",
+        "4K 60fps HDR / 100fps (10 bits D-Log M)",
+        "Omnidireccional 360°",
+        "25–28 min"
+      ],
+      [
+        "DJI Mini 3",
+        "1/1,3\" CMOS 48 MP (f/1.7)",
+        "4K 30fps HDR (8 bits)",
+        "Solo sensores inferiores",
+        "28–30 min"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Autel EVO Nano+",
+      "badge": "Protagonista Sin Geovallas",
+      "bestFor": "Fotógrafos que buscan libertad de despegue y buen rendimiento nocturno",
+      "category": "Dron Ultraligero <250g",
+      "flightTime": "28 min nominales (21–23 min reales)",
+      "cameraSpec": "1/1,28\" RYYB 50 MP f/1.9 | 4K 30fps",
+      "rangeSpec": "Autel SkyLink hasta 10 km FCC / 5 km CE",
+      "weightClass": "249 g",
+      "priceRange": "549 € – 699 € (según combo)",
+      "keySpecs": [
+        "Matriz de color RYYB que capta hasta 40% más de luz que RGGB",
+        "Enfoque automático híbrido PDAF + CDAF rápido en escenas oscuras",
+        "Sensores binoculares frontales, traseros e inferiores",
+        "Disponible en llamativo color naranja Autel de alta visibilidad"
+      ],
+      "pros": [
+        "Sin sistema geofencing restrictivo que bloquee el despegue por error de GPS",
+        "Gran rendimiento fotográfico al atardecer gracias al sensor RYYB f/1.9",
+        "Excelente visibilidad visual en el aire en su versión naranja"
+      ],
+      "cons": [
+        "Limitado a 4K 30fps y 8 bits de color (sin 4K 60fps ni perfil Log de 10 bits)",
+        "App Autel Sky menos pulida y estable que DJI Fly",
+        "Baterías y hélices de repuesto más difíciles de conseguir que en DJI"
+      ],
+      "analysis": "El Autel EVO Nano+ aterrizó en el mercado para plantar cara directamente a la hegemonía de DJI en la franja de los 249 gramos, apostando por dos argumentos diferenciales claros: óptica luminosa y ausencia de geovallas bloqueantes. Su sensor CMOS de 1/1,28 pulgadas con filtro de color RYYB (donde los píxeles verdes se sustituyen por amarillos para capturar más fotones) junto a la apertura f/1.9 ofrece resultados muy limpios en horas crepusculares y paisajes urbanos nocturnos. Además, el enfoque dual PDAF+CDAF clava el foco con rapidez sobre sujetos en movimiento. En el apartado de seguridad incorpora sensores de obstáculos en tres direcciones (delantero, trasero e inferior), un plus frente a drones básicos como el Mini 3. Sin embargo, el paso del tiempo se nota en el vídeo: se queda en 4K a 30fps a 8 bits y no ofrece grabación vertical nativa rotando el gimbal. Es una máquina fantástica si valoras la libertad operativa absoluta (siempre respetando la ley aérea local) y la fotografía fija, especialmente cuando se encuentra rebajado en el paquete Premium Bundle.",
+      "queryES": "Autel EVO Nano Plus dron",
+      "queryUS": "Autel EVO Nano+ drone"
+    },
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "Alternativa Superior en Vídeo",
+      "bestFor": "Creadores que exigen 4K 60fps, 10 bits y sensores 360°",
+      "category": "Dron Ultraligero Avanzado",
+      "flightTime": "34 min nominales (26–28 min reales)",
+      "cameraSpec": "1/1,3\" CMOS 48 MP f/1.7 | 4K 60fps HDR / 100fps",
+      "rangeSpec": "OcuSync O4 hasta 20 km FCC / 10 km CE",
+      "weightClass": "249 g (Clase C0)",
+      "priceRange": "759 € – 999 €",
+      "keySpecs": [
+        "Grabación vertical real rotando el gimbal 90 grados para Reels y TikTok",
+        "Perfil de color D-Log M de 10 bits con amplio rango dinámico",
+        "Detección de obstáculos omnidireccional con APAS 5.0",
+        "Transmisión O4 ultraestable y opción de mando con pantalla DJI RC 2"
+      ],
+      "pros": [
+        "Calidad de vídeo profesional en 4K60 HDR y cámara lenta 4K100",
+        "Seguimiento ActiveTrack 360° muy fiable entre árboles o senderos",
+        "Ecosistema masivo de filtros, baterías y repuestos en cualquier tienda"
+      ],
+      "cons": [
+        "Precio sensiblemente superior al Autel EVO Nano+ en oferta",
+        "Incluye sistema de zonas geográficas DJI FlySafe"
+      ],
+      "analysis": "Si comparas el Autel EVO Nano+ con el DJI Mini 4 Pro, la diferencia de precio se traduce en un salto generacional claro en vídeo y seguridad activa. El Mini 4 Pro ofrece grabación en 10 bits D-Log M, cámara lenta en 4K a 100 fotogramas por segundo y rotación física del estabilizador para formatos verticales sin recorte. Además, su sistema omnidireccional protege también los flancos laterales durante vuelos orbitales automáticos, una carencia notable en el Autel.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    },
+    {
+      "name": "DJI Mini 3",
+      "badge": "Alternativa Económica",
+      "bestFor": "Principiantes que buscan máxima batería y buen precio",
+      "category": "Dron Ultraligero de Entrada",
+      "flightTime": "38 min nominales (28–30 min reales)",
+      "cameraSpec": "1/1,3\" CMOS 48 MP f/1.7 | 4K 30fps HDR",
+      "rangeSpec": "OcuSync O2 hasta 10 km FCC / 6 km CE",
+      "weightClass": "248 g",
+      "priceRange": "419 € – 569 €",
+      "keySpecs": [
+        "Sensor 1/1,3 pulgadas con ISO nativo dual y HDR real",
+        "Gimbal con rotación vertical real para redes sociales",
+        "Autonomía líder en el segmento sub-250g con batería estándar",
+        "Compatible con el mando con pantalla DJI RC"
+      ],
+      "pros": [
+        "Más económico y con mayor tiempo de vuelo real que el Nano+",
+        "Excelente estabilidad frente al viento y app muy intuitiva",
+        "Soporta grabación vertical nativa sin pérdida de resolución"
+      ],
+      "cons": [
+        "Carece por completo de sensores frontales y traseros de obstáculos",
+        "Sin modo de seguimiento automático de sujetos (ActiveTrack)"
+      ],
+      "analysis": "El DJI Mini 3 compite en precio directo con las ofertas del Autel EVO Nano+. Aunque el Mini 3 sacrifica los sensores frontales y traseros anticolisión que sí incluye el Autel, compensa con casi 7 minutos adicionales de vuelo real por batería, grabación vertical nativa y una aplicación mucho más estable. Si vuelas en espacios abiertos lejos de obstáculos, el Mini 3 resulta más fácil de mantener a largo plazo.",
+      "queryES": "DJI Mini 3",
+      "queryUS": "DJI Mini 3"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sensor-ryyb-camara-autel",
+      "heading": "Rendimiento real del sensor RYYB de 50 MP y limitaciones en vídeo",
+      "level": 2,
+      "paragraphs": [
+        "El corazón del Autel EVO Nano+ es su sensor de 1/1,28 pulgadas con matriz RYYB y lente f/1.9. Al sustituir los subpíxeles verdes tradicionales por amarillos, el sensor deja pasar mayor cantidad de luz en escenas con poca iluminación, permitiendo disparar fotografías RAW (DNG) de 12,5 MP o 50 MP con un nivel de ruido sorprendentemente contenido.",
+        "No obstante, en vídeo se aprecian sus límites frente a modelos más recientes: graba en 4K hasta 30 fps a 100 Mbps en 8 bits. Carece de 4K a 60 fps para suavizar tomas rápidas y no dispone de perfil plano de 10 bits para etalonaje avanzado, por lo que conviene exponer correctamente desde el momento del disparo."
+      ]
+    },
+    {
+      "id": "vuelo-sin-geofencing-autel",
+      "heading": "Libertad de despegue sin geofencing: ventaja y responsabilidad legal",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los motivos por los que muchos pilotos profesionales y viajeros eligen Autel Robotics es la ausencia de geovallas restrictivas por software. A diferencia de otros fabricantes que bloquean el armado de motores si su base de datos interna marca una zona gris o requiere verificación por SMS sin cobertura, el Autel EVO Nano+ muestra advertencias en pantalla pero deja el control final al piloto.",
+        "Esta libertad exige el doble de responsabilidad: nunca debes asumir que porque el dron despega la zona es legal. En España debes consultar siempre el mapa oficial de ENAIRE Drones y en Latinoamérica la normativa de tu autoridad aeronáutica (AFAC, Aerocivil, ANAC, DGAC) antes de encender las hélices."
+      ],
+      "callout": {
+        "type": "warning",
+        "label": "Responsabilidad del Piloto",
+        "text": "Que el Autel EVO Nano+ no bloquee los motores por software no te exime de multas ni de respetar zonas CTR de aeropuertos, parques nacionales o ZEPA."
+      }
+    },
+    {
+      "id": "transmision-skylink-y-viento",
+      "heading": "Transmisión Autel SkyLink, resistencia al viento y autonomía real",
+      "level": 2,
+      "paragraphs": [
+        "El enlace de radio SkyLink transmite señal en directo hasta en 2,7K a corta distancia, cambiando automáticamente entre las bandas de 2,4 GHz y 5,8 GHz para esquivar interferencias urbanas. En entornos despejados bajo normativa europea CE mantiene el enlace sólido más allá del límite visual VLOS.",
+        "Sus 249 gramos resisten vientos de nivel 5 (hasta 38 km/h), aunque cuando el viento supera los 25 km/h la autonomía cae desde los 28 minutos teóricos hasta unos 20–21 minutos reales efectivos con margen seguro de retorno."
+      ],
+      "bullets": [
+        "Peso exacto en báscula: 249 g con batería estándar y tarjeta microSD.",
+        "Color naranja clásico de Autel: mejora notablemente la visibilidad VLOS frente a cielos grises.",
+        "Mando compacto sin pantalla: requiere sujetar el teléfono móvil en la pinza superior."
+      ]
+    },
+    {
+      "id": "sensores-tridireccionales-vs-omnidireccionales",
+      "heading": "Sensores de obstáculos tridireccionales y modos de vuelo",
+      "level": 2,
+      "paragraphs": [
+        "El Nano+ integra sensores de visión binocular hacia adelante, hacia atrás y hacia abajo. Esto proporciona un colchón de seguridad valioso durante retornos a casa (RTH) automáticos o vuelos rectos de aproximación.",
+        "Sin embargo, al carecer de sensores laterales y superiores, debes extremar la precaución al realizar órbitas laterales (Point of Interest) o utilizar la función Dynamic Track cerca de árboles o cables."
+      ]
+    },
+    {
+      "id": "ecosistema-baterias-y-soporte",
+      "heading": "Disponibilidad de baterías, repuestos y estado actual del ecosistema",
+      "level": 2,
+      "paragraphs": [
+        "Este es el punto más delicado antes de pulsar el botón de compra. Mientras que las baterías y hélices de DJI Mini se encuentran en cualquier tienda local o en Amazon con entrega al día siguiente, los recambios oficiales del Autel EVO Nano+ suelen tener menor stock y precios algo más altos.",
+        "Si te decides por el Autel EVO Nano+, adquiere directamente el paquete Premium Bundle con tres baterías y hub múltiple desde el primer día."
+      ],
+      "callout": {
+        "type": "tip",
+        "label": "Consejo de Compra",
+        "text": "El Autel EVO Nano+ solo merece la pena frente al DJI Mini 4 Pro o Mini 3 si lo encuentras con un descuento claro en su versión Premium de 3 baterías."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión práctica: ¿para quién es el Autel EVO Nano+?",
+    "paragraphs": [
+      "Compra el Autel EVO Nano+ (preferiblemente en Premium Bundle) si haces fotografía aérea al amanecer o atardecer, valoras la visibilidad de su chasis naranja y necesitas un dron sub-250g sin bloqueos de geovallas por software para trabajos autorizados en zonas complejas.",
+      "Si tu prioridad es grabar vídeo fluido en 4K a 60fps con perfil de color de 10 bits, tomas verticales nativas para redes sociales y disponer de protección anticolisión de 360 grados, el DJI Mini 4 Pro es una inversión más moderna y segura."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Autel EVO Nano+ tiene grabación vertical nativa como el DJI Mini 4 Pro?",
+      "answer": "No. El gimbal del Autel EVO Nano+ no gira 90 grados físicamente para tomar fotos o vídeos verticales nativos. Para publicar en Reels o TikTok tendrás que recortar la imagen horizontal 4K en edición."
+    },
+    {
+      "question": "¿Puedo volar el Autel EVO Nano+ sin licencia en España y Latinoamérica?",
+      "answer": "Al pesar 249 gramos pertenece a la categoría abierta A1 (sub-250g) en España/EASA: no requiere examen de piloto para uso recreativo, pero sí registro obligatorio de operador si lleva cámara (casi todos). En Latinoamérica la mayoría de países eximen del registro a drones por debajo de 250 gramos, aunque siempre rigen las restricciones de zonas prohibidas."
+    },
+    {
+      "question": "¿Qué tarjeta microSD necesita el Autel EVO Nano+?",
+      "answer": "Necesita una tarjeta microSD de clase UHS-I U3 / V30 con velocidades de escritura sostenida mínimas de 30 MB/s, en capacidades recomendadas de 64 GB, 128 GB o 256 GB."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-flip-analisis-opiniones",
+    "dji-mini-4-pro-opiniones-analisis",
+    "dji-mini-4k-analisis-opiniones",
+    "dji-neo-analisis-opiniones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "id": 265,
+  "slug": "filtros-freewell-vs-kf-concept-drones",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "filtros-optica-tarjetas-sd",
+  "title": "Filtros Freewell vs K&F Concept para Drones: Comparativa Óptica y Peso",
+  "metaDescription": "Comparativa directa Freewell All Day vs K&F Concept ND/CPL: tabla de autonomía, cámara 4K, alcance, normativa y cuál comprar en Amazon.",
+  "primaryKeyword": "freewell vs k&f concept filtros drones",
+  "secondaryKeywords": [
+    "freewell all day",
+    "k&f concept nd/cpl",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en freewell vs k&f concept filtros drones con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "Freewell All Day",
+    "K&F Concept ND/CPL"
+  ],
+  "droneSpecBadge": {
+    "category": "Comparativa Óptica · Regla de 180° en Vídeo",
+    "weight": "0,8 g – 1,5 g por filtro (GimbalSafe equilibrado)",
+    "camera": "Cristal óptico alemán/japonés multicapa vs recubrimiento hidrofóbico",
+    "flightTime": "Impacto 0 en autonomía; protege además la lente original",
+    "regulationAlert": "En drones de 249 g (Mini 4 Pro), un filtro de 1 g apenas varía el peso, pero verifica siempre en báscula si añades más accesorios."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "wordCount": 1240,
+  "readTime": "6 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Entre Freewell y K&F Concept para filtros de dron, Freewell (serie All Day) es la mejor opción para videógrafos exigentes que buscan la máxima neutralidad de color sin dominantes cálidas ni verdes al grabar en D-Log M, además de estuches magnéticos muy cómodos. K&F Concept (kits ND/CPL) gana claramente en relación calidad-precio para aficionados y viajeros, ofreciendo cristal óptico AGC muy nítido por entre un 30 % y un 45 % menos dinero.",
+  "comparisonTable": {
+    "caption": "Cara a cara: Freewell All Day vs K&F Concept ND/CPL para drones DJI",
+    "headers": [
+      "Criterio técnico",
+      "Freewell (All Day / Bright Day)",
+      "K&F Concept (Kit ND/CPL)",
+      "Ganador"
+    ],
+    "rows": [
+      [
+        "Neutralidad de color",
+        "Sobresaliente (cero tinte visible)",
+        "Muy buena (ligero tono cálido en ND64+)",
+        "Freewell"
+      ],
+      [
+        "Peso por filtro (Mini 4 Pro)",
+        "~0,8 g – 1,1 g (GimbalSafe)",
+        "~1,0 g – 1,3 g (aluminio CNC)",
+        "Empate técnico"
+      ],
+      [
+        "Recubrimiento agua/huellas",
+        "Multicapa antiarañazos y polvo",
+        "28 capas hidrofóbicas Nano-X",
+        "Empate técnico"
+      ],
+      [
+        "Estuche incluido",
+        "Magnético compacto de alta calidad",
+        "Caja plástica acolchada básica",
+        "Freewell"
+      ],
+      [
+        "Precio pack 4–6 filtros",
+        "55 € – 89 €",
+        "32 € – 52 €",
+        "K&F Concept"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Freewell All Day",
+      "badge": "Ganador en Fidelidad de Color",
+      "bestFor": "Creadores de vídeo 4K 10-bit (D-Log M / HLG) y profesionales que buscan precisión cromática absoluta",
+      "category": "Kit Filtros ND y ND/PL (Pack 6 u 8)",
+      "flightTime": "Diseño GimbalSafe calibrado para no sobrecargar los motores del gimbal",
+      "cameraSpec": "Cristal óptico de alta definición con neutralidad cromática profesional",
+      "rangeSpec": "Disponible para DJI Mini 4 Pro, Air 3S, Air 3, Avata 2, Flip y Mavic 3 Pro",
+      "weightClass": "0,8 g – 1,2 g por filtro",
+      "priceRange": "55 € – 89 €",
+      "keySpecs": [
+        "Pack completo (habitualmente ND4, ND8, ND16, ND32, ND64, ND128 o híbridos ND/PL)",
+        "Tecnología GimbalSafe que garantiza calibración sin vibraciones en el arranque",
+        "Recubrimiento resistente al polvo, aceite y arañazos de limpieza frecuente",
+        "Estuche magnético ultracompacto con paño de microfibra integrado",
+        "Versiones Split ND específicas para drones de doble cámara como Air 3S"
+      ],
+      "pros": [
+        "Fidelidad de color prácticamente idéntica al cristal desnudo sin virajes verdosos",
+        "El encaje de bayoneta en el objetivo del dron es firme y sin holguras",
+        "Estuche magnético rápido de abrir con una mano en el campo"
+      ],
+      "cons": [
+        "Precio entre un 30 % y un 45 % más elevado que K&F Concept",
+        "En algunos kits los filtros híbridos ND/PL no llevan marca de ángulo tan visible"
+      ],
+      "analysis": "Freewell se ha ganado la reputación de ser el estándar de facto para videógrafos de drones comerciales. Al comparar fotogramas grabados en D-Log M de 10 bits con un ND64 de Freewell frente a marcas económicas, la ventaja clave está en la ausencia de dominantes magenta o verdosas en las nubes y el asfalto, lo que ahorra minutos valiosos de corrección de color en DaVinci Resolve. Además, su gama 'All Day' cubre desde días muy nublados (ND4/ND8) hasta playas a mediodía (ND64/ND128) o exposiciones largas creativas (ND1000), todo ello en un estuche magnético sumamente práctico y ligero.",
+      "queryES": "Freewell All Day filtros ND dron DJI",
+      "queryUS": "Freewell All Day ND filters DJI"
+    },
+    {
+      "name": "K&F Concept ND/CPL",
+      "badge": "Ganador en Calidad-Precio",
+      "bestFor": "Pilotos aficionados y viajeros que quieren resultados cinematográficos gastando la mitad",
+      "category": "Kit Filtros Ópticos Multicapa",
+      "flightTime": "Marco de aluminio aeronáutico ultraligero probado en gimbal DJI",
+      "cameraSpec": "Cristal óptico AGC japonés con 28 capas de recubrimiento antirreflejos",
+      "rangeSpec": "Versiones para DJI Mini 4K, Mini 4 Pro, Air 3, Air 3S, Neo y Avata 2",
+      "weightClass": "1,0 g – 1,3 g por filtro",
+      "priceRange": "32 € – 52 €",
+      "keySpecs": [
+        "Packs muy completos de 4 o 6 piezas combinando ND8, ND16, ND32, ND64 y polarizador CPL",
+        "Tratamiento Nano-X de 28 capas que repele gotas de agua y grasa de dedos",
+        "Marco moleteado antideslizante que facilita el montaje y giro del polarizador",
+        "Protege el cristal original del dron frente a arena o insectos",
+        "Excelente nitidez óptica en el centro y esquinas de la imagen 4K"
+      ],
+      "pros": [
+        "Precio imbatible en Amazon (a menudo entre 32 € y 45 € por el kit completo)",
+        "El recubrimiento hidrofóbico facilita muchísimo la limpieza en costa",
+        "Amplísima disponibilidad para modelos económicos como DJI Mini 4K o Neo"
+      ],
+      "cons": [
+        "En densidades altas (ND64 o ND128) puede introducir un matiz muy ligeramente cálido fácilmente corregible",
+        "El estuche de plástico con espuma es funcional pero más voluminoso que el de Freewell"
+      ],
+      "analysis": "K&F Concept ha trasladado su experiencia en filtros fotográficos de cámaras DSLR/mirrorless al mundo de los drones con una propuesta difícil de ignorar. Utilizando vidrio óptico AGC con recubrimientos multicapa Nano-X, sus kits ofrecen una nitidez excelente sin pérdida perceptible de resolución en 4K y una resistencia hidrofóbica sobresaliente frente a salpicaduras. Aunque un colorista profesional puede detectar una mínima calidez adicional al pasar de ND32 a ND64, para el 90 % de creadores de YouTube, redes sociales y viajes ofrece el 95 % del rendimiento óptico de Freewell por casi la mitad de precio.",
+      "queryES": "K&F Concept filtros ND CPL dron DJI",
+      "queryUS": "K&F Concept ND CPL filter kit DJI"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-usar-filtros-nd-en-drones",
+      "heading": "Para qué sirve realmente un filtro ND según la regla de los 180 grados",
+      "level": 2,
+      "paragraphs": [
+        "Un filtro de Densidad Neutra (ND) actúa como unas gafas de sol calibradas para la cámara de tu dron. En pleno día con sol brillante, un sensor con apertura fija f/1.7 (como el del DJI Mini 4 Pro) se ve obligado a disparar a velocidades altísimas como 1/2000 s para no quemar la imagen. Esto congela cada hoja y ola, produciendo un vídeo entrecortado o 'staccato' muy artificial.",
+        "La regla cinematográfica de los 180 grados establece que la velocidad de obturación debe ser el doble de los fotogramas por segundo: si grabas a 4K/30fps, necesitas obturar a 1/60 s; si grabas a 4K/60fps, a 1/120 s. Colocando un filtro ND16 o ND32 reduces la luz que entra al sensor para alcanzar esa velocidad y conseguir un desenfoque de movimiento natural y sedoso."
+      ]
+    },
+    {
+      "id": "diferencia-nd-puro-vs-nd-pl-cpl",
+      "heading": "Filtro ND puro frente a polarizador (CPL) y mixto (ND/PL)",
+      "level": 2,
+      "paragraphs": [
+        "Mientras el filtro ND únicamente oscurece la escena de forma uniforme, el filtro polarizador circular (CPL) elimina reflejos no deseados sobre el agua, cristales de edificios y hojas húmedas, saturando además el azul del cielo. Los filtros híbridos ND/PL combinan ambas funciones en un solo cristal giratorio.",
+        "Ten presente una peculiaridad de los drones: como el dron cambia de rumbo respecto al sol mientras vuela en órbita, un filtro CPL o ND/PL configurado para un ángulo puede polarizar el cielo de forma desigual al girar 180 grados. Para giros completos, es más seguro usar un ND puro; para pasadas rectas sobre el mar o ríos, el CPL o ND/PL logra aguas cristalinas espectaculares."
+      ]
+    },
+    {
+      "id": "peso-y-calibracion-del-gimbal",
+      "heading": "Peso en el gimbal: por qué ambos fabricantes son seguros",
+      "level": 2,
+      "paragraphs": [
+        "Colocar un filtro barato y pesado de cristal grueso sobre un gimbal diminuto como el del DJI Mini 4K o Mini 4 Pro fuerza los motores del estabilizador, aumenta el consumo eléctrico y puede disparar el aviso de 'Sobrecarga del gimbal' con viento.",
+        "Tanto Freewell como K&F Concept mecanizan los marcos en aluminio ultraligero (entre 0,8 y 1,3 gramos) para que el gimbal realice su calibración inicial sin esfuerzo. Apaga siempre el dron antes de cambiar el filtro para no forzar los brazos del estabilizador con los dedos."
+      ],
+      "callout": {
+        "label": "Regla de oro al montar el filtro",
+        "text": "Sujeta suavemente el cuerpo de la cámara con dos dedos de una mano mientras giras o encajas el filtro con la otra, siempre con el dron apagado. Nunca empujes haciendo palanca contra el brazo flexible del gimbal."
+      }
+    },
+    {
+      "id": "tabla-rapida-que-densidad-elegir",
+      "heading": "Qué densidad ND montar según la luz del día",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas llevar diez filtros encima en cada salida; con tres o cuatro densidades bien elegidas cubres cualquier horario:"
+      ],
+      "bullets": [
+        "ND8: amanecer, atardecer o días muy nublados (reduce 3 pasos de luz).",
+        "ND16: luz de mañana/tarde o cielo parcialmente cubierto (reduce 4 pasos).",
+        "ND32: sol brillante de mediodía en ciudad o montaña (reduce 5 pasos).",
+        "ND64: nieve, arena blanca de playa o agua muy reflectante bajo sol intenso (reduce 6 pasos)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: ¿Freewell o K&F Concept?",
+    "paragraphs": [
+      "Compra Freewell (All Day o Bright Day) si editas en perfiles planos D-Log M de 10 bits, valoras un estuche magnético rápido de usar y no quieres corregir dominantes de color en posproducción. La diferencia de 20–30 euros se amortiza en comodidad y consistencia.",
+      "Elige K&F Concept si grabas en perfil de color Normal para redes sociales, YouTube o viajes y prefieres ahorrar casi la mitad manteniendo una nitidez óptica excelente y gran facilidad de limpieza frente a salpicaduras."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los filtros del DJI Mini 3 Pro sirven para el DJI Mini 4 Pro?",
+      "answer": "No. Aunque se parecen, la forma exterior de la carcasa de la cámara del DJI Mini 4 Pro es distinta y los filtros del Mini 3 Pro no encajan en sus pestañas de bloqueo. Comprueba siempre el modelo exacto en el título de Amazon."
+    },
+    {
+      "question": "¿Puedo dejar puesto un filtro ND/UV al colocar el protector de gimbal?",
+      "answer": "En casi todos los drones recientes (Mini 4 Pro, Air 3S, Mavic 3), los filtros planos de Freewell y K&F Concept son lo bastante finos para dejar puesto el protector de gimbal sin que roce, pero compruébalo suavemente la primera vez."
+    },
+    {
+      "question": "¿Es obligatorio usar filtros ND si solo hago fotografías aéreas?",
+      "answer": "No. Para fotografía diurna normal no necesitas filtros ND (de hecho, es mejor quitarlos para disparar rápido y evitar trepidación). Los filtros ND en fotografía solo se usan para largas exposiciones creativas (efecto seda en cascadas o estelas de coches), mientras que un filtro CPL sí mejora mucho las fotos de agua y cielos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-nd-polarizados-drones",
+    "mejores-tarjetas-microsd-drones-4k",
+    "filtros-freewell-drones-dji",
+    "filtros-kf-concept-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

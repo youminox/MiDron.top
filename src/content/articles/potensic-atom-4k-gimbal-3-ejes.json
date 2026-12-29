@@ -1,0 +1,259 @@
+{
+  "id": 20,
+  "slug": "potensic-atom-4k-gimbal-3-ejes",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "drones-camara-ultraligeros",
+  "title": "Potensic ATOM 4K (Gimbal 3 Ejes): Análisis y Opiniones en Amazon",
+  "metaDescription": "Análisis técnico de Potensic ATOM 4K: cámara, autonomía real, peso y comparativa frente a DJI Mini 4K en Amazon España y USA/Latam.",
+  "primaryKeyword": "potensic atom 4k opiniones",
+  "secondaryKeywords": [
+    "potensic atom 4k",
+    "dji mini 4k",
+    "potensic atom se",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en potensic atom 4k opiniones con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "Potensic ATOM 4K",
+    "DJI Mini 4K",
+    "Potensic ATOM SE"
+  ],
+  "droneSpecBadge": {
+    "category": "Ultraligero < 249 g · Alternativa a DJI",
+    "weight": "249 g exactos",
+    "camera": "Sony CMOS 1/3\" · 4K/30fps · Gimbal mecánico 3 ejes",
+    "flightTime": "32 min nominales (23 min reales)",
+    "regulationAlert": "Pesa <250 g (equiv. A1 en UE sin marcado C0 antiguo o uso recreativo ligero en Latam)."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "wordCount": 1350,
+  "readTime": "7 min de lectura",
+  "requiresImage": true,
+  "image": "/images/articles/potensic-atom-4k-gimbal-3-ejes.webp",
+  "imageAlt": "Dron plegable gris claro de menos de 250 gramos con estabilizador gimbal de 3 ejes junto a dos baterías de repuesto y mando compacto sobre piedra",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El Potensic ATOM 4K (versión con gimbal mecánico de 3 ejes) es el mejor dron ultraligero fuera de DJI por debajo de 350 euros en Amazon. Destaca por pesar menos de 249 gramos, incorporar seguimiento visual automático (Visual Tracking) y ofrecer un Fly More Combo con 3 baterías y hub de carga rápida paralela mucho más barato que el de DJI, aunque su sensor Sony 1/3\" tiene menor rango dinámico que el DJI Mini 4K.",
+  "comparisonTable": {
+    "caption": "Comparativa directa: Potensic ATOM 4K (3 ejes) vs DJI Mini 4K vs Potensic ATOM SE",
+    "headers": [
+      "Especificación",
+      "Potensic ATOM 4K (3 Ejes)",
+      "DJI Mini 4K",
+      "Potensic ATOM SE (EIS)"
+    ],
+    "rows": [
+      [
+        "Peso al despegue",
+        "249 g",
+        "246 g (Clase C0)",
+        "249 g"
+      ],
+      [
+        "Estabilizador",
+        "Gimbal mecánico 3 ejes",
+        "Gimbal mecánico 3 ejes",
+        "Solo EIS electrónico (sin gimbal)"
+      ],
+      [
+        "Sensor y Vídeo",
+        "Sony 1/3\" · 4K/30fps (50 Mbps)",
+        "1/2.3\" · 4K/30fps (100 Mbps)",
+        "Sony 1/3\" · 4K/30fps"
+      ],
+      [
+        "Seguimiento sujeto",
+        "Sí (Visual Tracking)",
+        "No (solo QuickShots)",
+        "Sí (Follow Me GPS/Visual)"
+      ],
+      [
+        "Transmisión",
+        "PixSync 3.0 (6 km)",
+        "OcuSync O2 (10 km FCC / 6 km CE)",
+        "PixSync 2.0 (4 km)"
+      ],
+      [
+        "Precio aprox. (Base / Combo)",
+        "269 € / 359 €",
+        "299 € / 439 €",
+        "199 € / 249 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Potensic ATOM 4K",
+      "badge": "Modelo Protagonista · Mejor Alternativa a DJI",
+      "bestFor": "Pilotos que buscan seguimiento visual automático, gimbal de 3 ejes y pack Fly More completo por unos 350 €",
+      "category": "Ultraligero <250 g",
+      "flightTime": "32 min nominales (22–24 min reales)",
+      "cameraSpec": "Sony CMOS 1/3\" · 12 MP · 4K/30fps · Gimbal 3 ejes",
+      "rangeSpec": "PixSync 3.0 hasta 6 km",
+      "weightClass": "249 g",
+      "priceRange": "269 € / 279 $ (Combo 3 bat: ~359 €)",
+      "keySpecs": [
+        "Estabilizador mecánico real de 3 ejes que mantiene el horizonte nivelado con viento Nivel 5",
+        "Seguimiento visual inteligente (Visual Tracking) capaz de seguir personas o vehículos",
+        "Hub de carga rápida paralelo: recarga las 3 baterías simultáneamente en unos 90 minutos",
+        "Fotografía en formato RAW (DNG) + JPEG de 12 MP y modos QuickShots (Pull-Away, Rocket, Circle, Spiral, Boomerang)",
+        "Velocidad máxima de hasta 16 m/s en modo Sport (aceleración 0 a 16 m/s en 2,8 s)"
+      ],
+      "pros": [
+        "Incluye seguimiento visual automático que el DJI Mini 4K no tiene",
+        "El kit Fly More con 3 baterías, bolsa y hub paralelo ofrece un valor imbatible",
+        "Carga simultánea de 3 baterías en 90 min (el hub de DJI carga de forma secuencial)"
+      ],
+      "cons": [
+        "Sin sensores anticolisión (exige usar el seguimiento solo en zonas despejadas)",
+        "Bitrate de 50 Mbps y rango dinámico más limitado en contraluces fuertes que el DJI Mini 4K",
+        "La transmisión PixSync 3.0 es más sensible a interferencias urbanas que OcuSync O2"
+      ],
+      "analysis": "El Potensic ATOM 4K (con gimbal de 3 ejes) demuestra que existe vida sólida más allá de DJI en el segmento sub-250 gramos. Su diseño plegable recuerda inevitablemente al chasis Mini, pero aporta dos ventajas prácticas muy claras frente al DJI Mini 4K: por un lado, integra seguimiento visual por software para grabarte caminando, en bicicleta o en kayak; por otro, su Fly More Combo suele costar entre 70 y 90 euros menos que el de DJI e incluye un cargador paralelo capaz de llenar las tres baterías al mismo tiempo en hora y media. En vuelo, responde con agilidad y resiste ráfagas de viento de Nivel 5 (hasta 38 km/h) sin perder la estabilidad del encuadre. Su punto mejorable está en el procesado de cámara: el sensor Sony de 1/3\" a 50 Mbps tiende a saturar ligeramente las luces altas en días muy soleados si no colocas un filtro ND y disparas en RAW.",
+      "queryES": "Potensic ATOM 4K dron 3 ejes",
+      "queryUS": "Potensic ATOM 4K 3-axis gimbal drone"
+    },
+    {
+      "name": "DJI Mini 4K",
+      "badge": "Rival Directo en Calidad de Imagen y Señal",
+      "bestFor": "Quienes priorizan nitidez 4K a 100 Mbps, mejor enlace OcuSync O2 y certificación C0 oficial en UE",
+      "category": "Ultraligero C0",
+      "flightTime": "31 min nominales (24 min reales)",
+      "cameraSpec": "CMOS 1/2.3\" · 4K/30fps a 100 Mbps · Gimbal 3 ejes",
+      "rangeSpec": "OcuSync O2: hasta 10 km FCC / 6 km CE",
+      "weightClass": "246 g (Clase C0)",
+      "priceRange": "299 € / 299 $",
+      "keySpecs": [
+        "Bitrate doble de 100 Mbps en 4K/30fps para mayor detalle en vegetación y agua",
+        "Transmisión digital OcuSync O2 mucho más robusta frente a interferencias Wi-Fi",
+        "Etiqueta oficial de clase C0 válida para la normativa europea EASA",
+        "Excelente calibración automática de color y exposición en JPEG/MP4",
+        "Amplísimo catálogo de filtros ND, hélices y estuches en Amazon"
+      ],
+      "pros": [
+        "Calidad de vídeo y fotografía más equilibrada y limpia en condiciones de alto contraste",
+        "Enlace de radio O2 más estable en ciudad o cerca de antenas"
+      ],
+      "cons": [
+        "Carece de seguimiento visual automático (ActiveTrack / Visual Tracking)",
+        "Su Fly More Combo es más caro y carga las baterías de una en una"
+      ],
+      "analysis": "El DJI Mini 4K es el rival directo del Potensic ATOM 4K y la elección más sensata si no necesitas seguimiento automático. Aunque cuesta unos 30 euros más en su versión básica, ofrece el doble de bitrate de vídeo (100 Mbps frente a 50 Mbps), un enlace OcuSync O2 que rara vez sufre microcortes de pantalla y la etiqueta oficial europea de clase C0. Si tu objetivo principal es la fotografía de paisajes y planos manuales fluidos, DJI sigue un paso por delante.",
+      "queryES": "DJI Mini 4K dron",
+      "queryUS": "DJI Mini 4K drone"
+    },
+    {
+      "name": "Potensic ATOM SE",
+      "badge": "Hermano Menor Económico (Sin Gimbal 3 Ejes)",
+      "bestFor": "Presupuestos muy ajustados por debajo de 230 € para aprendizaje y vuelo recreativo",
+      "category": "Ultraligero Económico",
+      "flightTime": "31 min nominales (22 min reales)",
+      "cameraSpec": "Sony 1/3\" · 4K/30fps · Estabilización electrónica ShakeVanish (EIS)",
+      "rangeSpec": "PixSync 2.0 hasta 4 km",
+      "weightClass": "249 g",
+      "priceRange": "199 € / 229 $",
+      "keySpecs": [
+        "Cámara inclinable verticalmente pero sin estabilizador mecánico de 3 ejes",
+        "Estabilización electrónica ShakeVanish que recorta ligeramente el encuadre",
+        "Transmisión digital PixSync 2.0 hasta 4 km",
+        "Incluye modos de seguimiento básico y vuelo por puntos (Waypoints)",
+        "Baterías de diseño plano muy compactas"
+      ],
+      "pros": [
+        "Precio muy bajo para ser un dron GPS brushless de 249 gramos",
+        "Estable en vuelo estacionario gracias a su GPS y sensores ópticos inferiores"
+      ],
+      "cons": [
+        "Sin gimbal de 3 ejes: el horizonte se inclina cada vez que el dron gira o frena con viento",
+        "Calidad de vídeo claramente inferior al ATOM 4K estándar"
+      ],
+      "analysis": "Conviene diferenciar bien el Potensic ATOM SE del ATOM 4K protagonista de este análisis. El SE prescinde del gimbal mecánico de 3 ejes para abaratar costes, confiando únicamente en estabilización electrónica (EIS). Aunque vuela muy bien por 200 euros, en cuanto el viento inclina el chasis verás el horizonte torcido en tus vídeos. Salvo que tu presupuesto sea estrictamente inferior a 230 euros, merece muchísimo más la pena invertir la diferencia en el Potensic ATOM 4K de 3 ejes.",
+      "queryES": "Potensic ATOM SE dron",
+      "queryUS": "Potensic ATOM SE drone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-atom-4k-y-atom-se",
+      "heading": "Cuidado al comprar en Amazon: Potensic ATOM 4K vs ATOM SE",
+      "level": 2,
+      "paragraphs": [
+        "La confusión más habitual al buscar opiniones del Potensic ATOM en Amazon se produce entre el modelo 'ATOM 4K' (con gimbal mecánico de 3 ejes) y el 'ATOM SE' (con estabilización electrónica). Externamente comparten una estética gris muy similar y ambos pesan 249 gramos, pero la diferencia en vídeo es abismal.",
+        "El gimbal de 3 ejes del ATOM 4K compensa físicamente el cabeceo, el alabeo y la guiñada del dron ante ráfagas de viento, manteniendo el horizonte perfectamente recto. Antes de finalizar la compra, comprueba siempre en el título y en las fotos del producto que el cabezal de la cámara esté suspendido sobre un brazo gimbal articulado de 3 ejes."
+      ],
+      "callout": {
+        "label": "Cómo identificar el ATOM 4K auténtico",
+        "text": "El Potensic ATOM 4K de 3 ejes tiene el bloque de la cámara sobresaliendo en un brazo articulado (como un DJI Mini), mientras que el ATOM SE tiene la cámara embutida dentro del morro del fuselaje."
+      }
+    },
+    {
+      "id": "calidad-camara-y-seguimiento",
+      "heading": "Calidad de cámara Sony 1/3\", RAW y seguimiento visual en campo",
+      "level": 2,
+      "paragraphs": [
+        "El sensor Sony CMOS de 1/3\" del Potensic ATOM 4K captura vídeos en 4K a 30 fps (además de 2.7K/30fps y 1080p/60fps) y fotografías de 12 MP tanto en JPEG como en RAW (DNG). Con buena luz diurna, la nitidez central es más que digna para redes sociales, YouTube y recuerdos de viaje, aunque su bitrate de 50 Mbps comprime más los detalles finos en bosques densos o agua picada que los 100 Mbps de DJI.",
+        "Su gran baza frente al DJI Mini 4K es el Visual Tracking. Al dibujar un recuadro sobre ti mismo, un coche o una embarcación en la app PotensicPro, el dron orienta la cámara y te sigue manteniendo la distancia. Al no contar con sensores de obstáculos, esta función debe utilizarse exclusivamente en playas, praderas o lagos abiertos sin árboles ni cables."
+      ],
+      "bullets": [
+        "Dispara siempre en formato RAW + JPEG si planeas fotografiar atardeceres para recuperar luces en Lightroom.",
+        "El modo Cine suaviza las curvas de los joysticks para lograr paneos sin tirones.",
+        "Incluye modo Waypoints (vuelo programado por puntos en el mapa), ausente en el DJI Mini 4K."
+      ]
+    },
+    {
+      "id": "baterias-y-hub-carga-paralela",
+      "heading": "Autonomía real y el excelente cargador paralelo del Fly More Combo",
+      "level": 2,
+      "paragraphs": [
+        "Potensic anuncia 32 minutos por batería, que en condiciones reales de campo con brisa suave y reserva de aterrizaje al 20% se traducen en unos 22 a 24 minutos efectivos de grabación por vuelo. Con el paquete Fly More Combo (3 baterías), dispones de más de una hora de vuelo neto por salida.",
+        "Donde Potensic supera claramente a DJI en este rango de precio es en su centro de carga: mientras los hubs de la serie DJI Mini cargan las baterías de forma secuencial (una tras otra, tardando casi 3 horas en total), el hub del ATOM 4K carga las tres baterías en paralelo de forma simultánea en aproximadamente 90 minutos."
+      ]
+    },
+    {
+      "id": "normativa-espana-latam-249g",
+      "heading": "Normativa para volar el Potensic ATOM 4K en España y Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "Con sus 249 gramos al despegue, el Potensic ATOM 4K entra en la categoría de aeronaves ultraligeras de menos de 250 g. En España y la Unión Europea, al carecer de etiqueta oficial de clase C0 (es un dron sin marcado de clase comercializado bajo disposiciones transitorias <250 g), puede operarse en subcategoría abierta A1 sin examen de piloto, pero requiere registro gratuito como operador en AESA y consultar ENAIRE Drones.",
+        "En Latinoamérica, el límite de 250 gramos también resulta muy favorable: en países como México (AFAC), Colombia (Aerocivil), Chile (DGAC) o Argentina (ANAC), los drones recreativos por debajo de 250 g evitan licencias comerciales complejas siempre que respetes la altura máxima (120 m / 400 pies), el vuelo visual directo (VLOS) y las zonas restringidas de aeropuertos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: ¿comprar el Potensic ATOM 4K o el DJI Mini 4K?",
+    "paragraphs": [
+      "Elige el Potensic ATOM 4K Fly More Combo si quieres el paquete más completo posible por unos 350 euros (3 baterías, carga paralela en 90 min y bolsa), si necesitas seguimiento visual automático para grabarte practicando deporte al aire libre o si valoras tener vuelos programados por Waypoints.",
+      "Elige el DJI Mini 4K si tu prioridad absoluta es la máxima calidad de imagen a 100 Mbps, la fiabilidad de la señal OcuSync O2 en zonas con interferencias y la tranquilidad de contar con el marcado oficial europeo C0 y el enorme ecosistema de repuestos de DJI."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Potensic ATOM 4K tiene sensores anticolisión de obstáculos?",
+      "answer": "No. Al igual que el DJI Mini 4K, el Potensic ATOM 4K solo dispone de sensores ópticos inferiores (ToF/visión) para mantener la altura en vuelo estacionario y asistir en el aterrizaje, pero no detecta obstáculos frontales, traseros ni laterales."
+    },
+    {
+      "question": "¿Qué tarjeta microSD necesita el Potensic ATOM 4K?",
+      "answer": "Requiere una tarjeta microSD UHS-I con clasificación mínima U3 y V30 (como SanDisk Extreme o Samsung PRO Plus de 64 GB o 128 GB). El dron admite tarjetas de hasta 256 GB formateadas en exFAT/FAT32 desde la propia aplicación PotensicPro."
+    },
+    {
+      "question": "¿Es compatible el Potensic ATOM 4K con mandos con pantalla integrada?",
+      "answer": "No, el Potensic ATOM 4K funciona exclusivamente con su mando plegable estándar conectado mediante cable USB-C o Lightning a tu teléfono móvil (Android o iOS) ejecutando la aplicación PotensicPro."
+    },
+    {
+      "question": "¿Dónde comprar hélices y baterías de repuesto para el Potensic ATOM 4K?",
+      "answer": "Tanto las baterías inteligentes de 2230 mAh como los juegos de hélices originales y filtros ND compatibles (como los de Neewer o Skyreat específicos para ATOM 3-Axis) están disponibles directamente en la tienda oficial de Potensic en Amazon."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-flip-analisis-opiniones",
+    "dji-mini-4-pro-opiniones-analisis",
+    "dji-mini-4k-analisis-opiniones",
+    "dji-neo-analisis-opiniones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

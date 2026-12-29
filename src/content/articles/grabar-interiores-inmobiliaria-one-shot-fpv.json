@@ -1,0 +1,238 @@
+{
+  "id": 294,
+  "slug": "grabar-interiores-inmobiliaria-one-shot-fpv",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "drones-fpv-inmersivos",
+  "title": "Cómo Planificar un Plano Secuencia One-Shot en Interiores con Cinewhoop FPV",
+  "metaDescription": "Guía práctica en español sobre grabar interiores one shot dron fpv: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "grabar interiores one shot dron fpv",
+  "secondaryKeywords": [
+    "dji avata 2",
+    "geprc tinygo 4k",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre grabar interiores one shot dron fpv para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Avata 2",
+    "GEPRC TinyGO 4K"
+  ],
+  "droneSpecBadge": {
+    "category": "Cinewhoop e Inmobiliaria FPV",
+    "weight": "100 g a 377 g (Conductos cerrados)",
+    "camera": "4K/30–60fps gran angular (155° FOV)",
+    "flightTime": "5 a 23 minutos según plataforma",
+    "regulationAlert": "Los vuelos en interiores cerrados quedan fuera de la normativa aeronáutica exterior, pero exigen control de turbulencias y seguridad hacia personas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "wordCount": 1443,
+  "readTime": "7 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para grabar un plano secuencia (one-shot) en interiores inmobiliarios con un cinewhoop FPV debes recorrer primero la propiedad a pie para abrir todas las puertas, encender luces cálidas homogéneas y esconder reflejos en espejos. Configura la cámara en 4K a 50 o 60 fps con velocidad de obturación fija (1/100 s) para usar estabilización Gyroflow en postproducción y vuela a velocidad constante (entre 1 y 2 m/s) usando un cinewhoop con conductos protectores.",
+  "comparisonTable": {
+    "caption": "Requisitos técnicos de cinewhoops para planos secuencia inmobiliarios",
+    "headers": [
+      "Parámetro",
+      "Cinewhoop ligero (1.6\"–2\")",
+      "Cinewhoop digital 3\" (Avata 2 / O3)"
+    ],
+    "rows": [
+      [
+        "Peso y tamaño",
+        "90–140 g · Pasa por huecos estrechos",
+        "350–400 g · Más presencia y estabilidad"
+      ],
+      [
+        "Corriente de aire (propwash)",
+        "Muy baja (no mueve cortinas ni papeles)",
+        "Moderada-Alta en pasillos estrechos"
+      ],
+      [
+        "Calidad de vídeo en baja luz",
+        "Media (requiere buena iluminación)",
+        "Alta (sensor 1/1.3\" y D-Log M 10-bit)"
+      ],
+      [
+        "Estabilización recomendada",
+        "Gyroflow con datos de giroscopio",
+        "RockSteady o Gyroflow desactivando EIS"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Avata 2",
+      "badge": "Estándar Digital Inmobiliario",
+      "bestFor": "Productoras y agencias inmobiliarias que buscan calidad 4K HDR con sensores limpios",
+      "category": "Cinewhoop Digital O4",
+      "flightTime": "23 min nominales",
+      "cameraSpec": "4K/60fps HDR · Sensor 1/1.3\" · 155° FOV",
+      "rangeSpec": "O4 hasta 13 km (excelente penetración tras muros)",
+      "weightClass": "377 g",
+      "priceRange": "999 € / 999 $ (Fly More)",
+      "keySpecs": [
+        "Sensor CMOS de 1/1.3\" muy superior en habitaciones con poca luz natural",
+        "Perfil de color D-Log M de 10 bits para equilibrar ventanas brillantes e interiores",
+        "Modo Normal y Sport con freno estacionario automático para vuelos lentos precisos",
+        "Compatible con Gyroflow grabando los datos del giroscopio interno"
+      ],
+      "pros": [
+        "La transmisión O4 atraviesa paredes de pladur y hormigón mucho mejor que enlaces antiguos",
+        "El sensor de 1/1.3\" evita el ruido excesivo en pasillos sin ventanas"
+      ],
+      "cons": [
+        "Con 377 g genera más ruido y turbulencia que un micro-cinewhoop de 2 pulgadas",
+        "El ángulo de cámara debe ajustarse con cuidado para no ver los conductos en giros"
+      ],
+      "analysis": "El DJI Avata 2 es la herramienta comercial más equilibrada para tours inmobiliarios one-shot en villas, oficinas o hoteles amplios. Su gran baza frente a los cinewhoops artesanales pequeños es la combinación de un sensor 1/1.3\" luminoso con perfil D-Log M de 10 bits —vital para no quemar las ventanas mientras ves el interior de una estancia— y la penetración del enlace O4 a través de tabiques. Volado en modo Normal o Manual suave con el mando FPV Remote Controller 3, logra recorridos fluidos que después pueden perfeccionarse con Gyroflow.",
+      "queryES": "DJI Avata 2",
+      "queryUS": "DJI Avata 2"
+    },
+    {
+      "name": "GEPRC TinyGO 4K",
+      "badge": "Micro-Cinewhoop para Pisos Pequeños",
+      "bestFor": "Interiores muy estrechos, restaurantes con mobiliario delicado o prácticas económicas",
+      "category": "Kit Cinewhoop RTF 4K",
+      "flightTime": "5–6 min por batería 2S",
+      "cameraSpec": "Caddx Loris 4K/60fps integrada",
+      "rangeSpec": "VTX analógico hasta 300 m",
+      "weightClass": "104 g",
+      "priceRange": "289 € / 279 $",
+      "keySpecs": [
+        "Conductos suaves de 79 mm con espuma protectora contra arañazos en muebles",
+        "Peso pluma de 104 g que genera mínima turbulencia en pasillos angostos",
+        "Grabación integrada 4K a 60 fps en microSD a bordo",
+        "Incluye gafas FPV, emisora y bolsas de transporte listo para volar"
+      ],
+      "pros": [
+        "Cabe por barandillas, sillas y marcos donde un dron de 3 pulgadas iría muy justo",
+        "Apenas mueve hojas, servilletas o cortinas finas al pasar"
+      ],
+      "cons": [
+        "La cámara 4K integrada sufre en estancias poco iluminadas",
+        "El enlace analógico pierde calidad detrás de dos paredes gruesas de hormigón"
+      ],
+      "analysis": "Cuando grabas pisos urbanos estrechos, comercios con estanterías de cristal o locales con decoración frágil, un cinewhoop ligero como el GEPRC TinyGO 4K ofrece un margen de seguridad superior. Sus escasos 104 gramos y sus aros acolchados evitan dañar marcos de puertas en caso de roce leve, mientras que la cámara Caddx Loris graba en 4K directamente en la microSD del dron sin añadir el peso de una cámara de acción externa.",
+      "queryES": "GEPRC TinyGO 4K",
+      "queryUS": "GEPRC TinyGO 4K"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Preparación previa de la vivienda: el 70% del éxito del one-shot",
+      "level": 2,
+      "paragraphs": [
+        "Un plano secuencia sin cortes falla casi siempre en tierra antes de armar motores. Recorre toda la ruta caminando con el cliente o agente inmobiliario para definir exactamente por qué habitaciones entrarás, dónde harás giros de 180 grados y por qué puerta saldrás al jardín o terraza.",
+        "Fija todas las puertas abiertas con cuñas para que la corriente de aire del dron no las cierre a tu paso, retira papeles sueltos de escritorios y enciende todas las lámparas de la casa. Recuerda también evitar pasar directamente frente a espejos grandes donde el dron y tú mismo (con las gafas puestas) quedaríais reflejados."
+      ],
+      "bullets": [
+        "Asegura puertas y ventanas para evitar corrientes cruzadas imprevistas.",
+        "Apaga ventiladores de techo y recoge cables sueltos en el suelo.",
+        "Colócate en un punto ciego (una esquina o baño cerrado) donde llegue buena señal."
+      ]
+    },
+    {
+      "heading": "Ajustes de cámara y por qué estabilizar en Gyroflow",
+      "level": 2,
+      "paragraphs": [
+        "En interiores la luz suele ser más baja que en exterior y cambia bruscamente al acercarte a un ventanal. Fija el balance de blancos en manual (entre 4000 K y 5000 K según las bombillas) y bloquea la exposición o usa un límite de ISO bajo para evitar cambios bruscos de brillo durante el recorrido.",
+        "Para obtener una fluidez digna de un estabilizador de mano, graba con la estabilización electrónica integrada desactivada y obturación rápida (1/100 s o 1/120 s en 50/60 fps) para evitar desenfoque de movimiento que confunda al software, y aplica Gyroflow en edición usando los datos del giroscopio."
+      ],
+      "callout": {
+        "type": "tip",
+        "label": "Ángulo de cámara (Uptilt) en interiores",
+        "text": "Mientras que en freestyle exterior se usan ángulos de 20° a 35°, para inmobiliaria en interiores ajusta la cámara entre 0° y 10° como máximo. Así mantendrás las paredes verticales rectas y volarás despacio mirando al frente."
+      }
+    },
+    {
+      "heading": "Modo Acro suave vs Modo Ángulo / Normal en pasillos estrechos",
+      "level": 2,
+      "paragraphs": [
+        "Existe el mito de que todo plano FPV debe grabarse en modo Acro puro. En pasillos estrechos y escaleras de caracol, muchos pilotos profesionales prefieren volar en modo Ángulo (autonivelado) o Modo Normal (en el DJI Avata 2) con una curva de gas suavizada.",
+        "El autonivelado evita que el dron gane inclinación lateral accidentalmente al pasar por una puerta y te permite concentrarte en mantener una altura constante a la altura de los ojos (~1,40 m) y giros de timón (Yaw) progresivos."
+      ],
+      "table": {
+        "caption": "Checklist técnico antes de lanzar un one-shot inmobiliario",
+        "headers": [
+          "Fase",
+          "Comprobación",
+          "Objetivo"
+        ],
+        "rows": [
+          [
+            "Ruta",
+            "Vuelo de prueba lento sin grabar (Walkthrough)",
+            "Detectar puntos muertos de señal tras tabiques"
+          ],
+          [
+            "Exposición",
+            "WB manual + Obturación 1/100 s (para Gyroflow)",
+            "Evitar parpadeos LED (flicker) y saltos de color"
+          ],
+          [
+            "Curvas",
+            "Rates bajos (250-350 deg/s) + Expo alto",
+            "Giros suaves sin tirones en habitaciones"
+          ],
+          [
+            "Seguridad",
+            "Sin personas en la ruta y aviso verbal al iniciar",
+            "Evitar sorpresas tras esquinas ciegas"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Gestión de la señal de vídeo a través de tabiques y plantas",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a grabar una casa de dos plantas saliendo desde el salón hasta el jardín, sitúa tu silla en un punto central del edificio (por ejemplo, en el recibidor junto a la escalera) en lugar de quedarte en el extremo opuesto.",
+        "Haz siempre una pasada lenta de reconocimiento observando la tasa de bits (Mbps) o calidad de enlace en tus gafas. Si en un sótano con hormigón armado la señal cae, puedes cambiar tu ubicación física o planificar una transición oculta tras pasar cerca de una pared negra o puerta."
+      ]
+    },
+    {
+      "heading": "Postproducción: velocidad, sonido y corrección de color",
+      "level": 2,
+      "paragraphs": [
+        "El secreto de los mejores vídeos inmobiliarios FPV está en el ritmo: graba todo el recorrido a velocidad lenta y constante para garantizar seguridad, y en edición acelera suavemente (speed ramp) los tramos largos de pasillo o escaleras, frenando al 100% al entrar en la cocina o terraza.",
+        "Por último, sustituye el audio original de las hélices por un diseño sonoro sutil (música ambiental limpia, sonido de pájaros al salir al jardín o pasos suaves) que sumerja al comprador en la vivienda."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué cinewhoop elegir para trabajos inmobiliarios",
+    "paragraphs": [
+      "Si vas a cobrar por grabaciones inmobiliarias y necesitas archivos 4K HDR con buena respuesta en habitaciones oscuras y penetración de señal fiable, el DJI Avata 2 es la referencia comercial actual.",
+      "Si necesitas practicar recorridos en pisos muy pequeños sin riesgo de dañar mobiliario o quieres empezar con un presupuesto reducido, un micro-cinewhoop como el GEPRC TinyGO 4K te permitirá entrenar cientos de pasadas con total seguridad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito permiso de AESA o ENAIRE para volar un dron FPV dentro de una casa o nave?",
+      "answer": "No. La normativa aeronáutica (AESA/EASA) regula exclusivamente el espacio aéreo exterior. Los vuelos realizados íntegramente en el interior de edificios cerrados sin salida al exterior están fuera de su ámbito, aunque si sales por una ventana o puerta al jardín en un mismo one-shot sí aplica la normativa desde ese instante."
+    },
+    {
+      "question": "¿Es mejor usar RockSteady integrado en el DJI Avata 2 o estabilizar con Gyroflow?",
+      "answer": "Para vuelos comerciales inmobiliarios se recomienda desactivar RockSteady en el dron y estabilizar en casa con Gyroflow. Gyroflow permite ajustar exactamente la suavidad de las curvas, corregir la distorsión de ojo de pez y eliminar micro-vibraciones con mayor control."
+    },
+    {
+      "question": "¿Cómo evito el parpadeo (flicker) de las luces LED interiores al grabar?",
+      "answer": "En Europa (red eléctrica a 50 Hz) graba a 25 o 50 fps con velocidad de obturación múltiplo de 50 (1/50 s o 1/100 s). En países de 60 Hz (EE. UU., México, Colombia) usa 30 o 60 fps con obturación de 1/60 s o 1/120 s."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-avata-2-analisis-opiniones",
+    "mejores-drones-fpv-listos-para-volar",
+    "mejores-drones-betafpv",
+    "mejores-gafas-mandos-fpv-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

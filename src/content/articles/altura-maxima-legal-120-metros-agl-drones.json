@@ -1,0 +1,225 @@
+{
+  "id": 150,
+  "slug": "altura-maxima-legal-120-metros-agl-drones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "drones-profesionales-fotografia",
+  "title": "Regla de los 120 Metros AGL y Vuelo VLOS: Por Qué No Debes Perder de Vista tu Dron",
+  "metaDescription": "Guía práctica en español sobre altura maxima legal volar dron 120 metros: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "altura maxima legal volar dron 120 metros",
+  "secondaryKeywords": [
+    "dji air 3s",
+    "vifly strobe",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre altura maxima legal volar dron 120 metros para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Air 3S",
+    "VIFLY Strobe"
+  ],
+  "droneSpecBadge": {
+    "category": "Normativa Aérea EASA / Latam",
+    "weight": "Techo legal categoría abierta: 120 m AGL",
+    "camera": "Distancia visual directa sin ayudas ópticas (VLOS)",
+    "flightTime": "Excepción montaña: 120 m desde el punto más cercano del terreno",
+    "regulationAlert": "Superar los 120 m AGL invade el espacio aéreo de aviación tripulada y conlleva sanciones graves."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "wordCount": 1514,
+  "readTime": "8 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La altura máxima legal estándar para volar un dron en categoría abierta en España (AESA/EASA) y la mayoría de países de Latinoamérica (AFAC, Aerocivil, ANAC, DGAC) es de 120 metros sobre el nivel del terreno (AGL, Above Ground Level). Además, es obligatorio mantener siempre el vuelo dentro del alcance visual directo (VLOS) sin prismáticos ni pantallas FPV en solitario, para poder evitar colisiones con aeronaves tripuladas.",
+  "comparisonTable": {
+    "caption": "Referencia rápida de altura máxima AGL y reglas VLOS por región",
+    "headers": [
+      "Jurisdicción",
+      "Altura Máxima Estándar",
+      "Referencia de Medición",
+      "Requisito Visual"
+    ],
+    "rows": [
+      [
+        "España y UE (AESA / EASA)",
+        "120 metros (400 pies)",
+        "Desde el punto más cercano de la superficie terrestre",
+        "VLOS estricto (FPV solo con observador)"
+      ],
+      [
+        "México (AFAC)",
+        "122 metros (400 pies)",
+        "AGL sobre el terreno o estructura",
+        "VLOS obligatorio en micro/ligeros"
+      ],
+      [
+        "Colombia (Aerocivil)",
+        "120 metros (400 pies)",
+        "AGL sobre el terreno",
+        "VLOS hasta 500–750 m horizontales"
+      ],
+      [
+        "Argentina / Chile (ANAC / DGAC)",
+        "120 metros (400 pies)",
+        "AGL sobre el terreno",
+        "VLOS directo sin binoculares"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Air 3S",
+      "badge": "Referencia en Visibilidad y C1",
+      "bestFor": "Pilotos avanzados que vuelan dentro de la legalidad en montaña y costa",
+      "category": "Dron Prosumer Clase C1",
+      "flightTime": "45 min nominales (35–38 min reales)",
+      "cameraSpec": "Doble cámara 1\" 50 MP + Tele 70mm 48 MP",
+      "rangeSpec": "OcuSync O4 + LiDAR frontal para retorno seguro",
+      "weightClass": "724 g (Etiqueta C1 europea)",
+      "priceRange": "1.099 € – 1.599 €",
+      "keySpecs": [
+        "Marcado oficial de clase C1 con límite de altura configurable a 120 m",
+        "Chasis más grande y visible a 300–400 metros que un dron Mini",
+        "Luces auxiliares inferiores y balizas de estado de alta intensidad",
+        "Transmisión O4 y LiDAR delantero para RTH seguro en baja luz"
+      ],
+      "pros": [
+        "Su envergadura facilita mantener el contacto visual VLOS real",
+        "Teleobjetivo 70mm permite acercar planos sin alejarse ilegalmente",
+        "Cumple de fábrica con Remote ID directo exigido en C1"
+      ],
+      "cons": [
+        "Supera los 250 g: requiere formación A1/A3 en Europa",
+        "Precio elevado para uso puramente ocasional"
+      ],
+      "analysis": "El DJI Air 3S demuestra por qué la tecnología moderna ayuda a respetar la normativa en lugar de incitar a romperla. Gracias a su teleobjetivo medio de 70 mm, puedes capturar planos comprimidos de acantilados, faros o fauna sin necesidad de superar los 120 metros de altura ni alejar el dron más allá de tu alcance visual VLOS. Además, su tamaño de 724 gramos y sus brazos desplegados hacen que siga siendo distinguible a simple vista a distancias donde un DJI Mini desaparecería por completo contra el cielo.",
+      "queryES": "DJI Air 3S",
+      "queryUS": "DJI Air 3S"
+    },
+    {
+      "name": "VIFLY Strobe",
+      "badge": "Accesorio de Seguridad VLOS",
+      "bestFor": "Mejorar la visibilidad visual de tu dron al atardecer o cielo cubierto",
+      "category": "Luz Estroboscópica Anticolisión",
+      "flightTime": "Hasta 4 horas por carga USB-C",
+      "cameraSpec": "5 LEDs CREE de 1200 lúmenes visibles a 5 km",
+      "rangeSpec": "3 colores (blanco, rojo, verde) en modo flash o fijo",
+      "weightClass": "6 gramos (mínimo impacto en vuelo)",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "Peso pluma de solo 6 g con fijación mediante velcro 3M",
+        "Visible desde kilómetros de distancia en días nublados o crepúsculo",
+        "Cumple requisitos de visibilidad FAA y estroboscópica nocturna",
+        "Permite identificar la orientación delantera/trasera usando LED verde/rojo"
+      ],
+      "pros": [
+        "Aumenta drásticamente la distancia a la que ves tu dron a simple vista",
+        "Ayuda a pilotos de helicópteros y avionetas a detectar tu aeronave",
+        "Batería interna independiente: no consume autonomía del dron"
+      ],
+      "cons": [
+        "En drones sub-250g puede hacer subir el peso de 249 g a 255 g",
+        "En vuelos nocturnos puede reflejarse en la lente si se coloca delante"
+      ],
+      "analysis": "El VIFLY Strobe es un accesorio diminuto de 6 gramos que resuelve uno de los mayores problemas de los drones grises actuales: perderlos de vista en cuanto se alejan 150 metros frente a nubes blancas o montañas oscuras. Al emitir destellos de alta intensidad, puedes localizar tu dron instantáneamente al levantar la vista del mando y distinguir si viene hacia ti o se aleja. Es una herramienta clave para vuelos crepusculares seguros y cumplimiento de balizamiento nocturno.",
+      "queryES": "VIFLY Strobe luz estroboscopica dron",
+      "queryUS": "VIFLY Strobe anti collision light drone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-agl-vs-msnm",
+      "heading": "Qué es 120 metros AGL y por qué la app mide desde el punto de despegue",
+      "level": 2,
+      "paragraphs": [
+        "Un error técnico muy común entre pilotos novatos es confundir la altura AGL (Above Ground Level, sobre el nivel del suelo que hay justo debajo del dron) con la altura relativa al punto de despegue (Home Point) que muestra la pantalla del mando.",
+        "El barómetro interno del dron fija 0 metros en el lugar donde despegas. Si estás en lo alto de un acantilado y vuelas hacia el mar manteniendo +50 metros en tu pantalla, en realidad el dron está a 50 metros más la altura del acantilado sobre el agua, pudiendo superar los 120 metros AGL legales sin que salte ninguna alarma."
+      ],
+      "callout": {
+        "type": "warning",
+        "label": "Regla de la Ladera en Montaña",
+        "text": "En Europa (normativa EASA), al volar sobre terrenos inclinados debes mantener el dron a menos de 120 metros del punto más cercano de la superficie terrestre. Si subes una montaña volando pegado a la ladera, puedes seguir ascendiendo mientras no te separes más de 120 m de la pendiente."
+      }
+    },
+    {
+      "id": "excepcion-obstaculos-artificiales",
+      "heading": "Excepción de obstáculos altos y cómo calcular el margen legal",
+      "level": 2,
+      "paragraphs": [
+        "La normativa europea contempla una excepción muy específica para inspecciones o vuelos junto a estructuras altas (como un edificio de 150 metros o una torre eólica): siempre que cuentes con el permiso explícito del propietario de la estructura, puedes volar hasta 15 metros por encima de su punto más alto dentro de un radio horizontal de 50 metros.",
+        "Fuera de esa excepción puntual o de autorizaciones operacionales en categoría específica, el techo de 120 metros AGL es infranqueable. El espacio aéreo comprendido entre los 150 metros (500 pies) y los 300 metros es utilizado habitualmente por helicópteros sanitarios, medios contra incendios y avionetas de vuelo visual (VFR)."
+      ]
+    },
+    {
+      "id": "que-es-vuelo-vlos",
+      "heading": "Qué implica exactamente el vuelo VLOS (Visual Line of Sight)",
+      "level": 2,
+      "paragraphs": [
+        "Mantener el dron en VLOS no significa saber por dónde anda mirando el mapa GPS de la pantalla; significa ser capaz de ver físicamente la aeronave con tus propios ojos (sin usar prismáticos ni teleobjetivos) y distinguir claramente su orientación para esquivar obstáculos o aeronaves tripuladas.",
+        "En la práctica, un dron pequeño como un DJI Mini 4 Pro deja de verse con claridad entre los 250 y 350 metros de distancia horizontal según el contraste del cielo. Si miras la pantalla y al levantar la cabeza ya no encuentras el dron en el cielo, estás incumpliendo el vuelo VLOS."
+      ],
+      "bullets": [
+        "Prohibido volar en modo BVLOS (más allá del alcance visual) sin autorización específica de la autoridad aérea.",
+        "Si vuelas con gafas FPV, la ley exige obligatoriamente un observador visual a tu lado manteniendo VLOS.",
+        "Las nubes bajas o la niebla rompen inmediatamente la condición VLOS: está prohibido atravesar nubes con un dron."
+      ]
+    },
+    {
+      "id": "por-que-no-volar-a-kilometros",
+      "heading": "Por qué los anuncios de 10 o 20 km de alcance no autorizan vuelos lejanos",
+      "level": 2,
+      "paragraphs": [
+        "Las especificaciones comerciales de transmisiones como OcuSync O4 (hasta 20 km en FCC o 10 km en CE) miden la robustez máxima del enlace de radio frente a interferencias en condiciones de laboratorio, no el alcance legal permitido.",
+        "Alejar un dron a 2 o 3 kilómetros multiplica el riesgo de perder la señal detrás de una colina, quedarse sin batería por viento en contra durante el retorno a casa (RTH) y provocar un impacto incontrolado sobre personas o bienes ajenos."
+      ]
+    },
+    {
+      "id": "configuracion-seguridad-en-app",
+      "heading": "Cómo configurar los límites de altura y distancia en tu mando",
+      "level": 2,
+      "paragraphs": [
+        "Antes de despegar por primera vez, entra en el menú Seguridad de DJI Fly (o la app de tu fabricante) y fija la altura máxima en 120 metros y la distancia máxima en un rango realista para tu agudeza visual, por ejemplo 400 o 500 metros.",
+        "Configura también la altura de Retorno a Casa (RTH) por encima del árbol o edificio más alto de tu entorno (habitualmente entre 45 y 70 metros) pero siempre por debajo del techo legal de 120 metros."
+      ],
+      "callout": {
+        "type": "tip",
+        "label": "Truco para No Perder el Dron de Vista",
+        "text": "Si pierdes la referencia visual de tu dron en el cielo, no intentes mover los sticks al azar. Pulsa pausa o suelta los mandos para que haga estacionario, mira la brújula inferior de la pantalla para orientar el morro hacia el icono 'H' y acércalo lentamente."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipamiento clave para volar dentro de la ley y con visibilidad",
+    "paragraphs": [
+      "Si vuelas con frecuencia en zonas de cielos grises o al amanecer, añadir una baliza ligera como el VIFLY Strobe multiplica tu margen de seguridad VLOS. Recuerda únicamente que en drones de 249 gramos cualquier accesorio adherido supera el límite estricto de los 250 g.",
+      "Para fotografía profesional donde necesitas acercar motivos lejanos sin abandonar el radio visual seguro, un dron con teleobjetivo óptico real como el DJI Air 3S te permite lograr encuadres imposibles sin violar la normativa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo volar a 120 metros de altura en cualquier parte de España o Latinoamérica?",
+      "answer": "No. Los 120 metros AGL son el techo general en espacio aéreo no restringido. Si te encuentras cerca de un aeropuerto (zona CTR), helipuerto, parque nacional, área militar o zona urbana con edificios restringidos, el límite puede bajar a 50 metros, 30 metros o requerir permiso expreso o prohibir el vuelo por completo."
+    },
+    {
+      "question": "¿Qué pasa si despego desde un valle y subo hacia una montaña de 200 metros?",
+      "answer": "Mientras el dron no se separe más de 120 metros en vertical/perpendicular respecto al suelo de la ladera que sobrevuela, en la normativa EASA sigue dentro del límite AGL, aunque la pantalla del mando marque más de 120 m respecto al punto de despegue."
+    },
+    {
+      "question": "¿Qué multa tiene volar un dron a más de 120 metros o fuera de vista (BVLOS)?",
+      "answer": "En España las infracciones leves de la Ley de Seguridad Aérea parten desde los 60 € hasta 45.000 € para uso recreativo, y pueden superar los 90.000 € si se pone en peligro una aeronave tripulada o se invade espacio aéreo controlado sin autorización."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-air-3s-analisis-opiniones",
+    "mejores-drones-camara-4k-estabilizador",
+    "mejores-drones-profesionales-fotografia-aerea",
+    "mejores-drones-autel-robotics",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

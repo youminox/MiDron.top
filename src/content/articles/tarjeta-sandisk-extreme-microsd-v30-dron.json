@@ -1,0 +1,251 @@
+{
+  "id": 201,
+  "slug": "tarjeta-sandisk-extreme-microsd-v30-dron",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "filtros-optica-tarjetas-sd",
+  "title": "SanDisk Extreme microSDXC 128GB/256GB V30 A2 U3: Análisis en Drones 4K",
+  "metaDescription": "Análisis técnico de SanDisk Extreme microSDXC 256GB: cámara, autonomía real, peso y comparativa frente a SanDisk Extreme PRO 256GB en Amazon España y USA/Latam.",
+  "primaryKeyword": "sandisk extreme microsd v30 dron",
+  "secondaryKeywords": [
+    "sandisk extreme microsdxc 256gb",
+    "sandisk extreme pro 256gb",
+    "samsung pro plus 256gb",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en sandisk extreme microsd v30 dron con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "SanDisk Extreme microSDXC 256GB",
+    "SanDisk Extreme PRO 256GB",
+    "Samsung PRO Plus 256GB"
+  ],
+  "droneSpecBadge": {
+    "category": "Almacenamiento microSDXC UHS-I",
+    "weight": "0,26 g (Formato microSD)",
+    "camera": "Soporta 4K/60fps y 4K/120fps hasta 150 Mbps",
+    "flightTime": "Escritura sostenida > 90 MB/s (mín. V30 = 30 MB/s)",
+    "regulationAlert": "Evita tarjetas lentas (Class 10 o U1): provocan cortes de grabación y mensajes de 'Tarjeta lenta' en pleno vuelo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-26",
+  "publishedAt": "2027-02-26",
+  "updatedAt": "2027-02-26",
+  "wordCount": 1220,
+  "readTime": "6 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La SanDisk Extreme microSDXC V30 A2 U3 de 128 GB o 256 GB es la tarjeta de memoria de referencia para drones 4K como DJI Mini 4 Pro, Air 3S, Avata 2 y Potensic ATOM. Ofrece escritura real de hasta 90–130 MB/s (muy por encima de los 19 MB/s que exige un dron a 150 Mbps), resiste temperaturas extremas y cuesta alrededor de 24 euros en 256 GB.",
+  "comparisonTable": {
+    "caption": "Comparativa de tarjetas microSD V30 recomendadas para drones 4K en Amazon",
+    "headers": [
+      "Modelo (256 GB)",
+      "Lectura / Escritura máx.",
+      "Clase de vídeo",
+      "Bitrate dron máx. soportado",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "SanDisk Extreme microSDXC 256GB",
+        "190 MB/s / 130 MB/s",
+        "V30 · U3 · A2",
+        "4K/120fps y 5.1K (~200 Mbps)",
+        "24 € / 25 $"
+      ],
+      [
+        "SanDisk Extreme PRO 256GB",
+        "200 MB/s / 140 MB/s",
+        "V30 · U3 · A2",
+        "4K/120fps y ProRes ligero",
+        "29 € / 31 $"
+      ],
+      [
+        "Samsung PRO Plus 256GB",
+        "180 MB/s / 130 MB/s",
+        "V30 · U3 · A2",
+        "4K/120fps y 5.1K (~200 Mbps)",
+        "23 € / 24 $"
+      ],
+      [
+        "Tarjeta genérica U1 / V10",
+        "80 MB/s / 12 MB/s",
+        "V10 · U1",
+        "Falla en 4K (solo 1080p)",
+        "10 € / 10 $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SanDisk Extreme microSDXC 256GB",
+      "badge": "Estándar Oficial DJI",
+      "bestFor": "Casi cualquier dron 4K/60fps o 4K/120fps buscando máxima fiabilidad y precio ajustado",
+      "category": "microSDXC UHS-I V30",
+      "flightTime": "Almacena ~3,5 horas de vídeo 4K a 150 Mbps",
+      "cameraSpec": "Lectura 190 MB/s · Escritura 130 MB/s · V30 U3 A2",
+      "rangeSpec": "Operativa entre -25 °C y 85 °C · Resistente a agua y rayos X",
+      "weightClass": "0,26 g",
+      "priceRange": "24 € / 25 $",
+      "keySpecs": [
+        "Certificación V30 (mínimo garantizado de 30 MB/s sostenidos) y U3",
+        "Velocidad secuencial de escritura de hasta 130 MB/s en lector compatible",
+        "Clase A2 para carga rápida de aplicaciones y previsualización en mando",
+        "Incluida en la lista oficial de compatibilidad de DJI, Autel y GoPro"
+      ],
+      "pros": [
+        "Cero pérdidas de fotogramas grabando 4K/60fps D-Log M o 4K/120fps",
+        "Excelente equilibrio entre capacidad (256 GB) y coste por giga",
+        "Suele incluir adaptador SD y licencia de software RescuePRO Deluxe"
+      ],
+      "cons": [
+        "Existen falsificaciones en vendedores externos no verificados (comprar vendido por Amazon)",
+        "Para alcanzar 190 MB/s en PC necesitas un lector USB 3.2 específico"
+      ],
+      "analysis": "La SanDisk Extreme microSDXC de 256 GB (roja y dorada) es la tarjeta que aparece en prácticamente todas las listas oficiales de compatibilidad de DJI y GoPro. Un dron como el DJI Mini 4 Pro o el Air 3S graba a un bitrate máximo de 150 Mbps, lo que equivale a 18,75 MB/s reales. La SanDisk Extreme garantiza un mínimo de 30 MB/s constantes (V30) y alcanza picos de hasta 130 MB/s, dejando un margen térmico y de velocidad enorme para ráfagas de fotos RAW de 48 MP sin que el búfer del dron se sature nunca.",
+      "queryES": "SanDisk Extreme microSDXC 256GB V30",
+      "queryUS": "SanDisk Extreme 256GB microSDXC"
+    },
+    {
+      "name": "SanDisk Extreme PRO 256GB",
+      "badge": "Alternativa Descarga Rápida",
+      "bestFor": "Profesionales que descargan gigas diarios al ordenador o usan cámaras 5.3K/Action",
+      "category": "microSDXC UHS-I Avanzada",
+      "flightTime": "Almacena ~3,5 horas de vídeo 4K a 150 Mbps",
+      "cameraSpec": "Lectura 200 MB/s · Escritura 140 MB/s · V30 U3 A2",
+      "rangeSpec": "Garantía limitada de por vida según región",
+      "weightClass": "0,26 g",
+      "priceRange": "29 € / 31 $",
+      "keySpecs": [
+        "Velocidad de lectura de hasta 200 MB/s con tecnología QuickFlow",
+        "Escritura de hasta 140 MB/s para ráfagas RAW continuas",
+        "Misma resistencia térmica y al agua que la serie Extreme"
+      ],
+      "pros": [
+        "Ahorra tiempo al volcar 100 GB de clips al ordenador con lector QuickFlow",
+        "Diferencia de precio pequeña (4–6 €) frente a la Extreme normal"
+      ],
+      "cons": [
+        "En vuelo el dron no aprovecha la velocidad extra sobre la Extreme estándar",
+        "Sigue siendo UHS-I (no UHS-II)"
+      ],
+      "analysis": "La SanDisk Extreme PRO (negra y roja) añade unos 10 MB/s extra tanto en lectura como en escritura respecto a la Extreme normal. Dentro del dron, la diferencia al grabar 4K/60fps es inapreciable porque el controlador del dron trabaja sobre bus UHS-I estándar; donde sí se nota es al vaciar la tarjeta en el ordenador si usas un lector compatible.",
+      "queryES": "SanDisk Extreme PRO microSDXC 256GB",
+      "queryUS": "SanDisk Extreme PRO 256GB microSDXC"
+    },
+    {
+      "name": "Samsung PRO Plus 256GB",
+      "badge": "Alternativa Directa Igual de Fiable",
+      "bestFor": "Pilotos que buscan la máxima estabilidad en escritura sostenida al mejor precio",
+      "category": "microSDXC UHS-I V30",
+      "flightTime": "Almacena ~3,5 horas de vídeo 4K a 150 Mbps",
+      "cameraSpec": "Lectura 180 MB/s · Escritura 130 MB/s · V30 U3 A2",
+      "rangeSpec": "6 niveles de protección (agua, temperatura, imanes, caídas)",
+      "weightClass": "0,26 g",
+      "priceRange": "23 € / 24 $",
+      "keySpecs": [
+        "Chips NAND fabricados íntegramente por Samsung",
+        "Excelente consistencia de escritura sostenida sin caídas bruscas",
+        "A menudo disponible en pack con lector USB oficial de Samsung"
+      ],
+      "pros": [
+        "Muy fiable en pruebas de escritura continua prolongada",
+        "Color azul/blanco muy fácil de localizar si se cae en el campo"
+      ],
+      "cons": [
+        "Lectura máxima ligeramente inferior (180 vs 190/200 MB/s)",
+        "Algunos lotes antiguos eran A1 en lugar de A2 (revisar ficha)"
+      ],
+      "analysis": "La Samsung PRO Plus es la rival directa de la SanDisk Extreme en la misma franja de precio. Ofrece 130 MB/s de escritura sostenida y una fiabilidad sobresaliente en grabaciones largas de 25 minutos seguidos sin interrupciones, siendo la alternativa perfecta si la SanDisk está agotada o más cara.",
+      "queryES": "Samsung PRO Plus 256GB microSD",
+      "queryUS": "Samsung PRO Plus 256GB microSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significan-v30-u3-a2",
+      "heading": "Qué significan realmente V30, U3 y A2 en la etiqueta de la tarjeta",
+      "level": 2,
+      "paragraphs": [
+        "Al comprar una tarjeta microSD para dron, el dato que aparece en letra gigante ('hasta 190 MB/s') corresponde a la velocidad máxima de lectura, no a la velocidad mínima garantizada de grabación. Lo que realmente importa para que tu dron no aborte un vídeo en 4K es la velocidad de escritura sostenida.",
+        "El logotipo V30 (Video Speed Class 30) y el U3 (UHS Speed Class 3) certifican que la tarjeta nunca caerá por debajo de 30 MB/s constantes durante la grabación. Por su parte, la etiqueta A2 indica un alto rendimiento en operaciones aleatorias de entrada/salida, agilizando la carga de miniaturas y la respuesta cuando usas la tarjeta en un mando DJI RC 2."
+      ],
+      "bullets": [
+        "V10 / U1 (10 MB/s): insuficiente para 4K/30fps o 4K/60fps modernos.",
+        "V30 / U3 (30 MB/s): el estándar obligatorio para drones 4K y 5.1K de consumo.",
+        "A2: acelera el cacheado de mapas offline y vistas previas en el mando."
+      ]
+    },
+    {
+      "id": "capacidad-ideal-128gb-vs-256gb",
+      "heading": "128 GB vs 256 GB vs 512 GB: cuánta capacidad necesitas de verdad",
+      "level": 2,
+      "paragraphs": [
+        "Un dron moderno grabando en 4K a 60 fps consume aproximadamente 1 GB por cada minuto de vídeo (alrededor de 130–150 Mbps). Con tres baterías de un Fly More Combo grabarás unos 60 minutos totales en una jornada intensa, ocupando entre 55 y 65 GB.",
+        "Por eso, 128 GB es el mínimo cómodo para salir un fin de semana, pero 256 GB es el punto dulce actual: cuesta solo unos 6–8 euros más que la de 128 GB y te permite almacenar varias salidas más fotos RAW de 48 MP sin ir justo de espacio. Evita meter tarjetas gigantes de 1 TB si no descargas a diario: perder una tarjeta con 40 viajes acumulados es mucho más arriesgado que alternar dos tarjetas de 256 GB."
+      ],
+      "callout": {
+        "label": "Regla de oro para viajes",
+        "text": "Lleva siempre dos tarjetas de 128 GB o 256 GB en lugar de una sola de 512 GB. Si una tarjeta falla o el dron sufre un percance, no perderás el material de todo el viaje."
+      }
+    },
+    {
+      "id": "como-evitar-tarjetas-falsas-amazon",
+      "heading": "Cómo detectar falsificaciones y formatear correctamente en el dron",
+      "level": 2,
+      "paragraphs": [
+        "Las tarjetas SanDisk Extreme son uno de los productos más falsificados en internet. Al comprar en Amazon, verifica siempre que el vendedor y el envío figuren como 'Amazon' o la tienda oficial de Western Digital/SanDisk, evitando vendedores desconocidos con precios sospechosamente bajos.",
+        "Además, acostúmbrate a formatear la tarjeta directamente desde los ajustes de la aplicación de vuelo (DJI Fly o Potensic) cada vez que empieces un proyecto nuevo, en lugar de borrar clips sueltos desde el ordenador. Así mantienes el sistema de archivos exFAT limpio y libre de fragmentación."
+      ]
+    },
+    {
+      "id": "memoria-interna-vs-microsd",
+      "heading": "Por qué no basta la memoria interna de 2 GB o 42 GB del dron",
+      "level": 2,
+      "paragraphs": [
+        "Modelos como el DJI Mini 4 Pro apenas incluyen 2 GB de almacenamiento interno, suficiente para menos de dos minutos de vídeo 4K de emergencia si olvidaste la tarjeta en casa. Incluso en drones con 42 GB internos como el DJI Air 3S, una sola sesión de tres baterías en 4K/60fps o fotos RAW en ráfaga llena esa capacidad rápido.",
+        "Tener una SanDisk Extreme de 256 GB instalada de forma permanente te permite grabar sin ansiedad y pasar la tarjeta directamente a un lector rápido del portátil."
+      ]
+    },
+    {
+      "id": "microsd-para-el-mando-dji-rc-2",
+      "heading": "¿También necesita tarjeta el mando DJI RC 2 o las gafas Goggles 3?",
+      "level": 2,
+      "paragraphs": [
+        "Sí es muy recomendable. Tanto el mando DJI RC 2 (que graba la pantalla y almacena mapas offline) como las gafas FPV DJI Goggles 3 o BetaFPV VR03 (que graban el DVR con telemetría en tiempo real) tienen ranura microSD.",
+        "Para el mando o las gafas no necesitas tanta capacidad: una SanDisk Extreme de 64 GB o 128 GB es más que suficiente para guardar grabaciones de pantalla de emergencia que ayudan a localizar el dron si alguna vez cae en vegetación espesa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué tarjeta añadir hoy mismo a tu carrito",
+    "paragraphs": [
+      "La SanDisk Extreme microSDXC 256 GB V30 A2 U3 es la apuesta más segura y económica para el 95 % de pilotos con drones 4K.",
+      "Si sueles grabar mucho y quieres ahorrar tiempo descargando archivos en casa, la SanDisk Extreme PRO 256 GB cuesta apenas 5 euros más y ofrece 200 MB/s de lectura."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve la SanDisk Ultra (gris y roja) para un dron 4K?",
+      "answer": "No se recomienda. La gama SanDisk Ultra suele ser clase A1/U1/V10 con escritura mucho más lenta. Al grabar en 4K el dron mostrará el error 'Tarjeta SD lenta' y detendrá la grabación o perderá fotogramas."
+    },
+    {
+      "question": "¿Cuál es la capacidad máxima que aceptan los drones DJI Mini 4 Pro y Air 3S?",
+      "answer": "Aceptan oficialmente tarjetas microSDXC de hasta 512 GB (y en la práctica funcionan tarjetas de 1 TB exFAT), aunque la capacidad más equilibrada y segura por coste es 256 GB."
+    },
+    {
+      "question": "¿Es mejor formatear en FAT32 o exFAT?",
+      "answer": "Para tarjetas de 64 GB o más el estándar obligatorio es exFAT, que permite guardar archivos de vídeo 4K continuos de más de 4 GB sin errores. Formatea siempre desde el menú de cámara del propio dron."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-nd-polarizados-drones",
+    "mejores-tarjetas-microsd-drones-4k",
+    "filtros-freewell-drones-dji",
+    "filtros-kf-concept-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

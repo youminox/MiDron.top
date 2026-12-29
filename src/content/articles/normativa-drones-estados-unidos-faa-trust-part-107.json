@@ -1,0 +1,229 @@
+{
+  "id": 296,
+  "slug": "normativa-drones-estados-unidos-faa-trust-part-107",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "drones-profesionales-fotografia",
+  "title": "Normativa de Drones en EE.UU. (FAA): Examen TRUST Gratis, Registro 250g y Part 107",
+  "metaDescription": "Guía práctica en español sobre normativa drones estados unidos faa trust: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "normativa drones estados unidos faa trust",
+  "secondaryKeywords": [
+    "dji mini 4 pro",
+    "dronetag bs remote id",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre normativa drones estados unidos faa trust para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Mini 4 Pro",
+    "Dronetag BS Remote ID"
+  ],
+  "droneSpecBadge": {
+    "category": "Normativa FAA (Estados Unidos)",
+    "weight": "Umbral registro recreativo: > 250 g (0,55 lb)",
+    "camera": "Examen TRUST obligatorio y gratuito para todos",
+    "flightTime": "Remote ID obligatorio en drones registrados (> 250 g o Part 107)",
+    "regulationAlert": "Volar sin TRUST o sin autorización LAANC en espacio aéreo controlado conlleva multas federales."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "wordCount": 1891,
+  "readTime": "10 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Todo piloto que vuele un dron recreativo en Estados Unidos, incluyendo turistas extranjeros, debe completar gratis el examen online FAA TRUST antes de despegar, sin importar el peso del aparato. Si el dron supera los 250 gramos (0,55 libras), es obligatorio registrarlo en FAADroneZone (5 $) y emitir señal Remote ID. Para cualquier trabajo comercial o monetizado se exige la licencia Part 107.",
+  "comparisonTable": {
+    "caption": "Requisitos de la FAA en Estados Unidos según peso y tipo de operación",
+    "headers": [
+      "Categoría de vuelo",
+      "Examen requerido",
+      "Registro FAADroneZone",
+      "Remote ID",
+      "Autorización espacio aéreo"
+    ],
+    "rows": [
+      [
+        "Recreativo < 250 g (ej. DJI Mini 4 Pro batería estándar)",
+        "TRUST (gratis, online)",
+        "No obligatorio",
+        "No obligatorio",
+        "LAANC en zonas controladas (B, C, D, E)"
+      ],
+      [
+        "Recreativo ≥ 250 g (ej. DJI Air 3S o Mini con batería Plus)",
+        "TRUST (gratis, online)",
+        "Sí (5 $ cada 3 años)",
+        "Obligatorio (integrado o módulo)",
+        "LAANC en zonas controladas"
+      ],
+      [
+        "Comercial / Part 107 (cualquier peso)",
+        "Examen presencial Part 107 (175 $)",
+        "Sí (5 $ por cada dron)",
+        "Obligatorio siempre",
+        "LAANC o DroneZone Waiver"
+      ],
+      [
+        "Parques Nacionales (NPS) y Washington D.C.",
+        "Prohibido despegar/aterrizar",
+        "No aplica sin permiso especial",
+        "N/A",
+        "Zona de exclusión estricta (FRZ)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "Ideal para Viajar a EE.UU.",
+      "bestFor": "Turistas y creadores que desean volar en categoría recreativa por debajo de 250 g sin registro ni Remote ID",
+      "category": "Dron Ultraligero < 250 g",
+      "flightTime": "34 min (batería estándar < 249 g)",
+      "cameraSpec": "CMOS 1/1.3\" 4K/60fps HDR y vertical real",
+      "rangeSpec": "Transmisión O4 hasta 20 km (FCC en EE.UU.)",
+      "weightClass": "249 g",
+      "priceRange": "759 € / 759 $",
+      "keySpecs": [
+        "Peso de despegue inferior a 249 g con batería estándar, exento de registro recreativo FAA",
+        "Detección omnidireccional de obstáculos para vuelos seguros en entornos desconocidos",
+        "Remote ID integrado que se activa automáticamente si usas baterías Intelligent Flight Battery Plus (> 250 g)",
+        "Compatible con transmisión FCC en territorio estadounidense para mayor estabilidad de enlace"
+      ],
+      "pros": [
+        "Simplifica al máximo la burocracia de viaje: solo necesitas aprobar el test TRUST gratuito",
+        "Calidad de imagen profesional de 10 bits D-Log M en un chasis plegable de bolsillo"
+      ],
+      "cons": [
+        "Si montas la batería Plus de 45 min superas los 250 g y activas la obligación de registro FAA",
+        "Requiere solicitar permiso LAANC igualmente cerca de aeropuertos"
+      ],
+      "analysis": "Para cualquier viajero procedente de España o Latinoamérica que visite Estados Unidos, el DJI Mini 4 Pro es la herramienta más práctica del mercado. Con su batería estándar de 2.590 mAh se mantiene exactamente en 249 gramos, lo que evita tener que registrar la aeronave en FAADroneZone y evita la obligatoriedad de emitir Remote ID en vuelos puramente recreativos. Además, en suelo estadounidense la radiofrecuencia cambia automáticamente al estándar FCC, multiplicando la resistencia frente a interferencias urbanas. Eso sí, si colocas la batería Plus o protectores de hélices que eleven el peso por encima de 250 g, el dron activa su transmisor Remote ID interno y pasa a exigir registro.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    },
+    {
+      "name": "Dronetag BS Remote ID",
+      "badge": "Módulo Remote ID Externo",
+      "bestFor": "Pilotos con drones antiguos sin Remote ID integrado o aeronaves FPV personalizadas que superan 250 g",
+      "category": "Transpondedor Broadcast Remote ID",
+      "flightTime": "Hasta 14 h de autonomía por carga USB-C",
+      "cameraSpec": "Emisión Bluetooth 4/5 Long Range hasta 3 km",
+      "rangeSpec": "Compatible con normativa FAA Remote ID y EASA DRI",
+      "weightClass": "16 g",
+      "priceRange": "119 € / 119 $",
+      "keySpecs": [
+        "Peso ultraligero de solo 16 gramos con fijación mediante velcro 3M Dual Lock",
+        "Transmite posición, altitud, velocidad y punto de despegue según estándar ASTM F3411",
+        "Batería interna recargable por USB-C con hasta 14 horas de funcionamiento continuo",
+        "Válido tanto para la normativa FAA en Estados Unidos como para la europea EASA"
+      ],
+      "pros": [
+        "Actualiza cualquier dron antiguo o FPV de carreras para cumplir la ley federal estadounidense",
+        "Doble compatibilidad FAA y Europa para pilotos que viajan entre continentes"
+      ],
+      "cons": [
+        "Añade 16 gramos extra al peso total de despegue y requiere recordar su carga",
+        "Su precio supera los 100 dólares frente a drones modernos que ya lo integran"
+      ],
+      "analysis": "Si viajas con un dron más antiguo (como un Mavic Air 2 o un DJI FPV de primera generación) o montas un cinewhoop personalizado por encima de 250 gramos, la normativa de la FAA te obliga a emitir identificación remota estándar (Standard Remote ID). El Dronetag BS resuelve este requisito en menos de cinco minutos: pesa apenas 16 gramos, incorpora GPS propio y emite la telemetría exigida mediante Bluetooth Long Range sin necesidad de conectar cables al controlador de vuelo. Una vez configurado con tu número de registro FAA, cumple íntegramente con la inspección federal y sirve igualmente si vuelas en Europa.",
+      "queryES": "Dronetag BS Remote ID",
+      "queryUS": "Dronetag BS Remote ID"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El examen FAA TRUST: obligatorio, gratuito y sin caducidad",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la licencia europea A1/A3, en Estados Unidos la prueba básica para vuelos recreativos se llama TRUST (The Recreational UAS Safety Test). Es obligatoria para absolutamente todos los pilotos recreativos, incluso si vuelas un microdron de 80 gramos en un parque público o si eres turista extranjero de visita por unos días.",
+        "El examen se realiza online a través de proveedores autorizados por la FAA (como Pilot Institute, Drone Launch Academy o la propia web de la AMA). Consta de módulos de lectura rápida seguidos de preguntas de opción múltiple en las que puedes corregir tus fallos sobre la marcha, por lo que es imposible suspender. Al finalizar obtienes un certificado PDF que debes llevar contigo en el móvil o impreso durante cada vuelo."
+      ],
+      "bullets": [
+        "Coste oficial: 0 dólares (nunca pagues a páginas intermediarias que cobren por el test TRUST).",
+        "Duración estimada: entre 15 y 25 minutos de lectura y respuestas.",
+        "Validez: permanente, no caduca ni exige renovación periódica."
+      ],
+      "callout": {
+        "label": "Turistas y licencias extranjeras",
+        "text": "Tu certificado A1/A3 de AESA o la credencial de AFAC/ANAC no sustituyen al examen TRUST en Estados Unidos. Completa el test antes de embarcar hacia el país."
+      }
+    },
+    {
+      "heading": "Registro en FAADroneZone y la regla estricta de los 250 gramos",
+      "level": 2,
+      "paragraphs": [
+        "La frontera de peso en la normativa estadounidense está fijada en 0,55 libras, equivalentes a 250 gramos exactos en orden de vuelo (incluyendo batería, tarjeta microSD y cualquier filtro o protector instalado). Si tu dron pesa 249 gramos o menos y lo utilizas únicamente con fines recreativos, no necesitas registrarlo en la plataforma federal.",
+        "En cuanto la báscula marca 250 gramos o más, debes acceder al portal oficial faadronezone.faa.gov, crear una cuenta como piloto recreativo y abonar una tasa única de 5 dólares válida durante tres años para toda tu flota recreativa. El sistema genera un número de registro que debe ir rotulado de forma visible en el exterior del fuselaje del dron."
+      ],
+      "bullets": [
+        "Pilotos extranjeros: si eres turista y tu dron supera los 250 g, debes registrarlo igual; el registro actúa como reconocimiento de propiedad para turistas en EE.UU.",
+        "Regla comercial: si vas a monetizar las imágenes bajo Part 107, todo dron (incluso de 150 g) debe registrarse individualmente a razón de 5 $ por unidad."
+      ]
+    },
+    {
+      "heading": "Remote ID en Estados Unidos: qué exige la FAA actualmente",
+      "level": 2,
+      "paragraphs": [
+        "Desde la plena entrada en vigor de la norma Remote ID, cualquier aeronave no tripulada obligada a registrarse ante la FAA debe emitir continuamente su identificación, ubicación, altitud y posición de la estación de control mediante radiofrecuencia local (Bluetooth o Wi-Fi Aware).",
+        "Los drones modernos como DJI Mini 4 Pro, Air 3S o Avata 2 ya incorporan Standard Remote ID de fábrica en su firmware. Sin embargo, si utilizas un modelo lanzado antes de septiembre de 2022 o un dron FPV autoconstruido que supere los 250 g, estás obligado a acoplar un módulo externo aprobado (Broadcast Module) o volar exclusivamente dentro de un campo aéreo reconocido como FRIA (FAA-Recognized Identification Area)."
+      ],
+      "callout": {
+        "label": "Cuidado con las baterías extendidas",
+        "text": "En la serie DJI Mini 3 y Mini 4 Pro, instalar la batería Plus eleva el peso por encima de 250 g. Aunque el dron lo detecta y activa Remote ID, seguirás infringiendo la ley si no pagaste el registro de 5 $ y rotulaste el número en el chasis."
+      }
+    },
+    {
+      "heading": "Espacio aéreo, apps LAANC y zonas totalmente prohibidas",
+      "level": 2,
+      "paragraphs": [
+        "El límite general de altitud en Estados Unidos es de 400 pies sobre el nivel del suelo (122 metros AGL), manteniendo siempre el contacto visual directo (VLOS). Para verificar dónde puedes despegar y solicitar autorizaciones automáticas cerca de aeropuertos en espacio aéreo controlado (clases B, C, D y E), debes usar aplicaciones conectadas al sistema LAANC de la FAA, como Air Control (Aloft), AutoPylot o Airspace Link.",
+        "Presta especial atención a los Parques Nacionales gestionados por el National Park Service (Gran Cañón, Yosemite, Yellowstone o Zion): está estrictamente prohibido despegar, aterrizar u operar drones desde dentro de sus límites desde 2014. Del mismo modo, Washington D.C. y un radio de 15 millas alrededor del aeropuerto Reagan forman una zona restringida (FRZ) con tolerancia cero."
+      ]
+    },
+    {
+      "heading": "Cuándo necesitas la licencia comercial FAA Part 107",
+      "level": 2,
+      "paragraphs": [
+        "La FAA interpreta el término 'recreativo' de forma muy estricta. Si grabas un vídeo con la intención de venderlo, promocionar un negocio, ofrecer servicios inmobiliarios o monetizar un canal profesional, la operación deja de ser recreativa y pasa a regirse por la Parte 107 (Small UAS Rule).",
+        "Obtener el certificado Remote Pilot Certificate bajo Part 107 requiere superar un examen presencial de 60 preguntas aeronáuticas en un centro PSI autorizado (con un coste de 175 dólares) y someterse a una verificación de antecedentes de la TSA. A diferencia de TRUST, Part 107 permite solicitar exenciones operativas (Waivers) para volar sobre personas, en espacios aéreos complejos o realizar trabajos comerciales legales."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Lista de comprobación antes de despegar en Estados Unidos",
+    "paragraphs": [
+      "Antes de viajar a Estados Unidos con tu equipo, comprueba el peso real de tu dron con batería y tarjeta microSD puesta. Si te mantienes por debajo de 250 gramos, completa el examen gratuito TRUST online y descarga el certificado en tu teléfono.",
+      "Si tu dron alcanza o supera los 250 gramos, regístrate en FAADroneZone (5 $), pega una etiqueta visible con tu código en el brazo o chasis del dron y verifica en la app Air Control que el espacio aéreo es libre o cuenta con autorización LAANC aprobada antes de armar motores."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puede un turista extranjero sacar la licencia FAA TRUST?",
+      "answer": "Sí. El examen TRUST está abierto a ciudadanos estadounidenses y visitantes extranjeros sin necesidad de tener número de seguridad social ni dirección en Estados Unidos. Es gratuito, se hace en 20 minutos por internet y el certificado PDF sirve como acreditación oficial inmediata."
+    },
+    {
+      "question": "¿Qué pasa si vuelo en un Parque Nacional de EE.UU. con un dron de menos de 250 g?",
+      "answer": "Está igualmente prohibido. La restricción del National Park Service prohíbe despegar, aterrizar y operar cualquier aeronave no tripulada dentro de los parques nacionales sin importar si pesa 249 gramos o 2 kilos. Las multas federales pueden superar los 5.000 dólares e incluir la confiscación del dron."
+    },
+    {
+      "question": "¿Cuál es la altura máxima permitida para drones en Estados Unidos?",
+      "answer": "La altitud máxima estándar es de 400 pies sobre el terreno (aproximadamente 122 metros AGL) en espacio aéreo no controlado (Clase G). En zonas cercanas a aeropuertos con cobertura LAANC, el mapa te indicará el techo específico autorizado, que suele ser de 50, 100 o 200 pies."
+    },
+    {
+      "question": "¿Necesito Remote ID si mi dron DJI Mini 4 Pro pesa 249 gramos?",
+      "answer": "No para vuelos recreativos. Al pesar menos de 250 gramos con la batería estándar, el dron está exento de registro y de emisión obligatoria de Remote ID en operaciones recreativas. Solo sería obligatorio si volaras bajo licencia comercial Part 107 o si montaras la batería Plus de mayor peso."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-air-3s-analisis-opiniones",
+    "mejores-drones-camara-4k-estabilizador",
+    "mejores-drones-profesionales-fotografia-aerea",
+    "mejores-drones-autel-robotics",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

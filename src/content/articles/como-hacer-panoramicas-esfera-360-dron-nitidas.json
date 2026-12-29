@@ -1,0 +1,217 @@
+{
+  "id": 90,
+  "slug": "como-hacer-panoramicas-esfera-360-dron-nitidas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-optica-tarjetas-sd",
+  "title": "Cómo Hacer Panorámicas de 180°, Gran Angular y Esfera 360° Perfectas con Dron",
+  "metaDescription": "Guía práctica en español sobre como hacer panoramicas 180 360 dron: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "como hacer panoramicas 180 360 dron",
+  "secondaryKeywords": [
+    "dji mini 4 pro",
+    "dji air 3s",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre como hacer panoramicas 180 360 dron para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Mini 4 Pro",
+    "DJI Air 3S"
+  ],
+  "droneSpecBadge": {
+    "category": "Técnica de Fotografía Aérea Panorámica",
+    "weight": "Aplicable a cualquier dron con gimbal",
+    "camera": "RAW (DNG) + JPEG · Bloqueo AE/WB manual",
+    "flightTime": "35–60 s de vuelo estacionario por toma",
+    "regulationAlert": "Evita ráfagas >20 km/h para que el cosido de las 21–34 fotos no genere cortes en el horizonte"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "wordCount": 1326,
+  "readTime": "7 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para conseguir panorámicas de 180°, gran angular y esfera 360° nítidas con un dron sin cortes ni cambios de luz, debes bloquear la exposición y el balance de blancos en modo manual antes de disparar, activar el guardado en formato RAW (DNG) de las tomas individuales para coserlas después en Lightroom o PTGui, y situar el dron a suficiente altura en un momento de viento suave para evitar que los objetos cercanos se desplacen entre disparo y disparo.",
+  "comparisonTable": {
+    "caption": "Tipos de panorámicas aéreas en DJI Fly y número habitual de capturas",
+    "headers": [
+      "Modo Panorámica",
+      "Fotos Capturadas",
+      "Ángulo Cubierto",
+      "Uso Recomendado"
+    ],
+    "rows": [
+      [
+        "Esfera 360°",
+        "26 a 34 fotos",
+        "360° horizontal x 180° vertical",
+        "Tours virtuales, Facebook 360, Tiny Planet"
+      ],
+      [
+        "180° Horizontal",
+        "21 fotos (3 filas x 7 col.)",
+        "180° horizontal aprox.",
+        "Paisajes amplios, costas y cordilleras"
+      ],
+      [
+        "Gran Angular (3x3)",
+        "9 fotos (3x3)",
+        "Equivalente a ~14–16 mm",
+        "Arquitectura, edificios y plazas sin distorsión"
+      ],
+      [
+        "Vertical (3x1)",
+        "3 fotos verticales",
+        "Formato 4:5 o 9:16 ampliado",
+        "Reels, Stories e impresión vertical de alta resolución"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "Panorámicas Verticales y 360°",
+      "bestFor": "Creadores que buscan panorámicas de 48 MP o 12 MP en RAW por debajo de 250 gramos",
+      "category": "Dron Ultraligero C0",
+      "flightTime": "34 min",
+      "cameraSpec": "CMOS 1/1.3\" · 48 MP · DNG/RAW",
+      "rangeSpec": "20 km FCC / 10 km CE (O4)",
+      "weightClass": "249 g (Clase C0)",
+      "priceRange": "750–999 EUR / USD",
+      "keySpecs": [
+        "Rotación física de cámara a vertical real (9:16)",
+        "Guardado automático de todas las fotos DNG individuales de la panorámica",
+        "Estabilidad estacionaria de precisión para cosidos sin saltos",
+        "Sensor luminoso f/1.7 ideal para panorámicas al amanecer y atardecer"
+      ],
+      "pros": [
+        "Archivos DNG individuales limpios para coser panorámicas gigantes en Lightroom",
+        "Peso sub-250g ideal para viajes"
+      ],
+      "cons": [
+        "En Esfera 360° el cielo cenital superior se rellena por software por el límite de inclinación del gimbal"
+      ],
+      "analysis": "El DJI Mini 4 Pro es uno de los mejores equipos para fotografía panorámica de viaje gracias a su luminoso objetivo f/1.7 y su capacidad para guardar en la microSD todas las capturas individuales en formato RAW (DNG) mientras genera una vista previa rápida en JPEG. Además, su estabilidad en estacionario permite completar ráfagas de 26 a 34 fotos sin deriva horizontal.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    },
+    {
+      "name": "DJI Air 3S",
+      "badge": "Panorámica Libre y Sensor 1\"",
+      "bestFor": "Fotógrafos exigentes que quieren panorámicas de altísimo rango dinámico con teleobjetivo de 70 mm",
+      "category": "Dron Prosumer Doble Cámara",
+      "flightTime": "45 min",
+      "cameraSpec": "CMOS 1\" 50 MP + Tele 1/1.3\" 48 MP",
+      "rangeSpec": "20 km FCC / 10 km CE (O4)",
+      "weightClass": "724 g (Clase C1)",
+      "priceRange": "1.099–1.599 EUR / USD",
+      "keySpecs": [
+        "Modo Free Panorama seleccionando área exacta con ambas cámaras",
+        "Sensor principal de 1 pulgada con 14 pasos de rango dinámico",
+        "Resistencia al viento de 12 m/s para mantener el dron inmóvil en altura",
+        "Memoria interna de 42 GB para no perder una captura por tarjeta llena"
+      ],
+      "pros": [
+        "Modo Free Panorama con teleobjetivo de 70 mm para detalles arquitectónicos extremos",
+        "Rango dinámico sobresaliente en contraluces"
+      ],
+      "cons": [
+        "Mayor peso y precio que la serie Mini"
+      ],
+      "analysis": "El DJI Air 3S lleva la fotografía panorámica aérea a otro nivel con su función Free Panorama, que permite seleccionar cualquier encuadre personalizado tanto en el gran angular de 1 pulgada como en el teleobjetivo de 70 mm. Al combinar múltiples capturas del teleobjetivo obtienes imágenes de más de 100 megapíxeles con compresión óptica cinematográfica.",
+      "queryES": "DJI Air 3S",
+      "queryUS": "DJI Air 3S"
+    }
+  ],
+  "sections": [
+    {
+      "id": "error-exposicion-automatica",
+      "heading": "El Secreto Número Uno: Bloquear Exposición (M) y Balance de Blancos",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más habitual al hacer una panorámica de 180° o 360° es dejar la cámara en exposición automática (Auto). Cuando el dron gira hacia el sol, la cámara oscurece la imagen; cuando apunta al lado opuesto, la aclara. El resultado al unir las fotos son franjas verticales con distintos brillos imposibles de corregir limpiamente.",
+        "Antes de pulsar el disparador, cambia al modo Manual (M) en la app de vuelo, apunta hacia la zona más luminosa del encuadre (normalmente hacia donde está el sol o el cielo más brillante), ajusta la velocidad de obturación para que no se quemen las altas luces y bloquea también el Balance de Blancos (por ejemplo, en 5500K si hay sol o 6500K en nublado)."
+      ]
+    },
+    {
+      "id": "guardar-raw-dng-individuales",
+      "heading": "Activa el Guardado en RAW (DNG) de las Tomas Originales",
+      "level": 2,
+      "paragraphs": [
+        "Por defecto, muchos drones cosen la panorámica internamente y guardan únicamente un JPEG comprimido en el álbum. Aunque es cómodo para compartir al instante en redes sociales, el archivo final suele tener una resolución limitada y poca tolerancia a la edición.",
+        "En los ajustes de cámara (Menú > Cámara > Tipo de Panorama / Formato de Almacenamiento), selecciona 'Original: RAW' o 'JPEG + RAW'. El dron creará una subcarpeta dentro de la microSD (normalmente llamada PANORAMA) con los 9, 21 o 34 archivos DNG individuales sin pérdida. Luego podrás unirlos en Adobe Lightroom, Photoshop o PTGui con mucha mayor nitidez y profundidad de color."
+      ],
+      "bullets": [
+        "Usa tarjetas microSD U3/V30 para que el buffer de escritura no ralentice la secuencia entre foto y foto.",
+        "En modo Esfera 360°, recuerda que el dron tarda entre 40 y 55 segundos en completar el giro: vigila la batería restante."
+      ]
+    },
+    {
+      "id": "altura-paralaje-viento",
+      "heading": "Altura Mínima, Paralaje y Control del Viento",
+      "level": 2,
+      "paragraphs": [
+        "Si intentas hacer una panorámica demasiado cerca de árboles, edificios o personas (a menos de 15–20 metros), cualquier pequeña deriva del dron provocada por la brisa desplazará el primer plano respecto al fondo. Este fenómeno, llamado error de paralaje, provoca objetos duplicados o líneas de edificios partidas tras el cosido.",
+        "Para evitarlo, eleva el dron al menos 30 o 40 metros sobre los elementos cercanos y evita días con rachas superiores a 20–25 km/h. Si el cielo está parcialmente nublado con nubes rápidas, intenta hacer las panorámicas en horas cercanas al amanecer o atardecer cuando el viento térmico suele amainar."
+      ],
+      "callout": {
+        "type": "tip",
+        "label": "Truco del Modo Tiny Planet",
+        "text": "Una vez cosida tu Esfera 360° en formato equirectangular 2:1, puedes abrirla en la app Theta+ o en Photoshop (Filtro > Distorsionar > Coordenadas polares) para transformarla en un 'Tiny Planet' circular espectacular para Instagram."
+      }
+    },
+    {
+      "id": "cosido-en-pc-lightroom-ptgui",
+      "heading": "Cómo Coser la Panorámica en Lightroom o PTGui sin Deformaciones",
+      "level": 2,
+      "paragraphs": [
+        "Importa todas las fotos DNG de la carpeta de la panorámica en Adobe Lightroom Classic, selecciona las que pertenecen a una misma toma (por ejemplo las 21 fotos de 180°) y pulsa Combinación de fotografías > Panorámica (Ctrl+M). Elige la proyección 'Esférica' para 360° o 'Cilíndrica' para 180°.",
+        "Si notas líneas curvas en edificios en panorámicas gran angular (3x3), cambia a proyección 'Perspectiva' y usa el deslizador 'Rellenar bordes' o 'Deformación de límite' para recuperar las esquinas sin recortar el paisaje."
+      ]
+    },
+    {
+      "id": "rellenar-cielo-cenit-360",
+      "heading": "El Truco para el Cielo en Esferas 360° (Cenit)",
+      "level": 2,
+      "paragraphs": [
+        "Como los gimbals de los drones convencionales solo inclinan hacia arriba entre +20° y +60°, ninguna cámara de dron puede fotografiar el cielo directamente encima de sus propias hélices. Al generar una esfera 360°, la parte superior queda vacía.",
+        "El software interno del dron y aplicaciones como PTGui o Photoshop Generative Fill rellenan ese hueco del cielo automáticamente. Si disparas en un día con nubes muy marcadas justo encima, conviene revisar esa zona cenital tras el cosido para asegurarte de que la transición de color del azul del cielo sea uniforme."
+      ],
+      "callout": {
+        "type": "info",
+        "label": "Metadatos 360° para Web y Facebook",
+        "text": "Si exportas una Esfera 360° desde Lightroom, asegúrate de mantener la relación de aspecto exacta 2:1 (por ejemplo, 8000x4000 px) e inyectar los metadatos XMP de cámara equirectangular (GPano) si la vas a subir a Facebook o Kuula."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué salen cortes o edificios partidos en mis panorámicas con dron?",
+      "answer": "Suele ocurrir por error de paralaje (volar demasiado cerca de objetos en primer plano mientras el viento mueve el dron) o por cambios de luz durante el disparo. Sube el dron a más altura y bloquea la exposición en modo Manual."
+    },
+    {
+      "question": "¿Es mejor usar la panorámica automática del dron o unir los RAW en el ordenador?",
+      "answer": "La panorámica automática en JPEG sirve como previsualización rápida, pero unir los archivos RAW (DNG) individuales en Lightroom o PTGui ofrece muchísima más resolución, mejor rango dinámico y cero artefactos de compresión."
+    },
+    {
+      "question": "¿Cuánta batería consume hacer una Esfera 360°?",
+      "answer": "El dron tarda entre 40 y 55 segundos en capturar las 26–34 fotografías necesarias. Asegúrate de iniciar la panorámica con al menos un 30% de batería restante para que el viento no active un RTH a mitad de la ráfaga."
+    },
+    {
+      "question": "¿Puedo hacer panorámicas 360° con filtros ND puestos?",
+      "answer": "Para fotografía panorámica es mejor quitar el filtro ND y volar sin filtro o con un filtro UV/polarizador ligero. Los filtros ND reducen la luz y obligan a usar obturaciones más lentas, aumentando el riesgo de fotos movidas si hay brisa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-nd-polarizados-drones",
+    "mejores-tarjetas-microsd-drones-4k",
+    "filtros-freewell-drones-dji",
+    "filtros-kf-concept-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

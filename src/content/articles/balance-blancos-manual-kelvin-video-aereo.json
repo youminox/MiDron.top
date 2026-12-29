@@ -1,0 +1,214 @@
+{
+  "id": 308,
+  "slug": "balance-blancos-manual-kelvin-video-aereo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-optica-tarjetas-sd",
+  "title": "Por Qué Bloquear el Balance de Blancos Manual (Kelvin) Evita Cambios de Color en Vuelo",
+  "metaDescription": "Guía práctica en español sobre balance de blancos manual video dron: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "balance de blancos manual video dron",
+  "secondaryKeywords": [
+    "dji mini 4 pro",
+    "dji air 3s",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre balance de blancos manual video dron para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Mini 4 Pro",
+    "DJI Air 3S"
+  ],
+  "droneSpecBadge": {
+    "category": "Colorimetría y Vídeo Aéreo",
+    "weight": "Rango estándar día soleado: 5.500 K – 5.600 K",
+    "camera": "Regla clave: NUNCA grabes vídeo en Balance de Blancos Automático (AWB)",
+    "flightTime": "Perfil plano (D-Log M): Un cambio de Kelvin en vuelo arruina el etalonaje",
+    "regulationAlert": "En vídeo de 8 bits (Normal), corregir un cambio brusco de WB en edición destruye la calidad del cielo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "wordCount": 1501,
+  "readTime": "8 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dejar el balance de blancos en Automático (AWB) mientras grabas vídeo con un dron provoca que el color de la escena cambie bruscamente de cálido a azulado en mitad de un plano cuando inclinas la cámara hacia el suelo o giras hacia el sol. Bloquear el balance de blancos en modo Manual (Kelvin, por ejemplo a 5.600 K de día) garantiza coherencia cromática entre tomas y evita saltos imposibles de corregir en edición.",
+  "comparisonTable": {
+    "caption": "Tabla de referencia de temperatura de color (Kelvin) para vídeo aéreo con dron",
+    "headers": [
+      "Condición de luz",
+      "Kelvin manual recomendado",
+      "Efecto visual en el vídeo",
+      "Por qué evitar AWB aquí"
+    ],
+    "rows": [
+      [
+        "Sol directo / mediodía",
+        "5.500 K – 5.600 K",
+        "Blancos neutros y colores reales",
+        "AWB enfría el plano si enfocas bosque verde"
+      ],
+      [
+        "Día nublado o niebla",
+        "6.000 K – 6.500 K",
+        "Compensa el tono azulado de las nubes",
+        "AWB oscila entre gris frío y verdoso"
+      ],
+      [
+        "Hora Dorada (amanecer/ocaso)",
+        "5.600 K – 6.200 K",
+        "Preserva los dorados y naranjas naturales",
+        "AWB intenta neutralizar el oro y vuelve fría la toma"
+      ],
+      [
+        "Hora Azul / noche urbana",
+        "3.800 K – 4.500 K",
+        "Cielo azul profundo y farolas equilibradas",
+        "AWB vuelve naranjas o amarillentos los edificios"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "Control Pro de Color 10 bits",
+      "bestFor": "Creadores que graban en D-Log M de 10 bits y necesitan fijar Kelvin exactos desde el menú Pro",
+      "category": "Dron Cámara 10-bit D-Log M",
+      "flightTime": "34 min por batería",
+      "cameraSpec": "CMOS 1/1.3\" 4K/60fps 10-bit D-Log M / HLG",
+      "rangeSpec": "Transmisión O4 hasta 20 km",
+      "weightClass": "249 g",
+      "priceRange": "759 € – 999 €",
+      "keySpecs": [
+        "Ajuste manual de temperatura de color en incrementos de 100 K (2.000 K a 10.000 K)",
+        "Perfil D-Log M de 10 bits con gran latitud para etalonaje en DaVinci o Premiere",
+        "Acceso rápido al modo Pro desde la esquina inferior derecha de DJI Fly",
+        "Memorización de parámetros entre cambios de batería"
+      ],
+      "pros": [
+        "El archivo de 10 bits resiste ajustes de temperatura en postproducción sin crear bandas (banding)",
+        "Selector Kelvin rápido y claro incluso volando con luz solar directa"
+      ],
+      "cons": [
+        "El cambio entre modo Normal (8 bits) y D-Log M (10 bits) requiere atención al exponer",
+        "No permite ajustar el matiz (Tint verde/magenta) por separado en la app"
+      ],
+      "analysis": "En el DJI Mini 4 Pro, bloquear el balance de blancos manual en grados Kelvin es uno de los ajustes que más rápido separan un vídeo amateur de una producción profesional. Al grabar en su perfil de 10 bits D-Log M con temperatura fija a 5.600 K, todos los clips de una misma localización mantienen exactamente la misma base cromática. Eso permite aplicar tu LUT de color en DaVinci Resolve o Premiere Pro de una sola vez a toda la línea de tiempo, ahorrando horas de corrección plano a plano.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    },
+    {
+      "name": "DJI Air 3S",
+      "badge": "Coincidencia Dual de Color",
+      "bestFor": "Videógrafos que alternan entre cámara principal 24 mm y teleobjetivo 70 mm en la misma secuencia",
+      "category": "Dron Doble Cámara 1\" + Tele",
+      "flightTime": "45 min por batería",
+      "cameraSpec": "Principal 1\" + Tele 70 mm, 4K/60fps 10-bit D-Log M",
+      "rangeSpec": "Transmisión O4 hasta 20 km",
+      "weightClass": "724 g",
+      "priceRange": "1.099 € – 1.599 €",
+      "keySpecs": [
+        "Balance de blancos manual sincronizado para las dos cámaras (24 mm y 70 mm)",
+        "Sensor principal de 1 pulgada con ciencia de color consistente en D-Log M",
+        "Grabación 4K/120fps con color estable sin cambios de exposición automáticos",
+        "Ideal para montar planos generales y planos detalle en un mismo montaje"
+      ],
+      "pros": [
+        "Fijar los Kelvin garantiza que el salto del 24 mm al teleobjetivo 70 mm no cambie el color del cielo",
+        "Excelente fidelidad en tonos de vegetación, piedra y piel en exteriores"
+      ],
+      "cons": [
+        "Requiere revisar ambos sensores si pasas de sombra a sol intenso",
+        "Peso de 724 g (clase C1)"
+      ],
+      "analysis": "Cuando trabajas con un dron de doble cámara como el DJI Air 3S, el balance de blancos manual cobra el doble de importancia. Si dejas el balance en automático, la cámara gran angular de 24 mm (que capta mucho cielo azul) calculará una temperatura de color distinta a la del teleobjetivo de 70 mm (enfocado en un acantilado dorado o un bosque). Al bloquear ambos sensores en el mismo valor Kelvin manual, puedes cortar entre la cámara principal y la tele en edición con una continuidad visual impecable.",
+      "queryES": "DJI Air 3S",
+      "queryUS": "DJI Air 3S"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué ocurre realmente cuando dejas el Balance de Blancos en Automático (AWB)",
+      "level": 2,
+      "paragraphs": [
+        "El balance de blancos automático (AWB) está diseñado para fotografía fija o para comodidad rápida, pero es un enemigo directo de la continuidad en vídeo. El procesador del dron analiza continuamente los colores del encuadre y ajusta la temperatura para intentar que los tonos medios parezcan neutros.",
+        "Imagina un movimiento clásico de revelación (Reveal Shot): empiezas mirando hacia abajo un bosque oscuro y húmedo (tonos fríos) y subes lentamente el gimbal hasta mostrar un cielo naranja de atardecer. En modo AWB, la cámara recalculará el color en tiempo real a mitad de la subida, provocando un parpadeo cromático antinatural que arruina la toma."
+      ]
+    },
+    {
+      "heading": "El problema de corregir cambios de color en archivos comprimidos (8 bits)",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la fotografía RAW (DNG), donde el balance de blancos es un simple metadato modificable sin pérdida tras el vuelo, el vídeo grabado con drones de consumo (MP4/MOV en H.264 o H.265) aplica el balance de blancos directamente a los píxeles grabados.",
+        "Si el dron cambió de 5.200 K a 6.800 K durante un giro, intentar animar fotogramas clave (keyframes) en Premiere o CapCut para compensar esa deriva degrada los degradados del cielo y genera ruido cromático en un vídeo de 8 bits."
+      ],
+      "callout": {
+        "label": "El truco de la Hora Dorada",
+        "text": "Muchos principiantes se quejan de que sus vídeos de atardeceres salen apagados o grises. Es culpa del AWB: la cámara detecta exceso de luz naranja y añade azul para 'corregirlo'. Pon 5.600 K manual y verás los dorados reales."
+      }
+    },
+    {
+      "heading": "Cómo configurar los Kelvin paso a paso en la app DJI Fly (y similares)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pulsar el botón de grabar, realiza esta secuencia sencilla que te llevará menos de 10 segundos en pantalla:"
+      ],
+      "bullets": [
+        "1. Toca el icono de cámara 'Auto' en la esquina inferior derecha para cambiar a modo 'Pro' (Manual).",
+        "2. Entra en el menú de ajustes de imagen (los tres puntos o la barra inferior de exposición) y busca la opción 'WB' (Balance de Blancos).",
+        "3. Cambia de 'Auto' a 'Manual' y desliza la barra hasta la temperatura adecuada para el clima actual (5.500–5.600 K para sol estándar).",
+        "4. Combínalo con exposición manual (ISO 100 + velocidad 1/2x FPS con filtro ND) para un plano 100% estable."
+      ]
+    },
+    {
+      "heading": "¿Qué valor Kelvin elegir si tienes dudas en campo?",
+      "level": 2,
+      "paragraphs": [
+        "Si no quieres estar cambiando valores en cada vuelo, usa la regla de los tres números mágicos: 5.600 K para cualquier día soleado o atardecer cálido; 6.200 K si el cielo está completamente cubierto de nubes grises; y 4.000 K si grabas de noche en ciudad bajo farolas o durante la hora azul."
+      ]
+    },
+    {
+      "heading": "Coherencia entre varias cámaras (dron + móvil o cámara sin espejo)",
+      "level": 2,
+      "paragraphs": [
+        "Si estás grabando un vídeo de viaje o un proyecto comercial combinando tu dron con una cámara Sony, Canon, GoPro o iPhone desde tierra, fijar ambos dispositivos exactamente a 5.600 K hará que los colores de la hierba, el cielo y la piel encajen de forma natural en el montaje sin tener que pelearte con ruedas de color en postproducción."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist de configuración de vídeo antes de despegar",
+    "paragraphs": [
+      "Activa el modo Pro en la aplicación de vuelo antes de tu primer clip del día, fija el Balance de Blancos manual en 5.600 K (o 6.200 K si está nublado) y bloquea también la exposición para que ni el brillo ni el color cambien al girar el dron.",
+      "Si grabas en perfiles planos como D-Log M de 10 bits en drones como el DJI Mini 4 Pro o el DJI Air 3S, mantener los Kelvin bloqueados convertirá tu edición en un proceso rápido y consistente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el mejor balance de blancos manual para grabar con dron de día?",
+      "answer": "En un día soleado estándar, el valor ideal es 5.500 K o 5.600 K (luz de día neutra). Si el día está muy nublado y la imagen se ve demasiado fría, súbelo a 6.000 K – 6.500 K."
+    },
+    {
+      "question": "¿Por qué cambia de color el vídeo de mi dron cuando inclino la cámara?",
+      "answer": "Ocurre porque tienes el Balance de Blancos en Automático (AWB). Al mirar al suelo verde o gris y luego subir la cámara hacia el cielo azul, el procesador recalcula la temperatura de color en directo creando un salto visible."
+    },
+    {
+      "question": "¿Importa el balance de blancos si hago fotos en formato RAW (DNG)?",
+      "answer": "En fotografía RAW no es crítico porque puedes cambiar los Kelvin libremente en Lightroom o Photoshop sin ninguna pérdida de calidad. En cambio, en vídeo MP4/MOV sí es obligatorio bloquearlo manualmente antes de grabar."
+    },
+    {
+      "question": "¿Qué temperatura Kelvin debo usar en un atardecer (Hora Dorada)?",
+      "answer": "Usa 5.600 K (o incluso 5.800 K – 6.000 K si quieres potenciar los tonos cálidos). Si dejas el modo automático, la cámara intentará enfriar el naranja del sol y arruinará la atmósfera del atardecer."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-nd-polarizados-drones",
+    "mejores-tarjetas-microsd-drones-4k",
+    "filtros-freewell-drones-dji",
+    "filtros-kf-concept-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

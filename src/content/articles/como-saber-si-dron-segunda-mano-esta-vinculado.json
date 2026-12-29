@@ -1,0 +1,210 @@
+{
+  "id": 318,
+  "slug": "como-saber-si-dron-segunda-mano-esta-vinculado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "helices-repuestos-seguridad",
+  "title": "Guía para Comprar un Dron de Segunda Mano: Desvinculación de Cuenta, Ciclos y Siniestros",
+  "metaDescription": "Guía práctica en español sobre comprar dron segunda mano comprobar cuenta dji: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "comprar dron segunda mano comprobar cuenta dji",
+  "secondaryKeywords": [
+    "dji mini 4 pro",
+    "dji air 3s",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre comprar dron segunda mano comprobar cuenta dji para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Mini 4 Pro",
+    "DJI Air 3S"
+  ],
+  "droneSpecBadge": {
+    "category": "Inspección Pre-Compra",
+    "weight": "Verificación de N.º de Serie",
+    "camera": "Test de Gimbal y Enfoque",
+    "flightTime": "Auditoría de Ciclos de Batería",
+    "regulationAlert": "Un dron vinculado a otra cuenta DJI queda bloqueado tras 5 vuelos de prueba o si se reporta como robado."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "wordCount": 1442,
+  "readTime": "7 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Antes de pagar por un dron usado, exige al vendedor que desvincule la aeronave y el mando de su cuenta DJI en persona (DJI Fly > Perfil > Gestión de dispositivos > Desvincular) y comprueba en ese mismo instante que puedes vincularlo a tu propia cuenta sin alertas. Además, revisa los ciclos de carga de cada batería, inspecciona las patas y el gimbal en busca de fisuras, y realiza un vuelo estacionario de prueba de 3 minutos.",
+  "comparisonTable": {
+    "caption": "Lista de verificación técnica antes de comprar un dron de segunda mano",
+    "headers": [
+      "Punto de revisión",
+      "Cómo comprobarlo",
+      "Señal de alarma (No comprar)"
+    ],
+    "rows": [
+      [
+        "Vinculación de cuenta",
+        "DJI Fly > Perfil > Gestión dispositivos",
+        "Aparece correo ajeno o pide clave anterior"
+      ],
+      [
+        "Ciclos de batería",
+        "DJI Fly > Seguridad > Info Batería",
+        "> 150 ciclos o diferencia >0,1 V entre celdas"
+      ],
+      [
+        "Brazos y bisagras",
+        "Plegar/desplegar y revisar holguras",
+        "Grietas finas o restos de pegamento cianoacrilato"
+      ],
+      [
+        "Gimbal y lente",
+        "Encendido + calibración automática",
+        "Zumbido continuo, temblor o enfoque borroso en esquinas"
+      ],
+      [
+        "Sensores y GPS",
+        "Vuelo exterior de 3 minutos",
+        "Error de IMU/ESC o menos de 12 satélites tras 1 min"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "Más Demandado de Ocasión",
+      "bestFor": "Quienes buscan un sub-250g seminuevo o prefieren comprarlo nuevo con garantía Amazon",
+      "category": "Dron Sub-250g C0",
+      "flightTime": "34 min nominales",
+      "cameraSpec": "1/1.3\" 48 MP, 4K 60 fps HDR",
+      "rangeSpec": "O4 hasta 10 km CE",
+      "weightClass": "< 249 g",
+      "priceRange": "799 € / 759 $ (nuevo)",
+      "keySpecs": [
+        "Bloqueo estricto de cuenta (Account Binding) vinculado a mando y aeronave",
+        "Registro interno de ciclos de carga en cada batería inteligente",
+        "Sensores omnidireccionales que deben probarse en vuelo lento",
+        "Posibilidad de transferir DJI Care Refresh si sigue vigente"
+      ],
+      "pros": [
+        "Alta disponibilidad en el mercado de segunda mano y fácil acceso a repuestos",
+        "Garantía oficial verificable mediante número de serie en la web de DJI"
+      ],
+      "cons": [
+        "Los brazos ligeros son sensibles a caídas si el vendedor ocultó un golpe previo",
+        "Si está vinculado a otra cuenta, DJI no lo desbloquea sin autorización del dueño original"
+      ],
+      "analysis": "El DJI Mini 4 Pro es uno de los modelos más buscados de segunda mano, pero también uno de los que más fraudes acumula por cuentas vinculadas. Al incorporar la vinculación estricta entre aeronave y mando DJI RC 2, si el vendedor solo cierra sesión sin pulsar 'Desvincular dispositivo', el dron seguirá atado a su correo y limitará tus vuelos o impedirá usar funciones de DJI Care Refresh. Verifica siempre la diferencia de precio frente a una oferta nueva en Amazon con garantía de 3 años.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    },
+    {
+      "name": "DJI Air 3S",
+      "badge": "Gama Media-Alta Robusta",
+      "bestFor": "Pilotos que evalúan unidades seminuevas para trabajo fotográfico",
+      "category": "Dron Multicámara C1",
+      "flightTime": "45 min nominales",
+      "cameraSpec": "1\" (24 mm) + 1/1.3\" (70 mm)",
+      "rangeSpec": "O4 hasta 10 km CE",
+      "weightClass": "724 g",
+      "priceRange": "1.099 € / 1.099 $ (nuevo)",
+      "keySpecs": [
+        "Sensor LiDAR frontal que debe estar libre de arañazos en la ventana óptica",
+        "Doble cámara: comprobar enfoque y nitidez tanto en 24 mm como en 70 mm",
+        "42 GB de almacenamiento interno (revisar que esté formateado y sin errores)",
+        "Baterías de alta capacidad con historial de temperatura y voltaje por celda"
+      ],
+      "pros": [
+        "Chasis más sólido que la serie Mini frente a pequeñas vibraciones",
+        "Excelente retención de valor si se mantiene en estado impecable"
+      ],
+      "cons": [
+        "Reparar el módulo dual de cámara o el LiDAR tras un golpe oculto es muy costoso",
+        "Requiere comprobar también la transferencia de registro si tuvo DJI Care"
+      ],
+      "analysis": "Al inspeccionar un DJI Air 3S usado, presta especial atención a la ventana frontal del sensor LiDAR y a ambas lentes del gimbal. Un golpe frontal leve puede desalinear el teleobjetivo de 70 mm haciendo que un lado del fotograma aparezca desenfocado aunque la cámara principal de 24 mm se vea bien. Comprueba también que las baterías no presenten hinchazón en la zona superior de plástico.",
+      "queryES": "DJI Air 3S",
+      "queryUS": "DJI Air 3S Drone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "el-peligro-de-la-cuenta-vinculada",
+      "heading": "El peligro real de comprar un dron vinculado a otra cuenta",
+      "level": 2,
+      "paragraphs": [
+        "Desde las últimas generaciones de DJI, las aeronaves incorporan un sistema antirrobo denominado vinculación de cuenta y de mando (Account & RC Binding). Cuando el primer dueño activa el dron, su número de serie queda asociado de forma permanente a su correo electrónico en los servidores del fabricante.",
+        "Si compras un dron usado y el vendedor únicamente borra la app de su móvil sin ejecutar la desvinculación oficial, te encontrarás con un problema grave: tras cinco vuelos de cortesía, la aplicación puede bloquear el despegue o restringir el vuelo a 30 metros de altura y 50 metros de distancia, y el soporte técnico de DJI no desvinculará el equipo por privacidad."
+      ],
+      "callout": {
+        "label": "Nunca compres un dron 'para piezas' o sin probar la vinculación",
+        "text": "Si el vendedor afirma que 'olvidó la contraseña de su cuenta DJI' o que 'es de un familiar y no tiene acceso al correo', descarta la compra de inmediato. Podría tratarse de un equipo extraviado o bloqueado por siniestro."
+      }
+    },
+    {
+      "id": "como-desvincular-paso-a-paso",
+      "heading": "Cómo comprobar y desvincular delante del vendedor",
+      "level": 2,
+      "paragraphs": [
+        "Pide quedar en un lugar con cobertura móvil o Wi-Fi y realiza la comprobación con ambos teléfonos o con el mando con pantalla conectado a internet. El proceso correcto toma menos de dos minutos:",
+        "Enciende el mando y el dron, abre DJI Fly con la cuenta del vendedor, entra en Perfil > Gestión de dispositivos, verifica que aparece tu número de serie y pulsa 'Eliminar dispositivo de la cuenta' (y desvincular el mando RC si estaba asociado). Acto seguido, cierra su sesión, inicia sesión con tu propia cuenta DJI y vincula el dron a tu correo."
+      ]
+    },
+    {
+      "id": "auditoria-baterias-y-celdas",
+      "heading": "Auditoría de baterías: ciclos de carga y equilibrio de celdas",
+      "level": 2,
+      "paragraphs": [
+        "Una batería de dron suele costar entre 65 y 150 euros, por lo que unas baterías degradadas arruinan cualquier ganga. Con el dron encendido, entra en Configuración (tres puntos) > Seguridad > Información de la batería.",
+        "Observa dos datos clave: el número de ciclos completos (por debajo de 40–50 ciclos es excelente; por encima de 150 ciclos la autonomía cae notablemente) y el voltaje individual de cada celda. Todas las celdas deben mostrar voltajes casi idénticos (diferencia inferior a 0,05 V). Si una celda está caída o la carcasa presenta abombamiento lateral, esa batería es insegura."
+      ]
+    },
+    {
+      "id": "inspeccion-fisica-y-vuelo-prueba",
+      "heading": "Inspección física de chasis, gimbal y vuelo de prueba",
+      "level": 2,
+      "paragraphs": [
+        "Revisa bajo buena luz las uniones de los cuatro brazos plegables, los ejes de los motores (gíralos con el dedo: deben girar suaves y con pasos magnéticos limpios, sin rascar arena) y las puntas de las hélices.",
+        "Durante el vuelo de prueba en exterior, deja el dron en estacionario a 2 metros de altura durante un minuto para confirmar que no deriva ni vibra, comprueba que los sensores de obstáculos pitan al acercar la mano y graba un vídeo girando el gimbal arriba y abajo para revisar después la nitidez en pantalla."
+      ],
+      "bullets": [
+        "Comprueba que el número de serie de la pegatina interna (compartimento de batería) coincide exactamente con el que muestra la app DJI Fly.",
+        "Verifica si el dron tuvo un reemplazo previo de DJI Care Express (la caja original no coincidiría en serial)."
+      ],
+      "callout": {
+        "label": "Consulta el historial oficial de garantía",
+        "text": "Antes de quedar, pide al vendedor una foto de la etiqueta del número de serie e introdúcelo en la web oficial de consulta de garantía de DJI para confirmar modelo, fecha de activación y si tiene DJI Care vigente."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo compensa comprar usado frente a nuevo en Amazon",
+    "paragraphs": [
+      "Un dron usado solo compensa si el ahorro supera el 25%–30% respecto al precio nuevo en oferta (especialmente en packs Fly More Combo con 3 baterías en buen estado) y superas todas las pruebas de desvinculación. Si la diferencia es menor a 100 euros, comprar nuevo en Amazon te da 3 años de garantía legal europea y opción a contratar DJI Care Refresh contra accidentes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puede el servicio técnico de DJI desvincular un dron si compré uno usado y no localizo al vendedor?",
+      "answer": "En la inmensa mayoría de los casos no. Por políticas de privacidad y prevención de robos, DJI exige que el titular original de la cuenta autorice la desvinculación desde su correo o aplicación. Como máximo, soporte puede enviar un aviso al correo vinculado si demuestras factura de compra legítima, pero sin garantía de éxito."
+    },
+    {
+      "question": "¿Cuántos ciclos de carga son aceptables en la batería de un dron usado?",
+      "answer": "Hasta 30–50 ciclos se considera una batería prácticamente nueva. Entre 50 y 100 ciclos sigue siendo plenamente funcional si se almacenó al 40–60%. Por encima de 150–200 ciclos conviene descontar el precio de baterías nuevas en tu negociación."
+    },
+    {
+      "question": "¿Es obligatorio hacer contrato de compraventa para un dron usado?",
+      "answer": "Es muy recomendable redactar un contrato sencillo entre particulares con DNI, fecha, precio y número de serie del dron. Te servirá como justificante de propiedad lícita para registrar el dron en AESA o contratar un seguro de responsabilidad civil."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-imprescindibles-dron",
+    "accesorios-sunnylife-startrc-drones",
+    "mando-dji-rc-2-vs-dji-rc-n2",
+    "mejores-helices-landing-pad-protectores-dron",
+    "mejores-baterias-cargadores-hubs-drones"
+  ]
+}

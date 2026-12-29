@@ -1,0 +1,302 @@
+{
+  "id": 4,
+  "slug": "dji-mini-4-pro-opiniones-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "drones-camara-ultraligeros",
+  "title": "DJI Mini 4 Pro: Análisis, Especificaciones y Opiniones Reales",
+  "metaDescription": "Análisis técnico de DJI Mini 4 Pro: cámara, autonomía real, peso y comparativa frente a DJI Mini 3 en Amazon España y USA/Latam.",
+  "primaryKeyword": "dji mini 4 pro opiniones",
+  "secondaryKeywords": [
+    "dji mini 4 pro",
+    "dji mini 3",
+    "dji air 3s",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en dji mini 4 pro opiniones con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "DJI Mini 4 Pro",
+    "DJI Mini 3",
+    "DJI Air 3S",
+    "DJI Flip"
+  ],
+  "droneSpecBadge": {
+    "category": "Ultraligero Profesional (Clase C0)",
+    "weight": "249 g",
+    "camera": "1/1.3\" CMOS 48 MP · 4K/60fps HDR · Vertical Real · D-Log M 10-bit",
+    "flightTime": "34 min nominales (25–27 min reales)",
+    "regulationAlert": "Clase C0 (<249 g): exento de examen A1/A3 y sin Remote ID obligatorio en UE; solo registro de operador."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "wordCount": 1490,
+  "readTime": "8 min de lectura",
+  "requiresImage": true,
+  "image": "/images/articles/dji-mini-4-pro-opiniones-analisis.webp",
+  "imageAlt": "Dron ultraligero DJI Mini 4 Pro con sensores de obstáculos omnidireccionales volando junto a un acantilado",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El DJI Mini 4 Pro sigue siendo el mejor dron de menos de 250 gramos del mercado. Reúne detección de obstáculos omnidireccional 360°, grabación 4K/60fps HDR con rotación física del gimbal para vídeo vertical nativo, perfil D-Log M de 10 bits y transmisión OcuSync O4 de hasta 10 km CE (20 km FCC). Es la compra definitiva si quieres prestaciones profesionales bajo las ventajas legales de la Clase C0.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del DJI Mini 4 Pro frente a Mini 3, Flip y Air 3S en Amazon",
+    "headers": [
+      "Modelo",
+      "Peso / Clase",
+      "Sensores anticolisión",
+      "Vídeo y Color",
+      "Transmisión",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "DJI Mini 4 Pro",
+        "249 g (C0)",
+        "Omnidireccional 360°",
+        "4K/60fps HDR · 10-bit · Vertical 4K",
+        "OcuSync O4 (10 km CE / 20 km FCC)",
+        "799 € / 759 $"
+      ],
+      [
+        "DJI Mini 3",
+        "248 g (C0)",
+        "Solo inferiores (aterrizaje)",
+        "4K/30fps HDR · 8-bit · Vertical 4K",
+        "OcuSync O2 (6 km CE / 10 km FCC)",
+        "469 € / 419 $"
+      ],
+      [
+        "DJI Flip",
+        "249 g (C0)",
+        "Frontal 3D + inferiores",
+        "4K/60fps HDR · 10-bit · Vertical 2.7K",
+        "OcuSync O4 (8 km CE / 13 km FCC)",
+        "439 € / 439 $"
+      ],
+      [
+        "DJI Air 3S",
+        "724 g (C1)",
+        "LiDAR frontal + omnidireccional",
+        "1\" + 70 mm · 4K/60fps HDR · 10-bit",
+        "OcuSync O4 (10 km CE / 20 km FCC)",
+        "1.099 € / 1.099 $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "Análisis Principal · Rey Sub-250g",
+      "bestFor": "Creadores profesionales, viajeros exigentes y pilotos que vuelan entre árboles o en vertical",
+      "category": "Ultraligero C0 Pro",
+      "flightTime": "34 min nominales (25–27 min reales)",
+      "cameraSpec": "CMOS 1/1.3\" · 48 MP · f/1.7 · 4K/60fps HDR · 4K/100fps · Vertical real 90°",
+      "rangeSpec": "OcuSync O4: hasta 20 km FCC / 10 km CE",
+      "weightClass": "249 g (Clase C0)",
+      "priceRange": "799 € (RC-N2) · 999 € (RC 2) · 1.129 € (Fly More RC 2)",
+      "keySpecs": [
+        "Sensores ojo de pez en las 4 esquinas para detección omnidireccional 360°",
+        "ActiveTrack 360° con rueda de trazado personalizada y Waypoints programables",
+        "Transmisión OcuSync O4 en 1080p/60fps estable incluso en entornos urbanos",
+        "Rotación física del gimbal a 90° para 4K/60fps vertical nativo sin recorte"
+      ],
+      "pros": [
+        "El dron sub-250g más seguro gracias a la evasión omnidireccional y APAS 5.0",
+        "Calidad de vídeo 4K/60fps y D-Log M de 10 bits comparable a drones más pesados",
+        "Mantiene la etiqueta C0 sin necesidad de examen A1/A3 en la Unión Europea"
+      ],
+      "cons": [
+        "Precio elevado: el Fly More Combo con RC 2 supera los 1.100 euros",
+        "Solo 2 GB de memoria interna; exige tarjeta microSD V30 desde el primer vuelo"
+      ],
+      "analysis": "El DJI Mini 4 Pro logra condensar en apenas 249 gramos funciones que hasta hace poco exigían un dron de casi un kilo. Su sistema de cuatro sensores angulares de visión cubre los 360 grados alrededor del fuselaje, permitiendo que ActiveTrack 360° trace rutas en espiral o rodee sujetos entre árboles sin intervención del piloto. La cámara mantiene el excelente sensor CMOS de 1/1.3 pulgadas con apertura f/1.7, pero mejora el procesamiento de imagen respecto al Mini 3 Pro: añade grabación 4K a 60 fps en HDR, cámara lenta en 4K a 100 fps y perfiles HLG y D-Log M de 10 bits para gradación profesional. Combinado con la estabilidad del enlace OcuSync O4 y las rutas por Waypoints repetibles para timelapses de día a noche, es una herramienta de trabajo completa que cabe en cualquier bolsillo.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    },
+    {
+      "name": "DJI Mini 3",
+      "badge": "Alternativa Económica Vertical",
+      "bestFor": "Viajeros con presupuesto medio que quieren foto 4K vertical sin sensores de obstáculos",
+      "category": "Ultraligero C0",
+      "flightTime": "38 min nominales (27–29 min reales)",
+      "cameraSpec": "CMOS 1/1.3\" · 48 MP · f/1.7 · 4K/30fps HDR · Vertical real 90°",
+      "rangeSpec": "OcuSync O2: hasta 10 km FCC / 6 km CE",
+      "weightClass": "248 g (Clase C0)",
+      "priceRange": "469 € / 419 $",
+      "keySpecs": [
+        "Rotación física vertical del gimbal a 90° heredada de la gama Pro",
+        "Autonomía ligeramente superior al carecer del peso de los sensores de obstáculos",
+        "Compatible con DJI RC con pantalla en paquetes rebajados de Amazon"
+      ],
+      "pros": [
+        "Cuesta casi la mitad que el Mini 4 Pro manteniendo el mismo tamaño de sensor 1/1.3\"",
+        "Vuela 2–3 minutos más por batería al no alimentar sensores de visión",
+        "Excelente rendimiento fotográfico en RAW de 48 MP y 4K/30fps"
+      ],
+      "cons": [
+        "Sin sensores frontales ni traseros de obstáculos y sin ActiveTrack",
+        "Limitado a 8 bits de color (sin D-Log M) y transmisión OcuSync O2 más antigua"
+      ],
+      "analysis": "El DJI Mini 3 sigue disponible en Amazon como alternativa inteligente para quien quiere buenas fotos y vídeos verticales en 4K sin gastar 1.000 euros. Comparte el sensor de 1/1.3 pulgadas con apertura f/1.7 y la rotación física de cámara, pero recorta todo el sistema de evasión de obstáculos, el seguimiento automático ActiveTrack, los 60 fps en 4K y el perfil de 10 bits. Si vuelas en espacios despejados y no editas color de forma avanzada, te ahorra más de 300 euros.",
+      "queryES": "DJI Mini 3",
+      "queryUS": "DJI Mini 3"
+    },
+    {
+      "name": "DJI Air 3S",
+      "badge": "Alternativa Mayor Viento y Doble Lente",
+      "bestFor": "Operadores que priorizan estabilidad con viento fuerte, teleobjetivo 70 mm y sensor 1\"",
+      "category": "Prosumer Clase C1",
+      "flightTime": "45 min nominales (34–36 min reales)",
+      "cameraSpec": "1\" CMOS (24 mm) + 1/1.3\" CMOS (70 mm) · 4K/60fps HDR",
+      "rangeSpec": "OcuSync O4: hasta 20 km FCC / 10 km CE",
+      "weightClass": "724 g (Clase C1)",
+      "priceRange": "1.099 € / 1.099 $",
+      "keySpecs": [
+        "Sensor principal de 1 pulgada + teleobjetivo 3x de 70 mm",
+        "LiDAR frontal para detección de obstáculos nocturna",
+        "42 GB de memoria interna y resistencia al viento de hasta 12 m/s"
+      ],
+      "pros": [
+        "Vuela con mucha mayor aplomo en viento fuerte y aporta perspectiva de 70 mm",
+        "Calidad superior en escenas nocturnas y alto contraste gracias al sensor de 1\"",
+        "10 minutos más de autonomía real por cada batería"
+      ],
+      "cons": [
+        "Pesa 724 g (Clase C1): exige examen A1/A3 y Remote ID en Europa",
+        "No tiene rotación física vertical 4K del gimbal (solo recorte 2.7K)"
+      ],
+      "analysis": "Dado que el DJI Mini 4 Pro Fly More Combo con RC 2 ronda los 1.129 euros, muchos compradores dudan frente al DJI Air 3S básico (1.099 €). La decisión es clara: elige el Air 3S si necesitas teleobjetivo de 70 mm, sensor de 1 pulgada para atardeceres o resistencia en alta montaña; quédate con el Mini 4 Pro si valoras viajar ligero sin examen A1/A3 ni limitaciones en zonas urbanas de la clase C0.",
+      "queryES": "DJI Air 3S",
+      "queryUS": "DJI Air 3S"
+    }
+  ],
+  "sections": [
+    {
+      "id": "deteccion-omnidireccional-y-active-track",
+      "heading": "Evasión omnidireccional 360° y ActiveTrack: seguridad real en campo",
+      "level": 2,
+      "paragraphs": [
+        "El gran argumento del DJI Mini 4 Pro frente a cualquier otro ultraligero son sus cuatro cámaras de visión gran angular situadas en las esquinas del chasis. Gracias a ellas y a los sensores inferiores, el dron crea un mapa tridimensional continuo de su entorno para esquivar ramas, fachadas o postes lateralmente durante desplazamientos orbitales.",
+        "Esta cobertura total desbloquea ActiveTrack 360°: desde la pantalla del mando puedes arrastrar un dedo sobre una rueda virtual para indicar al dron que te siga por la derecha, te adelante o gire a tu alrededor mientras el sistema APAS 5.0 corrige la trayectoria ante obstáculos imprevistos."
+      ],
+      "bullets": [
+        "Modo Bypass (rodear obstáculos automáticamente) o Brake (detenerse en seco ante un peligro).",
+        "Luz auxiliar inferior automática para aterrizajes seguros con poca iluminación.",
+        "RTH avanzado que traza la ruta de vuelta evitando obstáculos memorizados."
+      ]
+    },
+    {
+      "id": "camara-d-log-m-y-vertical-nativo",
+      "heading": "Sensor 1/1.3\", D-Log M de 10 bits y vídeo vertical nativo 4K",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de drones que recortan la imagen horizontal para simular formato vertical, el gimbal del Mini 4 Pro rota físicamente 90 grados. Así aprovecha los 48 megapíxeles completos del sensor de 1/1.3 pulgadas en 9:16, entregando archivos verticales en 4K a 60 fps listos para publicar en alta definición.",
+        "Para cineastas, la inclusión del perfil logarítmico D-Log M de 10 bits (más de mil millones de colores frente a los 16,7 millones de 8 bits) evita el banding en degradados de cielo azul y permite integrar los planos del Mini 4 Pro en montajes junto a cámaras profesionales."
+      ],
+      "callout": {
+        "label": "Nota sobre la apertura fija f/1.7",
+        "text": "Una lente tan luminosa como f/1.7 capta mucha luz al anochecer, pero sobreexpone o fuerza velocidades altísimas a mediodía. Para mantener fluidez cinematográfica (regla de 180°), usa un juego de filtros ND16/ND64/ND128."
+      }
+    },
+    {
+      "id": "ocuSync-o4-y-waypoints",
+      "heading": "Transmisión OcuSync O4 y vuelos automáticos por Waypoints",
+      "level": 2,
+      "paragraphs": [
+        "El salto de OcuSync O3 (Mini 3 Pro) a OcuSync O4 (Mini 4 Pro) no se nota solo en los 10 km teóricos bajo normativa CE o 20 km en FCC, sino en la solidez de la señal en 1080p/60fps dentro de ciudades o tras arboledas donde antes aparecían microcortes.",
+        "Además, DJI habilitó en la gama Mini la función de Waypoints: puedes programar puntos en el mapa con altura, velocidad y ángulo de cámara exactos para repetir el mismo vuelo meses después y crear transiciones estacionales de verano a invierno."
+      ],
+      "table": {
+        "caption": "Diferencias prácticas de transmisión y autonomía en pruebas reales de vuelo",
+        "headers": [
+          "Métrica",
+          "DJI Mini 4 Pro (Estándar C0)",
+          "DJI Mini 4 Pro (Batería Plus*)",
+          "DJI Mini 3"
+        ],
+        "rows": [
+          [
+            "Peso total al despegue",
+            "249 g (Clase C0)",
+            "~290 g (Pierde C0 en UE)",
+            "248 g (Clase C0)"
+          ],
+          [
+            "Autonomía nominal / real",
+            "34 min / 25–27 min",
+            "45 min / 34–36 min",
+            "38 min / 27–29 min"
+          ],
+          [
+            "Enlace de vídeo",
+            "OcuSync O4 (1080p/60fps)",
+            "OcuSync O4 (1080p/60fps)",
+            "OcuSync O2 (720p/30fps)"
+          ],
+          [
+            "Disponibilidad Amazon",
+            "España, USA y Latam",
+            "Solo USA / Latam (no CE)",
+            "España, USA y Latam"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mando-rc-2-vs-rc-n2-y-baterias",
+      "heading": "Mando DJI RC 2 vs RC-N2 y el detalle de las Baterías Plus",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon encontrarás el Mini 4 Pro con el mando DJI RC-N2 (que utiliza la pantalla de tu móvil) o con el DJI RC 2 (pantalla táctil integrada de 5,5 pulgadas y 700 nits con dos antenas externas abatibles). El RC 2 ahorra batería del teléfono, evita notificaciones molestas en pleno vuelo y ofrece mejor alcance estable.",
+        "Si compras desde Estados Unidos o Latinoamérica, verás packs con 'Intelligent Flight Battery Plus' de 45 minutos. Ten en cuenta que esa batería eleva el peso a unos 290 gramos y hace que el dron supere el límite legal de 250 gramos, anulando la exención C0 en Europa."
+      ]
+    },
+    {
+      "id": "normativa-c0-y-mantenimiento",
+      "heading": "Ventajas legales de la Clase C0 en España, Europa y Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "El DJI Mini 4 Pro lleva grabado de fábrica el marcado C0 y mantiene la altitud máxima bloqueada a 120 metros sobre el punto de despegue conforme al reglamento europeo. Gracias a ello puedes volar en subcategoría A1 sin pasar examen oficial, registrándote únicamente como operador en AESA y consultando siempre las zonas prohibidas en ENAIRE Drones.",
+        "En países de Latinoamérica como México (AFAC), Colombia (Aerocivil) y Chile (DGAC), su peso inferior a 250 gramos lo mantiene dentro de la categoría recreativa más simple para vuelos diurnos en línea visual."
+      ],
+      "callout": {
+        "label": "Cuidado con el peso de los accesorios",
+        "text": "Si añades protectores de hélices o una luz estroboscópica pesada, el dron superará los 250 gramos en báscula. En Europa esto cambia su categoría operativa; usa solo filtros ND ligeros (< 2 g) si necesitas mantenerte estrictamente por debajo de 250 g."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué versión del DJI Mini 4 Pro comprar en Amazon",
+    "paragraphs": [
+      "La opción más equilibrada a medio plazo es el DJI Mini 4 Pro Fly More Combo con mando DJI RC 2. Aunque su desembolso inicial es superior, incluye tres baterías (unos 78 minutos acumulados de vuelo real), centro de carga bidireccional secuencial, bolsa de transporte, hélices de repuesto y el mando con pantalla integrada.",
+      "Si ya tienes un presupuesto muy ajustado y priorizas gastar menos de 800 euros, compra la versión estándar con RC-N2 y añade una segunda batería suelta más adelante. Solo recuerda incluir una tarjeta microSD U3 V30 de 128 GB o 256 GB en el mismo carrito."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Merece la pena cambiar de un DJI Mini 3 Pro al Mini 4 Pro?",
+      "answer": "Depende de tu uso. Si ya tienes un Mini 3 Pro, la calidad de vídeo diurna es muy parecida, pero el Mini 4 Pro aporta detección lateral de obstáculos (360°), transmisión OcuSync O4 mucho más estable, perfil D-Log M de 10 bits, 4K/100fps y vuelos automáticos por Waypoints."
+    },
+    {
+      "question": "¿Las baterías del DJI Mini 3 sirven para el DJI Mini 4 Pro?",
+      "answer": "Sí, físicamente las baterías estándar de 2453 mAh del Mini 3 y Mini 3 Pro encajan en el Mini 4 Pro, aunque con la batería antigua de 2453 mAh el peso queda muy justo (alrededor de 251 g en algunas unidades). Las baterías nuevas del Mini 4 Pro optimizan el peso a 249 g exactos."
+    },
+    {
+      "question": "¿Es legal volar el DJI Mini 4 Pro en ciudad en España?",
+      "answer": "Al ser Clase C0 (<250 g) puede volar en categoría A1 en entornos urbanos sobre edificios sin concentraciones de personas, siempre que estés registrado como operador en AESA, lleves tu número en el dron y verifiques en ENAIRE que no hay restricciones de aeropuerto (CTR) ni zonas militares o medioambientales."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el DJI Mini 4 Pro y el DJI Flip?",
+      "answer": "Ambos comparten el mismo sensor de 1/1.3 pulgadas y 10 bits, pero el Mini 4 Pro ofrece sensores de obstáculos en 360 grados, rotación física vertical 4K real, mejor resistencia al viento al no llevar jaulas y alcance O4 superior. El Flip es más barato y despega desde la palma sin mando."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-flip-analisis-opiniones",
+    "dji-mini-4k-analisis-opiniones",
+    "dji-neo-analisis-opiniones",
+    "mejores-drones-calidad-precio",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

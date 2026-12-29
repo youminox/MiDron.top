@@ -1,0 +1,204 @@
+{
+  "id": 220,
+  "slug": "checklist-comprobar-dron-nuevo-antes-volar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "drones-camara-ultraligeros",
+  "title": "Checklist de 12 Puntos al Comprar un Dron Nuevo Antes del Primer Despegue",
+  "metaDescription": "Guía práctica en español sobre que revisar al comprar dron nuevo: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "que revisar al comprar dron nuevo",
+  "secondaryKeywords": [
+    "dji mini 4k",
+    "sandisk extreme microsdxc",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre que revisar al comprar dron nuevo para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Mini 4K",
+    "SanDisk Extreme microSDXC"
+  ],
+  "droneSpecBadge": {
+    "category": "Inspección Pre-Vuelo y Activación",
+    "weight": "Aplicable a drones nuevos o reacondicionados (<250 g y >250 g)",
+    "camera": "Incluye calibración IMU/gimbal, firmware y prueba de microSD",
+    "flightTime": "Tiempo de verificación en casa: 25 – 35 min",
+    "regulationAlert": "En España/UE y gran parte de Latam debes obtener tu número de operador antes del primer vuelo exterior si el dron lleva cámara."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "wordCount": 1312,
+  "readTime": "7 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Antes de despegar un dron nuevo por primera vez debes: cargar al 100% dron y mando, retirar las espumas y el protector del gimbal, comprobar el apriete de hélices, actualizar el firmware y bases FlySafe en casa, formatear la microSD V30 desde la app, configurar la altura máxima de RTH y verificar tu registro de operador legal.",
+  "comparisonTable": {
+    "caption": "Resumen de los 12 puntos críticos antes del primer vuelo (en casa y en campo)",
+    "headers": [
+      "Fase",
+      "Puntos de verificación",
+      "Qué problema previene"
+    ],
+    "rows": [
+      [
+        "1. Hardware y embalaje (Puntos 1–4)",
+        "Precintos, protector gimbal, espumas internas, tornillos de hélices",
+        "Sobrecarga de motores del gimbal y pérdida de hélice en vuelo"
+      ],
+      [
+        "2. Energía y Firmware (Puntos 5–7)",
+        "Carga 100% baterías/mando, activación app, actualización firmware + FlySafe",
+        "Bloqueos de despegue por zonas restringidas o batería en hibernación"
+      ],
+      [
+        "3. Almacenamiento y Seguros (Puntos 8–9)",
+        "Formateo microSD V30, configurar altura RTH y acción pérdida de señal",
+        "Grabación detenida en 4K o choque contra árboles en regreso RTH"
+      ],
+      [
+        "4. Campo y Legal (Puntos 10–12)",
+        "Número de operador pegado, >=12 satélites GPS, prueba estacionario a 2 m",
+        "Multas administrativas y fallos de control en el primer ascenso"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4K",
+      "badge": "Dron de Iniciación Más Fiable",
+      "bestFor": "Primer dron 4K estabilizado con activación guiada en español y configuración segura desde el primer día",
+      "category": "Dron Sub-250g 4K",
+      "flightTime": "31 min nominales (25 min reales)",
+      "cameraSpec": "CMOS 1/2.3\" · 4K 30fps · Gimbal 3 ejes",
+      "rangeSpec": "OcuSync O2 hasta 10 km (FCC)",
+      "weightClass": "246 g",
+      "priceRange": "299 € – 319 €",
+      "keySpecs": [
+        "Asistente de activación y tutorial de primer vuelo integrado en DJI Fly",
+        "Peso de 246 g exento de licencia compleja en categoría abierta A1",
+        "Baterías inteligentes con modo hibernación de fábrica que se despiertan al cargar",
+        "Calibración guiada de brújula y gimbal desde pantalla"
+      ],
+      "pros": [
+        "Muy fácil de revisar y actualizar en menos de 20 minutos tras abrir la caja",
+        "Estabilidad excelente desde el primer estacionario de prueba"
+      ],
+      "cons": [
+        "No incluye tarjeta microSD en la caja estándar",
+        "Sin sensores anticolisión laterales"
+      ],
+      "analysis": "El DJI Mini 4K es uno de los modelos que más usuarios estrenan como primer dron serio en Amazon. Su configuración inicial en DJI Fly guía paso a paso por la activación, la actualización de firmware y el ajuste de límites de principiante, pero sigue siendo imprescindible revisar manualmente el protector del gimbal y añadir una tarjeta microSD V30 antes de salir al campo.",
+      "queryES": "DJI Mini 4K dron",
+      "queryUS": "DJI Mini 4K drone"
+    },
+    {
+      "name": "SanDisk Extreme microSDXC",
+      "badge": "Imprescindible el Primer Día",
+      "bestFor": "Evitar la frustración de estrenar dron sin poder grabar vídeo 4K por falta de tarjeta compatible",
+      "category": "Tarjeta microSDXC U3 V30",
+      "flightTime": "128 GB (~2,2 h en 4K) o 256 GB (~4,5 h)",
+      "cameraSpec": "Lectura hasta 190 MB/s · Escritura 130 MB/s",
+      "rangeSpec": "Certificación U3, V30 y A2 oficial",
+      "weightClass": "0,25 g",
+      "priceRange": "18 € – 29 €",
+      "keySpecs": [
+        "Cumple los 30 MB/s mínimos sostenidos exigidos para 4K/30 y 4K/60",
+        "Incluye adaptador SD para volcar las primeras pruebas al portátil",
+        "Resistente a golpes, agua y cambios térmicos"
+      ],
+      "pros": [
+        "Funciona a la primera sin mensajes de 'tarjeta lenta'",
+        "Precio accesible para añadirla junto al dron en el mismo pedido"
+      ],
+      "cons": [
+        "Comprar siempre vendido por Amazon o distribuidor oficial para evitar copias",
+        "Requiere formateo inicial desde la app del dron"
+      ],
+      "analysis": "Casi ningún dron de consumo trae tarjeta de memoria incluida en la caja (salvo modelos con pequeña memoria interna de emergencia). Añadir una SanDisk Extreme U3 V30 de 128 GB o 256 GB en la misma compra evita llegar al descampado el primer domingo y descubrir que no puedes guardar tus planos 4K.",
+      "queryES": "SanDisk Extreme 128GB microSDXC",
+      "queryUS": "SanDisk Extreme 128GB microSDXC"
+    }
+  ],
+  "sections": [
+    {
+      "level": 2,
+      "heading": "Puntos 1 a 4: Inspección física, protector de gimbal y hélices",
+      "paragraphs": [
+        "Nada más abrir la caja, verifica los precintos de seguridad y revisa que todos los brazos plegables abran con firmeza sin holguras anormales. Comprueba que las cuatro hélices giran libres con el dedo y que no hay rozaduras en la carcasa que delaten una unidad devuelta previamente.",
+        "Retira con cuidado no solo el protector rígido frontal del gimbal, sino también las pequeñas piezas de espuma blanca o adhesivos transparentes que muchos fabricantes colocan detrás de la cámara para inmovilizarla durante el transporte. Encender el dron con ese tope puesto fuerza los motores del gimbal y puede quemarlos."
+      ],
+      "bullets": [
+        "Punto 1: Revisar integridad física de brazos, motores y lente sin huellas ni arañazos",
+        "Punto 2: Retirar protector rígido del gimbal y espumas internas de embalaje",
+        "Punto 3: Comprobar que cada hélice A y B coincide con la marca de su motor",
+        "Punto 4: Verificar suavemente el apriete de los tornillos de las palas sin pasar la rosca"
+      ]
+    },
+    {
+      "level": 2,
+      "heading": "Puntos 5 a 7: Despertar baterías, actualizar firmware y mapas en casa",
+      "paragraphs": [
+        "Las baterías inteligentes nuevas llegan de fábrica en modo hibernación (deep sleep) para proteger las celdas durante meses en almacén: no se encenderán al pulsar el botón hasta que las conectes al cargador por primera vez. Carga al 100% tanto las baterías del dron como el mando.",
+        "Realiza la activación de la cuenta, la actualización de firmware del dron/mando y la descarga de la base de datos de zonas aéreas (FlySafe) conectado al Wi-Fi de tu casa. Intentar descargar 400 MB de actualización en mitad del campo con cobertura móvil débil suele arruinar el primer día de vuelo."
+      ],
+      "callout": {
+        "label": "Evita bloqueos por temperatura al actualizar",
+        "text": "Mientras actualizas el firmware en casa con el dron encendido sobre la mesa, colócalo cerca de un ventilador o en un lugar fresco: sin flujo de aire de las hélices, el procesador interno se calienta rápido."
+      }
+    },
+    {
+      "level": 2,
+      "heading": "Puntos 8 y 9: Tarjeta microSD V30 y configuración de seguridad RTH",
+      "paragraphs": [
+        "Inserta tu tarjeta microSD U3 V30 con el dron apagado y formatéala directamente desde el menú de cámara de la aplicación. Aprovecha ese momento para revisar los ajustes de seguridad: establece la acción ante pérdida de señal en 'Regreso al punto de origen' (RTH) y configura una altura de retorno de al menos 40–50 metros (o superior al árbol/edificio más alto de tu zona).",
+        "Si es tu primer dron, activa temporalmente el 'Modo Principiante' o limita la distancia máxima a 100 metros y la altura a 50 metros durante las dos primeras baterías hasta coger soltura con la orientación."
+      ]
+    },
+    {
+      "level": 2,
+      "heading": "Puntos 10 a 12: Registro legal, señal GPS y prueba de estacionario",
+      "paragraphs": [
+        "Antes de salir a exteriores, consulta el mapa aeronáutico oficial de tu país (ENAIRE Drones en España, o la autoridad civil local en Latinoamérica) para confirmar que tu zona de pruebas no está en espacio aéreo controlado CTR o parque nacional protegido. Si tu dron lleva cámara, pega de forma visible tu número de operador UAS en el fuselaje.",
+        "Ya en una explanada amplia y sin viento fuerte, coloca el dron en una pista de aterrizaje o suelo plano, espera a fijar al menos 12 satélites GPS y despega suavemente hasta 2 metros de altura. Déjalo en estacionario 30 segundos observando que no deriva, prueba izquierda, derecha, giro y aterrizaje suave antes de alejarlo."
+      ],
+      "callout": {
+        "label": "Regla de los primeros 3 vuelos",
+        "text": "No actives modos automáticos (ActiveTrack, QuickShots, Hyperlapse) ni vueles sobre agua o entre árboles en tu primera salida. Dedica las dos primeras baterías exclusivamente a dominar giros y frenadas en espacio abierto."
+      }
+    },
+    {
+      "level": 2,
+      "heading": "Qué hacer si detectas un defecto en la prueba inicial",
+      "paragraphs": [
+        "Si durante el primer vuelo de prueba notas vibraciones visibles en el vídeo (efecto gelatina), un horizonte inclinado que no se corrige tras calibrar el gimbal en superficie plana, o un motor que se calienta mucho más que los otros tres, detén las pruebas de inmediato.",
+        "Graba una captura de pantalla del aviso o del vídeo con defecto y solicita un reemplazo directo dentro del periodo de devolución de 30 días en Amazon antes de sufrir una caída."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no enciende la batería nueva de mi dron al sacarlo de la caja?",
+      "answer": "Es completamente normal: los fabricantes envían las baterías inteligentes en modo hibernación para evitar que se descarguen en el almacén. Basta con conectarla al cargador USB-C durante unos segundos para activarla."
+    },
+    {
+      "question": "¿Es obligatorio calibrar la brújula y la IMU en un dron nuevo?",
+      "answer": "La IMU viene calibrada de fábrica y solo debe recalibrarse si la aplicación lo pide o tras un golpe. La brújula conviene calibrarla únicamente si vas a volar en una zona muy alejada o si la app muestra advertencia magnética, siempre lejos de metales."
+    },
+    {
+      "question": "¿Puedo hacer el primer vuelo de prueba en el jardín de casa?",
+      "answer": "Solo si es un jardín amplio, despejado de árboles, cables y toldos, y sin viento. Para un primer despegue siempre es más seguro acudir a un descampado amplio lejos de casas y personas."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-flip-analisis-opiniones",
+    "dji-mini-4-pro-opiniones-analisis",
+    "dji-mini-4k-analisis-opiniones",
+    "dji-neo-analisis-opiniones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "id": 224,
+  "slug": "como-calcular-wh-bateria-dron-limite-avion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "baterias-carga-energia",
+  "title": "Cómo Calcular los Vatios-Hora (Wh) de tus Baterías de Dron para Pasar Controles",
+  "metaDescription": "Guía práctica en español sobre como calcular wh bateria dron avion: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "como calcular wh bateria dron avion",
+  "secondaryKeywords": [
+    "zeee lipo safe bag",
+    "batería dji air 3s",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre como calcular wh bateria dron avion para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "Zeee LiPo Safe Bag",
+    "Batería DJI Air 3S"
+  ],
+  "droneSpecBadge": {
+    "category": "Normativa IATA · Transporte Aéreo de Baterías",
+    "weight": "Fórmula: Wh = (mAh × Voltaje) / 1000",
+    "camera": "Límite libre en cabina: hasta 100 Wh por batería",
+    "flightTime": "De 101 a 160 Wh: máx. 2 unidades con permiso aerolínea",
+    "regulationAlert": "PROHIBIDO facturar baterías de litio sueltas en bodega; siempre en equipaje de mano y bolsa ignífuga."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "wordCount": 1479,
+  "readTime": "8 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular los vatios-hora (Wh) de una batería de dron y comprobar si cumple la normativa aérea IATA, multiplica su capacidad en miliamperios-hora (mAh) por el voltaje nominal (V) y divide el resultado entre 1.000: Wh = (mAh × V) / 1.000. Las aerolíneas permiten llevar hasta 100 Wh por batería libremente en equipaje de mano (nunca facturadas), y entre 101 y 160 Wh un máximo de dos unidades con autorización previa.",
+  "comparisonTable": {
+    "caption": "Tabla de Wh reales de baterías DJI y drones populares frente al límite IATA de 100 Wh",
+    "headers": [
+      "Modelo de Dron / Batería",
+      "Voltaje nominal",
+      "Capacidad (mAh)",
+      "Energía calculada (Wh)",
+      "Estado en avión (IATA)"
+    ],
+    "rows": [
+      [
+        "DJI Mini 4 Pro / Mini 3 (Estándar)",
+        "7,38 V",
+        "2.590 mAh",
+        "19,1 Wh",
+        "Permitida en cabina sin límite práctico"
+      ],
+      [
+        "DJI Mini 4 Pro Plus (Alta capacidad)",
+        "7,38 V",
+        "3.850 mAh",
+        "28,4 Wh",
+        "Permitida en cabina sin límite práctico"
+      ],
+      [
+        "DJI Air 3 / Air 3S",
+        "14,76 V",
+        "4.241 mAh",
+        "62,6 Wh",
+        "Permitida en cabina (bajo 100 Wh)"
+      ],
+      [
+        "DJI Mavic 3 Pro / Classic",
+        "15,4 V",
+        "5.000 mAh",
+        "77,0 Wh",
+        "Permitida en cabina (bajo 100 Wh)"
+      ],
+      [
+        "DJI Avata 2",
+        "14,76 V",
+        "2.150 mAh",
+        "31,7 Wh",
+        "Permitida en cabina (bajo 100 Wh)"
+      ],
+      [
+        "LiPo FPV 6S 1300 mAh",
+        "22,2 V",
+        "1.300 mAh",
+        "28,86 Wh",
+        "Permitida en cabina (bajo 100 Wh)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Zeee LiPo Safe Bag",
+      "badge": "Seguridad Obligatoria en Vuelos",
+      "bestFor": "Transportar baterías de dron en equipaje de mano cumpliendo recomendaciones de seguridad aérea",
+      "category": "Bolsa Ignífuga para Baterías LiPo/Li-ion",
+      "flightTime": "Capacidad para 3 a 5 baterías según modelo",
+      "cameraSpec": "Fibra de vidrio ignífuga resistente hasta 500 °C",
+      "rangeSpec": "Apta para controles de seguridad aeroportuarios",
+      "weightClass": "180 g",
+      "priceRange": "12 € – 18 €",
+      "keySpecs": [
+        "Tejido multicapa de fibra de vidrio retardante de llama y cierre de velcro reforzado",
+        "Aísla los terminales metálicos evitando cortocircuitos con llaves o cables en la mochila",
+        "Tamaño compacto ideal para mochilas de cabina o bolsos de mano",
+        "Peso pluma que no penaliza los límites estrictos de aerolíneas low-cost"
+      ],
+      "pros": [
+        "Facilita el paso rápido por el escáner de rayos X al mostrar organización y protección",
+        "Protege el resto de tu equipo ante una eventual fuga térmica o perforación"
+      ],
+      "cons": [
+        "No es hermética al humo en caso de incendio activo, su función es contener la llama"
+      ],
+      "analysis": "Aunque muchas aerolíneas no exigen explícitamente una bolsa ignífuga para baterías inferiores a 100 Wh, los agentes de seguridad en aeropuertos de Europa y Latinoamérica valoran enormemente ver las baterías organizadas dentro de una funda retardante de llama como la Zeee LiPo Safe Bag. Además de evitar que los pines metálicos toquen objetos conductores dentro de tu mochila de cabina, reduce el riesgo ante golpes por turbulencias o compresión en el compartimento superior.",
+      "queryES": "Zeee LiPo Safe Bag bolsa ignifuga",
+      "queryUS": "Zeee LiPo Safe Bag"
+    },
+    {
+      "name": "Batería DJI Air 3S",
+      "badge": "Referencia de Alta Capacidad <100 Wh",
+      "bestFor": "Pilotos que viajan en avión con drones de gama media-alta sin superar el tope de 100 Wh",
+      "category": "Batería Inteligente Li-ion 4S",
+      "flightTime": "45 min nominales (62,6 Wh)",
+      "cameraSpec": "Etiquetado claro en Wh impreso en la carcasa",
+      "rangeSpec": "Descarga automática al 60% tras 9 días",
+      "weightClass": "247 g",
+      "priceRange": "149 € / 159 $",
+      "keySpecs": [
+        "Energía nominal de 62,6 Wh claramente serigrafiada para controles aeroportuarios",
+        "Compatibilidad cruzada con DJI Air 3 y Air 3S",
+        "Sistema BMS de autodescarga segura para viajar con carga reducida",
+        "Celdas Li-ion 4S de alta densidad energética"
+      ],
+      "pros": [
+        "Se mantiene cómodamente por debajo del umbral de 100 Wh permitiendo llevar kits Fly More en cabina",
+        "Incluye la cifra exacta en Wh en la etiqueta trasera para evitar dudas en el control"
+      ],
+      "cons": [
+        "Su peso de 247 g por unidad obliga a vigilar el peso total del equipaje de mano en kits de 3 baterías"
+      ],
+      "analysis": "La batería del DJI Air 3S ejemplifica cómo los fabricantes diseñan sus celdas pensando en la normativa aérea IATA. Con 62,6 Wh (4.241 mAh a 14,76 V), permite transportar sin permisos especiales las tres unidades del pack Fly More en equipaje de mano, algo que sería inviable si superase los 100 Wh. Su serigrafía legible acelera cualquier inspección visual en filtros de seguridad.",
+      "queryES": "Bateria DJI Air 3S original",
+      "queryUS": "DJI Air 3S Intelligent Flight Battery"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La fórmula exacta para calcular los Wh paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Muchas baterías económicas o packs LiPo de drones FPV únicamente muestran en su etiqueta los miliamperios-hora (mAh) y el voltaje nominal (V) o el número de celdas en serie (1S, 3S, 4S, 6S). Sin embargo, las regulaciones aéreas internacionales (IATA y OACI) clasifican el peligro de las baterías de litio exclusivamente en vatios-hora (Wh).",
+        "Para obtener el valor exacto aplica esta fórmula sencilla: multiplica los mAh por el voltaje nominal y divide entre 1.000. Si tu batería está expresada en amperios-hora (Ah), como 2,5 Ah, simplemente multiplica directamente Ah × V sin dividir entre 1.000."
+      ],
+      "bullets": [
+        "Ejemplo práctico 1 (Batería 3S de 2500 mAh y 11,1 V): (2500 × 11,1) / 1000 = 27,75 Wh.",
+        "Ejemplo práctico 2 (Batería 4S de 5000 mAh y 15,4 V): (5000 × 15,4) / 1000 = 77 Wh.",
+        "Ejemplo práctico 3 (Pack FPV 6S de 4000 mAh y 22,2 V): (4000 × 22,2) / 1000 = 88,8 Wh."
+      ]
+    },
+    {
+      "heading": "Límites de la normativa IATA en equipaje de mano y bodega",
+      "level": 2,
+      "paragraphs": [
+        "La regla de oro en aviación comercial es invariable en prácticamente todo el mundo: ninguna batería de litio de repuesto puede viajar en la maleta facturada en bodega. El motivo es que, ante un cortocircuito o fuga térmica, la tripulación no puede acceder a la bodega para extinguir el fuego con agua o bolsas de contención.",
+        "En equipaje de mano (cabina), la mayoría de aerolíneas —incluidas Iberia, Ryanair, Vueling, LATAM, Avianca y Aeroméxico— aplican los tres tramos estándar de IATA basados en la capacidad unitaria de cada batería."
+      ],
+      "bullets": [
+        "Hasta 100 Wh: permitidas en cabina sin autorización previa (la mayoría de aerolíneas aceptan hasta 15 dispositivos/baterías razonables para uso personal).",
+        "Entre 101 Wh y 160 Wh: máximo 2 baterías por pasajero y requieren aprobación explícita de la aerolínea antes de embarcar.",
+        "Más de 160 Wh: prohibidas en vuelos comerciales de pasajeros (solo transporte como carga peligrosa)."
+      ],
+      "callout": {
+        "label": "Importante sobre la carga",
+        "text": "Viaja siempre con las baterías descargadas entre el 30% y el 50%. En caso de impacto o fallo interno, una celda en voltaje de almacenamiento (3,8 V) libera una fracción mínima de energía térmica comparada con una al 100%."
+      }
+    },
+    {
+      "heading": "Qué hacer si la etiqueta de tu batería no muestra los Wh",
+      "level": 2,
+      "paragraphs": [
+        "En los controles de seguridad de aeropuertos internacionales (especialmente en Asia, Estados Unidos con la TSA o vuelos internos en Latinoamérica), un agente puede retener cualquier batería cuya etiqueta esté borrada o no muestre claramente la capacidad energética.",
+        "Si tu batería solo indica mAh y voltaje, imprime una pequeña etiqueta adhesiva con el cálculo exacto en Wh y pégala junto a las especificaciones originales, o lleva descargada en el móvil la ficha técnica oficial del fabricante. Si el plástico retráctil está dañado o la celda presenta hinchazón, no la subas al avión bajo ningún concepto."
+      ]
+    },
+    {
+      "heading": "Cómo proteger los terminales y evitar cortocircuitos en cabina",
+      "level": 2,
+      "paragraphs": [
+        "Además del límite de vatios-hora, la normativa exige que las baterías sueltas estén protegidas individualmente contra cortocircuitos. Un simple clip metálico, una moneda o el conector de otro cable pueden puentear los polos positivo y negativo dentro de la mochila.",
+        "Utiliza capuchones de silicona para conectores XT60/XT30 en baterías FPV, cinta aislante sobre los pines expuestos o guarda cada unidad dentro de compartimentos separados dentro de una bolsa ignífuga LiPo Safe."
+      ]
+    },
+    {
+      "heading": "Cuidado con las estaciones de energía portátiles (Power Stations)",
+      "level": 2,
+      "paragraphs": [
+        "Muchos pilotos cometen el error de intentar llevar en cabina una estación de carga portátil (como una Jackery o EcoFlow de 250 Wh o 300 Wh) para recargar el dron en destino. Al superar ampliamente el tope absoluto de 160 Wh, estas baterías grandes quedan terminantemente prohibidas tanto en cabina como en bodega.",
+        "Si necesitas una batería externa para cargar el mando o las celdas del DJI Mini en ruta, elige un power bank USB-C PD que no supere los 27.000 mAh a 3,7 V (99,9 Wh exactos), el máximo legal diseñado específicamente para viajar en avión."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido antes de ir al aeropuerto con tu dron",
+    "paragraphs": [
+      "Revisa la serigrafía de cada batería 48 horas antes del vuelo, descárgalas al 40%–50% y colócalas todas juntas en tu mochila de cabina dentro de una bolsa ignífuga accesible para sacarla en la bandeja del escáner si te lo solicitan.",
+      "El cuerpo del dron puede ir en cabina o en bodega sin batería puesta, pero llevar tanto el dron como sus baterías contigo en cabina evita extravíos y golpes de manipulación en pista."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La batería instalada dentro del dron cuenta para el límite de cabina?",
+      "answer": "Sí, todas las baterías cuentan para el cálculo de seguridad. Lo más recomendable es retirar la batería del cuerpo del dron durante el vuelo y guardarla junto al resto en la bolsa ignífuga para evitar encendidos accidentales por presión en la mochila."
+    },
+    {
+      "question": "¿Cuántas baterías de DJI Mini 4 Pro puedo llevar en un avión?",
+      "answer": "Cada batería estándar del Mini 4 Pro tiene 19,1 Wh (y la Plus 28,4 Wh), muy por debajo de los 100 Wh. Las aerolíneas suelen permitir hasta 10–15 baterías de uso personal por pasajero sin problema, por lo que un kit de 3 o 4 baterías pasa sin restricciones."
+    },
+    {
+      "question": "¿Puedo llevar un power bank de 30.000 mAh para cargar mi dron en el avión?",
+      "answer": "No. Un power bank de 30.000 mAh (calculado a 3,7 V internos) equivale a 111 Wh, superando el límite libre de 100 Wh. Para evitar que te lo confisquen en el control, elige modelos de 20.000 mAh (74 Wh) o máximo 26.800 mAh (99,1 Wh)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baterias-cargadores-hubs-drones",
+    "bateria-inteligente-dji-mini-4-pro-mini-3",
+    "centro-carga-bidireccional-dji-mini-4-pro",
+    "mejores-estaciones-energia-bolsas-lipo-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

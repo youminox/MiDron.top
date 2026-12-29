@@ -1,0 +1,230 @@
+{
+  "id": 37,
+  "slug": "a-que-porcentaje-guardar-baterias-dron-almacenamiento",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "baterias-carga-energia",
+  "title": "A Qué Porcentaje Guardar las Baterías de un Dron (40%–60% y Autodescarga)",
+  "metaDescription": "Guía práctica en español sobre porcentaje almacenamiento baterias dron: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "porcentaje almacenamiento baterias dron",
+  "secondaryKeywords": [
+    "batería inteligente dji mini 4 pro",
+    "zeee lipo safe bag",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre porcentaje almacenamiento baterias dron para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "Batería Inteligente DJI Mini 4 Pro",
+    "Zeee LiPo Safe Bag"
+  ],
+  "droneSpecBadge": {
+    "category": "Mantenimiento LiPo / Li-ion",
+    "weight": "Voltaje de almacenamiento: 3,80–3,85 V/celda",
+    "camera": "Rango ideal: 40% – 60% de carga",
+    "flightTime": "Autodescarga DJI: 3 a 9 días",
+    "regulationAlert": "Guardar al 100% o al 0% degrada la capacidad útil y provoca hinchazón de celdas."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "wordCount": 1796,
+  "readTime": "9 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las baterías de un dron (tanto LiPo como Li-ion inteligentes) deben guardarse entre el 40% y el 60% de carga (aproximadamente 3,80 V a 3,85 V por celda) si no vas a volar en los próximos días. Almacenarlas al 100% acelera la oxidación química del electrolito y provoca hinchazón, mientras que dejarlas por debajo del 20% puede causar una sobredescarga irreversible que bloquee el circuito de protección.",
+  "comparisonTable": {
+    "caption": "Tabla de referencia de porcentaje, voltaje y temperatura según tiempo de inactividad",
+    "headers": [
+      "Tiempo sin volar",
+      "Porcentaje recomendado",
+      "Voltaje por celda",
+      "Acción técnica",
+      "Riesgo si se incumple"
+    ],
+    "rows": [
+      [
+        "Menos de 48 horas",
+        "80% – 100%",
+        "4,10 – 4,20 V",
+        "Listas para volar en el hub",
+        "Mínimo en periodos cortos"
+      ],
+      [
+        "3 a 10 días",
+        "50% – 65%",
+        "3,82 – 3,90 V",
+        "Activar autodescarga o descargar en vuelo",
+        "Inicio de estrés químico en celdas"
+      ],
+      [
+        "2 semanas a 3 meses",
+        "40% – 60%",
+        "3,80 – 3,85 V",
+        "Guardar en bolsa ignífuga a 22–26 °C",
+        "Pérdida permanente de capacidad"
+      ],
+      [
+        "Más de 3 meses",
+        "40% – 60% (revisar)",
+        "3,80 – 3,85 V",
+        "Ciclo de carga/descarga cada 90 días",
+        "Sobredescarga bajo 3,0 V y bloqueo BMS"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Batería Inteligente DJI Mini 4 Pro",
+      "badge": "Gestión Automática BMS",
+      "bestFor": "Pilotos que desean autodescarga automática al 60% sin cargadores externos",
+      "category": "Batería Inteligente Li-ion",
+      "flightTime": "34 min nominales (18,1 Wh)",
+      "cameraSpec": "Compatible con Mini 4 Pro, Mini 3 Pro y Mini 3",
+      "rangeSpec": "Autodescarga al 96% (3 días) y ~60% (9 días)",
+      "weightClass": "80,5 g",
+      "priceRange": "65 € / 65 $",
+      "keySpecs": [
+        "Circuito BMS integrado que reduce la carga automáticamente tras 9 días sin uso",
+        "Balanceo automático de celdas durante la carga y el reposo",
+        "Sensores térmicos internos que bloquean la carga fuera de 5 °C – 40 °C",
+        "Indicadores LED integrados para verificar el nivel sin encender el dron"
+      ],
+      "pros": [
+        "Evita tener que descargar manualmente las baterías si olvidas volar durante semanas",
+        "Protección electrónica contra sobrecarga, cortocircuito y temperatura extrema"
+      ],
+      "cons": [
+        "La autodescarga libera calor leve: no debe guardarse en espacios cerrados sin ventilación",
+        "Si se descarga por completo tras meses olvidada, el BMS puede bloquearse"
+      ],
+      "analysis": "La Batería Inteligente de DJI incorpora un microcontrolador BMS (Battery Management System) diseñado específicamente para resolver el mayor enemigo de los drones: dejar las baterías cargadas al 100% después de cancelar un vuelo. Transcurridos tres días en reposo, inicia una descarga suave hasta el 96%, y al cumplirse nueve días sin uso baja automáticamente hasta aproximadamente el 60% (voltaje de almacenamiento seguro). Durante ese proceso notarás que la carcasa está ligeramente tibia; es completamente normal. Aun con esta automatización, conviene revisar el nivel cada tres meses si dejas el dron parado en invierno, ya que el propio circuito consume una mínima corriente residual.",
+      "queryES": "Batería Inteligente DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro Intelligent Flight Battery"
+    },
+    {
+      "name": "Zeee LiPo Safe Bag",
+      "badge": "Seguridad Pasiva en Almacenamiento",
+      "bestFor": "Guardar y transportar baterías LiPo/Li-ion en casa o equipaje de mano con protección ignífuga",
+      "category": "Bolsa Ignífuga LiPo",
+      "flightTime": "Soporta altas temperaturas internas",
+      "cameraSpec": "Capacidad para 4–6 baterías de dron",
+      "rangeSpec": "Fibra de vidrio ignífuga + recubrimiento retardante",
+      "weightClass": "140 g",
+      "priceRange": "15 € / 14 $",
+      "keySpecs": [
+        "Doble capa de tejido de fibra de vidrio resistente al fuego hasta 530 °C",
+        "Cierre ancho de velcro de alta resistencia para contener humos y chispas",
+        "Orificio lateral o solapa sellada para cargar baterías dentro con supervisión",
+        "Formato compacto adaptable a mochilas fotográficas y equipaje de cabina"
+      ],
+      "pros": [
+        "Reduce drásticamente el riesgo de propagación si una celda dañada entra en fuga térmica",
+        "Imprescindible en aerolíneas y recomendable en cualquier vivienda"
+      ],
+      "cons": [
+        "Retiene el calor: no se recomienda dejar baterías autodescargándose totalmente cerradas al sol",
+        "No sustituye el cuidado del porcentaje ni la inspección visual de hinchazón"
+      ],
+      "analysis": "Una bolsa ignífuga como la Zeee LiPo Safe Bag es la medida de seguridad más económica y efectiva para cualquier piloto que acumule tres o más baterías en casa. Aunque las baterías inteligentes modernas de DJI, Autel o Potensic son muy estables, un golpe previo en un aterrizaje brusco o una perforación microscópica puede desencadenar una reacción térmica días después. Guardar las baterías al 50% dentro de una bolsa de fibra de vidrio retardante —lejos de cortinas, sofás o materiales inflamables— contiene posibles llamas y reduce daños materiales. Además, muchas aerolíneas ven con mejores ojos llevar las baterías organizadas dentro de una LiPo Safe Bag en el equipaje de mano.",
+      "queryES": "Zeee LiPo Safe Bag bolsa ignífuga",
+      "queryUS": "Zeee LiPo Safe Bag fireproof"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-40-60-por-ciento",
+      "heading": "Por qué el 40%–60% (3,80–3,85 V) es el punto químico de equilibrio",
+      "level": 2,
+      "paragraphs": [
+        "Las baterías de los drones de consumo utilizan celdas de polímero de litio (LiPo) o iones de litio de alta descarga (Li-ion). Cuando una celda está cargada al 100% (4,20 V en químicas estándar o 4,25–4,35 V en LiHV), los iones de litio se encuentran sometidos a una tensión electroquímica máxima. Mantener ese estado durante semanas favorece la descomposición del electrolito interno, generando gases que hinchan la batería y disparando la resistencia interna.",
+        "En el extremo opuesto, guardar una batería casi vacía (por debajo del 15% o 20%) es igual de peligroso. Todas las baterías sufren una pequeña autodescarga natural con el paso de los meses. Si la tensión de una celda cae por debajo de los 3,0 voltios, se produce la disolución del colector de cobre interno y el circuito de protección BMS bloquea permanentemente la batería por seguridad, dejándola inservible."
+      ],
+      "bullets": [
+        "Al 100% durante más de 10 días: pérdida rápida de ciclos útiles e hinchazón por gasificación.",
+        "Al 40%–60% (3,80–3,85 V/celda): mínimo estrés en el cátodo y el ánodo, preservando hasta el 95% de capacidad tras un año.",
+        "Por debajo del 10%: riesgo crítico de sobredescarga profunda y fallo permanente en el reconocimiento del cargador."
+      ]
+    },
+    {
+      "id": "como-funciona-autodescarga-dji",
+      "heading": "Cómo funciona la autodescarga inteligente en DJI, Autel y Potensic",
+      "level": 2,
+      "paragraphs": [
+        "En drones modernos como el DJI Mini 4 Pro, Air 3S o Mavic 3, no necesitas un cargador especial con modo 'Storage' para bajar las baterías del 100%. Sus baterías inteligentes integran resistencias internas gobernadas por el BMS que convierten el exceso de energía en calor suave cuando detectan inactividad.",
+        "Por defecto, tras 3 días sin conectarse al dron ni al cargador, la batería baja al 96%, y al llegar al noveno día se descarga progresivamente hasta rondar el 60%. Ten en cuenta un detalle clave: cada vez que pulsas el botón de la batería para comprobar los LEDs o la conectas al centro de carga, el contador interno de días se reinicia a cero."
+      ],
+      "callout": {
+        "label": "Error frecuente que reinicia la autodescarga",
+        "text": "Si pulsas el botón de encendido para ver cuánta batería queda al cuarto día, el temporizador inteligente vuelve a empezar desde cero y la batería permanecerá cargada más días de lo debido."
+      }
+    },
+    {
+      "id": "temperatura-y-lugar-almacenamiento",
+      "heading": "Temperatura ideal y dónde no debes guardar nunca tus baterías",
+      "level": 2,
+      "paragraphs": [
+        "El porcentaje de carga trabaja siempre de la mano con la temperatura ambiente. El rango óptimo de almacenamiento para conservar la vida útil de las celdas se sitúa entre 22 °C y 28 °C en un lugar seco y ventilado. El calor acelera las reacciones químicas destructivas de forma exponencial: dejar una batería al 100% dentro del maletero de un coche al sol (donde se superan fácilmente los 55 °C) puede inutilizarla en una sola tarde.",
+        "Tampoco es recomendable guardarlas en garajes húmedos o trasteros bajo cero. Aunque el frío extremo no destruye una batería almacenada al 50% con la misma rapidez que el calor, la condensación al cambiar de ambiente puede oxidar los pines metálicos y la baja temperatura reduce drásticamente el voltaje disponible si intentas despegar sin precalentarlas."
+      ]
+    },
+    {
+      "id": "que-hacer-con-drones-fpv-o-sin-bms",
+      "heading": "Cómo almacenar baterías LiPo tradicionales (FPV y drones sin autodescarga)",
+      "level": 2,
+      "paragraphs": [
+        "Si además de drones estabilizados vuelas drones FPV con baterías LiPo tradicionales con conector XT60 o XT30 (sin chip inteligente BMS), la responsabilidad recae al 100% sobre el piloto. En estos casos necesitas obligatoriamente un cargador inteligente de sobremesa (como los modelos de ISDT, ToolkitRC o SkyRC) que incluya la función específica 'Storage'.",
+        "Al regresar de una sesión de vuelo con packs que quedaron al 100% sin usar o descargados al 15%, conéctalos inmediatamente en modo Storage para llevar cada celda a exactamente 3,80 V o 3,85 V antes de guardarlos en tu caja de munición ventilada o bolsa ignífuga."
+      ]
+    },
+    {
+      "id": "protocolo-inactividad-prolongada",
+      "heading": "Protocolo de mantenimiento si no vas a volar durante más de 3 meses",
+      "level": 2,
+      "paragraphs": [
+        "Durante el invierno o periodos prolongados sin salidas, no basta con dejar las baterías al 50% y olvidarlas medio año en un cajón. Los fabricantes recomiendan realizar un ciclo de mantenimiento cada 90 días aproximadamente.",
+        "Este hábito consiste en comprobar el estado visual (descartando cualquier abultamiento en la carcasa), cargar las baterías por completo hasta el 100% y luego descargarlas en vuelo estacionario o mediante el dron hasta situarlas nuevamente en torno al 50%–60% (dos o tres LEDs encendidos). Así mantienes calibrado el medidor de porcentaje y evitas caídas de voltaje silenciosas."
+      ],
+      "callout": {
+        "label": "Señal de retirada inmediata",
+        "text": "Si notas que una batería está blanda al tacto, presenta deformación en la carcasa plástica o muestra un error de celda dañada en la aplicación de vuelo, deja de usarla de inmediato y llévala a un punto limpio de reciclaje de baterías tras descargarla con seguridad."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Rutina práctica de 3 pasos al terminar cada jornada de vuelo",
+    "paragraphs": [
+      "Al aterrizar por última vez en tu salida, deja que las baterías se enfríen a temperatura ambiente durante 20 o 30 minutos antes de guardarlas o conectarlas al cargador. Nunca cargues ni almacenes una batería recién salida del dron si está caliente tras un vuelo exigente contra el viento.",
+      "Si alguna batería quedó al 20% tras volar, cárgala parcialmente durante unos 20 minutos hasta alcanzar el 50% (dos LEDs fijos y el tercero parpadeando en DJI) antes de guardarla en tu Zeee LiPo Safe Bag. Si por el contrario te sobró una batería al 100% y sabes que no volarás en dos semanas, deja que actúe su autodescarga en un lugar fresco o úsala unos minutos para bajarla al 60%."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es malo dejar las baterías del dron cargadas al 100% una semana?",
+      "answer": "Sí, mantenerlas al 100% durante más de una semana acelera la degradación química de las celdas y puede provocar hinchazón prematura. En baterías inteligentes DJI la autodescarga comienza a los 3 días y alcanza el ~60% a los 9 días; en baterías LiPo sin BMS debes descargarlas manualmente a 3,80–3,85 V por celda."
+    },
+    {
+      "question": "¿A qué voltaje exacto equivale el 50% de almacenamiento en una batería LiPo?",
+      "answer": "En baterías LiPo estándar (4,20 V máximo por celda), el voltaje óptimo de almacenamiento se sitúa entre 3,80 V y 3,85 V por celda. Por ejemplo, una batería 4S debe guardarse en torno a 15,2 V – 15,4 V totales, mientras que una 2S de DJI Mini equivale a unos 7,6 V – 7,7 V."
+    },
+    {
+      "question": "¿Se pueden guardar las baterías del dron dentro del propio dron o del hub?",
+      "answer": "Es preferible extraer la batería del dron si no vas a volar en varios días, ya que algunos modelos mantienen un consumo residual mínimo en los pines de encendido. Puedes guardarlas en el Centro de Carga Bidireccional desenchufado o en una bolsa ignífuga LiPo Safe Bag en un lugar fresco entre 22 °C y 28 °C."
+    },
+    {
+      "question": "¿Qué hago si una batería lleva meses guardada y ya no enciende ni carga?",
+      "answer": "Si los LEDs no responden ni siquiera tras dejarla conectada 30 minutos a un cargador lento USB-C, es probable que haya caído por debajo del umbral mínimo de voltaje y el BMS haya bloqueado la celda por seguridad. No intentes forzarla ni abrirla; deséchala en un punto limpio especializado en baterías de litio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baterias-cargadores-hubs-drones",
+    "bateria-inteligente-dji-mini-4-pro-mini-3",
+    "centro-carga-bidireccional-dji-mini-4-pro",
+    "mejores-estaciones-energia-bolsas-lipo-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

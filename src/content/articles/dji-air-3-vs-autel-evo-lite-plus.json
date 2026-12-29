@@ -1,0 +1,264 @@
+{
+  "id": 338,
+  "slug": "dji-air-3-vs-autel-evo-lite-plus",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "drones-profesionales-fotografia",
+  "title": "DJI Air 3 vs Autel EVO Lite+: Duelo de Gama Media-Alta en Amazon",
+  "metaDescription": "Comparativa directa DJI Air 3 vs Autel EVO Lite+: tabla de autonomía, cámara 4K, alcance, normativa y cuál comprar en Amazon.",
+  "primaryKeyword": "dji air 3 vs autel evo lite plus",
+  "secondaryKeywords": [
+    "dji air 3",
+    "autel evo lite+",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en dji air 3 vs autel evo lite plus con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "DJI Air 3",
+    "Autel EVO Lite+"
+  ],
+  "droneSpecBadge": {
+    "category": "Gama Media-Alta · DJI vs Autel",
+    "weight": "720 g (Air 3 · C1) vs 835 g (EVO Lite+)",
+    "camera": "Dual 1/1.3\" 48MP (Air 3) vs 1\" CMOS 20MP 6K f/2.8-f/11 (Autel)",
+    "flightTime": "46 min (Air 3) vs 40 min (EVO Lite+)",
+    "regulationAlert": "El DJI Air 3 lleva etiqueta C1 (A1); en Europa verifica si la unidad de Autel EVO Lite+ tiene marcado C1 o es dron heredado (>250 g en A3)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-28",
+  "publishedAt": "2027-04-28",
+  "updatedAt": "2027-04-28",
+  "wordCount": 1270,
+  "readTime": "7 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El DJI Air 3 es mejor compra global por su doble cámara (24 mm + teleobjetivo 70 mm), detección omnidireccional de obstáculos, transmisión O4 de mayor alcance y etiqueta C1 oficial en Europa. El Autel EVO Lite+ solo es preferible si necesitas su sensor de 1 pulgada con apertura variable (f/2.8–f/11), resolución 6K o volar en zonas sin restricciones geofencing automáticas.",
+  "comparisonTable": {
+    "caption": "Comparativa directa: DJI Air 3 vs Autel EVO Lite+",
+    "headers": [
+      "Especificación",
+      "DJI Air 3",
+      "Autel EVO Lite+"
+    ],
+    "rows": [
+      [
+        "Sensor principal",
+        "Dual CMOS 1/1.3\" 48 MP (24 mm + 70 mm)",
+        "CMOS 1 pulgada 20 MP (29 mm eq.)"
+      ],
+      [
+        "Apertura de diafragma",
+        "Fija (f/1.7 y f/2.8)",
+        "Variable mecánica (f/2.8 – f/11)"
+      ],
+      [
+        "Resolución máxima de vídeo",
+        "4K/60fps HDR · 4K/100fps · 10-bit D-Log M",
+        "5.4K/30fps · 4K/60fps · 10-bit A-Log"
+      ],
+      [
+        "Detección de obstáculos",
+        "Omnidireccional 360° (APAS 5.0)",
+        "3 direcciones (Frontal, Trasero, Inferior)"
+      ],
+      [
+        "Autonomía nominal",
+        "46 minutos",
+        "40 minutos"
+      ],
+      [
+        "Transmisión",
+        "DJI O4 (20 km FCC / 10 km CE)",
+        "Autel SkyLink (12 km FCC / 6 km CE)"
+      ],
+      [
+        "Peso y Precio aprox.",
+        "720 g (C1) · 899 € – 1.299 €",
+        "835 g · 999 € – 1.350 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Air 3",
+      "badge": "Más Versátil, Seguro y con Etiqueta C1",
+      "bestFor": "Creadores y profesionales que buscan doble lente, sensores 360°, O4 y máxima autonomía en Europa",
+      "category": "Doble Cámara · Clase C1",
+      "flightTime": "46 minutos nominales (36–39 minutos reales)",
+      "cameraSpec": "Dual CMOS 1/1.3\" 48 MP (24 mm f/1.7 + 70 mm f/2.8) · 4K/100fps",
+      "rangeSpec": "20 km FCC / 10 km CE (DJI O4)",
+      "weightClass": "720 g (Clase C1)",
+      "priceRange": "899 € – 1.299 €",
+      "keySpecs": [
+        "Doble cámara sincronizada (24 mm gran angular + 70 mm 3×) en 4K/60fps HDR",
+        "Detección de obstáculos omnidireccional APAS 5.0 y ActiveTrack 360°",
+        "Transmisión O4 con mando con pantalla DJI RC 2 opcional",
+        "46 minutos de autonomía y carga con acumulación de energía en el hub",
+        "Etiqueta de clase C1 oficial para volar en categoría A1 en Europa"
+      ],
+      "pros": [
+        "Sistema de transmisión O4 y detección de obstáculos mucho más avanzados",
+        "El teleobjetivo de 70 mm multiplica las posibilidades de encuadre",
+        "Certificación C1 de fábrica, clave para operar legalmente cerca de entornos urbanos"
+      ],
+      "cons": [
+        "Sensor más pequeño (1/1.3\") que el de 1 pulgada del Autel en baja luz",
+        "Apertura fija f/1.7 que exige filtros ND en días muy soleados"
+      ],
+      "analysis": "El DJI Air 3 supera al Autel EVO Lite+ en casi todos los apartados operativos del día a día. Cuenta con una autonomía superior (46 frente a 40 minutos), protección omnidireccional contra obstáculos (el Autel carece de sensores laterales), transmisión O4 de altísima estabilidad y la ventaja creativa de alternar entre 24 mm y 70 mm en pleno vuelo. Además, su etiqueta oficial C1 en Europa evita las severas restricciones de los drones heredados sin marcado.",
+      "queryES": "DJI Air 3",
+      "queryUS": "DJI Air 3 drone"
+    },
+    {
+      "name": "Autel EVO Lite+",
+      "badge": "Mejor Óptica 1\" con Apertura Variable y Sin Geofencing",
+      "bestFor": "Fotógrafos que valoran sensor de 1 pulgada, diafragma ajustable f/2.8–f/11 y volar sin bloqueos NFZ",
+      "category": "Gama Media-Alta · Sensor 1\"",
+      "flightTime": "40 minutos nominales (31–33 minutos reales)",
+      "cameraSpec": "CMOS 1 pulgada 20 MP · f/2.8–f/11 · 5.4K/30fps · 4K/60fps",
+      "rangeSpec": "12 km FCC / 6 km CE (Autel SkyLink)",
+      "weightClass": "835 g",
+      "priceRange": "999 € – 1.350 €",
+      "keySpecs": [
+        "Sensor de 1 pulgada con apertura mecánica ajustable de f/2.8 a f/11",
+        "Grabación en 5.4K/30fps (6K/30fps según firmware) y 4K/60fps en 10 bits",
+        "Sin geofencing restrictivo automático (el piloto asume la responsabilidad legal)",
+        "Autonomía de 40 minutos y colores llamativos (naranja Autel / gris / blanco)",
+        "Sensores de obstáculos frontales, traseros e inferiores"
+      ],
+      "pros": [
+        "El sensor de 1 pulgada y la apertura variable ofrecen gran control fotográfico nocturno y diurno",
+        "Sin bloqueos de software (NFZ) cuando trabajas con permisos oficiales en zonas sensibles",
+        "Modo Moonlight muy efectivo para capturar escenas con poca luz"
+      ],
+      "cons": [
+        "Sin sensores laterales ni mando con pantalla integrada incluido en los kits estándar",
+        "En Europa suele venderse sin etiqueta C1 (quedando limitado a subcategoría A3)"
+      ],
+      "analysis": "El Autel EVO Lite+ mantiene dos bazas técnicas muy respetables frente al DJI Air 3: su sensor de 1 pulgada con apertura variable mecánica (f/2.8 a f/11) y la ausencia de geofencing automático. Para fotógrafos que trabajan con poca luz o que operan con permisos en zonas donde DJI bloquea el despegue por software, Autel ofrece una libertad muy valorada. No obstante, su sistema de transmisión SkyLink, la falta de sensores laterales y el peso de 835 g sin marcado C1 generalizado lo dejan en desventaja para el público general.",
+      "queryES": "Autel EVO Lite+",
+      "queryUS": "Autel EVO Lite Plus drone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sensor-1-pulgada-vs-dual-camara",
+      "level": 2,
+      "heading": "Sensor de 1 Pulgada (Autel) vs Doble Cámara 24+70 mm (DJI)",
+      "paragraphs": [
+        "El enfrentamiento óptico es clásico: calidad pura de sensor grande frente a versatilidad focal. El Autel EVO Lite+ monta un sensor de 1 pulgada con diafragma mecánico f/2.8–f/11, lo que permite controlar la exposición sin cambiar filtros ND y capturar fotos nocturnas con menos ruido.",
+        "El DJI Air 3 responde con dos sensores de 1/1.3 pulgadas (24 mm y 70 mm) de generación más reciente. Aunque en plena noche el sensor de 1 pulgada de Autel tiene ventaja física, de día el teleobjetivo 3× del Air 3 abre planos cinematográficos que el Autel no puede lograr."
+      ],
+      "bullets": [
+        "Autel EVO Lite+: mejor para fotografía nocturna estática y control de apertura f/2.8–f/11.",
+        "DJI Air 3: mejor para vídeo dinámico gracias al salto instantáneo entre 24 mm y 70 mm."
+      ]
+    },
+    {
+      "id": "transmision-o4-vs-skylink",
+      "level": 2,
+      "heading": "Transmisión O4 vs Autel SkyLink y Experiencia con Mando",
+      "paragraphs": [
+        "Aquí la diferencia práctica es muy clara. El DJI Air 3 utiliza OcuSync 4 (O4), transmitiendo en 1080p/60fps con una resistencia sobresaliente a interferencias y compatibilidad directa con el mando DJI RC 2 con pantalla brillante integrada.",
+        "El Autel EVO Lite+ depende de SkyLink (12 km FCC / 6 km CE) y de un mando tradicional que requiere acoplar tu teléfono móvil. La aplicación Autel Sky es funcional, aunque menos fluida y con menor ritmo de actualizaciones que DJI Fly."
+      ],
+      "callout": {
+        "type": "info",
+        "label": "Geofencing y Permisos Profesionales",
+        "text": "Una razón habitual para elegir Autel en trabajos industriales o de emergencia es que no impone bloqueos electrónicos de despegue (NFZ); el piloto gestiona directamente las autorizaciones legales."
+      }
+    },
+    {
+      "id": "sensores-360-y-seguridad",
+      "level": 2,
+      "heading": "Sensores Omnidireccionales vs 3 Direcciones",
+      "paragraphs": [
+        "Cuando vuelas haciendo órbitas laterales (Point of Interest) o seguimiento automático cerca de árboles, los sensores laterales son el mejor seguro de vida para el dron. El DJI Air 3 protege los 360 grados con APAS 5.0.",
+        "El Autel EVO Lite+ protege el frente, la parte trasera y el vientre inferior, pero es completamente ciego en los laterales. Si realizas vuelos orbitales automáticos en entornos con obstáculos, exige mucha mayor precaución."
+      ],
+      "table": {
+        "caption": "Comparativa de seguridad y normativa en vuelo",
+        "headers": [
+          "Aspecto",
+          "DJI Air 3",
+          "Autel EVO Lite+"
+        ],
+        "rows": [
+          [
+            "Cobertura de sensores",
+            "Omnidireccional (360°)",
+            "3 vías (sin sensores laterales)"
+          ],
+          [
+            "Autonomía real en campo",
+            "36–39 minutos",
+            "31–33 minutos"
+          ],
+          [
+            "Etiqueta de clase UE",
+            "C1 oficial (subcategoría A1)",
+            "Generalmente sin C1 (limitado a A3)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "normativa-espana-latam-peso",
+      "level": 2,
+      "heading": "Normativa en España/UE y Latinoamérica: El Factor Etiqueta C1",
+      "paragraphs": [
+        "En España y la Unión Europea, el marcado de clase C1 del DJI Air 3 (720 g) es una ventaja enorme: te permite volar en categoría abierta A1 con el examen gratuito A1/A3.",
+        "El Autel EVO Lite+ pesa 835 gramos y la mayoría de unidades en stock en Amazon carecen de etiqueta C1 europea, lo que los clasifica como drones heredados (>250 g) confinados a la categoría A3 (lejos de zonas urbanas y personas)."
+      ],
+      "callout": {
+        "type": "warning",
+        "label": "Alternativa Actualizada: DJI Air 3S",
+        "text": "Si buscas el sensor de 1 pulgada del Autel pero con la tecnología de DJI, ten en cuenta que el DJI Air 3S ya combina sensor de 1\" + teleobjetivo 70 mm + LiDAR + etiqueta C1."
+      }
+    },
+    {
+      "id": "soporte-repuestos-amazon",
+      "level": 2,
+      "heading": "Disponibilidad de Baterías y Repuestos en Amazon",
+      "paragraphs": [
+        "Encontrar baterías extra, hélices silenciosas, filtros ND o cargadores para el DJI Air 3 es inmediato tanto en Amazon España como en Latinoamérica. En el caso del Autel EVO Lite+, el stock de baterías originales puede ser intermitente y sus repuestos suelen resultar algo más caros."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: ¿DJI Air 3 o Autel EVO Lite+?",
+    "paragraphs": [
+      "Compra el DJI Air 3 si buscas el dron más completo, seguro y fácil de operar legalmente en Europa y Latinoamérica: doble cámara 24+70 mm, 46 minutos de autonomía, sensores 360°, enlace O4 con mando con pantalla y certificación C1.",
+      "Elige el Autel EVO Lite+ únicamente si necesitas de forma específica su apertura mecánica variable (f/2.8–f/11), su sensor de 1 pulgada en ofertas muy rebajadas o la ausencia de geofencing automático para trabajos en zonas autorizadas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál tiene mejor cámara entre el DJI Air 3 y el Autel EVO Lite+?",
+      "answer": "El Autel EVO Lite+ tiene un sensor principal físicamente más grande (1 pulgada) con apertura variable f/2.8–f/11 ideal para poca luz. El DJI Air 3 compensa con dos cámaras de 1/1.3 pulgadas (gran angular + teleobjetivo 3× de 70 mm) y mejor HDR en vídeo."
+    },
+    {
+      "question": "¿El Autel EVO Lite+ tiene sensores laterales?",
+      "answer": "No. El Autel EVO Lite+ solo cuenta con sensores de obstáculos frontales, traseros e inferiores, mientras que el DJI Air 3 ofrece detección omnidireccional completa."
+    },
+    {
+      "question": "¿Qué dron tiene mayor autonomía real?",
+      "answer": "El DJI Air 3 gana en autonomía con 46 minutos nominales (unos 36–39 minutos reales) frente a los 40 minutos nominales (31–33 minutos reales) del Autel EVO Lite+."
+    },
+    {
+      "question": "¿Puedo volar el Autel EVO Lite+ en zonas urbanas en España?",
+      "answer": "Si la unidad no dispone de etiqueta de clase C1 oficial, al pesar 835 gramos queda en subcategoría A3 de AESA, lo que prohíbe volar a menos de 150 metros de áreas residenciales, comerciales o industriales."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-air-3s-analisis-opiniones",
+    "mejores-drones-camara-4k-estabilizador",
+    "mejores-drones-profesionales-fotografia-aerea",
+    "mejores-drones-autel-robotics",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

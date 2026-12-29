@@ -1,0 +1,255 @@
+{
+  "id": 173,
+  "slug": "dji-mavic-3-classic-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "drones-profesionales-fotografia",
+  "title": "DJI Mavic 3 Classic: Análisis Hasselblad 4/3 y Apertura Variable C1",
+  "metaDescription": "Análisis técnico de DJI Mavic 3 Classic: cámara, autonomía real, peso y comparativa frente a DJI Mavic 3 Pro en Amazon España y USA/Latam.",
+  "primaryKeyword": "dji mavic 3 classic opiniones",
+  "secondaryKeywords": [
+    "dji mavic 3 classic",
+    "dji mavic 3 pro",
+    "dji air 3s",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en dji mavic 3 classic opiniones con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "DJI Mavic 3 Classic",
+    "DJI Mavic 3 Pro",
+    "DJI Air 3S"
+  ],
+  "droneSpecBadge": {
+    "category": "Dron Profesional Hasselblad 4/3 (C1)",
+    "weight": "895 g (Clase C1 EASA)",
+    "camera": "Hasselblad CMOS 4/3 20 MP (f/2.8–f/11)",
+    "flightTime": "46 min nominales (36–38 min reales)",
+    "regulationAlert": "Homologado en clase C1 (< 900 g): permite volar en subcategoría A1 con formación básica A1/A3."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "wordCount": 1559,
+  "readTime": "8 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El DJI Mavic 3 Classic sigue siendo la puerta de entrada más inteligente al sensor Hasselblad CMOS 4/3 de 20 MP con apertura variable f/2.8–f/11 y grabación 5.1K/50fps. Al prescindir de los teleobjetivos del Mavic 3 Pro, reduce su peso a 895 gramos logrando la codiciada etiqueta europea C1 (vuelo más flexible en subcategoría A1), alcanza 46 minutos nominales y cuesta unos 600 euros menos.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del DJI Mavic 3 Classic frente a Mavic 3 Pro y DJI Air 3S",
+    "headers": [
+      "Modelo",
+      "Peso / Clase EASA",
+      "Sensor principal",
+      "Teleobjetivos",
+      "Autonomía nominal",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "DJI Mavic 3 Classic",
+        "895 g / C1",
+        "Hasselblad 4/3 20 MP (f/2.8–f/11)",
+        "No (zoom digital 3x)",
+        "46 min",
+        "1.499 € / 1.599 $"
+      ],
+      [
+        "DJI Mavic 3 Pro",
+        "958 g / C2",
+        "Hasselblad 4/3 20 MP (f/2.8–f/11)",
+        "70 mm (3x) + 166 mm (7x)",
+        "43 min",
+        "2.099 € / 2.199 $"
+      ],
+      [
+        "DJI Air 3S",
+        "724 g / C1",
+        "CMOS 1\" 50 MP (f/1.8 fijo)",
+        "70 mm (3x) 48 MP",
+        "45 min",
+        "1.099 € / 1.099 $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mavic 3 Classic",
+      "badge": "Mejor Hasselblad 4/3 C1",
+      "bestFor": "Fotógrafos, pilotos inmobiliarios y cineastas que priorizan el sensor 4/3 y la clase legal C1 sin pagar por teleobjetivos",
+      "category": "Dron Profesional Monocámara (C1)",
+      "flightTime": "46 min nominales (36–38 min reales)",
+      "cameraSpec": "Hasselblad 4/3 20 MP, 5.1K/50fps, 4K/120fps, 10-bit D-Log",
+      "rangeSpec": "Transmisión O3+ hasta 15 km FCC / 8 km CE",
+      "weightClass": "895 g (Clase C1)",
+      "priceRange": "1.499 € / 1.599 $",
+      "keySpecs": [
+        "Sensor CMOS 4/3 desarrollado con Hasselblad y rango dinámico de 12,8 pasos",
+        "Diafragma físico ajustable de f/2.8 a f/11 para control de exposición en vuelo",
+        "Etiqueta de clase C1 oficial en Europa (peso inferior a 900 gramos)",
+        "Detección de obstáculos omnidireccional con APAS 5.0 y RTH Avanzado"
+      ],
+      "pros": [
+        "Misma calidad de imagen principal que el Mavic 3 Pro por 600 € menos",
+        "Clase C1 más permisiva en entornos urbanos que la C2 del Mavic 3 Pro",
+        "Autonomía líder de hasta 37 minutos reales con una sola batería"
+      ],
+      "cons": [
+        "Sin cámara teleobjetivo dedicada de 70 mm para planos comprimidos",
+        "Transmisión O3+ (suficiente, pero inferior a la O4 del Air 3S)"
+      ],
+      "analysis": "El DJI Mavic 3 Classic nació para responder a una demanda clara: muchos profesionales solo necesitan una lente gran angular de 24 mm de máxima calidad, pero querían evitar el peso C2 y el sobreprecio de los teleobjetivos. Con 895 gramos exactos, el Classic se cuela por debajo del umbral de 900 gramos de la clase C1 en Europa, permitiendo operar en subcategoría A1 (con el curso básico A1/A3) sin tener que mantener los 30 metros obligatorios de la categoría A2. En calidad pura, su sensor Hasselblad 4/3 entrega archivos RAW DNG de 12 bits espectaculares en fotografía nocturna, arquitectura e inmobiliaria, y vídeo 5.1K/50fps o 4K/120fps con profundidad de color real de 10 bits D-Log.",
+      "queryES": "DJI Mavic 3 Classic",
+      "queryUS": "DJI Mavic 3 Classic"
+    },
+    {
+      "name": "DJI Mavic 3 Pro",
+      "badge": "Alternativa Triple Lente",
+      "bestFor": "Productoras que necesitan versatilidad de 24 mm, 70 mm y 166 mm en un solo vuelo",
+      "category": "Dron Profesional Triple Cámara (C2)",
+      "flightTime": "43 min nominales",
+      "cameraSpec": "4/3 20MP + 70mm 48MP + 166mm 12MP",
+      "rangeSpec": "O3+ hasta 15 km FCC / 8 km CE",
+      "weightClass": "958 g (Clase C2)",
+      "priceRange": "2.099 € / 2.199 $",
+      "keySpecs": [
+        "Tres ópticas reales integradas en un único gimbal estabilizado",
+        "Mismo sensor principal Hasselblad 4/3 que el Classic",
+        "Disponible también en versión Cine con 1 TB SSD y Apple ProRes",
+        "Detección omnidireccional APAS 5.0"
+      ],
+      "pros": [
+        "Planos cinematográficos comprimidos con el teleobjetivo de 70 mm",
+        "Inspecciones y seguimiento lejano con el 166 mm",
+        "Igualación cromática D-Log M entre cámara principal y 70 mm"
+      ],
+      "cons": [
+        "600 euros más caro y clasificado en categoría C2 (más restrictiva)",
+        "3 minutos menos de autonomía nominal por el peso extra del cabezal"
+      ],
+      "analysis": "El Mavic 3 Pro añade las dos lentes teleobjetivo sobre la misma base del Classic. Si grabas cine, deportes o documentales donde cambiar de plano a 70 mm es vital, merece la pena; si disparas fotografía arquitectónica o paisajes en gran angular, el Classic ofrece exactamente la misma imagen ahorrando dinero y trámites C2.",
+      "queryES": "DJI Mavic 3 Pro",
+      "queryUS": "DJI Mavic 3 Pro"
+    },
+    {
+      "name": "DJI Air 3S",
+      "badge": "Alternativa Moderna Dual",
+      "bestFor": "Pilotos que prefieren doble cámara (1\" + 70 mm), transmisión O4 y sensor LiDAR por menos dinero",
+      "category": "Dron Doble Cámara (C1)",
+      "flightTime": "45 min nominales",
+      "cameraSpec": "1\" 50 MP (24 mm) + 1/1.3\" 48 MP (70 mm)",
+      "rangeSpec": "OcuSync O4 hasta 20 km FCC / 10 km CE",
+      "weightClass": "724 g (Clase C1)",
+      "priceRange": "1.099 € / 1.099 $",
+      "keySpecs": [
+        "Doble cámara con sensor principal de 1 pulgada y teleobjetivo 3x",
+        "LiDAR frontal para esquivar obstáculos de noche y RTH sin GPS",
+        "Transmisión O4 de última generación y 42 GB de memoria interna",
+        "Peso ligero de 724 g en clase C1"
+      ],
+      "pros": [
+        "400 euros más barato que el Mavic 3 Classic e incluye teleobjetivo 70 mm",
+        "Tecnología más reciente (O4 + LiDAR nocturno)",
+        "Más compacto en la mochila de viaje"
+      ],
+      "cons": [
+        "Sensor de 1\" ligeramente menor que el 4/3 del Mavic 3 Classic",
+        "Apertura fija f/1.8 (sin diafragma variable mecánico f/2.8–f/11)"
+      ],
+      "analysis": "El DJI Air 3S es el rival más serio del Mavic 3 Classic. Por 400 euros menos añade un teleobjetivo de 70 mm, transmisión O4 y LiDAR frontal. No obstante, el Mavic 3 Classic mantiene su trono entre fotógrafos puristas gracias al sensor 4/3 físico, la colorimetría Hasselblad HNCS y el diafragma variable f/2.8–f/11.",
+      "queryES": "DJI Air 3S",
+      "queryUS": "DJI Air 3S"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Sensor Hasselblad 4/3 y Apertura Variable f/2.8–f/11: La Diferencia Real",
+      "level": 2,
+      "paragraphs": [
+        "Un sensor Micro Cuatro Tercios (4/3) tiene casi el doble de superficie que un sensor de 1 pulgada y más de cuatro veces el tamaño del sensor de un Mini 4 Pro. En fotografía nocturna o al amanecer, esa superficie física se traduce en sombras limpias a ISO 800–1600 y archivos RAW DNG de 12 bits que permiten recuperar luces altas sin generar ruido cromático.",
+        "La presencia del diafragma mecánico f/2.8–f/11 es otra ventaja decisiva en el flujo profesional: te permite cerrar a f/5.6 para lograr la máxima nitidez óptica de esquina a esquina en planos de arquitectura, o cerrar a f/11 para controlar la exposición en vídeo sin tener que aterrizar constantemente."
+      ]
+    },
+    {
+      "heading": "Por Qué la Etiqueta C1 (895 g) Cambia las Reglas del Juego en Europa",
+      "level": 2,
+      "paragraphs": [
+        "Bajo el reglamento europeo EASA/AESA, el límite entre la clase C1 y la C2 está en los 900 gramos. El Mavic 3 Pro pesa 958 gramos y cae en C2; el Mavic 3 Classic pesa 895 gramos y obtiene la certificación C1.",
+        "Esto significa que con el Mavic 3 Classic puedes volar en subcategoría A1 teniendo únicamente el certificado gratuito A1/A3, acercándote con mayor libertad a zonas residenciales (siempre evitando sobrevolar concentraciones de personas) y sin las distancias mínimas obligatorias de 30 metros de la subcategoría A2."
+      ],
+      "callout": {
+        "type": "info",
+        "label": "Registro y Seguro",
+        "text": "Recuerda que todo dron de clase C1 con cámara requiere registro de operador en AESA (España) o en la autoridad aeronáutica de tu país, además de seguro de responsabilidad civil donde sea obligatorio."
+      }
+    },
+    {
+      "heading": "Autonomía de 46 Minutos y Resistencia al Viento en Montaña y Costa",
+      "level": 2,
+      "paragraphs": [
+        "El Mavic 3 Classic ostenta una de las mayores autonomías de su categoría: hasta 46 minutos nominales que en condiciones reales de trabajo (aterrizando al 20% y grabando en 4K/5.1K) se traducen en 36 a 38 minutos efectivos en el aire.",
+        "Su peso cercano a 900 gramos y sus motores potentes le permiten resistir vientos de hasta 12 m/s (43 km/h) manteniendo el horizonte clavado, algo imposible para drones ultraligeros de 249 gramos cuando sopla brisa fuerte en acantilados."
+      ]
+    },
+    {
+      "heading": "Mavic 3 Classic vs DJI Air 3S: Cuándo Elegir Cada Uno",
+      "level": 2,
+      "paragraphs": [
+        "Si tu trabajo principal es la fotografía aérea de paisaje, inmobiliaria de alto nivel o fotogrametría donde la nitidez óptica de borde a borde, el RAW de 12 bits y el diafragma variable importan más que tener zoom, el Mavic 3 Classic sigue siendo superior.",
+        "Por el contrario, si haces vídeo dinámico para redes, viajes o bodas y valoras tener un teleobjetivo de 70 mm y LiDAR nocturno gastando menos, el DJI Air 3S ofrece un paquete tecnológico más moderno."
+      ],
+      "bullets": [
+        "Elige Mavic 3 Classic si buscas: sensor 4/3, f/2.8–f/11, 5.1K/50fps y clase C1.",
+        "Elige Air 3S si buscas: doble lente (24 mm + 70 mm), transmisión O4 y menor peso/precio."
+      ]
+    },
+    {
+      "heading": "Accesorios Recomendados y Opciones de Mando",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon puedes encontrar el Mavic 3 Classic en versión solo dron (ideal si ya tienes mando RC-N1 o DJI RC), con mando DJI RC con pantalla integrada, o en el pack estándar. Como el dron usa baterías de la serie Mavic 3, las mismas baterías y el hub de 100 W son compatibles si decides ampliar tu equipo."
+      ],
+      "callout": {
+        "type": "tip",
+        "label": "Ahorro en Pack",
+        "text": "Si es tu primer dron profesional, busca el kit con mando DJI RC con pantalla integrada y añade al menos una batería extra junto con un filtro ND8/16 para vídeo a pleno sol."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de Compra del DJI Mavic 3 Classic",
+    "paragraphs": [
+      "Comprueba en la ficha de Amazon si la caja incluye el mando DJI RC o si se trata de la versión 'Solo Dron' pensada para quienes ya poseen un controlador O3.",
+      "Para aprovechar el bitrate de 200 Mbps en 5.1K/50fps y 4K/120fps, utiliza tarjetas microSD UHS-I V30 A2 de marcas contrastadas como SanDisk Extreme Pro o Lexar 1066x de 128 GB o 256 GB."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El DJI Mavic 3 Classic tiene etiqueta de clase C1 de fábrica?",
+      "answer": "Sí, las unidades actuales cuentan con homologación C1 (895 g), o pueden actualizarse gratuitamente mediante el trámite sencillo de etiqueta C1 en la app DJI Fly si proceden de un lote anterior."
+    },
+    {
+      "question": "¿La cámara del Mavic 3 Classic es exactamente igual a la principal del Mavic 3 Pro?",
+      "answer": "Sí. Ambos montan exactamente el mismo módulo Hasselblad CMOS 4/3 de 20 MP con lente equivalente a 24 mm, apertura variable f/2.8–f/11 y grabación 5.1K/50fps en 10 bits D-Log."
+    },
+    {
+      "question": "¿El mando DJI RC 2 del Mini 4 Pro sirve para el Mavic 3 Classic?",
+      "answer": "No. El Mavic 3 Classic utiliza el protocolo de transmisión O3+, por lo que es compatible con los mandos DJI RC, DJI RC-N1 y DJI RC Pro, pero no con el DJI RC 2 (que es exclusivo para drones O4)."
+    },
+    {
+      "question": "¿Cuánto tiempo real vuela el DJI Mavic 3 Classic con una batería?",
+      "answer": "En condiciones reales de grabación con viento moderado y aterrizando con un 20% de reserva de seguridad, ofrece entre 36 y 38 minutos de vuelo útil por batería."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-air-3s-analisis-opiniones",
+    "mejores-drones-camara-4k-estabilizador",
+    "mejores-drones-profesionales-fotografia-aerea",
+    "mejores-drones-autel-robotics",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

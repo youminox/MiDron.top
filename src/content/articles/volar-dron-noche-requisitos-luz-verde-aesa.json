@@ -1,0 +1,253 @@
+{
+  "id": 282,
+  "slug": "volar-dron-noche-requisitos-luz-verde-aesa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "drones-profesionales-fotografia",
+  "title": "Requisitos Legales para Volar un Dron de Noche: Luz Verde Intermitente y Seguridad",
+  "metaDescription": "Guía práctica en español sobre requisitos volar dron de noche: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "requisitos volar dron de noche",
+  "secondaryKeywords": [
+    "vifly strobe",
+    "firehouse arc v",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre requisitos volar dron de noche para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "VIFLY Strobe",
+    "Firehouse Arc V"
+  ],
+  "droneSpecBadge": {
+    "category": "Normativa Vuelo Nocturno",
+    "weight": "Baliza estroboscópica: 6 a 14 g",
+    "camera": "Luz verde intermitente obligatoria (EASA/AESA)",
+    "flightTime": "Visibilidad requerida: hasta 5 km (3 SM)",
+    "regulationAlert": "En categoría abierta en Europa es obligatorio mantener VLOS y activar una luz verde destellante; los sensores de obstáculos no funcionan a oscuras."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "wordCount": 1649,
+  "readTime": "8 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para volar un dron de noche legalmente en España y la Unión Europea (normativa EASA/AESA) necesitas mantener la aeronave siempre dentro de tu alcance visual directo (VLOS) y equiparla con al menos una luz verde intermitente encendida. Si tu dron no la integra de serie, debes acoplar un estrobo LED verde homologable (como VIFLY Strobe o Firehouse Arc V) sin superar el peso máximo de su clase ni tapar sensores.",
+  "comparisonTable": {
+    "caption": "Requisitos de vuelo nocturno por jurisdicción y equipamiento",
+    "headers": [
+      "Autoridad / Región",
+      "Color de luz exigido",
+      "¿Permitido en categoría recreativa?",
+      "Distancia visual / Visibilidad",
+      "Requisito adicional clave"
+    ],
+    "rows": [
+      [
+        "AESA / EASA (Europa)",
+        "Verde intermitente",
+        "Sí, en Categoría Abierta (A1/A2/A3)",
+        "VLOS estricto en todo momento",
+        "Operador registrado y seguro si aplica"
+      ],
+      [
+        "FAA (EE. UU. Part 107 / Trust)",
+        "Blanca o estroboscópica anti-colisión",
+        "Sí, con formación nocturna",
+        "Visible a 3 millas estatutarias (4,8 km)",
+        "Estrobo encendido incluso en crepúsculo civil"
+      ],
+      [
+        "AFAC (México)",
+        "Luces de navegación / estrobo",
+        "Restringido según categoría",
+        "VLOS obligatorio",
+        "Autorización especial para operaciones nocturnas"
+      ],
+      [
+        "Aerocivil (Colombia RAC 100)",
+        "Sistema de iluminación visible",
+        "Requiere autorización específica",
+        "VLOS y zona despejada",
+        "Planificación previa y póliza vigente"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "VIFLY Strobe",
+      "badge": "Estrobo Ligero Multicolor",
+      "bestFor": "Drones sub-250g y medianos que necesitan luz verde intermitente sin penalizar autonomía",
+      "category": "Baliza Anticolisión LED",
+      "flightTime": "Hasta 4 horas por carga (batería 160 mAh)",
+      "cameraSpec": "5 LED CREE de alta intensidad (verde, rojo y blanco)",
+      "rangeSpec": "Visibilidad nocturna superior a 4,8 km (3 millas)",
+      "weightClass": "6 gramos",
+      "priceRange": "19 € / 18 $",
+      "keySpecs": [
+        "Modo estroboscópico verde específico para normativa nocturna europea AESA/EASA",
+        "Peso pluma de solo 6 g con fijación mediante velcro 3M incluido",
+        "Recarga rápida por puerto USB-C y batería interna de 160 mAh",
+        "Modos de parpadeo rápido, lento y luz fija seleccionables con un botón"
+      ],
+      "pros": [
+        "Apenas altera el centro de gravedad ni el peso en drones ligeros",
+        "Permite alternar entre luz verde (UE) y blanca (EE. UU.) en segundos"
+      ],
+      "cons": [
+        "En un dron de 249 g exactos, añadir 6 g lo sube a 255 g (cuidado con el límite C0)",
+        "Conviene limpiarlo bien antes de pegar el velcro 3M para evitar desprendimientos"
+      ],
+      "analysis": "El VIFLY Strobe es la solución más práctica para cumplir con el requisito de luz verde intermitente en drones que solo traen LED de estado rojos o verdes fijos en los brazos. Con un peso de apenas 6 gramos y cinco diodos LED CREE de alta potencia, ofrece visibilidad clara a varios kilómetros sin provocar reflejos molestos en el objetivo si se coloca en la parte superior trasera del fuselaje. Su batería integrada aguanta alrededor de cuatro horas de parpadeo continuo y se recarga por USB-C antes de salir a volar.",
+      "queryES": "VIFLY Strobe luz dron",
+      "queryUS": "VIFLY Strobe drone"
+    },
+    {
+      "name": "Firehouse Arc V",
+      "badge": "Máxima Potencia Lumínica",
+      "bestFor": "Operadores profesionales y drones Air 3S o Mavic 3 que vuelan en entornos amplios",
+      "category": "Baliza Profesional Anticolisión",
+      "flightTime": "3 a 6 horas según modo",
+      "cameraSpec": "1.000 lúmenes con 5 LED CREE de grado aeronáutico",
+      "rangeSpec": "Visibilidad certificada superior a 5 km",
+      "weightClass": "14 gramos",
+      "priceRange": "42 € / 39 $",
+      "keySpecs": [
+        "Potencia de 1.000 lúmenes visible incluso durante el crepúsculo civil",
+        "Carcasa sellada con protección frente a salpicaduras y polvo",
+        "Disponible en versión verde dedicada o multicolor según necesidad",
+        "Incluye soportes adhesivos y goma elástica de fijación rápida"
+      ],
+      "pros": [
+        "Brillo muy superior a los estrobos genéricos baratos",
+        "Ángulo de dispersión amplio de 180° para no perder la referencia del dron"
+      ],
+      "cons": [
+        "Su peso de 14 g lo hace menos recomendable para drones de 249 g",
+        "Precio más elevado que las balizas compactas estándar"
+      ],
+      "analysis": "Cuando operas drones de mayor tamaño como un DJI Air 3S o un Mavic 3 en zonas abiertas o cerca de helipuertos coordinados, la Firehouse Arc V aporta un margen de visibilidad profesional. Sus 1.000 lúmenes superan ampliamente el estándar de las 3 millas de visibilidad y permiten distinguir la posición del dron frente a luces urbanas de fondo. Se instala preferiblemente en el lomo superior del chasis para facilitar el avistamiento desde tierra y desde aeronaves tripuladas.",
+      "queryES": "Firehouse Arc V strobe",
+      "queryUS": "Firehouse Arc V drone strobe"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué exige la normativa una luz verde intermitente de noche",
+      "level": 2,
+      "paragraphs": [
+        "La obligación de activar una luz verde intermitente durante los vuelos nocturnos en España y el resto de Europa (Reglamento de Ejecución UE 2019/947) responde a dos necesidades de seguridad aérea: diferenciar un dron civil de aeronaves tripuladas (que emplean luces de posición roja a babor, verde a estribor y anticolisión blanca/roja) y permitir que el piloto mantenga la orientación visual de la aeronave.",
+        "De noche se pierde por completo la percepción de profundidad y el contraste frente al cielo oscuro. Un simple LED fijo de estado en los brazos traseros del dron no cumple con el estándar intermitente ni ofrece suficiente potencia para distinguirse a más de 100 metros frente al alumbrado público."
+      ],
+      "bullets": [
+        "Diferencia visualmente un UAS de helicópteros y avionetas en espacio aéreo compartido.",
+        "Facilita al piloto remoto mantener el vuelo dentro del alcance visual directo (VLOS).",
+        "Evita la confusión con estrellas o luces de posición fijas en edificios."
+      ]
+    },
+    {
+      "heading": "Qué ocurre con los sensores anticolisión y el sistema VPS a oscuras",
+      "level": 2,
+      "paragraphs": [
+        "El error más peligroso al volar de noche es confiar en los sensores de evasión de obstáculos. Los sistemas de visión binocular presentes en la mayoría de drones de consumo funcionan como cámaras ópticas: sin luz ambiental suficiente, quedan ciegos y se desactivan automáticamente tras el despegue.",
+        "Además, los sensores inferiores de posicionamiento visual (VPS) tampoco pueden leer el patrón del suelo en zonas sin farolas, lo que hace que el dron dependa al 100 % del GPS y del barómetro. Si vuelas cerca de cables eléctricos, árboles o antenas sin iluminación, la única protección real es tu inspección previa de la zona con luz del día."
+      ],
+      "callout": {
+        "type": "warning",
+        "label": "Alerta de seguridad nocturna",
+        "text": "Antes de un vuelo nocturno, reconoce el área de despegue y aterriza de día para localizar cables, ramas altas y chimeneas. Configura la altura de Retorno al Origen (RTH) al menos 20 metros por encima del obstáculo más alto."
+      }
+    },
+    {
+      "heading": "Dónde colocar la baliza estroboscópica sin afectar al GPS ni al gimbal",
+      "level": 2,
+      "paragraphs": [
+        "Una mala colocación del estrobo puede arruinar el vuelo o contaminar la toma. Nunca pegues una baliza directamente encima del módulo GPS (habitualmente situado en la parte central superior del fuselaje) si el adhesivo o la batería de la luz generan interferencias electromagnéticas, ni en la zona inferior donde tape los sensores ópticos o la refrigeración.",
+        "La ubicación óptima es la parte trasera superior del cuerpo o sobre la parte superior de la batería, apuntando ligeramente hacia arriba y atrás. De este modo, los destellos verdes quedan fuera del ángulo de visión de la cámara (especialmente si vuelas con un gran angular de 24 mm) y son visibles desde tu posición en tierra."
+      ]
+    },
+    {
+      "heading": "Cuidado con el umbral de los 250 gramos al añadir accesorios",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas un dron con marcado de clase C0 (como un DJI Mini 4 Pro o DJI Mini 3 de 249 g), recuerda que la normativa limita la masa máxima al despegue (MTOM) de la clase C0 a menos de 250 gramos. Añadir una baliza de 10 o 14 gramos más un soporte puede hacer que el conjunto supere ese límite técnico.",
+        "Por suerte, modelos recientes como el DJI Mini 4 Pro ya integran un LED inferior configurable o puedes buscar estrobos ultraligeros de 4 a 6 gramos. En cualquier caso, revisa siempre en ENAIRE Drones si la zona donde vas a volar requiere autorización adicional por cercanía a aeródromos o zonas ZEPA, ya que la noche no exime de las limitaciones geográficas."
+      ],
+      "table": {
+        "caption": "Checklist técnico previo al despegue nocturno",
+        "headers": [
+          "Elemento",
+          "Verificación obligatoria",
+          "Consecuencia si se omite"
+        ],
+        "rows": [
+          [
+            "Luz verde intermitente",
+            "Batería cargada y parpadeo activo antes de armar motores",
+            "Incumplimiento legal y pérdida de orientación"
+          ],
+          [
+            "Altura RTH",
+            "Ajustada +20 m sobre el obstáculo más alto observado de día",
+            "Colisión en regreso automático sin sensores activos"
+          ],
+          [
+            "Exposición de cámara",
+            "Modo manual: ISO controlado y obturación 1/30 o 1/50 s",
+            "Vídeos con ruido extremo o luces quemadas"
+          ],
+          [
+            "Zona de aterrizaje",
+            "Iluminada con linterna o pista reflectante en tierra",
+            "Desviación lateral al bajar sin lectura del VPS"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Ajustes recomendados de cámara para fotografía y vídeo nocturno con dron",
+      "level": 2,
+      "paragraphs": [
+        "De noche debes abandonar el modo automático para evitar que el dron suba el ISO por encima de 3200 o varíe la exposición bruscamente al pasar sobre una avenida iluminada. Bloquea el balance de blancos entre 3500 K y 4200 K para conservar colores naturales en las farolas y fija la velocidad de obturación acorde a los fotogramas por segundo.",
+        "Para fotografía nocturna estática, dispara en formato RAW (DNG) manteniendo el dron completamente quieto durante 1 o 2 segundos con velocidades lentas (entre 1/4 s y 1 s) aprovechando la estabilidad del gimbal en ausencia de rachas fuertes de viento."
+      ],
+      "bullets": [
+        "Dispara siempre en RAW/DNG en fotografía nocturna para recuperar sombras sin artefactos.",
+        "Activa el histograma y la alerta de sobreexposición (cebra) para no quemar letreros luminosos.",
+        "Evita velocidades de obturación inferiores a 1/2 s si hay ráfagas superiores a 20 km/h."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo equiparte para volar de noche con seguridad",
+    "paragraphs": [
+      "Elige una baliza estroboscópica dedicada con modo verde intermitente (como VIFLY Strobe para drones ligeros o Firehouse Arc V para plataformas medianas y profesionales) y comprueba su carga antes de cada sesión.",
+      "Complementa el equipo con una linterna frontal para iluminar la zona de aterrizaje en los últimos cinco metros de descenso y verifica siempre las restricciones en ENAIRE Drones o la autoridad aeronáutica de tu país."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo volar mi dron de noche en España sin permiso especial?",
+      "answer": "Sí, en Categoría Abierta (A1, A2 y A3) está permitido volar de noche sin autorización específica de AESA siempre que respetes las restricciones de la zona en ENAIRE Drones, mantengas el dron dentro de tu alcance visual directo (VLOS) y lleves encendida una luz verde intermitente."
+    },
+    {
+      "question": "¿Sirve la luz LED trasera que trae de fábrica mi DJI Mini o Air?",
+      "answer": "En la mayoría de drones antiguos o de entrada, las luces traseras indican el estado de la batería o el GPS y no son suficientemente potentes ni cumplen el patrón de destello verde visible a distancia. Modelos modernos como el DJI Air 3S o Mini 4 Pro tienen luces auxiliares, pero añadir un estrobo verde dedicado garantiza visibilidad real."
+    },
+    {
+      "question": "¿A qué distancia debe verse la luz verde del dron de noche?",
+      "answer": "Aunque la normativa europea exige que te permita mantener el control visual (VLOS) y distinguir la aeronave frente a otras, un estándar técnico seguro es usar una baliza visible a al menos 3 millas (4,8 km) en cielo despejado, como ofrecen los estrobos LED CREE."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-air-3s-analisis-opiniones",
+    "mejores-drones-camara-4k-estabilizador",
+    "mejores-drones-profesionales-fotografia-aerea",
+    "mejores-drones-autel-robotics",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

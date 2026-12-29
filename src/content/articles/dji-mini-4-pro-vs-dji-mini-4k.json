@@ -1,0 +1,246 @@
+{
+  "id": 313,
+  "slug": "dji-mini-4-pro-vs-dji-mini-4k",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "drones-camara-ultraligeros",
+  "title": "DJI Mini 4 Pro vs DJI Mini 4K: Diferencias Reales y Cuál Comprar",
+  "metaDescription": "Comparativa directa DJI Mini 4 Pro vs DJI Mini 4K: tabla de autonomía, cámara 4K, alcance, normativa y cuál comprar en Amazon.",
+  "primaryKeyword": "dji mini 4 pro vs dji mini 4k",
+  "secondaryKeywords": [
+    "dji mini 4 pro",
+    "dji mini 4k",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en dji mini 4 pro vs dji mini 4k con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "DJI Mini 4 Pro",
+    "DJI Mini 4K"
+  ],
+  "droneSpecBadge": {
+    "category": "Drones Sub-250g (Clase C0)",
+    "weight": "< 249 g ambos modelos",
+    "camera": "4K 60fps HDR vs 4K 30fps",
+    "flightTime": "34 min vs 31 min nominales",
+    "regulationAlert": "Ambos están certificados bajo clase C0 (<250 g), exentos de examen A1/A3 en Europa."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "wordCount": 1710,
+  "readTime": "9 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aunque comparten el peso inferior a 249 gramos y la grabación en 4K, el DJI Mini 4 Pro y el DJI Mini 4K pertenecen a ligas distintas. El Mini 4K es la compra inteligente por debajo de 300 € para iniciarse con buena estabilidad y gimbal de 3 ejes. El Mini 4 Pro cuesta más del doble, pero justifica la inversión si necesitas sensores omnidireccionales de obstáculos, seguimiento ActiveTrack 360°, grabación vertical real sin recorte y perfil D-Log M de 10 bits.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica cara a cara: DJI Mini 4 Pro vs DJI Mini 4K",
+    "headers": [
+      "Especificación",
+      "DJI Mini 4 Pro",
+      "DJI Mini 4K"
+    ],
+    "rows": [
+      [
+        "Peso al despegue",
+        "< 249 g (Clase C0)",
+        "< 249 g (Clase C0)"
+      ],
+      [
+        "Sensor CMOS",
+        "1/1.3\" (48 MP, f/1.7)",
+        "1/2.3\" (12 MP, f/2.8)"
+      ],
+      [
+        "Vídeo máximo",
+        "4K 60 fps HDR / 4K 100 fps",
+        "4K 30 fps (8 bits)"
+      ],
+      [
+        "Grabación vertical nativa",
+        "Sí (rotación real del gimbal 90°)",
+        "No (solo recorte en edición)"
+      ],
+      [
+        "Sensores de obstáculos",
+        "Omnidireccionales 360°",
+        "Solo sensores inferiores de aterrizaje"
+      ],
+      [
+        "Seguimiento automático",
+        "ActiveTrack 360° completo",
+        "No (solo QuickShots básicos)"
+      ],
+      [
+        "Sistema de transmisión",
+        "O4 (hasta 10 km CE / 20 km FCC)",
+        "O2 (hasta 6 km CE / 10 km FCC)"
+      ],
+      [
+        "Autonomía nominal",
+        "34 minutos",
+        "31 minutos"
+      ],
+      [
+        "Precio aproximado",
+        "799 € – 999 €",
+        "299 € – 439 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "El Estándar Avanzado Sub-250g",
+      "bestFor": "Creadores de contenido, viajeros exigentes y trabajos semi-profesionales",
+      "category": "Dron Ultraligero Pro",
+      "flightTime": "34 min nominales (26–28 min reales)",
+      "cameraSpec": "Sensor 1/1.3\" 48 MP, 4K 60 fps HDR / 4K 100 fps, D-Log M 10 bits",
+      "rangeSpec": "O4: 10 km CE / 20 km FCC (FHD 60 fps)",
+      "weightClass": "< 249 g (Clase C0)",
+      "priceRange": "799 € / 759 $",
+      "keySpecs": [
+        "Detección omnidireccional de obstáculos con sistema APAS 5.0 de esquiva automática",
+        "Gimbal rotatorio para vídeo y fotografía vertical nativa en 4K",
+        "Transmisión de vídeo DJI O4 de baja latencia compatible con mando DJI RC 2",
+        "Modos inteligentes: ActiveTrack 360°, Waypoints (rutas GPS) y Hyperlapse"
+      ],
+      "pros": [
+        "Seguridad de vuelo altísima gracias a los sensores en todas direcciones",
+        "Rendimiento nocturno y rango dinámico muy superior por su sensor 1/1.3\" f/1.7",
+        "Vuelo por rutas Waypoints repetibles y seguimiento fluido de sujetos"
+      ],
+      "cons": [
+        "Precio elevado: más del doble que el Mini 4K en configuración básica",
+        "Baterías y accesorios exclusivos más costosos"
+      ],
+      "analysis": "El DJI Mini 4 Pro condensa en menos de 249 gramos prestaciones que hasta hace poco exigían un dron de casi un kilo. Su sensor de 1/1.3 pulgadas con apertura f/1.7 y Dual Native ISO capta detalles limpios al amanecer y al anochecer, permitiendo grabar en 10 bits D-Log M o HLG para quienes editan color. En el apartado de vuelo, la transmisión O4 mantiene la señal estable incluso en zonas con interferencias urbanas, y sus sensores omnidireccionales frenan o esquivan árboles y edificios automáticamente durante vuelos laterales o de seguimiento ActiveTrack 360°. Es una herramienta de trabajo y viaje sin compromisos legales.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    },
+    {
+      "name": "DJI Mini 4K",
+      "badge": "Mejor Relación Calidad-Precio",
+      "bestFor": "Principiantes, turistas ocasionales y presupuestos ajustados bajo 300 €",
+      "category": "Dron Ultraligero de Entrada",
+      "flightTime": "31 min nominales (23–25 min reales)",
+      "cameraSpec": "Sensor 1/2.3\" 12 MP, 4K 30 fps (100 Mbps)",
+      "rangeSpec": "O2: 6 km CE / 10 km FCC (HD 30 fps)",
+      "weightClass": "< 249 g (Clase C0)",
+      "priceRange": "299 € / 299 $",
+      "keySpecs": [
+        "Estabilizador mecánico de 3 ejes idéntico en fluidez a gamas superiores",
+        "Resistencia al viento Nivel 5 (hasta 38 km/h / 10,7 m/s)",
+        "Retorno a casa (RTH) inteligente por GPS en caso de pérdida de señal o batería baja",
+        "Incluye mando DJI RC-N1C que utiliza la pantalla de tu smartphone"
+      ],
+      "pros": [
+        "Precio imbatible para obtener 4K real estabilizado en 3 ejes",
+        "Muy resistente al viento costero a pesar de su tamaño compacto",
+        "Fácil de volar y reparar, con baterías económicas"
+      ],
+      "cons": [
+        "Carece por completo de sensores anticolisión frontales, traseros o laterales",
+        "Sin seguimiento ActiveTrack ni grabación vertical nativa sin recorte"
+      ],
+      "analysis": "El DJI Mini 4K (evolución directa del exitoso Mini 2 SE con módulo de cámara 4K) demuestra que no hace falta gastar mil euros para conseguir planos aéreos limpios y estables. Su sensor de 1/2.3 pulgadas graba en 4K a 30 fps con un bitrate de 100 Mbps que luce excelente en exteriores bien iluminados, apoyado por un gimbal mecánico de 3 ejes y motores sin escobillas capaces de aguantar vientos de 38 km/h. Su gran renuncia frente al Mini 4 Pro está en la automatización y la seguridad activa: no detecta obstáculos ni te sigue solo, por lo que exige volar en espacios abiertos manteniendo siempre la vista sobre el aparato.",
+      "queryES": "DJI Mini 4K",
+      "queryUS": "DJI Mini 4K"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calidad-de-imagen-y-sensor",
+      "heading": "Sensor y calidad de imagen: ¿se nota la diferencia en 4K?",
+      "level": 2,
+      "paragraphs": [
+        "Sobre el papel ambos drones graban en resolución 4K, pero la calidad óptica del resultado difiere notablemente en cuanto las condiciones de luz dejan de ser ideales. El DJI Mini 4K monta un sensor de 1/2.3 pulgadas y apertura fija f/2.8 que rinde muy bien al mediodía, pero tiende a quemar los cielos en escenas de alto contraste y genera grano visible en atardeceres.",
+        "El DJI Mini 4 Pro emplea un sensor mucho mayor (1/1.3 pulgadas) con apertura luminosa f/1.7 y soporte para 4K a 60 fps en HDR. Además, permite grabar en 4K a 100 fps para ralentizar tomas en posproducción y ofrece fotografía en 48 MP frente a los 12 MP del Mini 4K."
+      ],
+      "bullets": [
+        "Color en edición: el Mini 4K graba solo en 8 bits estándar; el Mini 4 Pro añade D-Log M y HLG de 10 bits.",
+        "Redes sociales: el Mini 4 Pro gira físicamente la cámara 90° para aprovechar el 100% del sensor en TikTok o Reels."
+      ]
+    },
+    {
+      "id": "seguridad-sensores-obstaculos",
+      "heading": "Seguridad de vuelo: sensores omnidireccionales frente a vuelo manual",
+      "level": 2,
+      "paragraphs": [
+        "Esta es la diferencia que más accidentes evita. El DJI Mini 4K solo posee sensores ópticos en la panza para medir la distancia al suelo durante el aterrizaje. Si vuelas hacia atrás o lateralmente haciendo una órbita alrededor de un monumento, no frenará ante un árbol, un poste o una fachada.",
+        "El DJI Mini 4 Pro integra cuatro cámaras gran angulares en las esquinas que cubren los 360 grados (arriba, abajo, delante, detrás y laterales). Con el sistema APAS activado, el dron puede detenerse en seco ante un obstáculo o rodearlo automáticamente buscando la ruta libre."
+      ],
+      "callout": {
+        "label": "Limitación física de los sensores",
+        "text": "Incluso los sensores omnidireccionales del Mini 4 Pro tienen dificultad para detectar cables finos de alta tensión, ramas secas sin hojas o superficies acristaladas de noche. No sustituyen la atención del piloto."
+      }
+    },
+    {
+      "id": "alcance-transmision-y-mandos",
+      "heading": "Transmisión O4 vs O2 y compatibilidad con mandos con pantalla",
+      "level": 2,
+      "paragraphs": [
+        "El DJI Mini 4K utiliza el protocolo OcuSync 2 (O2), fiable en campo abierto hasta unos 2–3 km reales en Europa (6 km teóricos CE), pero limitado a señal de retorno en 720p a 30 fps y compatible únicamente con el mando sin pantalla DJI RC-N1C.",
+        "El DJI Mini 4 Pro estrena el protocolo O4 con cuatro antenas, duplicando la resistencia a interferencias en entornos urbanos y enviando vídeo en vivo en 1080p a 60 fps. Además, puedes comprarlo en pack con el mando DJI RC 2, que integra una pantalla de 700 nits lista para volar en 15 segundos sin gastar la batería de tu teléfono."
+      ]
+    },
+    {
+      "id": "modos-inteligentes-y-seguimiento",
+      "heading": "ActiveTrack 360°, Waypoints y automatización",
+      "level": 2,
+      "paragraphs": [
+        "Si grabas tus propios viajes en solitario, el Mini 4 Pro te permite dibujar una trayectoria alrededor de tu coche, bicicleta o de ti mismo caminando con ActiveTrack 360°, ajustando la distancia y el ángulo mientras el dron esquiva obstáculos. También incluye Waypoints para programar vuelos repetitivos ideales para timelapses de obras o estaciones del año.",
+        "El Mini 4K incluye los QuickShots clásicos (Dronie, Cohete, Órbita, Espiral y Boomerang), que ejecutan un movimiento automático breve sobre un objetivo fijo, pero carecen de seguimiento dinámico si el sujeto se desplaza rápido."
+      ]
+    },
+    {
+      "id": "normativa-y-coste-mantenimiento",
+      "heading": "Normativa sub-250g y coste total del equipo",
+      "level": 2,
+      "paragraphs": [
+        "Ambos drones pesan menos de 249 gramos y lucen la etiqueta C0 en Europa, por lo que disfrutan exactamente de las mismas libertades legales en España (AESA) y Latinoamérica: vuelo en categoría abierta A1 sin examen teórico obligatorio y facilidad para viajar en equipaje de mano.",
+        "Al calcular tu presupuesto, recuerda que el DJI Mini 4K en pack Fly More Combo (con 3 baterías, hub de carga y bolsa) suele costar menos de la mitad que el DJI Mini 4 Pro básico con una sola batería."
+      ],
+      "callout": {
+        "label": "El factor de las baterías en viajes",
+        "text": "Una sola batería se agota en unos 24 minutos reales. Es preferible comprar un Mini 4K con 3 baterías (Combo) que un Mini 4 Pro con una sola batería si vas a viajar lejos de enchufes."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: ¿Mini 4 Pro o Mini 4K?",
+    "paragraphs": [
+      "Elige el DJI Mini 4K si es tu primer dron, buscas planos turísticos de paisajes abiertos durante tus vacaciones y no quieres gastar más de 300–440 €. Su relación calidad-precio es imbatible y ofrece la misma estabilidad en viento que modelos mucho más caros.",
+      "Da el salto al DJI Mini 4 Pro si creas contenido vertical profesional para redes sociales, grabas en atardeceres o bosques cerrados donde los sensores 360° salvan el dron de golpes, o si necesitas seguimiento ActiveTrack y perfil D-Log M para proyectos remunerados."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El DJI Mini 4K tiene seguimiento automático de personas?",
+      "answer": "No. El DJI Mini 4K no dispone de ActiveTrack ni de sensores anticolisión para seguir a un sujeto en movimiento de forma segura. Solo cuenta con los modos QuickShots preprogramados sobre un punto fijo que selecciones en pantalla."
+    },
+    {
+      "question": "¿Puedo usar el mando DJI RC 2 con el DJI Mini 4K?",
+      "answer": "No son compatibles. El DJI Mini 4K utiliza el sistema de transmisión O2 y solo funciona con el mando DJI RC-N1C (conectado al móvil). El mando DJI RC 2 con pantalla integrada utiliza transmisión O4 exclusiva del Mini 4 Pro, Air 3, Air 3S y Neo."
+    },
+    {
+      "question": "¿Las baterías del DJI Mini 4K sirven para el DJI Mini 4 Pro?",
+      "answer": "No. Las baterías del Mini 4K (compatibles con Mini 2 y Mini 2 SE) son de tecnología LiPo 2S y tienen un diseño físico y conector distinto a las baterías Li-ion del Mini 4 Pro y Mini 3."
+    },
+    {
+      "question": "¿Cuál resiste mejor el viento?",
+      "answer": "Ambos están certificados para resistencia al viento Nivel 5 (hasta 10,7 m/s o 38 km/h). En la práctica, el Mini 4 Pro gestiona ligeramente mejor las rachas bruscas gracias a su firmware más moderno y mayor reserva de empuje en los motores."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-flip-analisis-opiniones",
+    "dji-mini-4-pro-opiniones-analisis",
+    "dji-mini-4k-analisis-opiniones",
+    "dji-neo-analisis-opiniones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

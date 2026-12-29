@@ -1,0 +1,207 @@
+{
+  "id": 260,
+  "slug": "dji-care-refresh-como-funciona-compensa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "drones-camara-ultraligeros",
+  "title": "DJI Care Refresh: Cómo Funciona, Qué Cubre (Flyaway/Agua) y Si Compensa",
+  "metaDescription": "Guía práctica en español sobre dji care refresh vale la pena: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "dji care refresh vale la pena",
+  "secondaryKeywords": [
+    "dji mini 4 pro",
+    "dji air 3s",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre dji care refresh vale la pena para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Mini 4 Pro",
+    "DJI Air 3S"
+  ],
+  "droneSpecBadge": {
+    "category": "Protección Oficial DJI · Reemplazo Exprés",
+    "weight": "Aplica a todas las gamas: Neo, Flip, Mini, Air, Avata y Mavic",
+    "camera": "Cubre rotura de gimbal, daños por agua y pérdida en vuelo (Flyaway)",
+    "flightTime": "Planes de 1 año (2 reemplazos) o 2 años (4 reemplazos)",
+    "regulationAlert": "DJI Care Refresh NO es un seguro de responsabilidad civil frente a terceros; cubre únicamente tu dron."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "wordCount": 1010,
+  "readTime": "5 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "DJI Care Refresh sí compensa claramente para el 90 % de los pilotos, especialmente en drones de entre 450 € y 1.600 € como el DJI Mini 4 Pro o el DJI Air 3S. Por un coste aproximado del 10 % del valor del dron al año, cubre reparaciones o reemplazos rápidos por choque, caída al agua y pérdida total en vuelo (Flyaway) pagando una franquicia muy inferior al coste de una reparación fuera de garantía.",
+  "comparisonTable": {
+    "caption": "Coste aproximado de DJI Care Refresh vs reparación o pérdida sin cobertura",
+    "headers": [
+      "Modelo de dron",
+      "Plan Care Refresh (1 año)",
+      "Franquicia sustitución normal",
+      "Franquicia Flyaway (pérdida)",
+      "Coste dron nuevo sin plan"
+    ],
+    "rows": [
+      [
+        "DJI Mini 4K",
+        "~35 €",
+        "~29 €",
+        "~115 €",
+        "~240 € (solo dron)"
+      ],
+      [
+        "DJI Mini 4 Pro",
+        "~79 €",
+        "~65 €",
+        "~255 €",
+        "~550 € (solo dron)"
+      ],
+      [
+        "DJI Avata 2",
+        "~59 €",
+        "~49 €",
+        "~189 €",
+        "~489 € (solo dron)"
+      ],
+      [
+        "DJI Air 3S",
+        "~119 €",
+        "~99 €",
+        "~429 €",
+        "~890 € (solo dron)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "Donde Más Compensa",
+      "bestFor": "Pilotos que vuelan cerca de agua, árboles o usan seguimiento activo y quieren tranquilidad total",
+      "category": "Dron Ultraligero C0",
+      "flightTime": "34 min",
+      "cameraSpec": "Gimbal 3 ejes delicado + 4 sensores ojo de pez en esquinas",
+      "rangeSpec": "OcuSync O4 hasta 20 km FCC / 10 km CE",
+      "weightClass": "249 g",
+      "priceRange": "759 € – 999 €",
+      "keySpecs": [
+        "Su gimbal miniaturizado y brazos ligeros son caros de reparar tras un impacto frontal",
+        "La cobertura Flyaway incluida en el plan permite reponerlo por ~255 € si cae al mar",
+        "Servicio Express envía una unidad de reemplazo en pocos días sin esperar diagnóstico largo",
+        "Opción de plan de 2 años que extiende también la garantía oficial"
+      ],
+      "pros": [
+        "Un solo golpe en el gimbal ya cuesta más que el plan anual más la franquicia",
+        "Te permite volar sobre ríos, acantilados o en seguimiento sin miedo paralizante",
+        "Aumenta el valor de reventa si transfieres el dron con Care Refresh activo"
+      ],
+      "cons": [
+        "Debes activarlo dentro de las 48 horas posteriores a la primera activación del dron",
+        "La franquicia por Flyaway consume 2 de los reemplazos disponibles en el plan"
+      ],
+      "analysis": "En el DJI Mini 4 Pro, contratar DJI Care Refresh es casi obligatorio por pura matemática. Al ser un dron de 249 gramos con sensores en las cuatro esquinas y un conjunto óptico muy compacto, cualquier caída contra asfalto o un choque con una rama suele partir un brazo o descentrar el gimbal. Reparar el conjunto de cámara fuera de cobertura supera fácilmente los 220 euros, mientras que con Care Refresh pagas unos 79 euros al año y 65 euros por el reemplazo exprés.",
+      "queryES": "DJI Mini 4 Pro dron",
+      "queryUS": "DJI Mini 4 Pro drone"
+    },
+    {
+      "name": "DJI Air 3S",
+      "badge": "Protección de Alto Valor",
+      "bestFor": "Profesionales y entusiastas que protegen una inversión superior a 1.000 € en escenarios exigentes",
+      "category": "Dron Doble Cámara C1",
+      "flightTime": "45 min",
+      "cameraSpec": "Doble módulo óptico 1\" + 70 mm y sensor LiDAR frontal",
+      "rangeSpec": "OcuSync O4",
+      "weightClass": "724 g",
+      "priceRange": "1.099 € – 1.599 €",
+      "keySpecs": [
+        "El módulo de doble cámara y el escáner LiDAR frontal elevan mucho el coste de reparación",
+        "La modalidad Express de DJI evita semanas de espera en proyectos con fechas límite",
+        "Cubre daños por agua dulce o salada siempre que recuperes el cuerpo del dron",
+        "Posibilidad de renovación anual adicional si mantienes el servicio sin interrupción"
+      ],
+      "pros": [
+        "Blindaje financiero frente a un accidente costoso con el módulo de doble cámara",
+        "Atención prioritaria y envío gratuito en ambos sentidos con el servicio oficial",
+        "Cobertura Flyaway activa al vincular cuenta y mando en la app DJI Fly"
+      ],
+      "cons": [
+        "La franquicia por pérdida total (Flyaway) ronda los 429 €",
+        "No cubre la batería si el accidente la destruye por separado (solo cubre el cuerpo principal)"
+      ],
+      "analysis": "Con un precio que supera los 1.099 euros, un golpe frontal en el DJI Air 3S que afecte al módulo de doble cámara y al sensor LiDAR frontal puede convertirse en una factura de 400 a 600 euros en el servicio técnico. Tener activo DJI Care Refresh convierte esa incertidumbre en una franquicia fija predecible cercana a 99 euros y te permite recibir una unidad de reemplazo en cuestión de días para no perder encargos.",
+      "queryES": "DJI Air 3S dron",
+      "queryUS": "DJI Air 3S drone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-reemplazo-express",
+      "heading": "Cómo funciona exactamente DJI Care Refresh paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "DJI Care Refresh no es un seguro tradicional de aseguradora, sino un plan de servicio y reemplazo oficial ofrecido directamente por el fabricante. Si sufres un accidente por error de pilotaje, interferencia o choque contra un árbol, abres un caso en la web oficial de soporte DJI y eliges entre reparación estándar o el servicio Express.",
+        "Con la opción Express, DJI te cobra la franquicia fija correspondiente y, en cuanto entregas el dron accidentado al mensajero (con etiqueta prepagada), te envían una unidad nueva o reacondicionada equivalente a fábrica sin esperar semanas a que periten pieza por pieza."
+      ]
+    },
+    {
+      "id": "que-cubre-y-que-no-cubre",
+      "heading": "Qué cubre (agua, choques, Flyaway) y qué queda excluido",
+      "level": 2,
+      "paragraphs": [
+        "Conviene leer la letra pequeña antes de contratar para no llevarte sorpresas en el peor momento:"
+      ],
+      "bullets": [
+        "SÍ cubre: errores del piloto, colisiones, caídas al mar o ríos (si recuperas el dron), interferencias de señal y pérdida total en vuelo (Flyaway) si vinculaste el mando.",
+        "NO cubre: robo del equipo en tierra, pérdida sin registros de vuelo ni vinculación previa, daños intencionados o vuelos con firmware pirata modificado.",
+        "NO cubre: el mando con pantalla (DJI RC 2) ni las baterías extra destruidas en el golpe (cubre el fuselaje, gimbal y hélices montadas).",
+        "NO sustituye al seguro de Responsabilidad Civil obligatorio en muchos países para cubrir daños a personas o coches ajenos."
+      ]
+    },
+    {
+      "id": "regla-48-horas-y-video-verificacion",
+      "heading": "La regla de las 48 horas y cómo activarlo si ya pasó el plazo",
+      "level": 2,
+      "paragraphs": [
+        "Puedes comprar el código de DJI Care Refresh al mismo tiempo que el dron (en Amazon o tienda oficial) o dentro de las primeras 48 horas desde que vinculas el dron por primera vez en la app DJI Fly.",
+        "¿Se te pasó el plazo de 48 horas y llevas semanas volando? Aún puedes contratarlo enviando un vídeo de verificación oficial a DJI siguiendo sus instrucciones en pantalla: debes grabar sin cortes el número de serie, comprobar que el gimbal se calibra bien, despegar en estacionario y demostrar que todos los sensores funcionan correctamente."
+      ],
+      "callout": {
+        "label": "Paso obligatorio para activar el Flyaway",
+        "text": "Comprar el plan no activa automáticamente la cobertura contra pérdida (Flyaway). Debes entrar en DJI Fly > Perfil > Gestión de dispositivos y vincular explícitamente tu cuenta DJI y tu mando al dron antes de salir a volar."
+      }
+    },
+    {
+      "id": "cuando-no-compensa",
+      "heading": "En qué casos concretos NO compensa pagarlo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque resulta muy recomendable en la mayoría de casos, hay dos perfiles donde puedes plantearte ahorrar ese dinero: si compras un dron muy básico de entrada (como un DJI Neo de 199 €) cuyo coste de reemplazo es casi similar a sumar el plan + franquicia, o si eres un piloto veterano que únicamente vuela en espacios abiertos sin obstáculos ni agua, donde la probabilidad de accidente por error humano es mínima."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El dron de reemplazo que envía DJI es nuevo o reparado?",
+      "answer": "DJI entrega unidades nuevas o reacondicionadas equivalentes a nuevo en rendimiento, estética y fiabilidad (con cero ciclos de desgaste). Suelen llegar impecables, aunque con un nuevo número de serie al que se transfiere automáticamente tu plan restante."
+    },
+    {
+      "question": "¿Cuántas veces puedo usar DJI Care Refresh?",
+      "answer": "El plan de 1 año incluye hasta 2 reemplazos por daños accidentales (de los cuales un máximo de 1 puede ser por pérdida Flyaway). El plan de 2 años amplía el límite a 4 reemplazos totales (con un máximo de 2 por Flyaway)."
+    },
+    {
+      "question": "¿DJI Care Refresh sirve si me roban el dron del coche?",
+      "answer": "No. El robo, hurto o extravío en tierra sin registro de telemetría de vuelo no están cubiertos por DJI Care Refresh. Para eso necesitarías una póliza específica de equipo fotográfico o seguro de hogar ampliado."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-flip-analisis-opiniones",
+    "dji-mini-4-pro-opiniones-analisis",
+    "dji-mini-4k-analisis-opiniones",
+    "dji-neo-analisis-opiniones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

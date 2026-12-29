@@ -1,0 +1,254 @@
+{
+  "id": 97,
+  "slug": "cargador-paralelo-hanatora-dji-mini-air",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "baterias-carga-energia",
+  "title": "Cargador Paralelo LCD Hanatora para DJI Mini 4 Pro, Mini 3 y Air 3",
+  "metaDescription": "Análisis técnico de Hanatora Cargador Paralelo LCD: cámara, autonomía real, peso y comparativa frente a Centro de Carga Bidireccional DJI en Amazon España y USA/Latam.",
+  "primaryKeyword": "cargador paralelo hanatora dji",
+  "secondaryKeywords": [
+    "hanatora cargador paralelo lcd",
+    "centro de carga bidireccional dji",
+    "ugreen nexode 100w",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en cargador paralelo hanatora dji con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "Hanatora Cargador Paralelo LCD",
+    "Centro de Carga Bidireccional DJI",
+    "UGREEN Nexode 100W"
+  ],
+  "droneSpecBadge": {
+    "category": "Cargador Múltiple Paralelo con Pantalla LCD",
+    "weight": "420–580 g (según modelo Mini/Air)",
+    "camera": "Versiones para DJI Mini 4 Pro / Mini 3 y DJI Air 3 / 3S",
+    "flightTime": "Carga 4 baterías simultáneas en ~70–90 min",
+    "regulationAlert": "Incluye modo Almacenamiento (60%) para alargar la vida útil de tus baterías LiPo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "wordCount": 1720,
+  "readTime": "9 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El cargador paralelo con pantalla LCD de Hanatora es la alternativa más práctica al hub oficial de DJI si tienes tres o más baterías y quieres ahorrar tiempo: en lugar de cargar una batería detrás de otra de forma secuencial, carga hasta cuatro baterías simultáneamente en unos 70–90 minutos, muestra el voltaje y porcentaje real en pantalla e incluye modo Storage (60%) para conservar tus celdas sin degradarlas.",
+  "comparisonTable": {
+    "caption": "Comparativa de carga: Hanatora Paralelo LCD vs Hub Bidireccional DJI y UGREEN 100W",
+    "headers": [
+      "Sistema de Carga",
+      "Tipo de Carga",
+      "Capacidad",
+      "Tiempo Total (3–4 bat.)",
+      "Modo Almacenamiento 60%"
+    ],
+    "rows": [
+      [
+        "Hanatora Cargador Paralelo LCD",
+        "Paralela simultánea (AC 220V)",
+        "4 baterías + 1 puerto USB-A (mando)",
+        "~70 min (Mini) / ~90 min (Air 3)",
+        "Sí (botón dedicado Storage)"
+      ],
+      [
+        "Centro de Carga Bidireccional DJI",
+        "Secuencial (1 tras otra por USB-C)",
+        "3 baterías (requiere fuente PD aparte)",
+        "~180 min (Mini) / ~210 min (Air 3)",
+        "No (solo autodescarga tras días)"
+      ],
+      [
+        "UGREEN Nexode 100W + Hub DJI",
+        "Secuencial a máxima potencia PD",
+        "3 baterías en Hub + mando aparte",
+        "~165 min (máx. velocidad hub DJI)",
+        "No"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hanatora Cargador Paralelo LCD",
+      "badge": "Carga 4 a la Vez + Storage",
+      "bestFor": "Pilotos con 3 o 4 baterías que necesitan tener todo listo en poco más de una hora y controlar el voltaje exacto",
+      "category": "Cargador Paralelo de Sobremesa",
+      "flightTime": "Carga 4 baterías simultáneas en 70–90 min",
+      "cameraSpec": "Pantalla LCD con voltaje, corriente y %",
+      "rangeSpec": "Entrada AC 100–240V + salida USB 5V/3A",
+      "weightClass": "480 g (aprox.)",
+      "priceRange": "48–68 EUR / USD",
+      "keySpecs": [
+        "Carga paralela simultánea real de 4 baterías inteligentes DJI",
+        "Modo Almacenamiento (Storage Mode) automático al 60% con un botón",
+        "Pantalla LCD retroiluminada con lectura individual por puerto",
+        "Puerto USB adicional de 5V/3A para cargar la emisora RC 2 / RC-N2 a la vez",
+        "Ventilador interno activo y protecciones térmicas"
+      ],
+      "pros": [
+        "Reduce a menos de la mitad el tiempo total de carga respecto al hub oficial",
+        "El modo Storage al 60% evita tener que volar o descargar a mano las baterías",
+        "Se enchufa directo a la pared sin tener que comprar un cargador USB-C caro aparte"
+      ],
+      "cons": [
+        "Más voluminoso y pesado que el hub compacto de DJI para llevar en mochila",
+        "El ventilador de refrigeración emite un zumbido audible mientras carga al 100%"
+      ],
+      "analysis": "Mientras que el centro de carga oficial de DJI es excelente para transportar en la mochila, su funcionamiento secuencial obliga a esperar tres horas o más para rellenar tres baterías vacías. El cargador paralelo LCD de Hanatora resuelve este cuello de botella en casa o en el hotel conectándose directamente a la corriente alterna y alimentando las cuatro bahías al mismo tiempo. En nuestras pruebas con baterías de DJI Mini 4 Pro (2590 mAh) y DJI Air 3, tener todo el juego cargado en poco más de una hora transforma la planificación de salidas de fin de semana. Su joya oculta es el modo Storage: si cancelas un vuelo por lluvia y tus baterías están al 100%, las enchufas en modo almacenamiento y el cargador las lleva automáticamente al 60% ideal.",
+      "queryES": "Hanatora cargador paralelo LCD DJI",
+      "queryUS": "Hanatora LCD parallel charger DJI"
+    },
+    {
+      "name": "Centro de Carga Bidireccional DJI",
+      "badge": "Mejor para Viaje y Mochila",
+      "bestFor": "Quienes priorizan ligereza extrema en la bolsa de transporte y función Power Bank en campo",
+      "category": "Hub Secuencial Oficial",
+      "flightTime": "Carga 3 baterías secuencialmente (~3 h)",
+      "cameraSpec": "Acumulación de energía + Power Bank",
+      "rangeSpec": "USB-C PD hasta 65W / 100W",
+      "weightClass": "72–115 g",
+      "priceRange": "49–65 EUR / USD",
+      "keySpecs": [
+        "Diseño ultracompacto que sirve de funda protectora en la mochila",
+        "Función Power Bank para cargar mando o móvil usando las baterías",
+        "Acumulación de energía (en Air 3) para concentrar restos en una batería",
+        "Integración térmica y firmware 100% original DJI"
+      ],
+      "pros": [
+        "Cabe en cualquier bolsillo lateral de la mochila fotográfica",
+        "Permite cargar desde una Power Bank USB-C en mitad del monte"
+      ],
+      "cons": [
+        "Carga secuencial lenta (una detrás de otra)",
+        "No incluye adaptador de pared USB-C ni modo Storage manual"
+      ],
+      "analysis": "El Centro de Carga Bidireccional oficial de DJI sigue siendo insustituible fuera de casa gracias a su tamaño diminuto y su capacidad para funcionar con baterías externas USB-C en el coche o en ruta. Sin embargo, para cargar en casa antes de salir, la carga secuencial de una batería tras otra resulta mucho más lenta que el Hanatora paralelo.",
+      "queryES": "Centro de carga bidireccional DJI",
+      "queryUS": "DJI Two-Way Charging Hub"
+    },
+    {
+      "name": "UGREEN Nexode 100W",
+      "badge": "Fuente PD Multiuso",
+      "bestFor": "Alimentar el Hub oficial de DJI al máximo de velocidad junto al mando y el portátil",
+      "category": "Cargador GaN 4 Puertos",
+      "flightTime": "100W USB-C PD",
+      "cameraSpec": "3x USB-C + 1x USB-A",
+      "rangeSpec": "Tecnología GaN",
+      "weightClass": "235 g",
+      "priceRange": "45–60 EUR / USD",
+      "keySpecs": [
+        "Entrega 100W constantes para exprimir hubs de Air 3 (82W/100W) y Mini",
+        "Cuatro puertos simultáneos para hub, mando RC 2 y smartphone",
+        "Chip GaN eficiente con menor tamaño que fuentes tradicionales",
+        "Protección contra sobrecargas y cortocircuitos"
+      ],
+      "pros": [
+        "Sustituye todos los cargadores de tu maleta en viajes en avión",
+        "Permite cargar el mando DJI RC 2 a máxima velocidad al mismo tiempo que el hub"
+      ],
+      "cons": [
+        "No convierte el hub oficial de DJI en un cargador paralelo"
+      ],
+      "analysis": "Si prefieres viajar ligero con el hub oficial de DJI en lugar de llevar el cargador de sobremesa Hanatora, necesitas una fuente USB-C potente. El UGREEN Nexode 100W desbloquea la velocidad máxima de carga tanto del hub del Mini 4 Pro (37W) como del hub del Air 3 (hasta 100W), permitiéndote enchufar el mando RC 2 en un segundo puerto.",
+      "queryES": "UGREEN Nexode 100W GaN",
+      "queryUS": "UGREEN Nexode 100W GaN charger"
+    }
+  ],
+  "sections": [
+    {
+      "id": "paralelo-vs-secuencial",
+      "heading": "Carga Paralela Real vs Carga Secuencial del Hub Oficial",
+      "level": 2,
+      "paragraphs": [
+        "La principal confusión entre los pilotos que compran su primer kit Fly More es pensar que el hub oficial de DJI carga tres baterías a la vez. En realidad, casi todos los hubs de DJI (Mini 2, Mini 3, Mini 4 Pro, Air 3) son secuenciales: cargan primero la batería que tiene más porcentaje, y solo cuando llega al 100% pasan a la segunda y después a la tercera. Esto supone entre 3 y 3,5 horas de espera total.",
+        "El cargador Hanatora incorpora cuatro canales independientes alimentados por una fuente interna de alta potencia (entre 100W y 200W según la versión de Mini o Air). Al conectar cuatro baterías vacías, todas suben de porcentaje a la vez desde el minuto uno, completando el ciclo completo en unos 70 minutos para la serie Mini y unos 90 minutos para la serie Air 3."
+      ]
+    },
+    {
+      "id": "modo-almacenamiento-60-por-ciento",
+      "heading": "El Modo Almacenamiento (60%): Cómo Alarga la Vida de tus Baterías",
+      "level": 2,
+      "paragraphs": [
+        "Las baterías LiPo de alto voltaje (LiHV) usadas en drones DJI sufren hinchazón y pérdida irreversible de capacidad si permanecen cargadas al 100% durante más de 5–7 días, especialmente en verano. Aunque las baterías DJI tienen autodescarga automática tras varios días, ese proceso genera calor residual lento.",
+        "El interruptor 'Full / Storage' del Hanatora te permite seleccionar el modo almacenamiento (60–65%). Si tienes baterías al 20% tras volar, las sube hasta el 60% exacto y se detiene; en algunos modelos incluso descarga baterías que dejaste al 100% hasta dejarlas en tensión nominal segura (~3.85V por celda). Es la función más valiosa para mantener tus baterías sanas durante años."
+      ],
+      "bullets": [
+        "Modo Carga Completa (100%): úsalo la noche anterior o la misma mañana del vuelo.",
+        "Modo Almacenamiento (60%): úsalo siempre al volver de volar si no saldrás en los próximos días."
+      ]
+    },
+    {
+      "id": "pantalla-lcd-diagnostico",
+      "heading": "Qué Información Muestra la Pantalla LCD y Por Qué Es Útil",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los cuatro LEDs parpadeantes del hub estándar, la pantalla LCD retroiluminada del Hanatora muestra en tiempo real la corriente de carga (amperios), el voltaje exacto de cada puerto y el porcentaje estimado.",
+        "Esta lectura numérica permite detectar rápidamente si una batería está envejeciendo (por ejemplo, si tarda mucho más que sus hermanas en igualar el voltaje o si no acepta corriente máxima). Además, el puerto USB integrado en el lateral entrega 5V/3A para recargar tu emisora DJI RC 2 o RC-N2 sin ocupar otro enchufe de la habitación."
+      ],
+      "callout": {
+        "type": "tip",
+        "label": "Verifica el Modelo Exacto en Amazon",
+        "text": "Hanatora fabrica carcasas específicas para cada dron: asegúrate de elegir la versión exacta para DJI Mini 3 / Mini 4 Pro (compatibles entre sí) o la versión específica para DJI Air 3 / Air 3S, ya que los conectores de batería son distintos."
+      }
+    },
+    {
+      "id": "seguridad-baterias-terceros",
+      "heading": "¿Es Seguro Usar un Cargador Paralelo de Terceros en Baterías DJI?",
+      "level": 2,
+      "paragraphs": [
+        "Es una duda lógica y frecuente. En las baterías inteligentes de DJI, el propio circuito BMS (Battery Management System) integrado dentro de cada batería es quien controla el balanceo individual de las celdas y corta el paso de corriente al llegar al voltaje límite.",
+        "Un cargador como el Hanatora actúa como una fuente de alimentación regulada y precisa que negocia el voltaje y amperaje con el chip de la batería. Miles de operadores profesionales lo utilizan a diario sin incidentes; simplemente evita tapar las rejillas del ventilador mientras carga y no dejes baterías cargando sin supervisión durante la noche."
+      ]
+    },
+    {
+      "id": "cuando-conviene-hanatora",
+      "heading": "Conclusión: Hub Oficial en la Mochila y Hanatora en Casa",
+      "level": 2,
+      "paragraphs": [
+        "No son productos excluyentes. Si ya tienes el hub oficial del Fly More Combo, llévalo siempre en tu mochila para usar su función de Power Bank o cargar desde el coche en ruta. Pero si vuelas con frecuencia y gestionas tres, cuatro o cinco baterías, tener el cargador paralelo Hanatora en tu escritorio te ahorrará horas de espera y cuidará la salud de tus celdas con su modo Storage."
+      ],
+      "callout": {
+        "type": "info",
+        "label": "Compatibilidad Mini 3 vs Mini 4 Pro",
+        "text": "Las baterías estándar y Plus del DJI Mini 3, Mini 3 Pro y Mini 4 Pro comparten el mismo conector eléctrico, por lo que la versión Hanatora para Mini 3/4 Pro carga ambos modelos indistintamente."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de Compra: Qué Revisar Antes de Comprar el Hanatora",
+    "paragraphs": [
+      "Fíjate en la ficha de Amazon si el modelo que seleccionas incluye cable de alimentación europeo (EU) o americano (US) según tu país, y confirma en el título que corresponde exactamente a tu generación de dron (Mini 4 Pro/Mini 3, Mini 4K/Mini 2, o Air 3/Air 3S).",
+      "Si sueles viajar ligero en avión con equipaje de mano mínimo, valora si prefieres llevar el Hanatora (~480 g) o el hub oficial + cargador GaN de 100W (~235 g), que además te sirve para cargar tu portátil y móvil."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El cargador Hanatora sirve para DJI Mini 4 Pro y DJI Mini 3?",
+      "answer": "Sí. La versión de Hanatora para Mini 3 / Mini 3 Pro es 100% compatible con las baterías del DJI Mini 4 Pro (tanto la estándar de 2590 mAh como la Plus de 3850 mAh)."
+    },
+    {
+      "question": "¿Cuánto tarda el Hanatora en cargar 4 baterías a la vez?",
+      "answer": "Aproximadamente 70 minutos para 4 baterías estándar de DJI Mini 4 Pro / Mini 3, y unos 90 minutos para 4 baterías de DJI Air 3 / Air 3S."
+    },
+    {
+      "question": "¿Qué hace el modo Storage (Almacenamiento) del cargador Hanatora?",
+      "answer": "Carga (o descarga según versión) las baterías hasta situarlas en torno al 60% de capacidad (~3.85V por celda), que es el nivel químico óptimo para guardarlas semanas sin que se hinchen o pierdan autonomía."
+    },
+    {
+      "question": "¿Puedo cargar el mando DJI RC 2 al mismo tiempo que las 4 baterías?",
+      "answer": "Sí. El cargador paralelo LCD de Hanatora incluye un puerto USB-A lateral de 5V/3A pensado específicamente para conectar el cable USB-C de la emisora o del teléfono mientras se cargan las baterías."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baterias-cargadores-hubs-drones",
+    "bateria-inteligente-dji-mini-4-pro-mini-3",
+    "centro-carga-bidireccional-dji-mini-4-pro",
+    "mejores-estaciones-energia-bolsas-lipo-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

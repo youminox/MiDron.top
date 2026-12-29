@@ -1,0 +1,250 @@
+{
+  "id": 233,
+  "slug": "filtros-nd-variables-fijos-drones",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "filtros-optica-tarjetas-sd",
+  "title": "Filtros ND Variables (VND) vs Filtros ND Fijos para Drones: Cuáles Comprar",
+  "metaDescription": "Guía de filtros nd variables vs fijos drones: comparamos Freewell VND 2-5/6-9 Stops y K&F Concept ND Fijos Kit y los mejores modelos reales en Amazon España y USA/Latam con pros, contras y precios.",
+  "primaryKeyword": "filtros nd variables vs fijos drones",
+  "secondaryKeywords": [
+    "freewell vnd 2-5/6-9 stops",
+    "k&f concept nd fijos kit",
+    "freewell all day nd/pl",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en filtros nd variables vs fijos drones con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "Freewell VND 2-5/6-9 Stops",
+    "K&F Concept ND Fijos Kit",
+    "Freewell All Day ND/PL"
+  ],
+  "droneSpecBadge": {
+    "category": "Óptica de Vídeo 4K · Densidad Neutra",
+    "weight": "0,8 g (ND fijos) vs 1,6–2,4 g (VND doble cristal)",
+    "camera": "Regla de obturación 180° (1/50 s a 24–25 fps · 1/60 s a 30 fps)",
+    "flightTime": "Rango habitual: ND8 (3 pasos) a ND64 (6 pasos)",
+    "regulationAlert": "En drones ultraligeros sub-250 g, los filtros VND más pesados pueden rozar el límite de carga del gimbal si no son específicos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "wordCount": 1611,
+  "readTime": "8 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los filtros ND fijos (como K&F Concept o Freewell All Day) ofrecen mayor nitidez óptica, menor peso sobre el gimbal (~0,8 g) y cero viñeteado en X, siendo la opción superior para calidad cinematográfica pura. Los filtros ND variables (VND 2–5 / 6–9 pasos) ahorran tiempo en días de nubes cambiantes al girar un anillo sin cambiar de cristal, aunque añaden peso y polarización cruzada.",
+  "comparisonTable": {
+    "caption": "Comparativa directa entre filtros ND Variables (VND) y ND Fijos para drones en Amazon",
+    "headers": [
+      "Kit / Tipo de Filtro",
+      "Rango de pasos",
+      "Peso unitario",
+      "Polarización / Efecto X",
+      "Ideal para",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Freewell VND (Pack 2-5 y 6-9 Stops)",
+        "ND4–ND32 y ND64–ND512",
+        "1,6 g – 2,2 g",
+        "Topes físicos (sin efecto X)",
+        "Rapidez con luz variable",
+        "59 € – 79 €"
+      ],
+      [
+        "K&F Concept ND Fijos Kit (4–6 uds)",
+        "ND8, ND16, ND32, ND64",
+        "0,8 g – 1,1 g",
+        "Ninguno (neutro puro)",
+        "Calidad-precio y ligereza",
+        "29 € – 45 €"
+      ],
+      [
+        "Freewell All Day (8-Pack ND/PL)",
+        "ND4 a ND64 + ND/PL",
+        "0,8 g – 1,2 g",
+        "Polarización controlada",
+        "Máxima calidad todo el año",
+        "89 € – 119 €"
+      ],
+      [
+        "DJI Kit ND Original (Fijos)",
+        "ND16, ND64, ND256",
+        "0,7 g – 1,0 g",
+        "Ninguno (calibración OEM)",
+        "Ajuste perfecto de fábrica",
+        "49 € – 69 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Freewell VND 2-5/6-9 Stops",
+      "badge": "Mejor Filtro ND Variable",
+      "bestFor": "Creadores que graban con nubes intermitentes y no quieren aterrizar para cambiar de filtro cada 10 minutos",
+      "category": "Kit ND Variable Dual (2-5 y 6-9 Pasos)",
+      "flightTime": "Diseño GimbalSafe testado en motores DJI",
+      "cameraSpec": "Vidrio óptico alemán con topes rígidos para evitar viñeteado en X",
+      "rangeSpec": "Cubre desde atardeceres (ND4) hasta sol extremo/larga exposición (ND512)",
+      "weightClass": "1,8 g",
+      "priceRange": "59 € – 79 €",
+      "keySpecs": [
+        "Pack de dos filtros: 2–5 stops (ND4 a ND32) para días nublados/tarde y 6–9 stops (ND64 a ND512) para sol fuerte",
+        "Topes mecánicos duros en ambos extremos que impiden pasar del límite y crear cruces oscuras (efecto X)",
+        "Marcas numéricas claras en el anillo para ajustar la exposición en segundos",
+        "Estuche magnético compacto y paño de limpieza incluidos"
+      ],
+      "pros": [
+        "Ahorra decenas de aterrizajes cuando el sol entra y sale entre nubes",
+        "Permite hacer fotos de larga exposición diurna (efecto seda en cascadas o mar) con el rango 6–9"
+      ],
+      "cons": [
+        "Al usar dos láminas polarizadas superpuestas, cambia ligeramente el contraste del cielo al girar el anillo",
+        "Más pesado (~1,8 g) y grueso que un ND fijo individual"
+      ],
+      "analysis": "El kit VND de Freewell es la solución mejor resuelta si odias aterrizar el dron cada vez que pasa una nube. A diferencia de los VND baratos que generan una mancha en forma de X en objetivos gran angulares de 24 mm, Freewell limita mecánicamente el giro del anillo en los rangos 2–5 y 6–9 stops. Aunque no ofrece la pureza óptica absoluta de un ND fijo simple, su comodidad operativa en viajes y reportajes rápidos es imbatible.",
+      "queryES": "Freewell VND 2-5 6-9 dron DJI",
+      "queryUS": "Freewell VND 2-5 6-9 drone filter"
+    },
+    {
+      "name": "K&F Concept ND Fijos Kit",
+      "badge": "Mejor Calidad-Precio en ND Fijos",
+      "bestFor": "Pilotos que buscan la máxima nitidez óptica y ligereza en vuelos con luz estable",
+      "category": "Kit de Filtros ND Fijos (ND8/ND16/ND32/ND64)",
+      "flightTime": "Peso pluma (~0,9 g por unidad)",
+      "cameraSpec": "Vidrio óptico japonés AGC con 28 capas antirreflejo",
+      "rangeSpec": "Cubre las 4 densidades más usadas en vídeo 4K",
+      "weightClass": "0,9 g",
+      "priceRange": "29 € – 45 €",
+      "keySpecs": [
+        "Incluye ND8, ND16, ND32 y ND64 (o versión de 6 piezas con CPL y UV)",
+        "Vidrio AGC plano sin doble capa polarizada, cero cambios de color no deseados",
+        "Recubrimiento multicapa hidrofóbico, oleofóbico y antiarañazos",
+        "Peso mínimo que respeta el equilibrio de fábrica del cardán"
+      ],
+      "pros": [
+        "Precio excelente por un juego completo de 4 filtros de vidrio óptico real",
+        "Sin efecto X, sin viñeteado en esquinas y con máxima nitidez en sensores de 48 MP"
+      ],
+      "cons": [
+        "Debes aterrizar el dron para cambiar de filtro si la luminosidad varía bruscamente"
+      ],
+      "analysis": "Si grabas en perfil D-Log M o Normal buscando la máxima limpieza de imagen y fidelidad de color, los filtros ND fijos de K&F Concept superan en pureza óptica a cualquier filtro variable del doble de precio. Al estar compuestos por un único cristal tratado con 28 capas, no alteran la polarización del cielo ni añaden peso extra al gimbal, manteniéndose como la compra más racional para la mayoría de pilotos.",
+      "queryES": "K&F Concept kit filtros ND dron DJI",
+      "queryUS": "K&F Concept ND filter kit DJI drone"
+    },
+    {
+      "name": "Freewell All Day ND/PL",
+      "badge": "Kit Definitivo Fijos + Polarizados",
+      "bestFor": "Videógrafos exigentes que quieren tener el filtro fijo exacto para cualquier hora del día o costa",
+      "category": "Pack Completo 8 Filtros Fijos y Híbridos",
+      "flightTime": "Construcción GimbalSafe ultraligera",
+      "cameraSpec": "Cristal óptico alemán con combinación ND + ND/PL",
+      "rangeSpec": "ND4, ND8, ND16, ND32, ND64, ND8/PL, ND16/PL, ND32/PL (según modelo)",
+      "weightClass": "1,0 g",
+      "priceRange": "89 € – 119 €",
+      "keySpecs": [
+        "Cubre desde amaneceres y días muy nublados (ND4/ND8) hasta mediodía soleado (ND64)",
+        "Incluye versiones híbridas ND/PL para eliminar reflejos en agua y nieve",
+        "Calibración de color neutra entre todos los pasos de densidad del kit",
+        "Estuche rígido profesional con identificación rápida de cada densidad"
+      ],
+      "pros": [
+        "Uniformidad de color total al editar planos grabados con distintos filtros en el mismo proyecto",
+        "Cero compromiso en nitidez de esquinas ni peso sobre el gimbal"
+      ],
+      "cons": [
+        "Inversión inicial más alta y requiere transportar un estuche con 6 u 8 cristales"
+      ],
+      "analysis": "El paquete All Day de Freewell es el estándar de oro para trabajos comerciales y creadores de contenido exigentes. Al reunir filtros ND puros y versiones híbridas ND/PL de densidad fija, te garantiza tener siempre el cristal adecuado sin sufrir los artefactos de los filtros variables en planos panorámicos amplios.",
+      "queryES": "Freewell All Day kit filtros DJI",
+      "queryUS": "Freewell All Day filter kit DJI"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Para qué sirve un filtro ND en un dron (y por qué no es para fotografía)",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una cámara sin espejo donde puedes cerrar el diafragma a f/11 o f/16 para reducir la luz, la mayoría de drones de consumo (como DJI Mini 4 Pro, Air 3S o Avata 2) tienen una apertura fija muy luminosa (f/1.7 o f/2.8). A plena luz del día, esto obliga a la cámara a disparar a velocidades altísimas como 1/2000 s, produciendo un vídeo entrecortado y artificial (staccato).",
+        "Para lograr un desenfoque de movimiento natural (motion blur), debes aplicar la regla de obturación de 180 grados: la velocidad de obturación debe ser el doble de los fotogramas por segundo (1/50 s si grabas a 24/25 fps, o 1/60 s a 30 fps). Los filtros ND actúan como gafas de sol calibradas que permiten bajar la velocidad hasta ese punto sin quemar la imagen."
+      ]
+    },
+    {
+      "heading": "Cómo funciona un filtro ND variable (VND) y sus dos defectos ópticos",
+      "level": 2,
+      "paragraphs": [
+        "Un filtro ND variable no es un cristal tintado normal, sino dos cristales polarizadores superpuestos que giran uno respecto al otro para bloquear progresivamente más luz. Esta genialidad mecánica permite cubrir varios pasos (por ejemplo, de ND4 a ND32) con un solo accesorio.",
+        "Sin embargo, esa construcción tiene dos consecuencias físicas en drones: primero, pesa casi el doble que un filtro fijo; segundo, al usar polarizadores, si grabas un cielo azul amplio puede aparecer una banda más oscura en un lado del encuadre o un ligero cambio de tono cálido al acercarte al máximo oscurecimiento."
+      ],
+      "callout": {
+        "label": "Evita el efecto X en gran angular",
+        "text": "Los drones tienen lentes muy angulares (equivalente a 24 mm). Nunca compres un filtro VND genérico que prometa 'ND2 a ND400' en un solo anillo: a partir de 5–6 pasos aparecerá una cruz oscura (efecto X) inservible en el centro de la imagen."
+      }
+    },
+    {
+      "heading": "Ventajas reales de los filtros ND fijos en drones ultraligeros",
+      "level": 2,
+      "paragraphs": [
+        "Los filtros ND fijos son una única lámina de vidrio óptico con densidad constante. Su principal ventaja es la simplicidad óptica: no polarizan de forma impredecible ni generan reflejos internos entre dos cristales, manteniendo la máxima nitidez desde el centro hasta las esquinas del sensor.",
+        "Además, en drones de menos de 250 gramos cuyos motores de cardán son diminutos, ahorrar un gramo de peso reduce el esfuerzo mecánico cuando el dron vuela contra el viento."
+      ],
+      "bullets": [
+        "ND8: días muy nublados, amanecer o atardecer (hora dorada).",
+        "ND16: mañanas o tardes con sol suave o nubes dispersas.",
+        "ND32: mediodía soleado en ciudad o campo.",
+        "ND64 / ND128: sol intenso sobre nieve, desierto o mar abierto."
+      ]
+    },
+    {
+      "heading": "El problema de cambiar filtros en vuelo: el factor tiempo",
+      "level": 2,
+      "paragraphs": [
+        "El único punto débil de los ND fijos es logístico. Si despegas a las 11:00 con un ND32 montado y a los cinco minutos una nube densa cubre el sol, la exposición caerá dos o tres pasos. Con un ND fijo tendrás que subir el ISO (añadiendo ruido) o aterrizar para poner un ND8 o ND16.",
+        "Con un VND, aunque también tienes que aterrizar para girar el anillo manualmente (no se ajusta desde la app), el cambio tarda 3 segundos sin tener que sacar otro filtro del estuche ni arriesgarte a manchar o perder un cristal diminuto en la hierba."
+      ]
+    },
+    {
+      "heading": "Cómo exponer en manual antes de despegar con filtros ND",
+      "level": 2,
+      "paragraphs": [
+        "De nada sirve poner un filtro ND si dejas la cámara en exposición automática (Auto): el dron compensará la oscuridad subiendo el ISO o acelerando la obturación, anulando el efecto cinematográfico. Cambia a modo Manual (Pro) en la app, fija el ISO en 100, bloquea la velocidad en 1/50 s (para 24/25 fps) o 1/60 s (para 30 fps) y comprueba el histograma con distintos filtros hasta que quede centrado sin recortar las nubes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: ¿VND o ND Fijos para tu dron?",
+    "paragraphs": [
+      "Compra filtros ND fijos (como el kit K&F Concept de 4 piezas o el Freewell All Day) si buscas la máxima calidad de imagen posible, haces panorámicas amplias de paisaje y valoras el peso mínimo sobre el gimbal.",
+      "Elige el kit VND de Freewell (2–5 y 6–9 stops) si grabas reportajes dinámicos, viajes con tiempo cambiante o fotografía de larga exposición diurna donde la rapidez al ajustar la luz en tierra prima sobre la pureza óptica extrema."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito filtros ND si solo hago fotografías con mi dron?",
+      "answer": "En fotografía aérea convencional casi nunca necesitas un filtro ND, ya que una velocidad rápida (1/1000 s) ayuda a congelar el movimiento y obtener fotos más nítidas. Solo se usan en foto para exposiciones largas creativas (efecto seda en agua o estelas de coches)."
+    },
+    {
+      "question": "¿Los filtros ND variables sirven también como polarizadores (CPL)?",
+      "answer": "Aunque los VND están construidos con dos capas polarizadas, no funcionan como un CPL calibrable de forma independiente porque al girar el anillo para polarizar también cambias la oscuridad (pasos ND). Si quieres eliminar reflejos con densidad fija, usa filtros híbridos ND/PL."
+    },
+    {
+      "question": "¿Puedo despegar con el filtro ND puesto y el protector de gimbal?",
+      "answer": "No. Retira siempre la funda plástica rígida de transporte del gimbal antes de encender el dron. El filtro ND sí se deja puesto antes de encender el dron para que el cardán haga su calibración inicial con ese peso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-nd-polarizados-drones",
+    "mejores-tarjetas-microsd-drones-4k",
+    "filtros-freewell-drones-dji",
+    "filtros-kf-concept-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

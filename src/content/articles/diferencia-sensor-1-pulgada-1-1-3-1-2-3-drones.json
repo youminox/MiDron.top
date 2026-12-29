@@ -1,0 +1,217 @@
+{
+  "id": 268,
+  "slug": "diferencia-sensor-1-pulgada-1-1-3-1-2-3-drones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "drones-camara-ultraligeros",
+  "title": "Tamaño de Sensor CMOS en Drones (4/3 vs 1\" vs 1/1.3\" vs 1/2.3\"): Impacto Real",
+  "metaDescription": "Guía práctica en español sobre tamano sensor cmos drones fotografia: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "tamano sensor cmos drones fotografia",
+  "secondaryKeywords": [
+    "dji air 3s",
+    "dji mini 4 pro",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre tamano sensor cmos drones fotografia para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Air 3S",
+    "DJI Mini 4 Pro"
+  ],
+  "droneSpecBadge": {
+    "category": "Óptica y Sensores CMOS",
+    "weight": "De 1/2.3\" (28 mm²) a 4/3\" (225 mm²)",
+    "camera": "Rango dinámico de 10 a 14+ pasos",
+    "flightTime": "Impacto directo en ISO alto y detalle en sombras",
+    "regulationAlert": "Sensores de 1\" o 4/3\" suelen ir montados en drones > 250 g (clase C1 o C2 en Europa), con mayores requisitos de distancia."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "wordCount": 1349,
+  "readTime": "7 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El tamaño físico del sensor CMOS determina cuánta luz captura el dron por cada fotograma, por encima de los megapíxeles. Un sensor 4/3\" (225 mm²) tiene casi el doble de superficie que uno de 1\" (116 mm²) y ocho veces más que un 1/2.3\" (28 mm²), lo que se traduce en menor ruido digital al atardecer, mayor rango dinámico en cielos contrastados y mejor recuperación de sombras en formato RAW o D-Log M.",
+  "comparisonTable": {
+    "caption": "Comparativa física y fotográfica de los 4 tamaños de sensor CMOS más comunes en drones",
+    "headers": [
+      "Formato de sensor",
+      "Dimensiones aprox. (mm)",
+      "Superficie (mm²)",
+      "Rango dinámico real",
+      "Ejemplos en Amazon"
+    ],
+    "rows": [
+      [
+        "Cuatro Tercios (4/3\")",
+        "17,3 x 13,0 mm",
+        "~225 mm²",
+        "12,8 – 14 pasos",
+        "DJI Mavic 3 Pro / Classic"
+      ],
+      [
+        "1 Pulgada (1\")",
+        "13,2 x 8,8 mm",
+        "~116 mm²",
+        "12 – 14 pasos",
+        "DJI Air 3S / Autel EVO Lite+"
+      ],
+      [
+        "1/1.3 Pulgadas",
+        "9,6 x 7,2 mm",
+        "~69 mm²",
+        "11 – 12,5 pasos",
+        "DJI Mini 4 Pro / Flip / Air 3"
+      ],
+      [
+        "1/2.3 Pulgadas",
+        "6,17 x 4,55 mm",
+        "~28 mm²",
+        "9,5 – 10,5 pasos",
+        "DJI Mini 4K / Potensic ATOM"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Air 3S",
+      "badge": "Referencia Sensor 1 Pulgada",
+      "bestFor": "Creadores que buscan rango dinámico de 14 pasos y limpieza nocturna en un chasis C1 compacto",
+      "category": "Dron Cámara Dual 1\" + Tele 1/1.3\"",
+      "flightTime": "45 minutos de autonomía máxima",
+      "cameraSpec": "Sensor principal CMOS 1\" de 50 MP + teleobjetivo 70 mm 1/1.3\"",
+      "rangeSpec": "Transmisión O4 hasta 20 km FCC / 10 km CE",
+      "weightClass": "724 g (Clase C1)",
+      "priceRange": "1.099 € / 1.099 $",
+      "keySpecs": [
+        "Sensor CMOS de 1 pulgada con apertura f/1.8 y hasta 14 pasos de rango dinámico",
+        "Grabación 4K/60 fps HDR y 4K/120 fps en D-Log M de 10 bits",
+        "LiDAR frontal para detección omnidireccional de obstáculos en baja luz"
+      ],
+      "pros": [
+        "Salto notable en limpieza de imagen a ISO 1600–3200 frente a sensores 1/1.3\"",
+        "Doble focal (24 mm y 70 mm) sin perder calidad óptica",
+        "Memoria interna de 42 GB de respaldo"
+      ],
+      "cons": [
+        "Supera los 250 g, por lo que requiere certificado A1/A3 en Europa",
+        "Más voluminoso para viajar ligero que la serie Mini"
+      ],
+      "analysis": "El DJI Air 3S demuestra en la práctica por qué la superficie del sensor importa más que la resolución nominal. Su cámara gran angular de 1 pulgada captura un 68 % más de área sensible que el sensor 1/1.3\" del Mini 4 Pro, conservando detalle en nubes brillantes y sombras urbanas al mismo tiempo sin empastar los colores.",
+      "queryES": "DJI Air 3S",
+      "queryUS": "DJI Air 3S"
+    },
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "Mejor Sensor Sub-250 g",
+      "bestFor": "Viajeros que necesitan calidad profesional de 10 bits manteniendo el peso por debajo de 250 gramos",
+      "category": "Dron Ultraligero C0",
+      "flightTime": "34 minutos con batería estándar",
+      "cameraSpec": "Sensor CMOS 1/1.3\" de 48 MP f/1.7 Dual Native ISO",
+      "rangeSpec": "Transmisión O4 hasta 20 km FCC / 10 km CE",
+      "weightClass": "249 g (Clase C0)",
+      "priceRange": "799 € / 759 $",
+      "keySpecs": [
+        "Sensor Quad Bayer 1/1.3\" con píxeles equivalentes de 2,4 μm",
+        "Grabación vertical nativa mediante rotación física del gimbal",
+        "Perfil D-Log M y HLG de 10 bits en 4K/60 fps"
+      ],
+      "pros": [
+        "Rendimiento nocturno y rango dinámico sorprendentes para menos de 250 g",
+        "Máxima libertad normativa en categoría abierta A1",
+        "Detección omnidireccional de obstáculos"
+      ],
+      "cons": [
+        "A partir de ISO 1600 muestra más grano que un sensor de 1 pulgada",
+        "Apertura fija f/1.7 que exige filtros ND en días soleados"
+      ],
+      "analysis": "El DJI Mini 4 Pro representa el techo tecnológico actual en drones ultraligeros gracias a su sensor CMOS de 1/1.3 pulgadas con fusión Dual Native ISO. Aunque no alcanza la latitud de un sensor 4/3\" en fotografía nocturna extrema, supera ampliamente a los sensores clásicos 1/2.3\" en rango dinámico y nitidez.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La trampa de la nomenclatura en fracciones de pulgada",
+      "level": 2,
+      "paragraphs": [
+        "Las medidas comerciales como 1\", 1/1.3\" o 1/2.3\" no corresponden al diámetro real de la diagonal del silicio, sino a una convención heredada de los antiguos tubos de cámara Vidicon de los años cincuenta. Por ese motivo, un sensor llamado de 1 pulgada mide en realidad unos 16 mm de diagonal.",
+        "Lo que realmente marca la diferencia en fotografía aérea es el área en milímetros cuadrados. Al pasar de un 1/2.3\" (28 mm²) a un 1/1.3\" (69 mm²) más que duplicas la superficie captadora de fotones; al saltar al formato Cuatro Tercios (225 mm²), multiplicas esa capacidad por ocho."
+      ]
+    },
+    {
+      "heading": "Tamaño de píxel (micras) frente a cantidad de megapíxeles",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual al comparar fichas técnicas es pensar que 48 MP siempre superan a 12 MP o 20 MP. Si empaquetas 48 millones de fotositos en un sensor pequeño de 1/2.3\", cada píxel individual recibe muy poca luz, generando ruido cromático en cuanto baja el sol.",
+        "Los sensores modernos como el 1/1.3\" del Mini 4 Pro o el 1\" del Air 3S utilizan tecnología Quad Bayer (4-en-1): de día pueden capturar 48 o 50 MP de alta resolución, pero en vídeo y baja luz agrupan cuatro píxeles en uno solo grande de 2,4 μm a 3,2 μm, multiplicando la sensibilidad sin disparar el ruido."
+      ],
+      "bullets": [
+        "Píxel pequeño (~1,5 μm): ideal solo con luz solar directa abundante.",
+        "Píxel agrupado (2,4 μm – 3,3 μm): limpio en hora azul, interiores y sombras profundas.",
+        "Sensor 4/3\" de 20 MP nativos: píxeles grandes de 3,3 μm sin necesidad de interpolación."
+      ]
+    },
+    {
+      "heading": "Impacto real en rango dinámico, cielos quemados y D-Log M",
+      "level": 2,
+      "paragraphs": [
+        "En un paisaje aéreo al amanecer, la diferencia de brillo entre el cielo y un bosque en sombra supera fácilmente los 11 pasos de luz. Un sensor pequeño de 1/2.3\" con 10 bits o 8 bits se queda sin margen: o expones para el cielo y el suelo sale negro, o iluminas el bosque y las nubes quedan blancas sin textura.",
+        "Los sensores de 1\" y 4/3\" alcanzan entre 12,8 y 14 pasos de rango dinámico real. Combinados con perfiles logarítmicos de 10 bits (D-Log o D-Log M), permiten conservar información recuperable tanto en las altas luces como en las sombras durante la edición."
+      ],
+      "callout": {
+        "label": "Regla práctica de exposición",
+        "text": "En sensores 1/2.3\" y 1/1.3\" subexpón siempre -0,3 o -0,7 EV en días muy luminosos para proteger el cielo; los sensores de 1\" y 4/3\" toleran mejor exposiciones neutras."
+      }
+    },
+    {
+      "heading": "Comportamiento nocturno, ISO limpio y apertura de diafragma",
+      "level": 2,
+      "paragraphs": [
+        "A partir del crepúsculo, el tamaño del sensor se vuelve determinante. Un sensor 1/2.3\" empieza a mostrar grano molesto y pérdida de nitidez por reducción de ruido agresiva desde ISO 400. Un 1/1.3\" aguanta con solvencia hasta ISO 800–1600 gracias a su apertura f/1.7.",
+        "Sin embargo, los sensores de 1\" y 4/3\" trabajan con soltura a ISO 1600 y 3200, permitiendo mantener velocidades de obturación más rápidas para evitar trepidación por viento en exposiciones largas."
+      ]
+    },
+    {
+      "heading": "Relación entre tamaño de sensor, peso del dron y normativa",
+      "level": 2,
+      "paragraphs": [
+        "Integrar un sensor de 1 pulgada o Cuatro Tercios exige lentes de cristal más grandes, motores del gimbal más potentes y baterías de mayor capacidad. Por física pura, ningún dron comercial actual con sensor de 1\" o 4/3\" pesa menos de 250 gramos.",
+        "Por ello debes equilibrar tus necesidades: si priorizas viajar ligero y volar en entornos sencillos bajo categoría C0, el sensor 1/1.3\" ofrece el mejor compromiso. Si realizas trabajos comerciales o grabación nocturna frecuente, el salto a 1\" o 4/3\" en categoría C1/C2 compensa el trámite adicional."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué sensor elegir según tu tipo de vuelo",
+    "paragraphs": [
+      "Para contenido de viajes en redes sociales y fotografía diurna ocasional, un sensor 1/2.3\" (DJI Mini 4K) o 1/1.3\" (DJI Mini 4 Pro) ofrece nitidez 4K más que suficiente con una portabilidad imbatible.",
+      "Si editas color en DaVinci Resolve, trabajas en inmobiliaria, bodas o grabas regularmente al anochecer, da el salto mínimo a un sensor de 1 pulgada o 4/3\" para disponer de 14 pasos de rango dinámico y archivos RAW mucho más flexibles."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se nota mucha diferencia de día entre un sensor 1/1.3\" y uno de 1 pulgada?",
+      "answer": "Con luz solar abundante y escenas de bajo contraste, las diferencias en nitidez 4K son sutiles. La ventaja del sensor de 1 pulgada aparece claramente al atardecer, en contraluces fuertes, en nubes brillantes y al levantar sombras en archivos RAW."
+    },
+    {
+      "question": "¿Por qué el DJI Mavic 3 Classic tiene 20 MP y el Mini 4 Pro 48 MP?",
+      "answer": "El Mavic 3 Classic monta un sensor 4/3\" con 20 millones de píxeles grandes nativos pensados para máximo rango dinámico y limpieza nocturna. El Mini 4 Pro usa un sensor más pequeño 1/1.3\" con matriz Quad Bayer de 48 MP que agrupa 4 píxeles en 1 para simular 12 MP más luminosos."
+    },
+    {
+      "question": "¿Un sensor más grande da más desenfoque de fondo (bokeh) en un dron?",
+      "answer": "En paisajes lejanos la profundidad de campo sigue siendo prácticamente infinita por la distancia al sujeto. No obstante, al acercarte a menos de 3 metros de un árbol o edificio con un sensor 4/3\" a f/2.8 sí se aprecia una separación de planos más orgánica."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-flip-analisis-opiniones",
+    "dji-mini-4-pro-opiniones-analisis",
+    "dji-mini-4k-analisis-opiniones",
+    "dji-neo-analisis-opiniones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

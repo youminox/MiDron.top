@@ -1,0 +1,233 @@
+{
+  "id": 319,
+  "slug": "dji-flip-vs-dji-neo",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "drones-camara-ultraligeros",
+  "title": "DJI Flip vs DJI Neo: Comparativa de Drones Ultracompactos para Creadores",
+  "metaDescription": "Comparativa directa DJI Flip vs DJI Neo: tabla de autonomía, cámara 4K, alcance, normativa y cuál comprar en Amazon.",
+  "primaryKeyword": "dji flip vs dji neo",
+  "secondaryKeywords": [
+    "dji flip",
+    "dji neo",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en dji flip vs dji mini 4k? no, dji flip vs dji neo con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "DJI Flip",
+    "DJI Neo"
+  ],
+  "droneSpecBadge": {
+    "category": "Drones Autónomos Sub-250g",
+    "weight": "< 249 g vs 135 g (Clase C0)",
+    "camera": "1/1.3\" 4K 60fps vs 1/2\" 4K 30fps",
+    "flightTime": "31 min vs 18 min nominales",
+    "regulationAlert": "Ambos integran protectores de hélices y pesan menos de 250 g (C0), aptos para despegue en palma."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "wordCount": 1519,
+  "readTime": "8 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tanto el DJI Flip como el DJI Neo despegan desde la palma de la mano sin mando y llevan hélices protegidas, pero juegan en categorías de imagen distintas. El DJI Neo (135 g, 199 €) es un dron ultracompacto de bolsillo, casi indestructible y compatible con gafas FPV, pensado para redes sociales rápidas. El DJI Flip (249 g, 439 €) duplica el tamaño del sensor (1/1.3\"), añade gimbal de 3 ejes real, 4K a 60 fps 10 bits, casi el doble de autonomía y resistencia superior al viento.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica directa: DJI Flip vs DJI Neo",
+    "headers": [
+      "Especificación",
+      "DJI Flip",
+      "DJI Neo"
+    ],
+    "rows": [
+      [
+        "Peso al despegue",
+        "< 249 g (C0)",
+        "135 g (C0)"
+      ],
+      [
+        "Sensor CMOS",
+        "1/1.3\" (48 MP, f/1.7)",
+        "1/2\" (12 MP, f/2.8)"
+      ],
+      [
+        "Estabilizador (Gimbal)",
+        "Mecánico de 3 ejes",
+        "Mecánico 1 eje (inclinación) + EIS"
+      ],
+      [
+        "Vídeo máximo",
+        "4K 60 fps HDR / 4K 100 fps (10 bits)",
+        "4K 30 fps (8 bits)"
+      ],
+      [
+        "Almacenamiento",
+        "2 GB internos + ranura microSD",
+        "22 GB internos (sin ranura microSD)"
+      ],
+      [
+        "Sensores de obstáculos",
+        "Frontal infrarrojo 3D ToF + inferior",
+        "Solo sensores inferiores"
+      ],
+      [
+        "Compatibilidad FPV",
+        "No (solo O4 con mandos RC-N3/RC 2)",
+        "Sí (DJI Goggles 3 / N3 + Motion 3)"
+      ],
+      [
+        "Autonomía nominal",
+        "31 minutos",
+        "18 minutos (14 min reales)"
+      ],
+      [
+        "Precio de entrada",
+        "439 € / 439 $",
+        "199 € / 199 $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Flip",
+      "badge": "Calidad Cinematográfica en Palma",
+      "bestFor": "Creadores de YouTube, viajeros exigentes y quienes quieren un dron principal con cámara pro",
+      "category": "Dron Ultraligero Híbrido",
+      "flightTime": "31 min nominales (23–25 min reales)",
+      "cameraSpec": "1/1.3\" 48 MP f/1.7, 4K 60 fps HDR, D-Log M 10 bits",
+      "rangeSpec": "O4: 8 km CE / 13 km FCC (con mando)",
+      "weightClass": "< 249 g (Clase C0)",
+      "priceRange": "439 € / 439 $",
+      "keySpecs": [
+        "Gimbal mecánico completo de 3 ejes que estabiliza incluso en ráfagas laterales",
+        "Sensor grande de 1/1.3\" con grabación en 10 bits D-Log M y fotos RAW 48 MP",
+        "Ranura para tarjetas microSD de alta velocidad + carga rápida paralela en Combo",
+        "Sensor frontal 3D infrarrojo para frenado automático ante obstáculos"
+      ],
+      "pros": [
+        "Salto abismal en rango dinámico, nitidez nocturna y fluidez 4K 60 fps",
+        "Autonomía real casi del doble frente al DJI Neo",
+        "Mucho más silencioso y grave en tono acústico que las pequeñas hélices del Neo"
+      ],
+      "cons": [
+        "Más del doble de precio y mayor volumen plegado que el Neo",
+        "No es compatible con gafas FPV de DJI"
+      ],
+      "analysis": "El DJI Flip es la respuesta para quienes probaron el concepto de dron autónomo de bolsillo y pidieron calidad de imagen profesional sin renunciar a la seguridad. Monta un gimbal real de 3 ejes y el mismo sensor de 1/1.3 pulgadas que el Mini 4 Pro, entregando clips de 4K a 60 fps y 10 bits listos para proyectos serios o televisión. Además, su batería alcanza unos 24 minutos reales en el aire, soporta vientos de Nivel 5 con soltura y admite tarjetas microSD intercambiables.",
+      "queryES": "DJI Flip",
+      "queryUS": "DJI Flip Drone"
+    },
+    {
+      "name": "DJI Neo",
+      "badge": "Más Barato, Ligero y Divertido",
+      "bestFor": "Principiantes, bolsillos ajustados, redes sociales rápidas e iniciación al FPV",
+      "category": "Dron Ultraligero de Bolsillo",
+      "flightTime": "18 min nominales (13–14 min reales)",
+      "cameraSpec": "1/2\" 12 MP f/2.8, 4K 30 fps (RockSteady)",
+      "rangeSpec": "50 m Wi-Fi / 6–10 km con mando O4",
+      "weightClass": "135 g (Clase C0)",
+      "priceRange": "199 € / 199 $",
+      "keySpecs": [
+        "Chasis rígido monocasco de 135 g extremadamente resistente a golpes y caídas",
+        "22 GB de memoria interna integrados para grabar sin preocuparse por tarjetas",
+        "Compatible con DJI Goggles 3 / Goggles N3 para vuelo inmersivo FPV",
+        "Control por voz desde el teléfono, botones en fuselaje o mando O4"
+      ],
+      "pros": [
+        "Precio imbatible de 199 euros y tamaño que cabe en un bolsillo de abrigo",
+        "Prácticamente indestructible ante impactos leves en interiores o arbustos",
+        "Puerta de entrada económica al ecosistema FPV de DJI"
+      ],
+      "cons": [
+        "Estabilización de 1 eje + EIS que sufre en baja luz y días muy ventosos",
+        "Sin ranura microSD y autonomía corta de unos 13 minutos reales"
+      ],
+      "analysis": "El DJI Neo brilla por su simplicidad y dureza. Con 135 gramos y sin partes plegables frágiles, puedes meterlo en cualquier mochila sin estuche rígido, sacarlo en mitad de una ruta de montaña y grabar un plano aéreo 4K 30 fps en cinco segundos. Aunque su sensor de 1/2 pulgada y estabilización electrónica están pensados para luz de día y redes sociales, ofrece una baza única frente al Flip: si más adelante compras unas DJI Goggles N3 o Goggles 3, el Neo se convierte en un pequeño cinewhoop FPV muy divertido.",
+      "queryES": "DJI Neo",
+      "queryUS": "DJI Neo Drone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-camara-y-gimbal",
+      "heading": "Cámara y estabilización: 3 ejes frente a 1 eje + EIS",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia visual más evidente entre ambos modelos está en cómo estabilizan el vídeo. El DJI Neo inclina la cámara en un solo eje (arriba/abajo) y confía la estabilización lateral del horizonte a un recorte electrónico (RockSteady / HorizonBalancing). De día funciona bien, pero al caer la tarde el obturador lento combinado con estabilización digital genera desenfoque de movimiento (jitter).",
+        "El DJI Flip monta un gimbal mecánico completo de 3 ejes idéntico en principio al de la serie Mini. Eso significa que el sensor de 1/1.3 pulgadas aprovecha el 100% de su superficie sin recortes electrónicos, mantiene el horizonte perfectamente nivelado aunque el viento incline el dron y captura tomas nocturnas limpias sin vibraciones."
+      ]
+    },
+    {
+      "id": "resistencia-golpes-y-ruido",
+      "heading": "Resistencia a golpes y nivel de ruido acústico",
+      "level": 2,
+      "paragraphs": [
+        "En durabilidad bruta, el DJI Neo gana por diseño: es una sola pieza compacta sin bisagras ni brazos articulados. Si choca contra una rama baja o cae al césped, lo habitual es recogerlo, sacudir la hierba y seguir volando.",
+        "En ruido acústico, sin embargo, el ganador es el DJI Flip. Las pequeñas hélices de 5 palas del Neo giran a altísimas revoluciones emitiendo un zumbido agudo muy perceptible en plazas tranquilas. Las aspas más grandes del Flip giran más despacio y producen un sonido mucho más grave y discreto."
+      ],
+      "bullets": [
+        "Almacenamiento: el Flip usa microSD de hasta 512 GB; el Neo solo tiene 22 GB internos (unos 40 minutos de 4K).",
+        "Fotografía: el Flip permite disparar en formato RAW DNG de 12/48 MP para editar en Lightroom; el Neo solo guarda JPEG."
+      ]
+    },
+    {
+      "id": "autonomia-y-viento",
+      "heading": "Autonomía real y comportamiento en días de viento",
+      "level": 2,
+      "paragraphs": [
+        "Los 18 minutos nominales del DJI Neo se traducen en unos 13 minutos reales de vuelo antes de que la batería baje al 15%. Para grabar dos o tres QuickShots rápidos es suficiente, pero si quieres explorar un paisaje te obliga a llevar tres baterías.",
+        "El DJI Flip alcanza los 31 minutos nominales (unos 24 minutos efectivos). Además, su mayor masa (249 g frente a 135 g) y motores más potentes le permiten enfrentarse a vientos de Nivel 5 (38 km/h) en costas o miradores donde el Neo empezaría a ser arrastrado."
+      ],
+      "callout": {
+        "label": "Precaución sobre el agua con el DJI Neo",
+        "text": "El DJI Neo es muy ligero y carece de resistencia al viento fuerte; volar sobre lagos o el mar con brisa puede impedirle regresar al punto de despegue si la batería baja."
+      }
+    },
+    {
+      "id": "ecosistema-fpv-vs-creacion-clasica",
+      "heading": "El factor sorpresa: compatibilidad FPV en el DJI Neo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el Flip es superior en prácticamente todas las métricas de cámara y vuelo fotográfico, DJI dotó al Neo de compatibilidad con las gafas DJI Goggles 3 y Goggles N3, así como con el mando DJI FPV Remote Controller 3 (permitiendo incluso modo Manual/Acro básico) y el Motion 3.",
+        "Si sueñas con probar el vuelo en primera persona pasando entre árboles o haciendo planos interiores inmersivos con bajo presupuesto, el Neo es una opción única; el DJI Flip, por el momento, está enfocado exclusivamente al vuelo fotográfico tradicional y autónomo."
+      ],
+      "callout": {
+        "label": "Packs recomendados en Amazon",
+        "text": "En el DJI Neo merece mucho la pena el Fly More Combo (369 €) que añade mando RC-N3, 3 baterías y hub. En el DJI Flip, el pack con mando DJI RC 2 con pantalla ofrece la experiencia más cómoda sin depender del móvil."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué modelo elegir según tu presupuesto y uso",
+    "paragraphs": [
+      "Compra el DJI Neo si buscas un primer dron económico (199 € solo dron o 369 € Combo), quieres algo casi irrompible para llevar siempre en la mochila, priorizas la diversión de volar en interiores o quieres probar el vuelo FPV con gafas DJI.",
+      "Elige el DJI Flip si buscas calidad de imagen seria en 4K 60 fps 10 bits, necesitas fotos en RAW, vuelas en exteriores con viento o quieres casi el doble de autonomía por batería manteniendo la comodidad del despegue en palma."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El DJI Flip sustituye al DJI Neo?",
+      "answer": "No, conviven en gamas distintas. El Neo es un dron ultracompacto de entrada (135 g, 199 €) compatible con FPV y muy resistente a golpes; el Flip es un dron híbrido de gama media (249 g, 439 €) con cámara de 1/1.3\" y gimbal de 3 ejes equivalente al Mini 4 Pro."
+    },
+    {
+      "question": "¿Cuál hace mejores vídeos por la noche?",
+      "answer": "El DJI Flip es abismalmente superior de noche gracias a su sensor de 1/1.3\", apertura f/1.7 y estabilización mecánica de 3 ejes. El DJI Neo genera bastante ruido digital en baja luz y la estabilización electrónica muestra trepidación."
+    },
+    {
+      "question": "¿Ambos se pueden volar sin mando?",
+      "answer": "Sí. Tanto el Flip como el Neo despegan desde la palma de la mano seleccionando los modos automáticos directamente desde el botón físico del dron, y ambos permiten control manual básico desde la app del móvil por Wi-Fi."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-flip-analisis-opiniones",
+    "dji-mini-4-pro-opiniones-analisis",
+    "dji-mini-4k-analisis-opiniones",
+    "dji-neo-analisis-opiniones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

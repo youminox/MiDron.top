@@ -1,0 +1,240 @@
+{
+  "id": 292,
+  "slug": "como-etiquetar-placa-identificacion-dron-operador",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "drones-profesionales-fotografia",
+  "title": "Dónde y Cómo Colocar tu Número de Operador UAS en el Chasis del Dron",
+  "metaDescription": "Guía práctica en español sobre placa identificacion operador dron: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "placa identificacion operador dron",
+  "secondaryKeywords": [
+    "dji mini 4 pro",
+    "dji mini 4k",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre placa identificacion operador dron para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Mini 4 Pro",
+    "DJI Mini 4K"
+  ],
+  "droneSpecBadge": {
+    "category": "Normativa e Identificación UAS",
+    "weight": "Placa aluminio: 1–2 g | Vinilo: <0,5 g",
+    "camera": "Obligatorio en todo dron con cámara (AESA/EASA)",
+    "flightTime": "Formato europeo: ESPxxxxxxxxxxxxx",
+    "regulationAlert": "Incluso en drones sub-250g como el DJI Mini 4 Pro o Mini 4K es obligatorio exhibir visiblemente el número de operador UAS antes de volar."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "wordCount": 1520,
+  "readTime": "8 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Todo dron equipado con cámara (incluidos los menores de 250 gramos como el DJI Mini 4 Pro o Mini 4K) debe llevar visible el número de registro de operador UAS emitido por AESA (o la autoridad aeronáutica equivalente). El código debe colocarse en el chasis principal de la aeronave —nunca solo en una batería extraíble— mediante una pegatina de vinilo resistente o una placa metálica ligera que no tape rejillas de ventilación, sensores ni supere los 250 g en clase C0.",
+  "comparisonTable": {
+    "caption": "Materiales para etiquetar tu número de operador UAS en el dron",
+    "headers": [
+      "Tipo de etiqueta",
+      "Peso aprox.",
+      "Durabilidad",
+      "Recomendado para",
+      "Precaución técnica"
+    ],
+    "rows": [
+      [
+        "Vinilo adhesivo laminado / Dymo",
+        "< 0,5 g",
+        "Alta (resistente a UV y agua)",
+        "Drones sub-250g (Mini 4 Pro, Neo, Flip)",
+        "Limpiar la superficie con alcohol isopropílico"
+      ],
+      [
+        "Placa de aluminio anodizado grabada",
+        "1,5 – 2,5 g",
+        "Muy Alta (ignífuga)",
+        "Drones C1/C2 (Air 3S, Mavic 3, FPV 5\")",
+        "No usar en drones de 249 g exactos (supera 250 g)"
+      ],
+      [
+        "Código QR + Texto impreso",
+        "< 0,5 g",
+        "Media-Alta (si va laminado)",
+        "Control rápido por autoridades",
+        "El texto alfanumérico debe seguir siendo legible"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "Referencia Clase C0 (249 g exactos)",
+      "bestFor": "Pilotos que deben cuidar cada gramo al colocar su identificación UAS",
+      "category": "Dron Ultraligero C0",
+      "flightTime": "34 min nominales",
+      "cameraSpec": "4K/60fps HDR · 1/1.3\" CMOS",
+      "rangeSpec": "O4 hasta 20 km (FCC)",
+      "weightClass": "249 g (Clase C0)",
+      "priceRange": "799 € / 759 $",
+      "keySpecs": [
+        "Peso de fábrica de 249 g justo al límite de la clase C0 (< 250 g)",
+        "Incluye Remote ID integrado en la versión estándar o normativa europea según región",
+        "Sensores omnidireccionales en las cuatro esquinas que no deben taparse",
+        "Espacio limpio en el lateral del cuerpo o compartimento de batería para etiqueta"
+      ],
+      "pros": [
+        "Superficie lateral lisa ideal para adherir una etiqueta de vinilo de 0,3 gramos",
+        "Exento de examen A1/A3 en Europa manteniendo el registro de operador visible"
+      ],
+      "cons": [
+        "Una placa metálica pesada de 2 g lo haría pasar de 250 g reales en báscula",
+        "Los cuatro ángulos tienen lentes de sensores que restringen dónde pegar adhesivos"
+      ],
+      "analysis": "En el DJI Mini 4 Pro la colocación de la matrícula de operador requiere precisión por dos motivos: su peso de fábrica ya está ajustado a 249 gramos (de modo que una pegatina de vinilo de <0,5 g es mucho mejor opción que una placa de aluminio pesada) y su chasis alberga sensores binoculares en las esquinas frontales y traseras. El lugar más limpio y seguro es el lateral izquierdo o derecho del fuselaje principal, o bien la cara interna de la compuerta de la batería si la normativa local permite acceso sin herramientas.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    },
+    {
+      "name": "DJI Mini 4K",
+      "badge": "Superventas Sub-250g (246 g)",
+      "bestFor": "Pilotos recreativos que se registran por primera vez en AESA",
+      "category": "Dron Ultraligero Iniciación",
+      "flightTime": "31 min nominales",
+      "cameraSpec": "4K/30fps · Gimbal 3 ejes",
+      "rangeSpec": "O2 hasta 10 km (FCC)",
+      "weightClass": "246 g (Clase C0)",
+      "priceRange": "299 € / 299 $",
+      "keySpecs": [
+        "Peso ligero de 246 gramos que deja 3 gramos de margen bajo el límite C0",
+        "Lleva cámara 4K, por lo que el registro de operador UAS es obligatorio en España",
+        "Chasis amplio y despejado en los laterales y lomo superior",
+        "Sin sensores laterales que limiten la zona de pegado"
+      ],
+      "pros": [
+        "Fácil de etiquetar en el lateral del cuerpo o en la parte superior trasera",
+        "Margen cómodo de peso para pegatina laminada sin superar los 250 g"
+      ],
+      "cons": [
+        "Muchos compradores novatos creen erróneamente que por pesar 246 g no necesita registro",
+        "Evita tapar las ranuras de refrigeración inferiores"
+      ],
+      "analysis": "El DJI Mini 4K es el dron que más confusiones genera entre quienes empiezan: al no requerir licencia de piloto (examen A1/A3), muchos usuarios olvidan que el registro de operador en AESA sigue siendo obligatorio porque la aeronave equipa una cámara capaz de captar datos personales. Con sus 246 gramos y un fuselaje lateral despejado, basta imprimir tu código de operador en vinilo resistente al agua y adherirlo en el costado del cuerpo principal antes del primer vuelo.",
+      "queryES": "DJI Mini 4K",
+      "queryUS": "DJI Mini 4K"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué número exacto debes poner en el dron (Operador vs Piloto)",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes al etiquetar un dron en España y Europa es escribir el número de certificado de piloto en lugar del número de operador UAS. Son códigos distintos: en el dron siempre debe figurar el Número de Registro de Operador (en España empieza por 'ESP' seguido de 13 caracteres alfanuméricos, por ejemplo ESP123456789abcd).",
+        "Ojo con los últimos tres dígitos privados que aparecen en tu certificado de AESA (el PIN secreto tras el guion): ese código secreto se introduce únicamente en la configuración del Remote ID (identificación a distancia) dentro de la aplicación de vuelo, nunca debe imprimirse en la pegatina exterior del chasis."
+      ],
+      "bullets": [
+        "Correcto en el chasis: los 16 caracteres públicos del Operador UAS (ESP + 13 dígitos).",
+        "Incorrecto en el chasis: tu DNI/pasaporte, tu número de licencia A1/A3 o el PIN secreto de 3 dígitos."
+      ]
+    },
+    {
+      "heading": "Dónde pegarlo exactamente en el fuselaje sin comprometer el vuelo",
+      "level": 2,
+      "paragraphs": [
+        "La normativa exige que el código sea legible a simple vista desde el exterior o dentro de un compartimento accesible sin herramientas (como el interior de la tapa de la batería). Sin embargo, nunca debes pegarlo sobre una batería extraíble: si tienes tres baterías y solo etiquetas una, volarás ilegalmente con las otras dos, y además la pieza forma parte de un consumible, no de la aeronave.",
+        "Tampoco lo coloques sobre los brazos móviles cerca de las bisagras ni sobre el lomo central si la placa es metálica, ya que el aluminio o el acero justo encima de la antena GPS pueden atenuar la recepción de satélites."
+      ],
+      "callout": {
+        "type": "warning",
+        "label": "Zonas prohibidas para pegar placas o vinilos",
+        "text": "Nunca tapes las rejillas de ventilación inferiores, los sensores ópticos de evasión de obstáculos, las antenas internas de las patas o el sensor barométrico. El mejor lugar es siempre el lateral plano del fuselaje principal."
+      }
+    },
+    {
+      "heading": "¿Qué pasa en Latinoamérica (México, Colombia, Argentina, Chile)?",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el código 'ESP...' es exclusivo de España/EASA, la obligación de identificar físicamente la aeronave existe en casi toda Latinoamérica cuando el dron requiere registro o uso comercial: el folio de registro ante la AFAC en México, el número de identificación de Aerocivil en Colombia o la matrícula de ANAC en Argentina.",
+        "Incluso si tu microdron recreativo está exento de matrícula oficial en tu país, añadir una pequeña etiqueta discreta con tu nombre y teléfono de contacto en el lateral del chasis es la mejor medida para recuperarlo en caso de extravío."
+      ],
+      "table": {
+        "caption": "Guía de colocación según la familia de dron",
+        "headers": [
+          "Modelo / Familia",
+          "Mejor ubicación en el chasis",
+          "Zona a evitar"
+        ],
+        "rows": [
+          [
+            "DJI Mini 4 Pro / Mini 3",
+            "Lateral del cuerpo principal o interior de tapa batería",
+            "Esquinas de sensores y parte superior GPS"
+          ],
+          [
+            "DJI Mini 4K / Mini 2 SE",
+            "Lateral del cuerpo principal",
+            "Rejillas inferiores y brazo delantero"
+          ],
+          [
+            "DJI Air 3S / Mavic 3",
+            "Lateral del fuselaje o hueco bajo la batería",
+            "Sensor LiDAR frontal y ventilación trasera"
+          ],
+          [
+            "Drones FPV / Cinewhoop",
+            "Lateral del chasis de carbono o brazo trasero",
+            "VTX (emisor de vídeo) por calor"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo preparar e instalar la etiqueta para que no se despegue",
+      "level": 2,
+      "paragraphs": [
+        "El plástico mate de los drones modernos (policarbonato/ABS) repele los adhesivos de papel barato tras unas semanas de sol y humedad. Si imprimes en casa con rotuladora térmica (tipo Brother P-Touch o Dymo con cinta laminada TZ) o encargas vinilo de corte, limpia primero la zona del dron con un poco de alcohol isopropílico y deja secar 30 segundos.",
+        "Presiona con firmeza desde el centro hacia los bordes para evitar burbujas de aire que puedan levantarse con el flujo de aire de las hélices."
+      ]
+    },
+    {
+      "heading": "Identificación física vs Identificación a Distancia (Remote ID)",
+      "level": 2,
+      "paragraphs": [
+        "Colocar la pegatina en el chasis no sustituye al Remote ID en los drones obligados a llevarlo (clases C1, C2, C3, C5 y C6 en Europa), ni viceversa. Son dos sistemas complementarios: la placa física identifica al propietario si el dron cae al suelo, mientras que el Remote ID emite la señal por radiofrecuencia mientras vuela.",
+        "En los drones de clase C0 (menos de 250 g como el Mini 4 Pro o Mini 4K), el Remote ID no es obligatorio en Europa actualmente, pero la placa o pegatina física con tu número de operador UAS sí lo es siempre."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido antes de salir a volar",
+    "paragraphs": [
+      "Regístrate gratuitamente como operador en la sede electrónica de AESA (o la autoridad de tu país), imprime tus 16 caracteres públicos en una cinta laminada o vinilo ligero (< 0,5 g) y pégalo en el lateral del cuerpo principal del dron.",
+      "Evita las placas metálicas pesadas en drones de 249 gramos exactos para mantener intacto su peso legal bajo los 250 g."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es obligatorio poner la placa de operador en un dron de menos de 250 gramos como el DJI Mini 4K?",
+      "answer": "Sí. En España y toda la Unión Europea, cualquier dron que lleve cámara (sin importar que pese menos de 250 g) obliga a registrarse como operador UAS en AESA y a colocar de forma visible ese número de operador en la aeronave."
+    },
+    {
+      "question": "¿Puedo poner la pegatina en la batería del dron?",
+      "answer": "No es recomendable ni válido si cambias de batería: el número de operador debe ir fijado al chasis principal del dron. Puedes colocarla en el lateral del cuerpo o en la cara interior del compartimento de la batería si se abre sin herramientas."
+    },
+    {
+      "question": "¿Hace falta grabar una placa ignífuga de metal o sirve una pegatina?",
+      "answer": "La normativa europea EASA/AESA no exige que sea metálica ni ignífuga: basta con que el código sea legible, duradero y esté fijado firmemente al dron. Para drones de 249 g, el vinilo laminado es preferible porque no añade peso."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-air-3s-analisis-opiniones",
+    "mejores-drones-camara-4k-estabilizador",
+    "mejores-drones-profesionales-fotografia-aerea",
+    "mejores-drones-autel-robotics",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

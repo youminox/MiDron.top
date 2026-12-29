@@ -1,0 +1,270 @@
+{
+  "id": 332,
+  "slug": "dji-air-3s-vs-dji-mini-4-pro",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "drones-profesionales-fotografia",
+  "title": "DJI Air 3S vs DJI Mini 4 Pro: ¿Doble Cámara C1 o Ligereza C0 <250g?",
+  "metaDescription": "Comparativa directa DJI Air 3S vs DJI Mini 4 Pro: tabla de autonomía, cámara 4K, alcance, normativa y cuál comprar en Amazon.",
+  "primaryKeyword": "dji air 3s vs dji mini 4 pro",
+  "secondaryKeywords": [
+    "dji air 3s",
+    "dji mini 4 pro",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en dji air 3s vs dji mini 4 pro con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "DJI Air 3S",
+    "DJI Mini 4 Pro"
+  ],
+  "droneSpecBadge": {
+    "category": "Comparativa Gama Alta · C1 vs C0",
+    "weight": "724 g (Air 3S · C1) vs menos de 249 g (Mini 4 Pro · C0)",
+    "camera": "1\" + Tele 70mm 4K/120fps vs 1/1.3\" Vertical Nativo 4K/100fps",
+    "flightTime": "45 min (Air 3S) vs 34 min (Mini 4 Pro)",
+    "regulationAlert": "El Mini 4 Pro (C0) evita el examen A1/A3 y permite volar con más flexibilidad urbana; el Air 3S (C1) exige certificado A1/A3."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-25",
+  "publishedAt": "2027-04-25",
+  "updatedAt": "2027-04-25",
+  "wordCount": 1315,
+  "readTime": "7 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El DJI Mini 4 Pro es mejor opción para viajeros, creadores de Reels/TikTok (gracias a su grabación vertical nativa) y quienes buscan máxima libertad legal por debajo de 250 g (clase C0). El DJI Air 3S gana con claridad si priorizas calidad de imagen profesional (sensor de 1 pulgada), compresión teleobjetivo de 70 mm, resistencia al viento en costa o montaña y seguridad nocturna con LiDAR.",
+  "comparisonTable": {
+    "caption": "Comparativa directa: DJI Air 3S vs DJI Mini 4 Pro",
+    "headers": [
+      "Especificación",
+      "DJI Air 3S",
+      "DJI Mini 4 Pro"
+    ],
+    "rows": [
+      [
+        "Peso y Clase UE",
+        "724 g (Clase C1)",
+        "Menos de 249 g (Clase C0)"
+      ],
+      [
+        "Cámaras",
+        "Dual: 1\" 50MP (24mm) + 1/1.3\" 48MP (70mm)",
+        "Única: 1/1.3\" 48MP (24mm)"
+      ],
+      [
+        "Grabación vertical nativa",
+        "Recorte 2.7K/60fps (sensor horizontal)",
+        "4K/60fps real (gimbal gira 90°)"
+      ],
+      [
+        "Vídeo máximo y color",
+        "4K/120fps · 10-bit D-Log M · 14 pasos",
+        "4K/100fps · 10-bit D-Log M"
+      ],
+      [
+        "Sensores de obstáculos",
+        "Omnidireccional + LiDAR frontal nocturno",
+        "Omnidireccional visual (diurno)"
+      ],
+      [
+        "Autonomía / Viento",
+        "45 min · Resiste 12 m/s (43 km/h)",
+        "34 min · Resiste 10,7 m/s (38 km/h)"
+      ],
+      [
+        "Precio aprox. (Fly More RC 2)",
+        "1.499 € – 1.599 €",
+        "999 € – 1.129 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Air 3S",
+      "badge": "Superior en Óptica, Viento y Vuelo Nocturno",
+      "bestFor": "Fotógrafos y videógrafos profesionales que trabajan en paisajes exigentes, costa, montaña o poca luz",
+      "category": "Doble Cámara · Clase C1",
+      "flightTime": "45 minutos nominales (35–38 minutos reales)",
+      "cameraSpec": "Principal 1\" CMOS 50 MP (24 mm) + Tele 1/1.3\" 48 MP (70 mm) · 4K/120fps",
+      "rangeSpec": "Hasta 20 km FCC / 10 km CE (DJI O4)",
+      "weightClass": "724 g (Clase C1)",
+      "priceRange": "1.099 € – 1.599 €",
+      "keySpecs": [
+        "Sensor principal de 1 pulgada con 14 pasos de rango dinámico y gran limpieza en ISO altos",
+        "Teleobjetivo medio de 70 mm (zoom óptico 3×) para comprimir fondos y mantener distancia de seguridad",
+        "LiDAR frontal para esquivar obstáculos y realizar RTH seguro en oscuridad",
+        "42 GB de almacenamiento interno integrado frente a los 2 GB del Mini 4 Pro",
+        "Batería de 45 minutos y chasis de 724 g muy aplomado con viento fuerte"
+      ],
+      "pros": [
+        "Versatilidad creativa incomparable gracias al salto entre 24 mm y 70 mm",
+        "Rango dinámico superior y mucho mejor rendimiento al atardecer o de noche",
+        "Estabilidad y velocidad de crucero superiores cuando sopla viento en montaña o playa"
+      ],
+      "cons": [
+        "Pesa 724 g (clase C1): requiere examen A1/A3 y ocupa más en la mochila",
+        "No gira físicamente la cámara para grabar vertical en 4K real (recorta a 2.7K)"
+      ],
+      "analysis": "El DJI Air 3S está pensado para quien prioriza el resultado visual por encima del tamaño del equipo. Su sensor principal de 1 pulgada entrega un nivel de detalle, rango dinámico y limpieza en bajas luces que el sensor de 1/1.3 pulgadas del Mini 4 Pro no puede igualar. Además, contar con un teleobjetivo real de 70 mm cambia por completo la narrativa aérea: puedes comprimir montañas tras un coche en movimiento o grabar fauna y personas desde lejos sin invadir su espacio, todo ello respaldado por 45 minutos de autonomía y LiDAR frontal.",
+      "queryES": "DJI Air 3S",
+      "queryUS": "DJI Air 3S drone"
+    },
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "Rey de la Portabilidad, Vertical Nativo y Normativa C0",
+      "bestFor": "Viajeros frecuentes, creadores de Reels/Shorts y pilotos que quieren menos trabas legales",
+      "category": "Ultraligero Sub-250g · C0",
+      "flightTime": "34 minutos nominales (26–28 minutos reales)",
+      "cameraSpec": "CMOS 1/1.3\" 48 MP · 4K/60fps HDR y 4K/100fps · Gimbal rotatorio 90°",
+      "rangeSpec": "Hasta 20 km FCC / 10 km CE (DJI O4)",
+      "weightClass": "249 g (Clase C0)",
+      "priceRange": "799 € – 1.129 €",
+      "keySpecs": [
+        "Peso inferior a 249 g con certificación C0 (sin examen teórico obligatorio en AESA)",
+        "Grabación vertical verdadera en 4K/60fps girando físicamente el gimbal 90°",
+        "Detección de obstáculos omnidireccional APAS + ActiveTrack 360°",
+        "Transmisión O4 compatible con el mismo mando con pantalla DJI RC 2",
+        "Perfiles 10-bit D-Log M y HLG con excelente calidad diurna"
+      ],
+      "pros": [
+        "Cabe en cualquier riñonera o bolsillo de abrigo y apenas pesa 249 gramos",
+        "Formato vertical 4K nativo sin pérdida de resolución para redes sociales",
+        "Alrededor de 400–450 € más barato que el Air 3S en equivalencia Fly More"
+      ],
+      "cons": [
+        "Más vulnerable a rachas de viento fuerte en crestas o acantilados",
+        "Sin teleobjetivo óptico ni sensor LiDAR para esquivar cables de noche"
+      ],
+      "analysis": "El DJI Mini 4 Pro es el dron más inteligente si viajas en avión con equipaje de mano o produces contenido vertical para marcas y redes sociales. Pese a pesar menos de 249 gramos, hereda la transmisión O4, el mando DJI RC 2 y los sensores omnidireccionales de la gama superior. Su capacidad para rotar físicamente la cámara 90 grados aprovecha todo el sensor de 1/1.3 pulgadas en formato 9:16 4K/60fps, mientras que su etiqueta C0 te ahorra trámites burocráticos en Europa y Latinoamérica.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro drone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "normativa-c0-vs-c1",
+      "level": 2,
+      "heading": "Normativa C0 (menos de 250 g) vs C1 (menos de 900 g): Libertad de Vuelo Real",
+      "paragraphs": [
+        "Más allá de las fichas técnicas, la decisión entre el Mini 4 Pro y el Air 3S suele resolverse por normativa. En España y la Unión Europea, el DJI Mini 4 Pro (clase C0) permite volar en categoría abierta A1 sin aprobar el examen teórico A1/A3 y genera mucha menor alarma social al sobrevolar brevemente zonas abiertas.",
+        "El DJI Air 3S (clase C1, 724 g) también vuela en subcategoría A1, pero exige superar el examen online A1/A3 de AESA y ser especialmente riguroso evitando sobrevolar personas ajenas a la operación. Si viajas por distintos países de Latinoamérica o Europa, llevar un sub-250 g siempre abre más puertas."
+      ],
+      "bullets": [
+        "Mini 4 Pro (C0): solo registro de operador UAS + consulta de mapa ENAIRE.",
+        "Air 3S (C1): registro de operador UAS + certificado teórico A1/A3 obligatorio."
+      ]
+    },
+    {
+      "id": "camara-dual-vs-vertical-nativo",
+      "level": 2,
+      "heading": "Doble Lente (24 mm + 70 mm) vs Grabación Vertical Nativa 4K",
+      "paragraphs": [
+        "Cada dron gana en un terreno creativo distinto. El Air 3S ofrece un sensor principal de 1 pulgada muy superior en rango dinámico y un teleobjetivo de 70 mm que logra efectos cinematográficos de paralaje imposibles con un gran angular.",
+        "Sin embargo, el Air 3S no gira el cabezal en vertical: si grabas para Instagram Reels, TikTok o YouTube Shorts, recorta el sensor horizontal a 2.7K/60fps. El Mini 4 Pro gira físicamente la lente 90 grados y entrega 4K/60fps verticales reales con toda la nitidez de su sensor de 1/1.3 pulgadas."
+      ],
+      "callout": {
+        "type": "info",
+        "label": "Mismo Ecosistema de Mando O4",
+        "text": "Tanto el DJI Air 3S como el DJI Mini 4 Pro utilizan el protocolo OcuSync 4 (O4) y se controlan con el mando con pantalla DJI RC 2 o el DJI RC-N2/N3."
+      }
+    },
+    {
+      "id": "resistencia-al-viento-y-autonomia",
+      "level": 2,
+      "heading": "Comportamiento con Viento en Costa, Montaña y Autonomía Real",
+      "paragraphs": [
+        "Un dron de 249 gramos siempre tiene límites físicos cuando el viento supera los 35 km/h en altura. En acantilados o puertos de montaña, el Mini 4 Pro puede consumir mucha batería luchando por mantener la posición o quedarse corto de velocidad al regresar contra el viento.",
+        "Con 724 gramos, motores mucho más potentes y una autonomía nominal de 45 minutos (unos 36 minutos reales frente a los 27 del Mini 4 Pro), el DJI Air 3S transmite una sensación de aplomo y seguridad muy superior en condiciones meteorológicas cambiantes."
+      ],
+      "table": {
+        "caption": "Comparativa de uso práctico en viaje y rodaje profesional",
+        "headers": [
+          "Escenario de uso",
+          "Mejor opción",
+          "Motivo técnico"
+        ],
+        "rows": [
+          [
+            "Viajes en avión / trekking ligero",
+            "DJI Mini 4 Pro",
+            "Pesa un tercio y el kit ocupa la mitad en la mochila"
+          ],
+          [
+            "Reels / TikTok / Shorts 4K",
+            "DJI Mini 4 Pro",
+            "Gimbal rotatorio 90° en 4K/60fps nativo"
+          ],
+          [
+            "Atardeceres, noche e inmobiliaria",
+            "DJI Air 3S",
+            "Sensor de 1 pulgada (14 pasos) + LiDAR nocturno"
+          ],
+          [
+            "Costa, montaña y viento superior a 35 km/h",
+            "DJI Air 3S",
+            "724 g, mayor velocidad punta y 45 min de batería"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "seguridad-nocturna-lidar-y-memoria",
+      "level": 2,
+      "heading": "LiDAR Nocturno y 42 GB Internos: Ventajas Ocultas del Air 3S",
+      "paragraphs": [
+        "Aunque ambos drones presumen de detección de obstáculos omnidireccional y ActiveTrack 360°, sus sensores trabajan de forma distinta cuando cae el sol. Los sensores visuales del Mini 4 Pro dejan de detectar ramas o cables en penumbra.",
+        "El Air 3S añade un sensor LiDAR frontal que mide distancias mediante láser incluso en oscuridad, combinado con 42 GB de almacenamiento interno (frente a unos escasos 2 GB del Mini 4 Pro) y transferencia de archivos con el dron apagado."
+      ],
+      "callout": {
+        "type": "tip",
+        "label": "Ahorro en Paquetes Fly More",
+        "text": "Si ya tienes un mando DJI RC 2 de un Mini 4 Pro, puedes comprar el DJI Air 3S en versión básica sin mando y ahorrar varios cientos de euros."
+      }
+    },
+    {
+      "id": "relacion-inversion-amazon",
+      "level": 2,
+      "heading": "Diferencia de Presupuesto en Amazon: ¿Compensan los 450 € Extra?",
+      "paragraphs": [
+        "En Amazon, el pack Fly More Combo del Mini 4 Pro con DJI RC 2 suele rondar los 1.000–1.129 €, mientras que el equivalente del Air 3S se sitúa cerca de 1.500–1.599 €. Es una diferencia cercana a los 450 euros.",
+        "Para creadores de viaje o uso entusiasta, invertir esos 450 € de diferencia en un buen juego de filtros ND, tarjetas rápidas y un estabilizador de mano tiene mucho sentido. Para productoras o fotógrafos que venden sus planos, el sensor de 1 pulgada y el 70 mm del Air 3S se amortizan rápido."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo Decidir entre DJI Air 3S y DJI Mini 4 Pro",
+    "paragraphs": [
+      "Elige el DJI Mini 4 Pro si priorizas viajar ligero con un equipo de menos de 250 gramos, evitar exámenes teóricos en Europa, grabar contenido vertical nativo en 4K para redes sociales y ahorrar alrededor de 450 euros respecto al Air 3S.",
+      "Apuesta por el DJI Air 3S si buscas la máxima calidad fotográfica y de vídeo (sensor de 1 pulgada y teleobjetivo 3× de 70 mm), vuelas a menudo con viento en costa o montaña, o necesitas la tranquilidad del sensor LiDAR en atardeceres y vuelos nocturnos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se nota mucha diferencia de calidad entre el DJI Air 3S y el Mini 4 Pro?",
+      "answer": "De día con buena luz ambos graban en 4K 10-bit D-Log M con gran nitidez. La diferencia se nota claramente al atardecer, de noche o en escenas de alto contraste gracias al sensor de 1 pulgada del Air 3S, además de contar con el teleobjetivo óptico de 70 mm."
+    },
+    {
+      "question": "¿Puedo usar el mismo mando DJI RC 2 para ambos drones?",
+      "answer": "Sí. Tanto el DJI Air 3S como el DJI Mini 4 Pro funcionan con el sistema de transmisión O4 y son 100% compatibles con el mando DJI RC 2 con pantalla integrada."
+    },
+    {
+      "question": "¿Cuál conviene más para viajar en avión?",
+      "answer": "El DJI Mini 4 Pro es mucho más cómodo para viajar: pesa 249 gramos frente a los 724 gramos del Air 3S, su bolsa ocupa la mitad en la mochila de cabina y en la mayoría de países entra en la categoría recreativa más permisiva."
+    },
+    {
+      "question": "¿El DJI Air 3S graba vídeo vertical para Instagram o TikTok?",
+      "answer": "Graba vídeo vertical recortando el sensor horizontal hasta un máximo de 2.7K/60fps. Si el formato vertical en 4K real es tu prioridad principal, el Mini 4 Pro es mejor porque rota físicamente la cámara 90 grados."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-air-3s-analisis-opiniones",
+    "mejores-drones-camara-4k-estabilizador",
+    "mejores-drones-profesionales-fotografia-aerea",
+    "mejores-drones-autel-robotics",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

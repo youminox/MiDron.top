@@ -1,0 +1,247 @@
+{
+  "id": 142,
+  "slug": "privacidad-rgpd-grabar-personas-playas-dron",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "drones-profesionales-fotografia",
+  "title": "Privacidad y RGPD al Grabar Personas, Casas o Playas con Dron sin Problemas Legales",
+  "metaDescription": "Guía práctica en español sobre ley privacidad grabar personas playas dron: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "ley privacidad grabar personas playas dron",
+  "secondaryKeywords": [
+    "dji mini 4 pro",
+    "dji neo",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre ley privacidad grabar personas playas dron para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Mini 4 Pro",
+    "DJI Neo"
+  ],
+  "droneSpecBadge": {
+    "category": "Normativa de Privacidad (RGPD / AEPD)",
+    "weight": "Aplica a TODOS los drones con cámara (<250g y >250g)",
+    "camera": "Criterios de identificabilidad, intimidad y espacio público",
+    "flightTime": "Cumplimiento legal antes de publicar en redes o YouTube",
+    "regulationAlert": "Pesar menos de 250 g (Clase C0) te exime de examen A1/A3, pero NO te exime de cumplir la Ley de Protección de Datos (RGPD) ni el derecho a la propia imagen."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "wordCount": 1454,
+  "readTime": "7 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tener un dron de menos de 250 gramos (como un DJI Mini o DJI Neo) permite sobrevolar legalmente a personas aisladas en Europa, pero la cámara está sometida al RGPD y al derecho al honor e intimidad. Puedes grabar paisajes en playas o calles públicas siempre que las personas aparezcan de forma meramente accesoria y no sean reconocibles, y nunca debes enfocar jardines privados, ventanas, terrazas ni publicar primeros planos de desconocidos (especialmente menores) sin su consentimiento expreso.",
+  "comparisonTable": {
+    "caption": "Guía legal rápida sobre qué puedes y qué no puedes grabar con un dron con cámara",
+    "headers": [
+      "Escenario de grabación",
+      "Legalidad aeronáutica (AESA/EASA)",
+      "Legalidad privacidad (RGPD / Imagen)",
+      "Cómo actuar correctamente"
+    ],
+    "rows": [
+      [
+        "Playa amplia con bañistas lejanos",
+        "Permitido con C0 (evitar aglomeraciones)",
+        "Permitido si no son identificables",
+        "Volar alto/lejos (gran angular), sin primeros planos"
+      ],
+      [
+        "Jardín privado, piscina o terraza de chalet",
+        "Permitido paso en tránsito (no invadir)",
+        "Ilegal grabar sin permiso del dueño",
+        "Apuntar cámara al horizonte o evitar la propiedad"
+      ],
+      [
+        "Evento público o concierto con multitud",
+        "Prohibido en Categoría Abierta (<250g incl.)",
+        "Requiere aviso y autorización",
+        "Nunca sobrevolar concentraciones de personas"
+      ],
+      [
+        "Grabación de bodas o deporte privado",
+        "Permitido en espacio seguro",
+        "Permitido con consentimiento / contrato",
+        "Informar a los asistentes antes del vuelo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "Estándar Discreto C0",
+      "bestFor": "Paisajes costeros y urbanos respetando distancias horizontales y privacidad gracias a su gran angular",
+      "category": "Ultraligero 249 g (C0)",
+      "flightTime": "34 min nominales (25–27 min reales)",
+      "cameraSpec": "24 mm equivalente · 4K/60fps HDR · D-Log M 10-bit",
+      "rangeSpec": "OcuSync O4: hasta 10 km CE / 20 km FCC",
+      "weightClass": "249 g (Clase C0)",
+      "priceRange": "799 € – 1.129 €",
+      "keySpecs": [
+        "Objetivo gran angular de 24 mm que dificulta identificar rostros a >40 m",
+        "Bajo nivel acústico para no molestar en entornos naturales",
+        "Modo C0 conforme para vuelos recreativos con registro de operador"
+      ],
+      "pros": [
+        "A 50–80 metros de altura las personas en playa son siluetas anónimas",
+        "Sensores 360° útiles para evitar obstáculos en zonas costeras",
+        "Permite grabar planos amplios espectaculares sin acercarse a nadie"
+      ],
+      "cons": [
+        "El zoom digital 2x/4x puede tentar a acercarse visualmente a zonas privadas (evitar)",
+        "Obliga igualmente a registrarse como operador en AESA por llevar cámara"
+      ],
+      "analysis": "El DJI Mini 4 Pro es la herramienta favorita para grabar costas y paisajes con total tranquilidad legal siempre que se use con criterio. Su lente gran angular equivalente a 24 mm hace que, volando a 40 o 60 metros de altura sobre el mar o una playa amplia, los bañistas aparezcan diminutos e imposibles de reconocer, cumpliendo el criterio de imagen meramente accesoria exigido por las agencias de protección de datos.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    },
+    {
+      "name": "DJI Neo",
+      "badge": "Vuelos Cercanos con Consentimiento",
+      "bestFor": "Creadores que se graban a sí mismos o a su grupo de amigos con permiso expreso",
+      "category": "Cámara Autónoma 135 g (C0)",
+      "flightTime": "18 min nominales (13–15 min reales)",
+      "cameraSpec": "1/2\" CMOS · 4K/30fps · Seguimiento facial/corporal",
+      "rangeSpec": "Control cercano autónomo o con mando",
+      "weightClass": "135 g (Clase C0)",
+      "priceRange": "199 € – 349 €",
+      "keySpecs": [
+        "Diseñado para seguir exclusivamente al piloto o acompañantes informados",
+        "Jaula cerrada que permite operar cerca de personas conocidas sin riesgo físico",
+        "Peso mínimo de 135 g bajo Clase C0"
+      ],
+      "pros": [
+        "Reduce conflictos en viajes al enfocarte solo a ti a corta distancia",
+        "Fácil de explicar a terceros que no estás grabando sus casas",
+        "Muy compacto para guardar tras hacer la toma rápida"
+      ],
+      "cons": [
+        "Su sonido agudo llama la atención en playas silenciosas",
+        "En espacios con mucha gente sigue siendo ilegal sobrevolar aglomeraciones"
+      ],
+      "analysis": "Para grabarte a ti mismo caminando por un paseo marítimo o haciendo deporte con amigos que han dado su consentimiento, el DJI Neo ofrece un enfoque de privacidad mucho más limpio: vuela bajo, a 2 metros de ti, apuntando hacia tu cuerpo y sin barrer terrazas ajenas ni permanecer flotando sobre bañistas desconocidos.",
+      "queryES": "DJI Neo",
+      "queryUS": "DJI Neo"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La confusión habitual: norma aeronáutica (AESA) vs Ley de Privacidad (RGPD)",
+      "level": 2,
+      "paragraphs": [
+        "Muchos pilotos novatos creen que si su dron pesa 249 gramos y el mapa de ENAIRE muestra la zona en verde, pueden grabar cualquier cosa que enfoque la cámara. Son dos legislaciones completamente independientes: AESA regula la seguridad del espacio aéreo, mientras que la Agencia Española de Protección de Datos (AEPD) y el Código Civil protegen el derecho a la intimidad y a la propia imagen.",
+        "De hecho, en España incluso en Categoría Abierta A1 con un dron Clase C0 tienes obligación de registrarte como operador precisamente porque el dron lleva un sensor capaz de captar datos personales (imágenes de personas y matrículas)."
+      ],
+      "bullets": [
+        "AESA / EASA / DGAC: controla dónde y cómo puedes volar (alturas, aeropuertos, aglomeraciones).",
+        "RGPD / LOPDGDD / Leyes de Privacidad en Latam: controla a quién grabas, con qué fin y si puedes publicarlo.",
+        "Propiedad privada: el dueño de una casa no es dueño del cielo a 80 m, pero sí tiene derecho a que no grabes el interior de su parcela."
+      ]
+    },
+    {
+      "heading": "Qué se considera 'dato personal' al grabar con un dron",
+      "level": 2,
+      "paragraphs": [
+        "Según el Reglamento General de Protección de Datos (RGPD) en Europa —y criterios equivalentes en leyes de protección de datos de México, Colombia, Argentina o Chile—, una imagen es un dato personal en cuanto una persona física resulta identificada o identificable.",
+        "Esto incluye no solo un rostro nítido en 4K, sino también la matrícula de un coche aparcado en una finca privada, una combinación única de tatuajes o ropa en un plano cercano, o el interior visible de un dormitorio a través de una ventana."
+      ],
+      "callout": {
+        "type": "warning",
+        "label": "Cuidado extremo con los menores de edad",
+        "text": "Publicar en redes sociales o YouTube clips donde aparezcan menores reconocibles en playas, parques o colegios sin autorización escrita de ambos progenitores conlleva sanciones graves y retirada forzosa de contenido."
+      }
+    },
+    {
+      "heading": "Cómo grabar en playas y costas sin infringir ni la ley ni la convivencia",
+      "level": 2,
+      "paragraphs": [
+        "Las playas en verano plantean un doble reto. Primero, el aeronáutico: una playa llena de sombrillas en agosto se considera una concentración de personas, donde está prohibido volar incluso con drones de menos de 250 gramos. Además, muchas playas en España pertenecen a corredores costeros de hidroaviones, helicópteros de salvamento o parques naturales protegidos (verifica siempre ENAIRE Drones).",
+        "Segundo, el de privacidad: si vuelas temprano o en una cala poco concurrida dentro de zona permitida, despega alejado de la gente, sube rápido a 40–60 metros sobre el agua y encuadra la línea de costa con el gran angular para que ningún bañista sea reconocible."
+      ],
+      "table": {
+        "caption": "Buenas prácticas para evitar denuncias y conflictos en playas",
+        "headers": [
+          "Práctica recomendada",
+          "Motivo legal y técnico"
+        ],
+        "rows": [
+          [
+            "Volar al amanecer o atardecer fuera de hora punta",
+            "Evitas aglomeraciones prohibidas y consigues mejor luz"
+          ],
+          [
+            "Mantener el dron sobre el mar, no sobre las toallas",
+            "Cumples seguridad física y evitas sensación de espionaje"
+          ],
+          [
+            "Usar desenfoque o recorte en edición si alguien sale cerca",
+            "Eliminas la identificabilidad antes de subir a internet"
+          ],
+          [
+            "Llevar tu número de operador pegado y seguro RC",
+            "Demuestras seriedad si se acerca la Policía Local o Guardia Civil"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Grabar casas, fincas privadas y fachadas en trabajos inmobiliarios",
+      "level": 2,
+      "paragraphs": [
+        "Si un cliente te contrata para hacer fotos aéreas de su chalet para venderlo en una inmobiliaria, cuentas con su consentimiento para su propiedad, pero no para la de sus vecinos. En muchas urbanizaciones es inevitable que el borde del encuadre muestre la piscina o el jardín de la casa contigua.",
+        "La solución profesional estándar consiste en planificar el ángulo de cámara apuntando hacia el interior de la finca contratada y, si aparece parcialmente la terraza del vecino de forma nítida, aplicar un desenfoque suave (blur) o recorte en edición antes de entregar las fotos."
+      ]
+    },
+    {
+      "heading": "Qué hacer si un ciudadano o la policía te pide borrar las grabaciones",
+      "level": 2,
+      "paragraphs": [
+        "Si alguien se acerca molesto creyendo que lo estabas grabando, mantén la calma, aterriza el dron en un lugar seguro y muéstrale la pantalla para que vea que estabas grabando un plano amplio del paisaje y no un primer plano suyo. La transparencia desactiva casi todos los conflictos al instante.",
+        "Ten en cuenta que un ciudadano particular no puede retenerte ni confiscar tu tarjeta SD, pero sí puede llamar a la policía para que levante acta si considera vulnerada su intimidad. Si grabaste accidentalmente a alguien en su propiedad privada, borrar ese clip en el acto es la decisión más sensata."
+      ],
+      "callout": {
+        "type": "tip",
+        "label": "Activa la opción de privacidad en trabajos comerciales",
+        "text": "Si haces vuelos profesionales en vía pública o playas con permiso, documenta las autorizaciones y coloca carteles informativos visibles en la zona de despegue si el rodaje afecta a transeúntes."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist de privacidad antes de publicar tu vídeo aéreo",
+    "paragraphs": [
+      "Antes de subir un vídeo de dron a YouTube, Instagram o TikTok, revísalo en pantalla grande (no solo en el móvil) para comprobar que no se leen matrículas de coches ni se distinguen rostros de desconocidos en primer plano durante el despegue o aterrizaje.",
+      "Un truco excelente es empezar a grabar cuando el dron ya ha superado los 25 metros de altura y cortar la grabación antes de iniciar el descenso final cerca de la gente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es legal volar un dron de 249 g en una playa en España?",
+      "answer": "Depende de dos factores: primero, que la zona no tenga restricciones en ENAIRE Drones (aeropuertos, ZEPA, parques naturales o bases militares); segundo, que no haya una aglomeración de personas en la arena. En playas concurridas en verano está prohibido sobrevolar a los bañistas incluso con drones C0."
+    },
+    {
+      "question": "¿Me pueden multar si aparece un vecino tomando el sol en mi vídeo de YouTube?",
+      "answer": "Sí. Si la persona es identificable en una propiedad privada (su jardín o terraza) y publicas las imágenes sin su consentimiento, puedes enfrentarte a sanciones económicas por vulneración del RGPD y demandas civiles por intromisión ilegítima en la intimidad."
+    },
+    {
+      "question": "¿Necesito permiso de cada persona que pase por una plaza si grabo un monumento?",
+      "answer": "No si las personas aparecen de forma accesoria, lejana y sin protagonismo ni identificabilidad clara en un espacio público (respetando siempre la prohibición de volar sobre aglomeraciones y las zonas urbanas que requieren comunicación previa en España)."
+    },
+    {
+      "question": "¿Puedo usar un dron como cámara de vigilancia fija sobre mi finca?",
+      "answer": "En tu propia finca privada sí puedes grabar hacia el interior de tu parcela con fines de seguridad, pero la cámara nunca puede captar la vía pública ni las propiedades colindantes de forma continua sin cumplir la normativa de videovigilancia."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-air-3s-analisis-opiniones",
+    "mejores-drones-camara-4k-estabilizador",
+    "mejores-drones-profesionales-fotografia-aerea",
+    "mejores-drones-autel-robotics",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

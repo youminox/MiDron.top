@@ -1,0 +1,313 @@
+{
+  "id": 269,
+  "slug": "drones-fotografia-nocturna-gran-sensor",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "drones-profesionales-fotografia",
+  "title": "Mejores Drones para Fotografía Nocturna y Poca Luz (Sensor 1\" y 4/3)",
+  "metaDescription": "Guía de drones fotografia nocturna sensor 1 pulgada: comparamos DJI Air 3S y DJI Mavic 3 Pro y los mejores modelos reales en Amazon España y USA/Latam con pros, contras y precios.",
+  "primaryKeyword": "drones fotografia nocturna sensor 1 pulgada",
+  "secondaryKeywords": [
+    "dji air 3s",
+    "dji mavic 3 pro",
+    "dji mavic 3 classic",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en drones fotografia nocturna sensor 1 pulgada con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "DJI Air 3S",
+    "DJI Mavic 3 Pro",
+    "DJI Mavic 3 Classic",
+    "Autel EVO Lite+",
+    "Autel EVO Nano+"
+  ],
+  "droneSpecBadge": {
+    "category": "Fotografía Nocturna · Gran Sensor",
+    "weight": "Sensores 4/3\" y 1\" (249 g a 958 g)",
+    "camera": "ISO nativo dual y apertura f/1.8 – f/2.8",
+    "flightTime": "38 a 46 minutos de vuelo",
+    "regulationAlert": "En vuelos nocturnos en España (AESA) y Europa es obligatorio activar luz verde estroboscópica visible y mantener VLOS."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "wordCount": 1726,
+  "readTime": "9 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para fotografía y vídeo nocturno con ruido mínimo y luces urbanas controladas, los mejores drones actuales son el DJI Air 3S (sensor principal CMOS de 1\" y LiDAR frontal para evitar obstáculos de noche) y la gama DJI Mavic 3 Classic / Mavic 3 Pro con sensor Hasselblad 4/3\" de 20 MP y apertura variable f/2.8–f/11. Como alternativa de 1 pulgada sin restricciones de geocercas, destaca el Autel EVO Lite+.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores drones para fotografía nocturna y baja luz en Amazon",
+    "headers": [
+      "Modelo",
+      "Sensor principal",
+      "Apertura / ISO máx. foto",
+      "Detección nocturna",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "DJI Air 3S",
+        "CMOS 1\" (50 MP) + Tele 1/1.3\"",
+        "f/1.8 fija · ISO 12800",
+        "Omnidireccional + LiDAR frontal",
+        "1.099 € / 1.099 $"
+      ],
+      [
+        "DJI Mavic 3 Pro",
+        "Hasselblad 4/3\" (20 MP) + 2 teles",
+        "f/2.8–f/11 · ISO 6400",
+        "Sensores ópticos gran angular",
+        "2.099 € / 2.199 $"
+      ],
+      [
+        "DJI Mavic 3 Classic",
+        "Hasselblad 4/3\" (20 MP)",
+        "f/2.8–f/11 · ISO 6400",
+        "Sensores ópticos gran angular",
+        "1.499 € / 1.469 $"
+      ],
+      [
+        "Autel EVO Lite+",
+        "CMOS 1\" (20 MP)",
+        "f/2.8–f/11 · ISO 6400 (Noche 48000)",
+        "Frontal, trasera e inferior",
+        "1.149 € / 1.099 $"
+      ],
+      [
+        "Autel EVO Nano+",
+        "RYYB 1/1.28\" (50 MP)",
+        "f/1.9 fija · ISO 6400",
+        "Tridireccional (básico de noche)",
+        "649 € / 649 $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Air 3S",
+      "badge": "Más Seguro de Noche (LiDAR)",
+      "bestFor": "Pilotos nocturnos que buscan sensor de 1 pulgada y detección activa de obstáculos sin luz ambiente",
+      "category": "Dron C1 Gran Sensor",
+      "flightTime": "45 minutos",
+      "cameraSpec": "CMOS 1\" 50 MP f/1.8 + Tele 70 mm 1/1.3\" 48 MP",
+      "rangeSpec": "O4 (20 km FCC / 10 km CE)",
+      "weightClass": "724 g",
+      "priceRange": "1.099 € / 1.099 $",
+      "keySpecs": [
+        "Sensor LiDAR frontal capaz de detectar cables y edificios en oscuridad casi total",
+        "Cámara gran angular de 1 pulgada con apertura luminosa f/1.8",
+        "Regreso al punto de origen inteligente sin señal GPS memorizando rutas",
+        "Modo vídeo nocturno 4K con reducción de ruido por hardware hasta ISO 12800"
+      ],
+      "pros": [
+        "Único dron de consumo con LiDAR frontal operativo de noche",
+        "Excelente equilibrio entre portabilidad, precio y calidad de 1 pulgada",
+        "42 GB de almacenamiento interno integrado"
+      ],
+      "cons": [
+        "Apertura fija f/1.8 sin diafragma ajustable",
+        "El teleobjetivo 70 mm tiene sensor 1/1.3\", menos limpio de noche que el principal"
+      ],
+      "analysis": "Volar un dron tras la puesta de sol tiene un riesgo crítico: las cámaras de visión anticolisión convencionales dejan de ver ramas o fachadas oscuras. El DJI Air 3S soluciona este punto débil incorporando un sensor LiDAR frontal activo que mide distancias mediante pulsos láser incluso en oscuridad total, combinado con un sensor principal de 1 pulgada y lente f/1.8 que captura escenas urbanas con ruido mínimo.",
+      "queryES": "DJI Air 3S",
+      "queryUS": "DJI Air 3S"
+    },
+    {
+      "name": "DJI Mavic 3 Pro",
+      "badge": "Mejor Calidad Óptica Nocturna",
+      "bestFor": "Productoras y fotógrafos que exigen sensor 4/3\" Hasselblad y versatilidad de tres focales",
+      "category": "Dron Profesional C2",
+      "flightTime": "43 minutos",
+      "cameraSpec": "Triple cámara: 4/3\" 24 mm + 1/1.3\" 70 mm + 1/2\" 166 mm",
+      "rangeSpec": "O3+ (15 km FCC / 8 km CE)",
+      "weightClass": "958 g",
+      "priceRange": "2.099 € / 2.199 $",
+      "keySpecs": [
+        "Sensor Hasselblad CMOS 4/3\" con píxeles grandes de 3,3 μm",
+        "Diafragma mecánico ajustable f/2.8 a f/11 para controlar estelas de luz",
+        "Ciencia de color HNCS y archivos DNG de 12 bits de altísima latitud",
+        "Estabilidad superior frente a rachas de viento en exposiciones de 2–4 segundos"
+      ],
+      "pros": [
+        "Máximo rango dinámico en sombras nocturnas y luces de neón sin quemar",
+        "Teleobjetivo medio de 70 mm f/2.8 muy aprovechable en hora azul",
+        "Estabilidad de gimbal excepcional para fotografía de larga exposición"
+      ],
+      "cons": [
+        "Requiere certificado A2 para volar cerca de zonas urbanas en Europa (C2)",
+        "Los sensores de obstáculos ópticos pierden eficacia en oscuridad cerrada"
+      ],
+      "analysis": "Cuando el objetivo prioritario es imprimir fotografías nocturnas de gran formato o entregar planos cinematográficos en D-Log de 10 bits, el sensor 4/3\" del DJI Mavic 3 Pro sigue marcando la pauta. Su diafragma variable hasta f/11 permite cerrar la lente para lograr estrellas nítidas en farolas o realizar exposiciones largas en hora azul sin saturar el sensor.",
+      "queryES": "DJI Mavic 3 Pro",
+      "queryUS": "DJI Mavic 3 Pro"
+    },
+    {
+      "name": "DJI Mavic 3 Classic",
+      "badge": "Sensor 4/3\" Más Accesible",
+      "bestFor": "Fotógrafos de paisaje nocturno que solo necesitan la cámara principal Hasselblad de 24 mm",
+      "category": "Dron Profesional C1",
+      "flightTime": "46 minutos",
+      "cameraSpec": "Hasselblad CMOS 4/3\" de 20 MP (24 mm f/2.8–f/11)",
+      "rangeSpec": "O3+ (15 km FCC / 8 km CE)",
+      "weightClass": "895 g",
+      "priceRange": "1.499 € / 1.469 $",
+      "keySpecs": [
+        "Misma cámara principal 4/3\" que el Mavic 3 Pro a menor precio",
+        "Etiqueta de clase C1 en Europa (menos restricciones que C2)",
+        "Hasta 46 minutos de autonomía real para esperar la hora azul perfecta"
+      ],
+      "pros": [
+        "Ahorro de más de 500 € manteniendo la mejor calidad de imagen nocturna",
+        "Clasificación C1 más flexible que el Mavic 3 Pro en categoría abierta",
+        "Excelente resistencia al viento de 12 m/s para exposiciones de 2 segundos"
+      ],
+      "cons": [
+        "Sin teleobjetivos ópticos ni LiDAR frontal",
+        "Descatalogación progresiva frente a nuevas generaciones"
+      ],
+      "analysis": "El DJI Mavic 3 Classic comparte exactamente el mismo módulo Hasselblad 4/3\" del Mavic 3 Pro, pero prescinde de las cámaras teleobjetivo secundarias. Esto reduce su peso a 895 gramos y le otorga etiqueta C1 en Europa, convirtiéndolo en la puerta de entrada más rentable al formato Cuatro Tercios para fotografía nocturna.",
+      "queryES": "DJI Mavic 3 Classic",
+      "queryUS": "DJI Mavic 3 Classic"
+    },
+    {
+      "name": "Autel EVO Lite+",
+      "badge": "Alternativa de 1\" sin Geocercas",
+      "bestFor": "Pilotos que buscan sensor de 1 pulgada con apertura variable y algoritmo Moonlight nocturno",
+      "category": "Dron Semiprofesional",
+      "flightTime": "40 minutos",
+      "cameraSpec": "CMOS 1\" 20 MP f/2.8–f/11",
+      "rangeSpec": "SkyLink 12 km FCC / 6 km CE",
+      "weightClass": "835 g",
+      "priceRange": "1.149 € / 1.099 $",
+      "keySpecs": [
+        "Algoritmo Moonlight propietario con ISO hasta 48.000 en vídeo nocturno",
+        "Diafragma mecánico ajustable f/2.8–f/11",
+        "Sin sistema de bloqueo geográfico obligatorio (No-Fly Zones)"
+      ],
+      "pros": [
+        "Gran rendimiento en escenas muy oscuras manteniendo colores naturales",
+        "Autonomía real superior a 34 minutos",
+        "Control manual completo en la app Autel Sky"
+      ],
+      "cons": [
+        "Carece de sensores laterales de obstáculos",
+        "Ecosistema de repuestos y filtros menos amplio que DJI"
+      ],
+      "analysis": "El Autel EVO Lite+ combina un sensor CMOS de 1 pulgada con un diafragma variable poco habitual en su segmento de precio. Su algoritmo Moonlight optimiza la limpieza de ruido en calles poco iluminadas, aunque exige volar con precaución de noche al no contar con sensores laterales ni LiDAR.",
+      "queryES": "Autel EVO Lite+",
+      "queryUS": "Autel EVO Lite+"
+    },
+    {
+      "name": "Autel EVO Nano+",
+      "badge": "Ultraligero Nocturno RYYB",
+      "bestFor": "Viajeros sub-250 g que buscan un filtro de color RYYB optimizado para poca luz",
+      "category": "Dron Ultraligero",
+      "flightTime": "28 minutos",
+      "cameraSpec": "CMOS 1/1.28\" RYYB 50 MP f/1.9",
+      "rangeSpec": "10 km FCC / 5 km CE",
+      "weightClass": "249 g",
+      "priceRange": "649 € / 649 $",
+      "keySpecs": [
+        "Matriz RYYB que capta hasta un 40 % más de luz que filtros RGGB tradicionales",
+        "Peso por debajo de 250 gramos ideal para viajar",
+        "Enfoque automático híbrido PDAF + CDAF rápido de noche"
+      ],
+      "pros": [
+        "Muy luminoso para su peso gracias a la lente f/1.9 y matriz RYYB",
+        "Enfoque preciso sobre luces puntuales nocturnas"
+      ],
+      "cons": [
+        "La matriz RYYB puede generar ligeras dominantes cálidas si no ajustas el balance de blancos",
+        "Transmisión más sensible a interferencias urbanas que O4"
+      ],
+      "analysis": "Aunque no alcanza el tamaño de 1 pulgada, el Autel EVO Nano+ compensa su formato de 1/1.28 pulgadas sustituyendo los subpíxeles verdes por amarillos (RYYB), logrando captar mayor flujo luminoso en un cuerpo de 249 gramos.",
+      "queryES": "Autel EVO Nano+",
+      "queryUS": "Autel EVO Nano+"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué la hora azul supera a la noche cerrada en fotografía aérea",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con un sensor 4/3\", disparar a medianoche bajo un cielo completamente negro genera zonas vacías sin información donde solo destacan puntos de luz artificial. Los mejores resultados se obtienen durante la hora azul, entre 15 y 40 minutos después de la puesta de sol.",
+        "En esa ventana luminosa, el cielo conserva un degradado cobalto profundo que equilibra la intensidad de las farolas, evitando que el sensor tenga que subir a ISO extremos."
+      ]
+    },
+    {
+      "heading": "Ajustes manuales recomendados para fotografía nocturna con dron",
+      "level": 2,
+      "paragraphs": [
+        "Desactiva el modo automático y dispara siempre en formato RAW (DNG). Fija el ISO lo más bajo posible (entre 100 y 400 para fotos de larga exposición) y ajusta la velocidad de obturación entre 0,5 y 2 segundos en noches sin viento.",
+        "Para vídeo nocturno, respeta la regla de los 180 grados (1/50 s si grabas a 24 o 25 fps) y sube el ISO dentro del rango nativo limpio de tu sensor (hasta 1600 en 1\" o 3200 en 4/3\"), bloqueando el balance de blancos en Kelvin (3200K–4000K)."
+      ],
+      "bullets": [
+        "Desactiva los LEDs frontales del dron desde la app para evitar reflejos rojos/verdes en la lente.",
+        "Usa disparo en ráfaga AEB de 3 o 5 tomas si hay letreros de neón muy brillantes.",
+        "Mantén el enfoque en manual al infinito o enfoca sobre un edificio iluminado antes de disparar."
+      ]
+    },
+    {
+      "heading": "Normativa obligatoria para vuelos nocturnos en España y Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "En España y la Unión Europea (reglamento EASA), volar de noche en categoría abierta está permitido siempre que mantengas contacto visual directo (VLOS) y el dron lleve encendida una luz verde intermitente (estroboscópica) visible desde tierra para diferenciarlo de aeronaves tripuladas.",
+        "En países de Latinoamérica como México (AFAC), Colombia (Aerocivil) o Argentina (ANAC), los vuelos nocturnos en categoría recreativa suelen estar restringidos o requerir autorización específica y balizamiento luminoso certificado. Verifica siempre la normativa local vigente y el mapa de zonas aéreas."
+      ],
+      "callout": {
+        "label": "Seguridad nocturna",
+        "text": "Planifica siempre el vuelo de día en el mismo lugar para localizar cables eléctricos, antenas y árboles altos que serán invisibles de noche."
+      }
+    },
+    {
+      "heading": "El papel del estabilizador en exposiciones de 1 a 3 segundos",
+      "level": 2,
+      "paragraphs": [
+        "Una foto nocturna nítida de 2 segundos suspendido en el aire depende tanto del sensor como de la masa del dron y la rigidez del gimbal. Los modelos de más de 700 gramos como el Air 3S o el Mavic 3 resisten rachas de viento mucho mejor que un dron de 249 gramos.",
+        "Aun así, realiza 3 o 4 disparos seguidos de cada encuadre: las ligeras micro-vibraciones del viento pueden estropear una toma de 2 segundos mientras que la siguiente sale completamente definida."
+      ]
+    },
+    {
+      "heading": "Accesorios imprescindibles para volar de noche sin incidentes",
+      "level": 2,
+      "paragraphs": [
+        "Además de una luz estroboscópica verde homologada tipo VIFLY Strobe o Firehouse, lleva siempre una pista de aterrizaje reflectante o iluminada para no aterrizar sobre charcos o grava en la oscuridad.",
+        "No olvides retirar los filtros ND antes de despegar de noche; un filtro ND8 o ND16 puesto por descuido te obligará a multiplicar por 8 o 16 el ISO, arruinando la limpieza de la toma."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu dron nocturno ideal",
+    "paragraphs": [
+      "Si vas a volar con frecuencia en entornos complejos tras el ocaso, el DJI Air 3S ofrece una ventaja de seguridad real gracias a su sensor LiDAR frontal, además de un sensor de 1 pulgada muy limpio y un precio más contenido que la serie Mavic.",
+      "Si buscas la máxima latitud en archivo RAW y control de apertura f/2.8–f/11 para estelas de tráfico y fotografía arquitectónica profesional, el DJI Mavic 3 Classic o Mavic 3 Pro con sensor 4/3\" sigue siendo la referencia."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede volar un dron de noche en España con el certificado A1/A3?",
+      "answer": "Sí, la normativa EASA permite vuelos nocturnos en categoría abierta siempre que mantengas el dron a la vista (VLOS), respetes las zonas geográficas de ENAIRE y equipes el dron con una luz verde intermitente encendida."
+    },
+    {
+      "question": "¿Cuál es la velocidad máxima de obturación recomendable para fotos nocturnas sin trepidación?",
+      "answer": "Con un dron pesado (Air 3S o Mavic 3) y viento en calma (< 15 km/h), puedes lograr fotos nítidas entre 1 y 2 segundos disparando varias tomas. Con viento moderado, no bajes de 1/4 o 1/8 de segundo y sube el ISO."
+    },
+    {
+      "question": "¿Sirven los filtros de contaminación lumínica (Night / LPR) para drones?",
+      "answer": "Pueden ayudar ligeramente a atenuar el tono anaranjado de farolas antiguas de vapor de sodio, pero en ciudades con iluminación LED moderna restan luz útil sin aportar una mejora clara frente a corregir el balance de blancos en RAW."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-air-3s-analisis-opiniones",
+    "mejores-drones-camara-4k-estabilizador",
+    "mejores-drones-profesionales-fotografia-aerea",
+    "mejores-drones-autel-robotics",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

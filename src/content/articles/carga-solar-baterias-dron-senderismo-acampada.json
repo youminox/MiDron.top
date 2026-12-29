@@ -1,0 +1,217 @@
+{
+  "id": 264,
+  "slug": "carga-solar-baterias-dron-senderismo-acampada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "baterias-carga-energia",
+  "title": "Cargar Baterías de Dron con Paneles Solares y Estaciones Portátiles en Expediciones",
+  "metaDescription": "Guía práctica en español sobre cargar dron con placa solar camping: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "cargar dron con placa solar camping",
+  "secondaryKeywords": [
+    "jackery explorer 300 plus",
+    "ecoflow river 2",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre cargar dron con placa solar camping para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "Jackery Explorer 300 Plus",
+    "EcoFlow RIVER 2"
+  ],
+  "droneSpecBadge": {
+    "category": "Autonomía Off-Grid · Energía Solar y LiFePO4",
+    "weight": "Estaciones de 3,5 kg – 3,75 kg (base coche/campamento)",
+    "camera": "Carga directa USB-C PD (30W–100W) sin pérdidas de inversor AC",
+    "flightTime": "Una estación de 256–288 Wh recarga 8–12 baterías de DJI Mini o 4–5 de Air 3S",
+    "regulationAlert": "Nunca conectes un dron o batería directamente a un panel solar sin regulador USB-C PD o estación intermedia; las nubes cortan la carga y dañan el BMS."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "wordCount": 990,
+  "readTime": "5 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cargar baterías de dron en acampadas o expediciones con energía solar sin dañar la electrónica, utiliza siempre una estación de energía portátil LiFePO4 (como la EcoFlow RIVER 2 o la Jackery Explorer 300 Plus) como batería intermedia entre el panel solar y tu hub de carga USB-C. Conecta el centro de carga DJI directamente al puerto USB-C Power Delivery de 60W–100W de la estación para evitar las pérdidas del inversor de 230V y conseguir entre 5 y 11 recargas completas.",
+  "comparisonTable": {
+    "caption": "Capacidad de recarga estimada según batería de dron y estación portátil (256–288 Wh)",
+    "headers": [
+      "Batería de dron",
+      "Energía por batería",
+      "Recargas desde 256–288 Wh (USB-C)",
+      "Potencia USB-C ideal",
+      "Tiempo aprox. por carga"
+    ],
+    "rows": [
+      [
+        "DJI Mini 4 Pro (Estándar)",
+        "18,9 Wh",
+        "10 – 11 cargas completas",
+        "30 W USB-C PD",
+        "~58 min"
+      ],
+      [
+        "DJI Mini 4K",
+        "17,3 Wh",
+        "11 – 12 cargas completas",
+        "18–30 W USB-C PD",
+        "~65 min"
+      ],
+      [
+        "DJI Air 3 / Air 3S",
+        "62,6 Wh",
+        "3 – 4 cargas completas",
+        "65–100 W USB-C PD",
+        "~60 min"
+      ],
+      [
+        "DJI Mavic 3 / 3 Pro",
+        "77 Wh",
+        "2,5 – 3 cargas completas",
+        "65–100 W USB-C PD",
+        "~70 min"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "EcoFlow RIVER 2",
+      "badge": "Mejor Estación Solar Compacta",
+      "bestFor": "Viajeros en camper, acampada y expediciones que buscan carga solar rápida y puertos USB-C",
+      "category": "Estación Portátil LiFePO4 (256 Wh)",
+      "flightTime": "Recarga completa en enchufe en 60 min o ~3 horas con panel solar 110 W",
+      "cameraSpec": "Química LiFePO4 de 3.000+ ciclos + puerto USB-C PD de 60 W",
+      "rangeSpec": "Entrada solar MPPT de hasta 110 W (11–30 V)",
+      "weightClass": "3,5 kg",
+      "priceRange": "199 € – 249 €",
+      "keySpecs": [
+        "Capacidad de 256 Wh en solo 3,5 kg con asa trasera cómoda",
+        "Química LiFePO4 segura frente al calor y con más de 10 años de vida útil",
+        "Controlador MPPT integrado para exprimir paneles solares en días parcialmente nublados",
+        "Puerto USB-C bidireccional de 60 W ideal para hubs DJI Mini, Avata 2 y Air 3",
+        "Control y monitorización de vatios en tiempo real desde la app EcoFlow"
+      ],
+      "pros": [
+        "Carga ultrarrápida desde alternador del coche o red eléctrica en 1 hora",
+        "Precio muy competitivo para llevar química LiFePO4 y MPPT real",
+        "Ligera para mover del maletero a la tienda de campaña"
+      ],
+      "cons": [
+        "Puerto USB-C limitado a 60 W (el cargador 100W del Air 3/Mavic 3 irá algo más lento por USB-C)",
+        "Los 3,5 kg no son para llevar en mochila de trekking, sino en vehículo o campamento base"
+      ],
+      "analysis": "La EcoFlow RIVER 2 es una de las soluciones más prácticas para pilotos que pasan varios días en furgoneta o acampada lejos de enchufes. Sus 256 Wh permiten recargar alrededor de diez baterías de un DJI Mini 4 Pro o tres de un Air 3S usando directamente su puerto USB-C de 60 W, sin desperdiciar energía encendiendo el inversor de corriente alterna. Si le conectas un panel solar plegable de 100 W durante la mañana, recuperas la estación mientras sales a volar.",
+      "queryES": "EcoFlow RIVER 2 estacion energia portatil",
+      "queryUS": "EcoFlow RIVER 2 portable power station"
+    },
+    {
+      "name": "Jackery Explorer 300 Plus",
+      "badge": "Máxima Potencia USB-C (100 W)",
+      "bestFor": "Pilotos de DJI Air 3S o Mavic 3 Pro que necesitan 100 W USB-C reales en campamento",
+      "category": "Estación Portátil LiFePO4 (288 Wh)",
+      "flightTime": "Carga rápida USB-C PD 100 W para drones medianos y portátiles",
+      "cameraSpec": "Doble puerto USB-C (hasta 100 W) + química LiFePO4 de 3.000 ciclos",
+      "rangeSpec": "Entrada solar de hasta 100 W con conector DC8020",
+      "weightClass": "3,75 kg",
+      "priceRange": "249 € – 329 €",
+      "keySpecs": [
+        "Capacidad ampliada a 288 Wh con celdas LiFePO4 seguras",
+        "Dos puertos USB-C de hasta 100 W para cargar rápido el hub del Air 3S o un MacBook",
+        "Pack disponible con panel solar portátil de 40 W o 100 W",
+        "Silenciosa y con gestión térmica eficiente en verano",
+        "Diseño compacto cúbico fácil de encajar en maleteros"
+      ],
+      "pros": [
+        "Los 100 W USB-C permiten cargar el hub del DJI Air 3/3S y Mavic 3 a máxima velocidad sin inversor",
+        "Excelente calidad de construcción y seguridad certificada",
+        "Muy fácil de usar con paneles solares portátiles"
+      ],
+      "cons": [
+        "Algo más cara que la EcoFlow RIVER 2 base",
+        "La carga por red eléctrica tarda unas 2 horas (frente a 1 hora en EcoFlow)"
+      ],
+      "analysis": "La ventaja diferencial de la Jackery Explorer 300 Plus para pilotos de drones avanzados está en sus puertos USB-C Power Delivery de 100 W. Mientras estaciones más antiguas obligaban a enchufar el ladrillo de pared de 230 V para cargar rápido un DJI Air 3S o Mavic 3 Pro (perdiendo un 20 % de energía en la conversión DC-AC-DC), aquí conectas el hub directamente por USB-C a 100 W máximos con eficiencia cercana al 90 %.",
+      "queryES": "Jackery Explorer 300 Plus",
+      "queryUS": "Jackery Explorer 300 Plus"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-conectar-directo-a-placa",
+      "heading": "Por qué nunca debes conectar el dron directamente a un panel solar",
+      "level": 2,
+      "paragraphs": [
+        "Muchos pilotos novatos compran un panel solar plegable barato de 20 W con salida USB y enchufan directamente el dron o el centro de carga. En cuanto pasa una nube o cambia el ángulo del sol, el voltaje cae por debajo del umbral mínimo y el hub de carga se reinicia una y otra vez.",
+        "Esos cortes y picos continuos interrumpen el protocolo Power Delivery, calientan el circuito de gestión de la batería (BMS) y apenas logran cargar un 15 % en toda una tarde. La regla de oro en expediciones es cargar primero un banco intermedio (powerbank USB-C PD en rutas a pie, o estación portátil en campamento base) y alimentar desde ahí las baterías del dron de forma estable."
+      ],
+      "callout": {
+        "label": "Fórmula para trekking ligero a pie",
+        "text": "Si haces senderismo de varios días cargando todo en la mochila, deja la estación de 3,5 kg en el coche y lleva una powerbank USB-C PD de 20.000 mAh (~74 Wh, ~400 g) junto a un panel solar compacto de 28–40 W que la recargue durante las paradas."
+      }
+    },
+    {
+      "id": "usb-c-vs-enchufe-230v",
+      "heading": "Usa siempre el puerto USB-C y apaga el inversor AC de la estación",
+      "level": 2,
+      "paragraphs": [
+        "Las baterías de las estaciones portátiles almacenan energía en corriente continua (DC), igual que las baterías de tu dron. Si enciendes la toma de enchufe doméstico de 230 V (AC) para conectar el cargador de pared, la estación tiene que transformar DC a AC y el cargador volver a transformar AC a DC, perdiendo entre un 15 % y un 25 % de energía en forma de calor y ventiladores.",
+        "Utilizando directamente el puerto USB-C PD (Power Delivery) con el hub de carga oficial del dron, aprovechas prácticamente el 90 % de los vatios-hora disponibles y cargas en silencio."
+      ]
+    },
+    {
+      "id": "cuidados-termicos-en-acampada",
+      "heading": "Cuidado con el sol directo sobre las baterías mientras cargan",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico en acampada es dejar el panel solar al sol —donde debe estar— y colocar justo al lado, sobre la hierba caliente o el capó del coche, la estación portátil y las baterías del dron cargando. Las baterías inteligentes DJI bloquean automáticamente la carga si superan los 40–45 °C para evitar daños químicos.",
+        "Utiliza un cable alargador solar para dejar el panel a pleno sol y mantén siempre la estación portátil y las baterías del dron a la sombra, debajo del coche o dentro de la tienda ventilada."
+      ],
+      "bullets": [
+        "Panel solar: al sol directo y orientado perpendicularmente cada 2–3 horas.",
+        "Estación portátil y baterías de dron: siempre a la sombra y sobre superficie seca.",
+        "Deja enfriar 15 minutos una batería recién volada antes de conectarla al hub."
+      ]
+    },
+    {
+      "id": "calcular-tamano-panel-solar",
+      "heading": "Cómo dimensionar la potencia del panel solar (40 W vs 100 W)",
+      "level": 2,
+      "paragraphs": [
+        "Un panel plegable de 40 W suele entregar entre 25 y 32 W reales al mediodía, suficiente para mantener cargadas las baterías de un DJI Mini si realizas dos o tres vuelos diarios. Para reponer una estación portátil de 256 Wh que alimenta baterías grandes de DJI Air 3S o Mavic 3 en una sola mañana soleada, necesitas un panel portátil de 100 W o 110 W con conector MC4 o XT60 compatible con el regulador MPPT de tu estación."
+      ]
+    },
+    {
+      "id": "carga-en-coche-alternador",
+      "heading": "Aprovechar el coche en movimiento como respaldo en días nublados",
+      "level": 2,
+      "paragraphs": [
+        "En rutas de montaña donde la meteorología cambia rápido y el cielo se cubre, no dependas únicamente de la radiación solar. Tanto la EcoFlow RIVER 2 como la Jackery Explorer 300 Plus admiten carga rápida desde la toma de mechero de 12 V mientras conduces entre localizaciones, recuperando alrededor de 90–100 W por hora de trayecto sin agotar la batería de arranque del vehículo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos vatios reales produce un panel solar portátil de 100 W?",
+      "answer": "En condiciones reales de campo con sol despejado y buena orientación suele entregar entre 65 W y 82 W sostenidos. Con nubes altas cae a 15–30 W, por lo que conviene sobredimensionar ligeramente el panel respecto a tus necesidades."
+    },
+    {
+      "question": "¿Puedo cargar las baterías de mi DJI Mini 4 Pro con una powerbank normal de móvil?",
+      "answer": "Sí, pero para lograr tiempos normales (~60 min) necesitas que la powerbank tenga salida USB-C Power Delivery (PD) de al menos 30 W. Con puertos USB-A antiguos de 5V/2A tardará más de 3 horas por batería."
+    },
+    {
+      "question": "¿Las estaciones como EcoFlow RIVER 2 o Jackery 300 Plus se pueden subir al avión?",
+      "answer": "No. Las aerolíneas limitan las baterías de litio en cabina a un máximo de 100 Wh (o 160 Wh con permiso especial). Una estación de 256–288 Wh está pensada para viajes en coche, furgoneta o expediciones terrestres."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baterias-cargadores-hubs-drones",
+    "bateria-inteligente-dji-mini-4-pro-mini-3",
+    "centro-carga-bidireccional-dji-mini-4-pro",
+    "mejores-estaciones-energia-bolsas-lipo-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

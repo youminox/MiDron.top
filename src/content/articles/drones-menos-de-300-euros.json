@@ -1,0 +1,282 @@
+{
+  "id": 275,
+  "slug": "drones-menos-de-300-euros",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "drones-camara-ultraligeros",
+  "title": "Mejores Drones por Menos de 300 €/$ con Cámara 4K Real y Gimbal",
+  "metaDescription": "Guía de mejores drones menos de 300 euros: comparamos DJI Mini 4K y Potensic ATOM 4K y los mejores modelos reales en Amazon España y USA/Latam con pros, contras y precios.",
+  "primaryKeyword": "mejores drones menos de 300 euros",
+  "secondaryKeywords": [
+    "dji mini 4k",
+    "potensic atom 4k",
+    "fimi x8 mini v2",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en mejores drones menos de 300 euros con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "DJI Mini 4K",
+    "Potensic ATOM 4K",
+    "FIMI X8 Mini V2",
+    "Holy Stone HS900"
+  ],
+  "droneSpecBadge": {
+    "category": "Calidad-Precio (< 300 €/$)",
+    "weight": "Todos por debajo de 249 g (Clase C0)",
+    "camera": "4K/30 fps con gimbal mecánico de 3 ejes",
+    "flightTime": "29 a 37 minutos por batería",
+    "regulationAlert": "Al pesar menos de 250 g, en España y Europa no requieren examen A1/A3 para volar en subcategoría A1, solo registro de operador."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "wordCount": 1537,
+  "readTime": "8 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Por menos de 300 €/$ el claro ganador en Amazon es el DJI Mini 4K (299 € estándar), el único en este precio con transmisión digital O2 de hasta 10 km, gimbal mecánico de 3 ejes real y resistencia al viento de Nivel 5 (38 km/h). Si buscas un pack con más baterías dentro del mismo presupuesto, el Potensic ATOM 4K ofrece seguimiento visual de sujetos y un vuelo muy estable.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores drones sub-250 g con cámara 4K por menos de 300 €/$",
+    "headers": [
+      "Modelo",
+      "Gimbal mecánico",
+      "Resolución máxima",
+      "Autonomía",
+      "Transmisión / Alcance",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "DJI Mini 4K",
+        "3 ejes motorizados",
+        "4K / 30 fps (100 Mbps)",
+        "31 minutos",
+        "DJI O2 (10 km FCC / 6 km CE)",
+        "299 € / 299 $"
+      ],
+      [
+        "Potensic ATOM 4K",
+        "3 ejes motorizados",
+        "4K / 30 fps (Sony CMOS)",
+        "32 minutos",
+        "PixSync 3.0 (6 km)",
+        "269 € – 299 €"
+      ],
+      [
+        "FIMI X8 Mini V2",
+        "3 ejes motorizados",
+        "4K / 30 fps (100 Mbps)",
+        "31 – 37 minutos",
+        "RokLink 9 km",
+        "279 € – 299 €"
+      ],
+      [
+        "Holy Stone HS900",
+        "3 ejes motorizados",
+        "4K / 30 fps (Sony 1/2.3\")",
+        "30 minutos",
+        "Repetidor digital (6 km)",
+        "249 € – 289 $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4K",
+      "badge": "Mejor Compra < 300 €",
+      "bestFor": "Principiantes y viajeros que quieren fiabilidad DJI, vídeo 4K real y cero problemas de señal",
+      "category": "Dron Ultraligero C0",
+      "flightTime": "31 minutos",
+      "cameraSpec": "CMOS 1/2.3\" 12 MP · 4K/30 fps 100 Mbps · Gimbal 3 ejes",
+      "rangeSpec": "DJI O2 (10 km FCC / 6 km CE)",
+      "weightClass": "246 g (Clase C0)",
+      "priceRange": "299 € / 299 $",
+      "keySpecs": [
+        "Gimbal mecánico real de 3 ejes que elimina vibraciones incluso con viento",
+        "Transmisión O2 inmune a interferencias Wi-Fi urbanas",
+        "Motores brushless resistentes al viento Nivel 5 (38 km/h)",
+        "Modos QuickShots automáticos (Dronie, Hélice, Cohete, Órbita)"
+      ],
+      "pros": [
+        "Estabilidad de vuelo y suavidad de vídeo muy superiores a cualquier clon económico",
+        "App DJI Fly pulida, fiable y con mapas de vuelo claros",
+        "Enorme disponibilidad de baterías y hélices en Amazon"
+      ],
+      "cons": [
+        "No incluye sensores de obstáculos laterales ni frontales",
+        "El pack de 299 € incluye una sola batería (el Fly More sube el presupuesto)"
+      ],
+      "analysis": "El DJI Mini 4K ha democratizado la grabación aérea seria por debajo de los 300 euros. Mientras decenas de drones baratos anuncian 'cámara 4K' usando sensores interpolados sin estabilizador real, el Mini 4K ofrece un sensor Sony 1/2.3\" de 100 Mbps montado sobre un gimbal mecánico de 3 ejes idéntico al del Mini 2 SE, pero con resolución 4K nativa y zoom digital 2x. Su sistema de transmisión O2 garantiza un enlace sólido donde los drones Wi-Fi pierden la señal a los 150 metros.",
+      "queryES": "DJI Mini 4K",
+      "queryUS": "DJI Mini 4K"
+    },
+    {
+      "name": "Potensic ATOM 4K",
+      "badge": "Mejor Alternativa con Seguimiento",
+      "bestFor": "Quienes buscan seguimiento visual de sujetos y packs con múltiples baterías a precio contenido",
+      "category": "Dron Ultraligero Sub-250 g",
+      "flightTime": "32 minutos",
+      "cameraSpec": "Sony CMOS 1/3\" 12 MP · 4K/30 fps · Gimbal 3 ejes",
+      "rangeSpec": "PixSync 3.0 hasta 6 km",
+      "weightClass": "249 g",
+      "priceRange": "269 € – 299 €",
+      "keySpecs": [
+        "Seguimiento visual Visual Tracking para seguir personas o bicicletas",
+        "Gimbal mecánico de 3 ejes con sensor Sony CMOS",
+        "Carga rápida en hub paralelo de hasta 3 baterías (en versión Fly More)",
+        "Resistencia al viento Nivel 5 y retorno automático GPS"
+      ],
+      "pros": [
+        "Incluye seguimiento visual activo (función ausente en el DJI Mini 4K)",
+        "Muy buen comportamiento de vuelo y respuesta del mando",
+        "Frecuentes ofertas en Amazon por debajo de 270 €"
+      ],
+      "cons": [
+        "Menor rango dinámico que DJI en escenas con contraluz fuerte",
+        "La app PotensicPro es funcional pero menos refinada que DJI Fly"
+      ],
+      "analysis": "El Potensic ATOM 4K (ojo: elegir la versión con gimbal de 3 ejes, no el ATOM SE de 2 ejes EIS) es el rival más serio del DJI Mini 4K en este rango de precio. Su gran baza es incluir seguimiento visual por cámara, permitiéndote grabar rutas en bicicleta o senderismo de forma autónoma, manteniendo un peso exacto de 249 gramos.",
+      "queryES": "Potensic ATOM 4K gimbal 3 ejes",
+      "queryUS": "Potensic ATOM 4K 3-axis gimbal"
+    },
+    {
+      "name": "FIMI X8 Mini V2",
+      "badge": "Mayor Alcance y Autonomía",
+      "bestFor": "Pilotos que valoran compatibilidad con baterías Plus de 37 min y vuelo por waypoints",
+      "category": "Dron Ultraligero Sub-250 g",
+      "flightTime": "31 min (estándar) / 37 min (Plus)",
+      "cameraSpec": "CMOS 1/2.5\" 12 MP · 4K/30 fps 100 Mbps · Gimbal 3 ejes",
+      "rangeSpec": "RokLink hasta 9 km",
+      "weightClass": "245 g (con batería estándar)",
+      "priceRange": "279 € – 299 €",
+      "keySpecs": [
+        "Transmisión TDMA RokLink de hasta 9 km con baja latencia",
+        "Planificación de rutas por Waypoints y seguimiento inteligente",
+        "Admite disparo de fotos en formato DNG (RAW)",
+        "Puerto USB-C directo en la batería para carga rápida"
+      ],
+      "pros": [
+        "Incluye planificación automática por puntos Waypoints",
+        "Permite cargar la batería directamente por USB-C sin hub",
+        "Buena autonomía real por encima de los 26 minutos efectivos"
+      ],
+      "cons": [
+        "Si montas la batería Plus de 37 min supera los 250 gramos (266 g)",
+        "Menor disponibilidad de repuestos físicos en tiendas locales"
+      ],
+      "analysis": "El FIMI X8 Mini V2 (ecosistema Xiaomi) destaca por incluir funciones avanzadas como rutas programadas por Waypoints y grabación en formato F-Log ligero a un precio inferior a 300 euros. Con la batería estándar se mantiene en 245 gramos cumpliendo la norma sub-250 g.",
+      "queryES": "FIMI X8 Mini V2",
+      "queryUS": "FIMI X8 Mini V2"
+    },
+    {
+      "name": "Holy Stone HS900",
+      "badge": "Opción Sub-250 g Económica",
+      "bestFor": "Usuarios que buscan un dron con gimbal de 3 ejes y sensor Sony en ofertas puntuales por ~250 €",
+      "category": "Dron Sub-250 g",
+      "flightTime": "30 minutos",
+      "cameraSpec": "Sony 1/2.3\" 48 MP · 4K/30 fps · Gimbal 3 ejes",
+      "rangeSpec": "Transmisión digital hasta 6 km",
+      "weightClass": "249 g",
+      "priceRange": "249 € – 289 $",
+      "keySpecs": [
+        "Gimbal mecánico de 3 ejes con estabilización fluida",
+        "Modos inteligentes: seguimiento, órbita y ruta GPS",
+        "Mando con conexión por cable al smartphone"
+      ],
+      "pros": [
+        "Buen salto de calidad frente a la gama básica de Holy Stone",
+        "Frecuentes cupones de descuento en Amazon"
+      ],
+      "cons": [
+        "Procesado de imagen menos natural que DJI y Potensic",
+        "Valor de reventa inferior al de marcas líderes"
+      ],
+      "analysis": "El Holy Stone HS900 es el primer modelo sub-250 g de la marca que compite de forma seria incorporando un gimbal mecánico real de 3 ejes y sensor Sony. Es una alternativa válida si lo encuentras con cupón de descuento marcado claramente por debajo del DJI Mini 4K.",
+      "queryES": "Holy Stone HS900",
+      "queryUS": "Holy Stone HS900"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La diferencia entre '4K real con gimbal' y '4K de juguete'",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon abundan drones de 80 a 150 euros que anuncian 'Cámara 4K UHD'. En la práctica, la mayoría carece de estabilizador mecánico: solo montan un sensor diminuto fijo o con un servo de inclinación, generando vídeos temblorosos que marean al verlos.",
+        "Al subir al umbral de los 250–300 euros accedes por fin a un gimbal motorizado de 3 ejes (cabeceo, alabeo y guiñada) que compensa físicamente el viento y las inclinaciones del dron en tiempo real, ofreciendo planos horizontales perfectamente estables."
+      ],
+      "bullets": [
+        "Exige siempre 'Gimbal mecánico de 3 ejes' (no te conformes con EIS digital).",
+        "Verifica que grabe en tarjeta microSD a al menos 60–100 Mbps.",
+        "Evita drones que transmiten solo por Wi-Fi 2.4/5 GHz sin repetidor dedicado."
+      ]
+    },
+    {
+      "heading": "Ventajas de la categoría sub-250 gramos en España y Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "Los cuatro modelos seleccionados pesan menos de 250 gramos (clase C0 en la Unión Europea). Esto significa que en España puedes volarlos en subcategoría A1 sin necesidad de aprobar el examen teórico A1/A3 (aunque sí debes registrarte gratuitamente como operador en AESA y respetar zonas restringidas en ENAIRE).",
+        "En países latinoamericanos como México (AFAC), Colombia (Aerocivil) o Chile (DGAC), el umbral de 250 gramos también simplifica enormemente los trámites de registro frente a aeronaves más pesadas."
+      ],
+      "callout": {
+        "label": "Cuidado con el peso",
+        "text": "Si añades protectores de hélices o una batería de alta capacidad que eleve el peso por encima de 250 g, el dron deja de beneficiarse de las exenciones de peso ultraligero."
+      }
+    },
+    {
+      "heading": "Transmisión O2 / RokLink frente a Wi-Fi convencional",
+      "level": 2,
+      "paragraphs": [
+        "Un dron de 300 euros debe permitirte volar con tranquilidad a 300 o 500 metros sin que la imagen de la pantalla se congele. El sistema OcuSync O2 del DJI Mini 4K y el RokLink del FIMI X8 Mini V2 utilizan modulación digital bidireccional con salto de frecuencia automático.",
+        "Esto marca una diferencia abismal en zonas costeras o parques cercanos a ciudades donde el espectro Wi-Fi está saturado."
+      ]
+    },
+    {
+      "heading": "Qué sacrificas en este rango de precio frente a drones de 700 €",
+      "level": 2,
+      "paragraphs": [
+        "Para mantener el precio por debajo de 300 €, los fabricantes prescinden de sensores anticolisión frontales, traseros y laterales (solo incluyen sensores inferiores de altitud para el aterrizaje). Por tanto, debes mantener siempre contacto visual directo y evitar volar hacia atrás cerca de árboles.",
+        "También renuncias a perfiles de color de 10 bits (D-Log M) y a sensores grandes de 1/1.3\" o 1\", por lo que su punto fuerte es la grabación diurna con buena luz."
+      ]
+    },
+    {
+      "heading": "Presupuesto oculto: tarjeta microSD V30 y batería extra",
+      "level": 2,
+      "paragraphs": [
+        "Ten en cuenta que los packs base por 299 € incluyen una sola batería (unos 22–25 minutos reales de vuelo útil descontando el margen de aterrizaje). Reserva unos 20 € para una tarjeta microSD V30 de 128 GB y, en cuanto puedas, añade una segunda batería para disfrutar de salidas completas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál elegir según tu prioridad de vuelo",
+    "paragraphs": [
+      "Si buscas la opción más fiable, con mejor soporte postventa, reventa alta y vídeo 4K estable desde el primer día, compra el DJI Mini 4K.",
+      "Si necesitas seguimiento automático para grabarte caminando, corriendo o en bicicleta sin gastar 700 € en un Mini 4 Pro, el Potensic ATOM 4K con gimbal de 3 ejes es la mejor alternativa por debajo de 300 €."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es mejor por menos de 300 euros: DJI Mini 4K o Potensic ATOM 4K?",
+      "answer": "El DJI Mini 4K gana en solidez de transmisión (O2), calidad de la app DJI Fly y rango dinámico de color. El Potensic ATOM 4K gana si valoras tener seguimiento visual automático de sujetos (Visual Tracking) y un precio algo más bajo en packs con baterías."
+    },
+    {
+      "question": "¿Tienen sensores para no chocar contra árboles los drones de menos de 300 euros?",
+      "answer": "No. En este rango de precios solo incluyen sensores ópticos en la panza para aterrizar suavemente y mantener la altura cerca del suelo. Para tener sensores omnidireccionales hay que subir a modelos como el DJI Mini 4 Pro."
+    },
+    {
+      "question": "¿Puedo volar un dron de 249 gramos en la ciudad?",
+      "answer": "En España y Europa puedes volar en entorno urbano en subcategoría A1 si el dron es C0 (< 250 g), pero nunca sobre concentraciones de personas y siempre consultando antes ENAIRE Drones (en muchas ciudades hay CTR aeroportuarios que exigen permisos o prohíben el vuelo)."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-flip-analisis-opiniones",
+    "dji-mini-4-pro-opiniones-analisis",
+    "dji-mini-4k-analisis-opiniones",
+    "dji-neo-analisis-opiniones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

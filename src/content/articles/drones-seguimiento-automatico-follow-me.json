@@ -1,0 +1,352 @@
+{
+  "id": 287,
+  "slug": "drones-seguimiento-automatico-follow-me",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "drones-camara-ultraligeros",
+  "title": "Mejores Drones con Seguimiento Automático ActiveTrack / Follow Me",
+  "metaDescription": "Guía de drones con seguimiento automatico follow me: comparamos DJI Mini 4 Pro y DJI Flip y los mejores modelos reales en Amazon España y USA/Latam con pros, contras y precios.",
+  "primaryKeyword": "drones con seguimiento automatico follow me",
+  "secondaryKeywords": [
+    "dji mini 4 pro",
+    "dji flip",
+    "hoverair x1 promax",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en drones con seguimiento automatico follow me con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "DJI Mini 4 Pro",
+    "DJI Flip",
+    "HOVERAir X1 ProMax",
+    "DJI Air 3S",
+    "DJI Neo"
+  ],
+  "droneSpecBadge": {
+    "category": "Drones con Seguimiento IA",
+    "weight": "135 g a 724 g (Clases C0 y C1)",
+    "camera": "4K/60fps hasta 8K/30fps",
+    "flightTime": "16 a 45 minutos por batería",
+    "regulationAlert": "Al usar seguimiento automático debes seguir manteniendo el dron a la vista (VLOS) y respetar la distancia con terceros y obstáculos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "wordCount": 2108,
+  "readTime": "11 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores drones con seguimiento automático (ActiveTrack / Follow Me) combinan visión por computadora con sensores anticolisión omnidireccionales. El DJI Mini 4 Pro es la referencia sub-250g con ActiveTrack 360° y sensores en todas direcciones; el DJI Air 3S lidera en deportes rápidos hasta 72 km/h con sensor LiDAR frontal; y el HOVERAir X1 ProMax o el DJI Flip destacan si buscas despegue en mano y seguimiento sin emisora.",
+  "comparisonTable": {
+    "caption": "Comparativa de drones con seguimiento automático ActiveTrack / Follow Me en Amazon",
+    "headers": [
+      "Modelo",
+      "Peso / Clase",
+      "Sensores anticolisión",
+      "Velocidad máx. seguimiento",
+      "¿Requiere mando?",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "DJI Mini 4 Pro",
+        "249 g (C0)",
+        "Omnidireccionales (360°)",
+        "~43–57 km/h",
+        "Sí (RC-N2 o RC 2)",
+        "799 € / 759 $"
+      ],
+      [
+        "DJI Flip",
+        "249 g (C0)",
+        "Frontal infrarrojo + abajo",
+        "~43 km/h",
+        "Opcional (vuela solo)",
+        "439 € / 439 $"
+      ],
+      [
+        "HOVERAir X1 ProMax",
+        "192 g (C0)",
+        "Trasero + abajo (aro cerrado)",
+        "42 km/h sostenido (60 pico)",
+        "No (autónomo)",
+        "699 € / 699 $"
+      ],
+      [
+        "DJI Air 3S",
+        "724 g (C1)",
+        "Omnidireccionales + LiDAR",
+        "~75 km/h",
+        "Sí (RC-N3 o RC 2)",
+        "1.099 € / 1.099 $"
+      ],
+      [
+        "DJI Neo",
+        "135 g (C0)",
+        "Sin obstáculos (aro cerrado)",
+        "~28 km/h",
+        "Opcional (vuela solo)",
+        "199 € / 199 $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "Mejor Seguimiento Sub-250g",
+      "bestFor": "Ciclistas, corredores y viajeros que exigen evitación de obstáculos 360° bajo 250 g",
+      "category": "Dron Ultraligero con ActiveTrack 360°",
+      "flightTime": "34 min nominales",
+      "cameraSpec": "4K/60fps HDR · D-Log M 10-bit · 1/1.3\"",
+      "rangeSpec": "O4 hasta 20 km (FCC) / 10 km (CE)",
+      "weightClass": "249 g (Clase C0)",
+      "priceRange": "799 € / 759 $",
+      "keySpecs": [
+        "ActiveTrack 360° con rueda táctil para cambiar ángulo de seguimiento en vivo",
+        "Sensores binoculares gran angular en todas las direcciones (APAS 5.0)",
+        "Grabación vertical 4K/60fps real girando el gimbal físicamente",
+        "Transmisión O4 de baja latencia y perfil de color D-Log M de 10 bits"
+      ],
+      "pros": [
+        "Es capaz de esquivar ramas y troncos mientras te sigue lateralmente o de frente",
+        "Peso de 249 gramos que simplifica los vuelos recreativos frente a drones grandes",
+        "Calidad cinematográfica 4K/60fps HDR y 4K/100fps para cámara lenta"
+      ],
+      "cons": [
+        "Necesitas llevar la emisora contigo (en el manillar o mochila) durante el seguimiento",
+        "Las ramas finas sin hojas siguen siendo difíciles de detectar a alta velocidad"
+      ],
+      "analysis": "El DJI Mini 4 Pro es el primer dron de menos de 250 gramos capaz de ejecutar un seguimiento lateral y orbital verdaderamente fiable entre obstáculos. Su sistema ActiveTrack 360° permite dibujar trayectorias en la pantalla del DJI RC 2 para que el dron pase de seguirte por detrás a adelantarte y grabarte de frente sin cortar el plano. Gracias a sus cuatro sensores ojo de pez y al sistema APAS, el dron frena o rodea árboles de forma autónoma mientras mantiene la estabilidad de su cámara 4K/60fps HDR.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    },
+    {
+      "name": "DJI Flip",
+      "badge": "Mejor Calidad-Precio sin Mando",
+      "bestFor": "Creadores y senderistas que buscan seguimiento autónomo con calidad 1/1.3\"",
+      "category": "Dron Plegable con Protectores",
+      "flightTime": "31 min nominales",
+      "cameraSpec": "4K/60fps HDR · 1/1.3\" f/1.7",
+      "rangeSpec": "O4 hasta 13 km (con mando)",
+      "weightClass": "249 g (Clase C0)",
+      "priceRange": "439 € / 439 $",
+      "keySpecs": [
+        "Despegue desde la palma de la mano y selección de modo Follow con un botón",
+        "Protectores de hélices integrados de fibra de carbono plegables",
+        "Sensor 1/1.3\" con grabación 4K/60fps y modo vertical 2.7K",
+        "Compatible con emisora DJI RC 2 / RC-N3 y control por voz desde la app"
+      ],
+      "pros": [
+        "Funciona sin emisora para seguimiento cercano y también como dron O4 tradicional",
+        "Sus aros integrados protegen las hélices y evitan cortes al recogerlo en la mano",
+        "Sensor muy superior al de otros drones selfie económicos"
+      ],
+      "cons": [
+        "Solo cuenta con sensor infrarrojo frontal, no esquiva obstáculos laterales o traseros",
+        "En días con viento fuerte sufre más deriva que el Mini 4 Pro"
+      ],
+      "analysis": "El DJI Flip ocupa el punto medio perfecto entre un dron selfie autónomo y un dron de viaje convencional. Si sales a correr o hacer una ruta de montaña, puedes sacarlo de la mochila, pulsar el botón lateral de seguimiento y dejar que despegue de tu mano para seguirte sin sacar ningún mando. Y cuando llegas a un mirador espectacular, lo emparejas con tu emisora para volar a cientos de metros con transmisión O4 y sensor 4K de 1/1.3 pulgadas.",
+      "queryES": "DJI Flip dron",
+      "queryUS": "DJI Flip drone"
+    },
+    {
+      "name": "HOVERAir X1 ProMax",
+      "badge": "Especialista Deportes Extremos",
+      "bestFor": "Ciclismo de carretera/MTB, esquí y deportes de acción a 40+ km/h sin emisora",
+      "category": "Cámara Voladora Autónoma",
+      "flightTime": "16 min nominales",
+      "cameraSpec": "8K/30fps · 4K/120fps · 1/1.3\" CMOS",
+      "rangeSpec": "Autónomo (beacon opcional hasta 1 km)",
+      "weightClass": "192 g (Clase C0)",
+      "priceRange": "699 € / 699 $",
+      "keySpecs": [
+        "Seguimiento autónomo sostenido a 42 km/h (picos de 60 km/h) sin llevar mando",
+        "Grabación hasta 8K/30fps y 4K/120fps con perfil HLG de 10 bits",
+        "Sensores de proximidad traseros e inferiores (dToF) para evitar choques al retroceder",
+        "Chasis plegable de 192 g con jaula protectora cerrada alrededor de las hélices"
+      ],
+      "pros": [
+        "El seguimiento más rápido y fluido del mercado sin usar emisora ni teléfono",
+        "Compatible con baliza Beacon opcional para mejorar el seguimiento en esquí o bici",
+        "Cabe literalmente en el bolsillo trasero de un maillot de ciclismo"
+      ],
+      "cons": [
+        "Autonomía real de unos 12–14 minutos por batería",
+        "Precio elevado para ser un dron pensado sobre todo para planos cercanos"
+      ],
+      "analysis": "El HOVERAir X1 ProMax está diseñado específicamente para deportistas que no pueden detenerse a pilotar un mando tradicional. A diferencia del X1 estándar (limitado a baja velocidad), el ProMax mantiene el ritmo de una bicicleta de carretera o una bajada de esquí hasta 42 km/h de forma sostenida, grabando en 4K a 60/120 fps o incluso en 8K. Su sistema de aterrizaje inteligente en la mano y sus sensores traseros para el modo seguimiento frontal lo convierten en el compañero definitivo de acción.",
+      "queryES": "HOVERAir X1 ProMax",
+      "queryUS": "HOVERAir X1 ProMax"
+    },
+    {
+      "name": "DJI Air 3S",
+      "badge": "Rey en Viento y LiDAR",
+      "bestFor": "Seguimiento de vehículos, motos, embarcaciones y deportes con baja luz",
+      "category": "Dron Profesional Doble Cámara",
+      "flightTime": "45 min nominales",
+      "cameraSpec": "4K/60fps HDR · 1\" CMOS + Tele 70 mm",
+      "rangeSpec": "O4 hasta 20 km (FCC)",
+      "weightClass": "724 g (Clase C1)",
+      "priceRange": "1.099 € / 1.099 $",
+      "keySpecs": [
+        "Sensor LiDAR frontal orientado hacia adelante para detectar obstáculos incluso de noche",
+        "ActiveTrack 360° capaz de seguir coches o barcos a más de 70 km/h",
+        "Doble cámara: angular de 1 pulgada (24 mm) y teleobjetivo medio de 70 mm",
+        "Autonomía líder de 45 minutos y resistencia al viento de 43 km/h"
+      ],
+      "pros": [
+        "El sensor LiDAR marca la diferencia real al esquivar cables o ramas en sombra",
+        "Su teleobjetivo de 70 mm permite un seguimiento cinematográfico con fondo comprimido",
+        "Velocidad y estabilidad muy superiores en costa o montaña con viento"
+      ],
+      "cons": [
+        "Supera los 250 g (clase C1): requiere certificado A1/A3 en Europa",
+        "Precio y tamaño mayores que la gama Mini"
+      ],
+      "analysis": "Cuando necesitas seguir sujetos rápidos como vehículos en pistas de tierra, motos o embarcaciones, ningún dron sub-250 g tiene la potencia ni la resistencia al viento del DJI Air 3S. Incorpora un sensor LiDAR frontal que trabaja junto a las cámaras omnidireccionales, permitiéndole esquivar obstáculos incluso en crepúsculos o bosques sombríos. Además, poder ejecutar ActiveTrack utilizando su cámara teleobjetivo de 70 mm genera planos con un desenfoque y compresión óptica imposibles en un angular tradicional.",
+      "queryES": "DJI Air 3S",
+      "queryUS": "DJI Air 3S"
+    },
+    {
+      "name": "DJI Neo",
+      "badge": "Entrada Económica Autónoma",
+      "bestFor": "Caminatas, vlogs urbanos y seguimiento ocasional por menos de 200 €/$",
+      "category": "Microdron Selfie Autónomo",
+      "flightTime": "18 min nominales",
+      "cameraSpec": "4K/30fps · Sensor 1/2\" · 1軸 + EIS",
+      "rangeSpec": "Autónomo / WiFi 50 m / O4 con mando",
+      "weightClass": "135 g (Clase C0)",
+      "priceRange": "199 € / 199 $",
+      "keySpecs": [
+        "Peso mínimo de 135 gramos con protectores integrados en todo el perímetro",
+        "Modos automáticos (Seguir, Órbita, Dronie) seleccionables con un botón superior",
+        "22 GB de almacenamiento interno integrado (sin necesidad de microSD)",
+        "Grabación de audio en la app DJI Fly con cancelación de ruido de hélices"
+      ],
+      "pros": [
+        "Precio imbatible de 199 €/$ para probar el seguimiento por IA real",
+        "Muy seguro alrededor de personas gracias a su bajo peso y hélices cerradas"
+      ],
+      "cons": [
+        "No tiene sensores anticolisión: chocará si hay ramas detrás o a los lados",
+        "Estabilización de 1 eje + electrónica, inferior en viento al Flip o Mini 4 Pro"
+      ],
+      "analysis": "El DJI Neo democratizó el seguimiento automático por debajo de los 200 euros. Con 135 gramos de peso, despega de la palma de la mano en tres segundos y te sigue caminando o trotando suave mientras graba en 4K a 30 fps sobre sus 22 GB internos. Su limitación principal es la ausencia de sensores de obstáculos y una velocidad máxima de seguimiento moderada (~28 km/h), por lo que está pensado para senderismo, paseos o vlogs en zonas despejadas más que para ciclismo rápido entre árboles.",
+      "queryES": "DJI Neo dron",
+      "queryUS": "DJI Neo drone"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diferencia real entre seguimiento por GPS (Follow Me) y seguimiento visual (ActiveTrack)",
+      "level": 2,
+      "paragraphs": [
+        "Aunque muchos fabricantes anuncian 'Follow Me', existen dos tecnologías completamente distintas bajo ese nombre. El seguimiento por GPS tradicional (presente en drones económicos) obliga a llevar el teléfono o el mando contigo para que el dron persiga las coordenadas GPS de tu dispositivo, sin saber realmente si estás de espaldas, detrás de un árbol o girando.",
+        "El seguimiento visual por inteligencia artificial (ActiveTrack de DJI o el sistema de HOVERAir) analiza la imagen de la cámara en tiempo real. Reconoce la silueta de una persona, una bicicleta o un vehículo, mantiene el encuadre centrado y permite ángulos dinámicos (seguir por delante, lateral o en órbita) sin depender de la señal GPS de tu bolsillo."
+      ],
+      "bullets": [
+        "Follow Me GPS: barato, solo sigue la posición del mando, sin evasión inteligente de encuadre.",
+        "ActiveTrack / IA Visual: encuadre cinematográfico constante, ángulos configurables y freno ante obstáculos."
+      ]
+    },
+    {
+      "heading": "Sensores de obstáculos: el factor que salva tu dron en movimiento",
+      "level": 2,
+      "paragraphs": [
+        "Si vas en bicicleta o corriendo, tu atención está puesta en el camino, no en la pantalla del dron. Un equipo sin sensores laterales o traseros (como el DJI Neo o modelos baratos) terminará impactando contra una rama o una señal si entra en modo Órbita o seguimiento lateral.",
+        "Por eso modelos con detección omnidireccional como el DJI Mini 4 Pro o el DJI Air 3S (con LiDAR frontal) marcan la diferencia: recalculan la ruta en milisegundos para rodear troncos y mantenerte siempre en plano."
+      ],
+      "callout": {
+        "type": "warning",
+        "label": "Cuidado con cables y ramas secas",
+        "text": "Ningún sistema de visión óptica actual detecta de forma infalible cables eléctricos finos, alambres o ramas delgadas sin hojas a más de 30 km/h. Inspecciona siempre el tramo antes de activar el seguimiento."
+      }
+    },
+    {
+      "heading": "Seguimiento con emisora en la mochila vs drones 100% autónomos",
+      "level": 2,
+      "paragraphs": [
+        "El gran dilema al comprar un dron Follow Me es si quieres cargar con el mando. El DJI Mini 4 Pro y el Air 3S ofrecen la mejor calidad de imagen y sensores 360°, pero exigen llevar la emisora encendida contigo (en un soporte de manillar o dentro de la mochila) para mantener el enlace.",
+        "Si practicas trail running, escalada o ciclismo ligero donde cada gramo molesta, los drones autónomos sin mando (HOVERAir X1 ProMax, DJI Flip y DJI Neo) te permiten despegar desde la mano y guardar todo en 15 segundos al terminar."
+      ]
+    },
+    {
+      "heading": "Límites legales del modo seguimiento en España (AESA) y Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "Que un dron vuele solo no significa que sea legal perderlo de vista o volar sobre público. Tanto la normativa europea EASA/AESA como las autoridades de Latinoamérica (AFAC, Aerocivil, ANAC) permiten el modo 'sígueme' en categoría recreativa únicamente si el piloto mantiene el control y la aeronave dentro de su alcance visual directo (VLOS).",
+        "En el caso específico de la normativa europea, los modos autónomos 'sígueme' están permitidos hasta una distancia máxima de 50 metros respecto al piloto si este no lleva los mandos activos en la mano, y siempre fuera de aglomeraciones de personas."
+      ],
+      "table": {
+        "caption": "Recomendación según tu actividad deportiva o creativa",
+        "headers": [
+          "Actividad principal",
+          "Modelo ideal",
+          "Motivo clave"
+        ],
+        "rows": [
+          [
+            "Senderismo y viajes completos",
+            "DJI Mini 4 Pro",
+            "Sensores 360° + 4K/60fps en 249 g"
+          ],
+          [
+            "Ciclismo rápido / Esquí sin mando",
+            "HOVERAir X1 ProMax",
+            "42 km/h sostenidos en 192 g de bolsillo"
+          ],
+          [
+            "Vlogs diarios y rutas suaves",
+            "DJI Flip",
+            "Despegue en mano + sensor 1/1.3\" + opción O4"
+          ],
+          [
+            "Coches, motos y deportes en costa",
+            "DJI Air 3S",
+            "LiDAR frontal + velocidad + tele 70 mm"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Velocidad máxima y viento: evita que el dron se quede atrás",
+      "level": 2,
+      "paragraphs": [
+        "Comprueba siempre la velocidad real de seguimiento del dron frente a tu ritmo. Un dron como el DJI Neo alcanza unos 28 km/h en modo seguimiento, suficiente para correr o ir en bici de paseo, pero insuficiente para descensos en bicicleta de montaña o carretera.",
+        "Si además hay viento de cara de 25 km/h, la velocidad efectiva respecto al suelo se reduce. Para actividades rápidas en exterior, elige modelos con motores potentes como el HOVERAir X1 ProMax, el Mini 4 Pro o el Air 3S."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar con tu dron de seguimiento automático",
+    "paragraphs": [
+      "Si quieres un dron polivalente que sirva tanto para paisajes a kilómetros de distancia como para grabarte en bicicleta evitando árboles, el DJI Mini 4 Pro sigue siendo la compra más completa por debajo de los 250 gramos.",
+      "Si detestas llevar una emisora encima cuando haces deporte, el DJI Flip (por relación calidad-precio y versatilidad) o el HOVERAir X1 ProMax (si necesitas superar los 40 km/h) resolverán tus tomas sin fricciones."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el mejor dron con seguimiento automático sin necesidad de usar el mando?",
+      "answer": "El HOVERAir X1 ProMax es el más avanzado para deportes rápidos (hasta 42 km/h sostenidos y vídeo 8K/4K 120fps). Si buscas una opción más equilibrada y barata que también permita usar mando cuando quieras, el DJI Flip es la mejor alternativa."
+    },
+    {
+      "question": "¿El DJI Mini 4K o el DJI Mini 3 tienen seguimiento automático ActiveTrack?",
+      "answer": "No de forma nativa. Ni el DJI Mini 4K ni el DJI Mini 3 incorporan ActiveTrack ni sensores de obstáculos laterales/frontales; solo disponen de modos QuickShots (Órbita, Dronie, Espiral) sobre un punto fijo o sujeto estático."
+    },
+    {
+      "question": "¿Es legal usar el modo Follow Me en España sin tocar la emisora?",
+      "answer": "Sí, la normativa EASA/AESA permite vuelos en modo 'sígueme' dentro de la categoría abierta A1 para drones ligeros, siempre que la aeronave se mantenga a menos de 50 metros de distancia del piloto, dentro del alcance visual y sin sobrevolar concentraciones de personas."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-flip-analisis-opiniones",
+    "dji-mini-4-pro-opiniones-analisis",
+    "dji-mini-4k-analisis-opiniones",
+    "dji-neo-analisis-opiniones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

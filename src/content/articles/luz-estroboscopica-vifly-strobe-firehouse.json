@@ -1,0 +1,257 @@
+{
+  "id": 195,
+  "slug": "luz-estroboscopica-vifly-strobe-firehouse",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "helices-repuestos-seguridad",
+  "title": "Luz Estroboscópica VIFLY Strobe y Firehouse Arc V para Vuelo Nocturno",
+  "metaDescription": "Análisis técnico de VIFLY Strobe LED: cámara, autonomía real, peso y comparativa frente a Firehouse Technology Arc V en Amazon España y USA/Latam.",
+  "primaryKeyword": "luz estroboscopica dron vuelo nocturno",
+  "secondaryKeywords": [
+    "vifly strobe led",
+    "firehouse technology arc v",
+    "sunnylife luz estroboscópica",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en luz estroboscopica dron vuelo nocturno con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "VIFLY Strobe LED",
+    "Firehouse Technology Arc V",
+    "Sunnylife Luz Estroboscópica"
+  ],
+  "droneSpecBadge": {
+    "category": "Baliza Anticolisión Nocturna",
+    "weight": "6 g (VIFLY) / 14 g (Firehouse Arc V)",
+    "camera": "Visibilidad 5 km (3+ millas estatutarias FAA)",
+    "flightTime": "3,5 a 4 horas por carga USB-C",
+    "regulationAlert": "En España/UE es obligatorio llevar luz verde intermitente de noche; en EE. UU. (FAA) se exige visibilidad de 3 millas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-24",
+  "publishedAt": "2027-02-24",
+  "updatedAt": "2027-02-24",
+  "wordCount": 1240,
+  "readTime": "6 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La luz estroboscópica VIFLY Strobe LED es la opción con mejor relación peso-potencia para vuelo nocturno en drones ligeros: pesa solo 6 gramos, integra 5 LEDs Cree de 3 colores (blanco, rojo y verde) visibles a más de 4,8 km (3 millas) y cuesta alrededor de 19 euros. Si necesitas máxima intensidad profesional y batería extendida, el Firehouse Technology Arc V ofrece 1.000 lúmenes reales.",
+  "comparisonTable": {
+    "caption": "Comparativa de luces estroboscópicas anticolisión para drones en Amazon",
+    "headers": [
+      "Modelo",
+      "Peso",
+      "Brillo / LEDs",
+      "Colores",
+      "Autonomía",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "VIFLY Strobe LED",
+        "6 g",
+        "5 LEDs Cree 3W (~3,7 millas)",
+        "Blanco, Rojo, Verde",
+        "~4 horas (160 mAh)",
+        "19 € / 18 $"
+      ],
+      [
+        "Firehouse Technology Arc V",
+        "14 g",
+        "5 LEDs Cree 1000 lúmenes",
+        "Blanco (o versiones RGB)",
+        "~4–5 horas",
+        "39 € / 39 $"
+      ],
+      [
+        "Sunnylife Luz Estroboscópica",
+        "6,5 g",
+        "LEDs RGB estándar (~1,5 km)",
+        "Blanco, Rojo, Verde, Azul",
+        "~3 horas",
+        "14 € / 15 $"
+      ],
+      [
+        "Luz auxiliar inferior DJI (de serie)",
+        "0 g",
+        "Fija (solo aterrizaje)",
+        "Blanco",
+        "Integrada en dron",
+        "De serie (no válida AESA)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "VIFLY Strobe LED",
+      "badge": "Mejor Calidad-Precio y Peso",
+      "bestFor": "Pilotos de DJI Mini, Air 3S, Avata 2 y FPV que buscan cumplir normativa con 6 gramos",
+      "category": "Luz Anticolisión Cree",
+      "flightTime": "4 horas continuas (carga USB-C en 1 h)",
+      "cameraSpec": "Ángulo de emisión de 120° sin interferir con sensores",
+      "rangeSpec": "Visibilidad nocturna verificada > 4,8 km (3 millas)",
+      "weightClass": "6 g",
+      "priceRange": "19 € / 18 $",
+      "keySpecs": [
+        "5 LEDs Cree de alta intensidad (3 blancos, 1 rojo, 1 verde)",
+        "9 modos de parpadeo (estroboscópico, lento y luz fija)",
+        "Fijación mediante adhesivo 3M Dual Lock reutilizable",
+        "Carcasa transparente compacta de 29 x 16 x 9 mm"
+      ],
+      "pros": [
+        "Apenas pesa 6 gramos, ideal para no sobrecargar drones pequeños",
+        "Incluye modo verde intermitente exigido por EASA/AESA en Europa",
+        "Puerto USB-C moderno y memoria del último modo utilizado"
+      ],
+      "cons": [
+        "No es sumergible; evitar lluvia intensa directa",
+        "Al añadir 6 g sobre un Mini 4 Pro (249 g), supera los 250 g en báscula"
+      ],
+      "analysis": "La VIFLY Strobe LED se ha convertido en el estándar de facto entre pilotos recreativos y profesionales por su equilibrio entre tamaño diminuto, potencia lumínica y precio. Monta cinco diodos Cree de 3 W orientados en ángulo amplio para que el dron sea visible desde cualquier dirección, no solo desde abajo. Con un solo botón seleccionas parpadeo rápido verde (para cumplir la exigencia europea de luz verde intermitente en vuelo nocturno) o destello blanco de alta intensidad para vuelos al crepúsculo en Estados Unidos y Latinoamérica. Además, su cinta Dual Lock de 3M permite quitarla y ponerla en segundos según la hora del día.",
+      "queryES": "VIFLY Strobe luz dron",
+      "queryUS": "VIFLY Strobe LED drone"
+    },
+    {
+      "name": "Firehouse Technology Arc V",
+      "badge": "Máxima Potencia 1000 Lúmenes",
+      "bestFor": "Operadores profesionales, vuelos con neblina ligera o drones medianos/grandes",
+      "category": "Baliza Profesional Alta Potencia",
+      "flightTime": "4 a 5 horas en modo estroboscópico",
+      "cameraSpec": "1.000 lúmenes reales certificados FAA 107.29",
+      "rangeSpec": "Visibilidad superior a 5 km incluso al atardecer",
+      "weightClass": "14 g",
+      "priceRange": "39 € / 39 $",
+      "keySpecs": [
+        "Cinco emisores Cree de última generación con disipador integrado",
+        "Carcasa resistente a salpicaduras y polvo",
+        "Incluye velcros industriales 3M y cargador micro-USB/USB-C según lote"
+      ],
+      "pros": [
+        "Visibilidad sobresaliente incluso con luz crepuscular antes de anochecer",
+        "Construcción muy robusta diseñada para drones de inspección",
+        "Cumple sobradamente con la normativa nocturna FAA Parte 107"
+      ],
+      "cons": [
+        "Cuesta el doble que la VIFLY Strobe y pesa más del doble (14 g)",
+        "Si la colocas cerca del módulo GPS sin cuidado, su tamaño puede estorbar"
+      ],
+      "analysis": "La Firehouse Technology Arc V juega en otra liga cuando necesitas que tu dron sea visible a kilómetros de distancia incluso antes de que caiga la noche cerrada. Sus 1.000 lúmenes reales superan ampliamente a las balizas económicas de Amazon, aunque su peso de 14 gramos la hace más recomendable para drones como el DJI Air 3S, Mavic 3 o FIMI X8 Pro que para un ultraligero.",
+      "queryES": "Firehouse Technology Arc V",
+      "queryUS": "Firehouse Technology Arc V"
+    },
+    {
+      "name": "Sunnylife Luz Estroboscópica",
+      "badge": "Alternativa Económica Básica",
+      "bestFor": "Vuelos ocasionales a corta distancia para no perder la orientación del dron",
+      "category": "Luz LED Compacta",
+      "flightTime": "3 horas aprox.",
+      "cameraSpec": "4 LEDs de colores seleccionables",
+      "rangeSpec": "Visibilidad efectiva ~1,5 km en noche cerrada",
+      "weightClass": "6,5 g",
+      "priceRange": "14 € / 15 $",
+      "keySpecs": [
+        "Selección de 4 colores y varios ritmos de destello",
+        "Carga por USB-C con indicador LED",
+        "Incluye almohadillas de velcro y gomas elásticas de sujeción"
+      ],
+      "pros": [
+        "Muy barata y fácil de encontrar en packs de dos unidades",
+        "Incluye gomas elásticas para sujetarla en patas sin pegar velcro"
+      ],
+      "cons": [
+        "Potencia lumínica claramente inferior a VIFLY y Firehouse",
+        "Autonomía real algo menor tras varios meses de uso"
+      ],
+      "analysis": "Si solo quieres distinguir la orientación de tu dron al anochecer a menos de 300 metros en un parque o campo abierto, la luz estroboscópica Sunnylife cumple su cometido por menos de 15 euros. Sin embargo, para cumplir con holgura normativas de visibilidad de 3 millas o volar lejos en paisajes abiertos, la VIFLY Strobe merece la pequeña diferencia de precio.",
+      "queryES": "Sunnylife luz estroboscopica dron",
+      "queryUS": "Sunnylife drone strobe light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "normativa-vuelo-nocturno-aesa-faa",
+      "heading": "Qué exige la normativa nocturna en España (AESA/EASA), EE. UU. y Latam",
+      "level": 2,
+      "paragraphs": [
+        "Volar de noche sin una luz anticolisión adecuada no es solo peligroso porque pierdes la orientación espacial del dron en segundos: es ilegal en la mayoría de países. En Europa (EASA/AESA), los vuelos nocturnos en categoría abierta están permitidos siempre que mantengas el dron a la vista (VLOS) y actives una luz verde intermitente visible desde tierra y desde otras aeronaves.",
+        "En Estados Unidos (FAA Parte 107 y uso recreativo), la regla exige una luz estroboscópica anticolisión visible a un mínimo de 3 millas estatutarias (4,8 km). En países de Latinoamérica como México (AFAC), Colombia (Aerocivil) o Chile (DGAC), el vuelo nocturno suele estar restringido salvo autorización especial o balizaje visible."
+      ],
+      "bullets": [
+        "Europa (EASA): luz verde intermitente obligatoria para distinguir drones de aviones tripulados.",
+        "Estados Unidos (FAA): visibilidad mínima certificada de 3 millas (blanco o rojo/blanco).",
+        "Las luces LED integradas en los brazos de serie de muchos drones no alcanzan la visibilidad exigida."
+      ]
+    },
+    {
+      "id": "donde-colocar-luz-sin-afectar-gps",
+      "heading": "Dónde pegarla en el dron sin tapar sensores ni interferir el GPS",
+      "level": 2,
+      "paragraphs": [
+        "El lugar donde colocas el estrobo determina tanto su visibilidad como la seguridad del vuelo. Nunca pegues la luz en la parte superior central trasera si justo debajo está la antena cerámica del módulo GNSS (GPS/Galileo/BeiDou): la batería interna del estrobo y sus pistas de corriente pueden atenuar la señal de satélites.",
+        "Tampoco la coloques cerca de la lente de la cámara ni justo sobre los sensores de visión superiores o inferiores. En drones como el DJI Air 3S o Mini 4 Pro, las mejores zonas son el lomo delantero detrás de los sensores frontales, la parte inferior trasera (sin tapar los VPS) o los laterales de los brazos delanteros."
+      ],
+      "callout": {
+        "label": "Evita reflejos en la grabación nocturna",
+        "text": "Si montas una luz estroboscópica muy potente en el morro del dron sin visera, sus destellos pueden iluminar las hélices delanteras y provocar destellos verdes o blancos en el borde superior del vídeo. Colócala ligeramente retrasada sobre el cuerpo principal."
+      }
+    },
+    {
+      "id": "codigo-de-colores-para-orientacion",
+      "heading": "Truco profesional: usa códigos de color para saber hacia dónde mira el dron",
+      "level": 2,
+      "paragraphs": [
+        "A 200 metros de distancia en noche cerrada, un dron apagado o con un solo punto blanco resulta imposible de orientar: no sabes si avanza hacia ti o se aleja. Muchos pilotos experimentados instalan dos unidades ligeras VIFLY Strobe en configuración aeronáutica.",
+        "Colocando una luz verde en el lado derecho, roja en el izquierdo o blanca en la cola, identificas al instante el rumbo real de la aeronave aunque pierdas momentáneamente la referencia en pantalla."
+      ]
+    },
+    {
+      "id": "impacto-peso-clase-c0",
+      "heading": "Cuidado con el límite de 250 gramos en drones Clase C0",
+      "level": 2,
+      "paragraphs": [
+        "Si vuelas un DJI Mini 4 Pro, DJI Mini 4K o DJI Flip que marcan 249 gramos en báscula, añadir una VIFLY Strobe de 6 gramos eleva el peso real a 255 gramos. Aunque la aeronave sigue volando con total soltura y apenas pierde 40 segundos de autonomía, técnicamente supera los 250 gramos.",
+        "Para vuelos nocturnos legales en Europa bajo el reglamento EASA, recuerda comprobar si tu dron ya incorpora de serie un LED verde parpadeante en los brazos o la cola (como ocurre en el Air 3S o Mavic 3) antes de añadir peso extra innecesario."
+      ]
+    },
+    {
+      "id": "mantenimiento-bateria-interna-strobe",
+      "heading": "Mantenimiento y carga de la batería interna del estrobo",
+      "level": 2,
+      "paragraphs": [
+        "Las balizas compactas utilizan pequeñas baterías LiPo de 150 a 250 mAh. Si las guardas completamente descargadas en la mochila durante cuatro meses, pueden perder capacidad y apagarse a mitad de un vuelo nocturno.",
+        "Acostúmbrate a recargarlas al menos al 60 % cada dos meses y prueba siempre el botón de encendido antes de despegar, comprobando que el adhesivo 3M Dual Lock sigue firme y libre de polvo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué luz estroboscópica elegir según tu dron",
+    "paragraphs": [
+      "Para el 90 % de pilotos con drones ultraligeros o medianos (Mini, Flip, Air, Avata, Potensic), la VIFLY Strobe LED es la compra más inteligente: pesa 6 gramos, ofrece LEDs Cree de altísima visibilidad y permite elegir verde intermitente para Europa o blanco intenso para América.",
+      "Reserva la Firehouse Technology Arc V para drones grandes o trabajos profesionales nocturnos donde el peso de 14 gramos no importe y necesites máxima penetración lumínica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El adhesivo 3M Dual Lock se despega con el viento o el frío?",
+      "answer": "No, si limpias antes la carcasa del dron con alcohol isopropílico y presionas durante 30 segundos. El sistema Dual Lock de 3M tiene una fijación mecánica tipo seta mucho más firme que el velcro textil tradicional y resiste vuelos a más de 60 km/h."
+    },
+    {
+      "question": "¿La luz del DJI Mini 4 Pro de serie sirve para volar de noche en España?",
+      "answer": "El DJI Mini 4 Pro incorpora luces en los brazos, pero la normativa EASA exige específicamente una luz verde intermitente visible desde el suelo para vuelos nocturnos. Verifica en el manual de tu modelo si el parpadeo de estado cumple el patrón verde exigido o añade una baliza dedicada."
+    },
+    {
+      "question": "¿Cuántos minutos de autonomía quita llevar una luz de 6 gramos?",
+      "answer": "Prácticamente nada: entre 30 y 50 segundos sobre un vuelo total de 25 minutos, ya que la luz lleva su propia batería interna y no consume energía del dron."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-imprescindibles-dron",
+    "accesorios-sunnylife-startrc-drones",
+    "mando-dji-rc-2-vs-dji-rc-n2",
+    "mejores-helices-landing-pad-protectores-dron",
+    "mejores-baterias-cargadores-hubs-drones"
+  ]
+}

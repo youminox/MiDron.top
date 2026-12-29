@@ -1,0 +1,268 @@
+{
+  "id": 93,
+  "slug": "potensic-atom-lt-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "drones-camara-ultraligeros",
+  "title": "Potensic ATOM LT: Análisis de Autonomía 40 Minutos y Cámara 2.5K",
+  "metaDescription": "Análisis técnico de Potensic ATOM LT: cámara, autonomía real, peso y comparativa frente a Potensic ATOM SE en Amazon España y USA/Latam.",
+  "primaryKeyword": "potensic atom lt opiniones",
+  "secondaryKeywords": [
+    "potensic atom lt",
+    "potensic atom se",
+    "holy stone hs175d",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en potensic atom lt opiniones con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "Potensic ATOM LT",
+    "Potensic ATOM SE",
+    "Holy Stone HS175D"
+  ],
+  "droneSpecBadge": {
+    "category": "Ultraligero Sub-250g Gran Autonomía",
+    "weight": "249 g",
+    "camera": "2.5K 30fps (1440p) · CMOS 1/3\" · EIS",
+    "flightTime": "40 min por batería (80 min con 2 baterías)",
+    "regulationAlert": "Peso sub-250g (Clase C0 / A1): sin examen A1/A3 en UE, registro de operador obligatorio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "wordCount": 1597,
+  "readTime": "8 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Potensic ATOM LT es un dron GPS sub-250g único en su rango de precio por ofrecer hasta 40 minutos nominales de vuelo con una sola batería (más de 32 minutos reales). Para mantener ese peso de 249 gramos y rebajar el coste por debajo de 250 euros, monta una cámara 2.5K con estabilización electrónica EIS en lugar del sensor 4K o gimbal de 3 ejes de sus hermanos, siendo ideal para aprender a volar largo tiempo sin preocuparse por la batería.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Potensic ATOM LT frente a ATOM SE y Holy Stone HS175D",
+    "headers": [
+      "Modelo",
+      "Peso",
+      "Resolución Vídeo",
+      "Estabilización",
+      "Autonomía",
+      "Transmisión"
+    ],
+    "rows": [
+      [
+        "Potensic ATOM LT",
+        "249 g",
+        "2.5K (2560x1440) 30fps",
+        "EIS electrónica",
+        "40 min",
+        "4 km (PixSync 2.0)"
+      ],
+      [
+        "Potensic ATOM SE",
+        "249 g",
+        "4K 30fps / 2.7K 30fps",
+        "EIS ShakeVanish",
+        "31 min",
+        "4 km (PixSync 2.0)"
+      ],
+      [
+        "Potensic ATOM 4K",
+        "249 g",
+        "4K 30fps",
+        "Gimbal mecánico 3 ejes",
+        "32 min",
+        "6 km (PixSync 3.0)"
+      ],
+      [
+        "Holy Stone HS175D",
+        "215 g",
+        "4K (interpolado) / 2.7K",
+        "Sin gimbal ni EIS avanzado",
+        "23 min",
+        "500 m (Wi-Fi 5 GHz)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Potensic ATOM LT",
+      "badge": "Récord de Autonomía Sub-250g",
+      "bestFor": "Pilotos principiantes que priorizan vuelos de más de media hora por batería y transmisión digital fiable",
+      "category": "Dron Ultraligero Sub-250g",
+      "flightTime": "40 min nominales (32–35 min reales)",
+      "cameraSpec": "2.5K 30fps · CMOS 1/3\" · EIS",
+      "rangeSpec": "Hasta 4 km (PixSync 2.0)",
+      "weightClass": "249 g (Sub-250g)",
+      "priceRange": "200–250 EUR / USD",
+      "keySpecs": [
+        "Batería de alta densidad optimizada para 40 minutos de autonomía",
+        "Transmisión digital PixSync 2.0 por cable USB-C/Lightning",
+        "Controlador de vuelo SurgeFly con 3 modos de velocidad (hasta 16 m/s)",
+        "Resistencia al viento Nivel 5 (hasta 38 km/h)",
+        "Retorno automático (RTH) y modos Follow Me, Waypoints y Círculo"
+      ],
+      "pros": [
+        "Autonomía real imbatible en su segmento (32–35 min efectivos)",
+        "Enlace de vídeo digital muy superior a los drones Wi-Fi económicos",
+        "Peso exacto de 249 gramos con ventajas legales en Europa y América"
+      ],
+      "cons": [
+        "Cámara limitada a 2.5K con estabilización electrónica EIS (sin gimbal 3 ejes)",
+        "No incluye sensores de detección de obstáculos"
+      ],
+      "analysis": "El Potensic ATOM LT responde a una demanda muy concreta: volar el máximo tiempo posible sin superar los 250 gramos ni los 250 euros. Mientras la mayoría de drones económicos ofrecen apenas 15 o 20 minutos reales antes de pitar por batería baja, el ATOM LT supera con holgura la media hora en el aire gracias a la gestión energética de su controlador SurgeFly y sus hélices optimizadas. Mantiene el excelente chasis plegable y el mando por cable PixSync 2.0 de 4 km que ya brillan en el ATOM SE, pero recorta la resolución de vídeo a 2.5K para ajustar el precio. Si buscas aprender a pilotar con calma, explorar paisajes y no depender de cuatro baterías en el bolsillo, es una compra muy inteligente.",
+      "queryES": "Potensic ATOM LT dron",
+      "queryUS": "Potensic ATOM LT GPS drone"
+    },
+    {
+      "name": "Potensic ATOM SE",
+      "badge": "Alternativa 4K y RAW",
+      "bestFor": "Quienes prefieren sacrificar 8 minutos de vuelo a cambio de vídeo 4K y fotografía RAW",
+      "category": "Dron Ultraligero Sub-250g",
+      "flightTime": "31 min por batería",
+      "cameraSpec": "4K 30fps · CMOS Sony · RAW (DNG) · EIS",
+      "rangeSpec": "Hasta 4 km (PixSync 2.0)",
+      "weightClass": "249 g (Sub-250g)",
+      "priceRange": "240–290 EUR / USD",
+      "keySpecs": [
+        "Sensor Sony de 12 MP con grabación 4K a 30 fps",
+        "Soporte nativo de fotografía RAW (DNG)",
+        "Estabilización electrónica ShakeVanish mejorada",
+        "Misma agilidad de vuelo SurgeFly a 16 m/s"
+      ],
+      "pros": [
+        "Mayor detalle en vídeo 4K y flexibilidad de edición en foto RAW",
+        "Suele venderse en pack Fly More con 2 baterías y hub paralelo"
+      ],
+      "cons": [
+        "9 minutos menos de autonomía teórica que el ATOM LT"
+      ],
+      "analysis": "El Potensic ATOM SE es el hermano directo del LT. Por unos 30 o 40 euros más en Amazon, cambias los 40 minutos de batería por un sensor Sony 4K con disparo en RAW. Si te atrae más la fotografía aérea que batir récords de permanencia en el aire, el SE merece ese pequeño extra.",
+      "queryES": "Potensic ATOM SE",
+      "queryUS": "Potensic ATOM SE"
+    },
+    {
+      "name": "Holy Stone HS175D",
+      "badge": "Alternativa Económica Wi-Fi",
+      "bestFor": "Presupuestos muy ajustados por debajo de 160 euros para vuelos cortos en campo abierto",
+      "category": "Dron Sub-250g Iniciación",
+      "flightTime": "23 min por batería",
+      "cameraSpec": "4K foto / 2.7K vídeo sin gimbal",
+      "rangeSpec": "500 m (Wi-Fi 5 GHz)",
+      "weightClass": "215 g (Sub-250g)",
+      "priceRange": "130–170 EUR / USD",
+      "keySpecs": [
+        "Peso ultraligero de 215 gramos con motores brushless",
+        "Incluye dos baterías y estuche de transporte",
+        "Transmisión por Wi-Fi 5 GHz al teléfono móvil",
+        "Funciones básicas de Follow Me y retorno GPS"
+      ],
+      "pros": [
+        "Precio muy accesible en ofertas de Amazon",
+        "Fácil de transportar y ligero"
+      ],
+      "cons": [
+        "Alcance Wi-Fi muy inferior al sistema PixSync de Potensic",
+        "Calidad de vídeo notablemente más básica y sin EIS eficaz"
+      ],
+      "analysis": "El Holy Stone HS175D compite en precio en la franja sub-250g, pero pertenece a una generación técnica anterior al depender de Wi-Fi 5 GHz directo al móvil (con cortes frecuentes a partir de 200–300 metros). Frente a él, el Potensic ATOM LT ofrece el doble de autonomía real y una conexión por cable muchísimo más fiable.",
+      "queryES": "Holy Stone HS175D",
+      "queryUS": "Holy Stone HS175D"
+    }
+  ],
+  "sections": [
+    {
+      "id": "autonomia-40-minutos-como-lo-logra",
+      "heading": "El Secreto de los 40 Minutos de Vuelo en Menos de 250 Gramos",
+      "level": 2,
+      "paragraphs": [
+        "Conseguir 40 minutos de autonomía manteniendo un peso total de 249 gramos es una proeza de ingeniería ligera. Potensic logra esta cifra en el ATOM LT optimizando la curva de consumo de sus motores brushless y reduciendo el gasto energético del procesamiento de vídeo al trabajar en 2.5K en lugar de 4K.",
+        "En condiciones reales de campo, con brisa suave y regresando cuando la batería marca el 20%, el ATOM LT entrega entre 32 y 35 minutos de vuelo efectivo. Si optas por el paquete con dos baterías, dispones de más de una hora real en el aire en una sola salida, suficiente para recorrer varios puntos de interés sin prisas."
+      ]
+    },
+    {
+      "id": "camara-25k-eis-limites",
+      "heading": "Cámara 2.5K con EIS: Lo que Puedes Esperar de Día y de Noche",
+      "level": 2,
+      "paragraphs": [
+        "La cámara del Potensic ATOM LT monta un sensor CMOS de 1/3 de pulgada capaz de grabar a 2560x1440 píxeles (2.5K) a 30 fps y en 1080p hasta 60 fps. Para pantallas de móvil, redes sociales y televisores estándar, la nitidez en días soleados es más que correcta, con colores naturales y buena exposición automática.",
+        "Al igual que el ATOM SE, carece de gimbal mecánico de 3 ejes y confía en la estabilización electrónica (EIS). Esto significa que el vídeo se ve fluido en trayectos rectos, pero si realizas giros bruscos o vuelas al atardecer con poca luz notarás vibraciones y grano digital. Es una cámara pensada para recuerdo de viaje y práctica, no para producción audiovisual profesional."
+      ],
+      "bullets": [
+        "Inclinación vertical motorizada desde el mando de +20° a -90°.",
+        "Admite tarjetas microSD de hasta 256 GB (U3 recomendada).",
+        "No dispara en formato RAW; las fotografías se guardan en JPEG."
+      ]
+    },
+    {
+      "id": "pixsync-2-mando-surgefly",
+      "heading": "Transmisión PixSync 2.0 y Experiencia de Pilotaje SurgeFly",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los puntos donde el Potensic ATOM LT barre a los drones baratos de Amazon es su enlace de radio y vídeo PixSync 2.0. Al conectar tu smartphone mediante el cable corto incluido al mando, evitas las interferencias del Wi-Fi del teléfono y obtienes una imagen en 720p fluida hasta 4 km en entornos ideales.",
+        "El controlador SurgeFly aporta una respuesta lineal y predecible. Puedes empezar en modo Video para movimientos lentos mientras aprendes, pasar a Normal para desplazamientos ágiles y activar el modo Sport cuando necesites vencer una racha de viento de hasta Nivel 5 (38 km/h)."
+      ],
+      "callout": {
+        "type": "tip",
+        "label": "Configura el Retorno (RTH)",
+        "text": "Antes del primer vuelo, ajusta la altura de Retorno al Punto de Origen (RTH) en la app PotensicPro por encima de los árboles o edificios más altos de la zona (por ejemplo, 40–50 metros) para evitar colisiones si se activa el regreso automático."
+      }
+    },
+    {
+      "id": "atom-lt-vs-atom-se-cual-comprar",
+      "heading": "Potensic ATOM LT vs ATOM SE: Diferencias Clave para Decidir",
+      "level": 2,
+      "paragraphs": [
+        "Externamente son casi idénticos, comparten el mismo mando y la misma estética gris plegable. La decisión se reduce a una balanza muy clara: autonomía máxima frente a resolución de cámara.",
+        "Elige el ATOM LT si quieres pasar más de media hora continua practicando maniobras, haciendo rutas largas o simplemente disfrutando del vuelo sin mirar el porcentaje de batería cada cinco minutos. Elige el ATOM SE si valoras grabar en 4K y editar fotos en formato RAW."
+      ]
+    },
+    {
+      "id": "normativa-sub-250g-latam-ue",
+      "heading": "Ventajas Legales de su Peso de 249 Gramos",
+      "level": 2,
+      "paragraphs": [
+        "En España y Europa, los 249 gramos sitúan al Potensic ATOM LT en la categoría abierta A1 (sub-250g), permitiéndote volar sin realizar el examen teórico A1/A3. Solo necesitas registrarte como operador en AESA (al equipar cámara), pegar tu número en el fuselaje y consultar ENAIRE Drones antes de despegar.",
+        "En países de Latinoamérica como México, Colombia, Chile o Argentina, el umbral de los 250 gramos también suele ofrecer las mayores facilidades para uso recreativo sin trámites complejos."
+      ],
+      "callout": {
+        "type": "info",
+        "label": "No Incluye Memoria",
+        "text": "El Potensic ATOM LT no trae tarjeta microSD en la caja. Añade una tarjeta U3/V30 de 64 GB o 128 GB para poder grabar a máxima calidad 2.5K desde el primer día."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de Compra: Qué Pack del Potensic ATOM LT Conviene Más",
+    "paragraphs": [
+      "Aunque una sola batería de 40 minutos ya ofrece muchísimo juego, en Amazon suele haber poca diferencia de precio entre la versión Standard (1 batería) y el pack con 2 baterías y bolsa de transporte. Si puedes permitirte el pack doble, tendrás más de una hora real de vuelo por salida.",
+      "Verifica siempre en los comentarios recientes o en la ficha técnica que el kit incluye los tres cables OTG (Lightning, USB-C y Micro-USB) para tu teléfono."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto dura realmente la batería del Potensic ATOM LT?",
+      "answer": "La marca anuncia 40 minutos en laboratorio. En vuelos reales con brisa ligera y aterrizando con un 20% de reserva, obtendrás entre 32 y 35 minutos efectivos, una cifra sobresaliente para un dron de 249 gramos."
+    },
+    {
+      "question": "¿El Potensic ATOM LT tiene gimbal de 3 ejes?",
+      "answer": "No. Dispone de inclinación motorizada de un eje (arriba/abajo) y estabilización electrónica EIS. Si buscas gimbal mecánico de 3 ejes dentro de la misma marca, debes ir al Potensic ATOM 4K."
+    },
+    {
+      "question": "¿Las baterías del ATOM LT son compatibles con el ATOM SE?",
+      "answer": "Aunque comparten plataforma visual, la batería de 40 minutos del ATOM LT tiene una gestión específica de alta capacidad; utiliza siempre las baterías diseñadas oficialmente para el modelo LT para garantizar el peso exacto de 249 g y la compatibilidad."
+    },
+    {
+      "question": "¿Necesito licencia para volar el Potensic ATOM LT en España?",
+      "answer": "No necesitas examen de piloto (A1/A3) por pesar menos de 250 gramos, pero sí debes registrarte como operador de UAS en AESA al llevar cámara y respetar las zonas restringidas en ENAIRE Drones."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-flip-analisis-opiniones",
+    "dji-mini-4-pro-opiniones-analisis",
+    "dji-mini-4k-analisis-opiniones",
+    "dji-neo-analisis-opiniones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "id": 73,
+  "slug": "bateria-hub-carga-dji-air-3-air-3s",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "baterias-carga-energia",
+  "title": "Batería Inteligente y Hub con Acumulación de Energía DJI Air 3 / 3S",
+  "metaDescription": "Análisis técnico de Batería DJI Air 3S: cámara, autonomía real, peso y comparativa frente a Hub de Carga DJI Air 3 en Amazon España y USA/Latam.",
+  "primaryKeyword": "bateria dji air 3 air 3s",
+  "secondaryKeywords": [
+    "batería dji air 3s",
+    "hub de carga dji air 3",
+    "ugreen nexode 100w gan",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en bateria dji air 3 air 3s con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "Batería DJI Air 3S",
+    "Hub de Carga DJI Air 3",
+    "UGREEN Nexode 100W GaN"
+  ],
+  "droneSpecBadge": {
+    "category": "Energía Li-ion 4S (4276 mAh)",
+    "weight": "247 g por batería (62,5 Wh)",
+    "camera": "Compatible con DJI Air 3 y DJI Air 3S",
+    "flightTime": "45–46 min nominales (34–38 min reales)",
+    "regulationAlert": "Al ser de 62,5 Wh (<100 Wh), puedes llevarlas sin permiso especial en equipaje de mano en avión."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "wordCount": 1220,
+  "readTime": "6 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Batería de Vuelo Inteligente del DJI Air 3 y Air 3S (4276 mAh, 62,5 Wh) es totalmente intercambiable entre ambos drones y ofrece entre 34 y 38 minutos de vuelo real. Para aprovecharla al máximo, el Centro de Carga oficial de DJI incorpora una función exclusiva de acumulación de energía que transfiere la carga restante de varias baterías gastadas a la que tenga mayor porcentaje, dándote un último vuelo de emergencia en campo.",
+  "comparisonTable": {
+    "caption": "Especificaciones de batería, hub de carga y cargador USB-C PD para DJI Air 3 / Air 3S",
+    "headers": [
+      "Producto",
+      "Capacidad / Potencia",
+      "Peso",
+      "Tiempo de Carga (1 bat.)",
+      "Función Destacada"
+    ],
+    "rows": [
+      [
+        "Batería Inteligente DJI Air 3 / 3S",
+        "4276 mAh · 62,5 Wh (14,76 V)",
+        "247 g",
+        "60 min (con 100W) / 80 min (65W)",
+        "Autodescarga inteligente y BMS 4S"
+      ],
+      [
+        "Centro de Carga DJI Air 3 / 3S",
+        "3 bahías · Hasta 100W USB-C PD",
+        "140 g",
+        "Carga secuencial (mayor a menor)",
+        "Acumulación de energía + Powerbank 82W"
+      ],
+      [
+        "UGREEN Nexode 100W GaN USB-C",
+        "100 W PD 3.0 (3x USB-C + 1x USB-A)",
+        "215 g",
+        "60 min/bat. (en hub o dron)",
+        "Carga rápida simultánea de mando y dron"
+      ],
+      [
+        "Cargador DJI 65W portátil",
+        "65 W USB-C PD + USB-A",
+        "155 g",
+        "80 min/bat.",
+        "Cable USB-C integrado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Batería DJI Air 3S",
+      "badge": "Original Compatible Air 3 y Air 3S",
+      "bestFor": "Pilotos que necesitan ampliar su jornada de grabación más allá de los 35 minutos iniciales",
+      "category": "Batería Li-ion 4S",
+      "flightTime": "45 min (Air 3S) / 46 min (Air 3) nominales",
+      "cameraSpec": "Total compatibilidad física y de firmware en Air 3 y Air 3S",
+      "rangeSpec": "62,5 Wh (apta para cabina de avión <100 Wh)",
+      "weightClass": "247 g",
+      "priceRange": "159 € / 159 $",
+      "keySpecs": [
+        "Química Li-ion 4S de 4276 mAh (14,76 V nominal, 17,0 V máximo)",
+        "Energía total de 62,5 Wh, cumpliendo la norma IATA de transporte aéreo en cabina",
+        "Autodescarga automática al 96% tras 3 días y al 60% tras 9 días sin uso",
+        "Diseño de inserción trasera a presión con doble pestillo de seguridad"
+      ],
+      "pros": [
+        "Autonomía real sobresaliente de 34 a 38 minutos incluso grabando en 4K/60fps",
+        "Retrocompatibilidad total entre DJI Air 3 y el nuevo DJI Air 3S",
+        "Gestión térmica BMS que protege las celdas contra hinchazón por calor"
+      ],
+      "cons": [
+        "Precio elevado por unidad suelta frente a baterías de la serie Mini",
+        "Sin la función de acumulación del Hub, exprimir el último 20% restante es lento"
+      ],
+      "analysis": "La batería inteligente de la serie Air 3 representa un salto notable frente a las generaciones anteriores de DJI. Al pasar a una arquitectura Li-ion 4S de 4276 mAh, logra sostener en el aire un dron de 720 gramos con doble cámara durante más de media hora real, incluso enfrentando vientos costeros moderados. Un punto clave para quienes actualizan equipo es que las baterías del Air 3 original funcionan exactamente igual en el DJI Air 3S (y viceversa), aunque DJI recomienda actualizar el firmware del dron con cada batería insertada. Su electrónica BMS monitoriza en tiempo real la temperatura y el equilibrio de las cuatro celdas, evitando degradación prematura si olvidas descargarla tras un viaje.",
+      "queryES": "Bateria DJI Air 3",
+      "queryUS": "DJI Air 3 Intelligent Flight Battery"
+    },
+    {
+      "name": "Hub de Carga DJI Air 3",
+      "badge": "Imprescindible con Acumulación de Energía",
+      "bestFor": "Quienes tienen 2 o más baterías y quieren transferir energía remanente en campo",
+      "category": "Centro de Carga Secuencial",
+      "flightTime": "Carga 3 baterías en ~3 h con cargador 100W",
+      "cameraSpec": "Soporta entrada USB-C PD hasta 100W (20V/5A)",
+      "rangeSpec": "Salida Powerbank USB-C de hasta 82W",
+      "weightClass": "140 g",
+      "priceRange": "75 € / 75 $",
+      "keySpecs": [
+        "Función de acumulación: mantén pulsado el botón para transferir carga a la batería más llena",
+        "Carga secuencial inteligente priorizando la batería con mayor porcentaje restante",
+        "Funciona como powerbank de hasta 82W para cargar el mando DJI RC 2 o un portátil",
+        "Compatible indistintamente con baterías de DJI Air 3 y Air 3S"
+      ],
+      "pros": [
+        "La acumulación de energía salva tomas críticas reuniendo el 25% restante de tres baterías",
+        "Ordena y protege los conectores de las tres baterías dentro de la mochila"
+      ],
+      "cons": [
+        "No incluye adaptador de pared ni cable USB-C de 100W en la caja",
+        "Carga secuencial (una tras otra), no las tres en paralelo"
+      ],
+      "analysis": "El Centro de Carga del DJI Air 3 y Air 3S es mucho más que una regleta pasiva. Su gran baza tecnológica es la acumulación de energía: tras aterrizar tres baterías al 25%, basta con mantener pulsado el botón de función para que el hub drene las dos más vacías y recargue la tercera hasta cerca del 70%, regalándote un cuarto vuelo completo sin enchufes cerca. Además, al aceptar Power Delivery de 100W, reduce cada carga individual a unos 60 minutos.",
+      "queryES": "Centro de carga DJI Air 3",
+      "queryUS": "DJI Air 3 Battery Charging Hub"
+    },
+    {
+      "name": "UGREEN Nexode 100W GaN",
+      "badge": "Mejor Cargador GaN de 100W",
+      "bestFor": "Exprimir la velocidad máxima de 100W del hub y cargar el mando DJI RC 2 a la vez",
+      "category": "Cargador USB-C PD GaN",
+      "flightTime": "60 min por batería Air 3 / 3S",
+      "cameraSpec": "4 puertos (3x USB-C PD + 1x USB-A)",
+      "rangeSpec": "Tecnología GaN de alta eficiencia térmica",
+      "weightClass": "215 g",
+      "priceRange": "45 € / 45 $",
+      "keySpecs": [
+        "Entrega hasta 100W reales en el puerto C1/C2 (perfil 20V/5A necesario para el hub)",
+        "Permite cargar el hub a 65W y el mando DJI RC 2 a 30W simultáneamente",
+        "Tamaño compacto ideal para mochilas de viaje"
+      ],
+      "pros": [
+        "Mucho más económico y versátil que el cargador oficial DJI de 100W",
+        "Sustituye al cargador del portátil, móvil y dron en un solo bloque"
+      ],
+      "cons": [
+        "Requiere un cable USB-C a USB-C certificado para 100W (5A E-Marker)",
+        "Si conectas varios dispositivos a la vez, la potencia máxima del puerto C1 baja a 65W"
+      ],
+      "analysis": "Dado que el Hub de Carga del Air 3 / 3S viene sin fuente de alimentación, el UGREEN Nexode 100W GaN es el complemento más práctico en Amazon. Sus puertos USB-C soportan el perfil PD 20V/5A que exige DJI para bajar el tiempo de carga por batería a 60 minutos, y al viajar te permite cargar el mando DJI RC 2 y tu teléfono desde el mismo enchufe de hotel.",
+      "queryES": "UGREEN Nexode 100W GaN",
+      "queryUS": "UGREEN Nexode 100W GaN"
+    }
+  ],
+  "sections": [
+    {
+      "id": "compatibilidad-air-3-y-air-3s",
+      "heading": "Compatibilidad Total Entre DJI Air 3 y DJI Air 3S",
+      "level": 2,
+      "paragraphs": [
+        "Una de las dudas más frecuentes al renovar equipo es si las baterías del DJI Air 3 sirven para el nuevo Air 3S. La respuesta es sí: DJI mantuvo idéntico factor de forma, voltaje nominal de 14,76 V y capacidad de 4276 mAh (62,5 Wh). Tanto las baterías como el centro de carga oficial funcionan sin restricciones en ambos modelos.",
+        "La única diferencia sutil reside en el chasis del Air 3S, que incorpora un sensor LiDAR frontal adicional; por eso la autonomía homologada pasa de 46 minutos en el Air 3 a 45 minutos en el Air 3S, una variación imperceptible en vuelos reales de campo."
+      ]
+    },
+    {
+      "id": "como-funciona-acumulacion-energia",
+      "heading": "Cómo Funciona la Acumulación de Energía del Centro de Carga",
+      "level": 2,
+      "paragraphs": [
+        "La función de acumulación convierte al hub en una herramienta de rescate en rodajes lejos del coche. Cuando aterrizas con dos o tres baterías por debajo del 30%, ninguna te permite despegar con margen seguro para una toma larga.",
+        "Al insertarlas en el hub y mantener presionado el botón lateral durante dos segundos (sin ningún cable de corriente conectado), los LEDs parpadean en secuencia y el circuito transfiere energía desde las baterías con menor carga hacia la que tiene el mayor porcentaje, deteniéndose automáticamente cuando las donantes alcanzan su umbral de seguridad."
+      ],
+      "callout": {
+        "type": "tip",
+        "label": "Nota de eficiencia energética",
+        "text": "La transferencia DC-DC entre baterías tiene una pérdida térmica natural cercana al 10–15%. Úsala solo cuando necesites un vuelo extra inmediato en el campo, no como rutina diaria en casa."
+      }
+    },
+    {
+      "id": "tiempos-carga-65w-vs-100w",
+      "heading": "Velocidad de Carga Real: Cargador de 65W frente a 100W",
+      "level": 2,
+      "paragraphs": [
+        "El Hub oficial del Air 3/3S admite hasta 100W mediante protocolo USB Power Delivery (20V/5A). Si lo conectas directamente al dron mediante el puerto USB-C trasero, el chasis limita la carga a unos 65W por disipación térmica, tardando unos 80 minutos.",
+        "En cambio, usando el hub junto a un cargador GaN de 100W y un cable certificado de 5A, cada batería completa el ciclo del 0% al 100% en aproximadamente 60 minutos, ahorrando una hora completa al cargar un juego de tres baterías del Fly More Combo."
+      ],
+      "table": {
+        "caption": "Comparativa de tiempos de carga para 1 y 3 baterías DJI Air 3 / 3S",
+        "headers": [
+          "Método de Carga",
+          "1 Batería (0–100%)",
+          "3 Baterías (0–100%)",
+          "Cable Requerido"
+        ],
+        "rows": [
+          [
+            "Hub + Cargador 100W GaN",
+            "60 minutos",
+            "3 horas",
+            "USB-C 100W (5A E-Marker)"
+          ],
+          [
+            "Hub + Cargador 65W PD",
+            "80 minutos",
+            "4 horas",
+            "USB-C estándar 60W/100W"
+          ],
+          [
+            "Directo al dron (65W)",
+            "80 minutos",
+            "No aplica (1 a 1)",
+            "USB-C estándar"
+          ],
+          [
+            "Cargador de coche 45W",
+            "105 minutos",
+            "5 h 15 min",
+            "USB-C PD"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "viajar-en-avion-y-almacenamiento",
+      "heading": "Transporte en Avión (62,5 Wh) y Almacenamiento Seguro",
+      "level": 2,
+      "paragraphs": [
+        "Con 62,5 Wh por unidad, las baterías del DJI Air 3 y Air 3S cumplen sobradamente el límite estándar de 100 Wh fijado por la IATA y las aerolíneas comerciales (Iberia, Ryanair, LATAM, Aeroméxico). Debes transportarlas siempre en tu equipaje de mano en cabina, nunca en la maleta facturada, y preferiblemente descargadas por debajo del 30–50%.",
+        "Para almacenamiento prolongado en casa, el chip BMS integrado inicia una autodescarga suave a los 3 días (hasta el 96%) y al noveno día baja automáticamente hasta alrededor del 60% para evitar hinchazón de celdas."
+      ],
+      "bullets": [
+        "No guardes las baterías recién aterrizadas en maletines estancos cerrados mientras sigan calientes.",
+        "Evita cargar la batería por debajo de 5 °C o por encima de 40 °C; el BMS bloqueará la carga por seguridad."
+      ]
+    },
+    {
+      "id": "uso-como-powerbank-en-campo",
+      "heading": "El Hub como Powerbank de 82W para el Mando y Móvil",
+      "level": 2,
+      "paragraphs": [
+        "Otra ventaja práctica del centro de carga es su salida bidireccional de hasta 82W. Si al terminar la jornada de vuelo tu mando DJI RC 2 o tu smartphone se quedan sin batería, puedes conectar un cable USB-C desde el hub con una batería del dron insertada para recargarlos rápidamente en mitad de la montaña."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de Compra: Cuántas Baterías Necesitas Realmente",
+    "paragraphs": [
+      "Con una sola batería incluida en el kit estándar del Air 3S tendrás unos 35 minutos reales de vuelo, que se reducen rápido entre calibración, encuadre y regreso seguro al 20%. Si grabas paisajes o proyectos comerciales, contar con al menos tres baterías y el Centro de Carga oficial marca la diferencia entre volver con una toma o cubrir toda la ventana de luz del atardecer.",
+      "Si compras baterías sueltas adicionales, combina siempre el Hub oficial de DJI con un cargador GaN de 100W de terceros como el UGREEN Nexode: ahorrarás dinero respecto al adaptador oficial de DJI y obtendrás múltiples puertos para el resto de tu equipo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las baterías del DJI Air 3 valen para el DJI Air 3S?",
+      "answer": "Sí, son 100% compatibles tanto eléctrica como mecánicamente. Ambas comparten la capacidad de 4276 mAh (62,5 Wh) y funcionan en el mismo Centro de Carga oficial."
+    },
+    {
+      "question": "¿El Hub de carga carga las tres baterías a la vez o una por una?",
+      "answer": "Las carga de forma secuencial, priorizando automáticamente la batería que tenga mayor porcentaje restante para que vuelvas a tener una lista al 100% en el menor tiempo posible."
+    },
+    {
+      "question": "¿Puedo usar un cargador de móvil de 20W o 30W con el Hub del Air 3S?",
+      "answer": "Sí funciona, pero la carga será mucho más lenta (alrededor de 2 horas o más por batería). Para aprovechar los 60 minutos por unidad necesitas un cargador USB-C Power Delivery de 100W con perfil 20V/5A."
+    },
+    {
+      "question": "¿Cuántas baterías del DJI Air 3S puedo llevar en el avión?",
+      "answer": "Al tener 62,5 Wh (menos de 100 Wh), la normativa internacional permite llevarlas en el equipaje de mano sin permiso previo. La mayoría de aerolíneas permiten hasta un máximo de entre 10 y 20 baterías de repuesto de menos de 100 Wh por pasajero, siempre protegidas contra cortocircuitos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baterias-cargadores-hubs-drones",
+    "bateria-inteligente-dji-mini-4-pro-mini-3",
+    "centro-carga-bidireccional-dji-mini-4-pro",
+    "mejores-estaciones-energia-bolsas-lipo-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

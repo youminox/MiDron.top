@@ -1,0 +1,313 @@
+{
+  "id": 291,
+  "slug": "drones-selfie-autonomos-bolsillo",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "drones-camara-ultraligeros",
+  "title": "Mejores Drones Selfie Autónomos de Bolsillo sin Control Remoto",
+  "metaDescription": "Guía de drones selfie autonomos sin mando: comparamos DJI Neo y HOVERAir X1 y los mejores modelos reales en Amazon España y USA/Latam con pros, contras y precios.",
+  "primaryKeyword": "drones selfie autonomos sin mando",
+  "secondaryKeywords": [
+    "dji neo",
+    "hoverair x1",
+    "hoverair x1 promax",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en drones selfie autonomos sin mando con modelos reales en Amazon",
+  "amazonBrandsModels": [
+    "DJI Neo",
+    "HOVERAir X1",
+    "HOVERAir X1 ProMax",
+    "DJI Flip"
+  ],
+  "droneSpecBadge": {
+    "category": "Drones Selfie de Bolsillo",
+    "weight": "125 g a 249 g (Clase C0)",
+    "camera": "2.7K/30fps a 8K/30fps",
+    "flightTime": "11 a 31 minutos por batería",
+    "regulationAlert": "Todos despegan desde la palma de la mano y pesan menos de 250 g (C0), ideales para vlogs sin ocupar espacio en la mochila."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "wordCount": 1929,
+  "readTime": "10 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los drones selfie autónomos de bolsillo despegan directamente desde la palma de tu mano en 3 segundos sin sacar el teléfono ni la emisora. El DJI Neo (199 €/$) es la opción más económica y versátil en 4K con opción de añadir mando O4 después; el HOVERAir X1 (125 g) destaca por plegarse al tamaño de un smartphone; el DJI Flip aporta el mejor sensor 1/1.3\" y 31 min de vuelo; y el HOVERAir X1 ProMax lidera en deportes rápidos hasta 42 km/h.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores drones selfie autónomos sin mando en Amazon",
+    "headers": [
+      "Modelo",
+      "Peso / Formato",
+      "Resolución máx.",
+      "Autonomía real",
+      "Almacenamiento",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "DJI Neo",
+        "135 g · Rígido compacto",
+        "4K/30fps (1 eje + EIS)",
+        "14–16 min",
+        "22 GB internos",
+        "199 € / 199 $"
+      ],
+      [
+        "HOVERAir X1",
+        "125 g · Plegable bolsillo",
+        "2.7K/30fps",
+        "10–11 min",
+        "32 GB internos",
+        "349 € / 349 $"
+      ],
+      [
+        "HOVERAir X1 ProMax",
+        "192 g · Plegable bolsillo",
+        "8K/30fps · 4K/120fps",
+        "13–15 min",
+        "64 GB + microSD",
+        "699 € / 699 $"
+      ],
+      [
+        "DJI Flip",
+        "249 g · Aros plegables",
+        "4K/60fps HDR · 1/1.3\"",
+        "26–31 min",
+        "2 GB + microSD",
+        "439 € / 439 $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Neo",
+      "badge": "Mejor Calidad-Precio (199 €/$)",
+      "bestFor": "Viajeros, familias y vlogs urbanos que quieren 4K autónomo al menor coste",
+      "category": "Microdron Selfie Autónomo",
+      "flightTime": "18 min nominales",
+      "cameraSpec": "4K/30fps · 1/2\" CMOS · RockSteady EIS",
+      "rangeSpec": "Autónomo / App 50 m / O4 hasta 10 km con mando",
+      "weightClass": "135 g (Clase C0)",
+      "priceRange": "199 € / 199 $",
+      "keySpecs": [
+        "135 g con protectores cerrados de 360° seguros para despegar y aterrizar en mano",
+        "6 modos autónomos con un botón: Seguir, Órbita, Dronie, Cohete, Enfoque y Personalizado",
+        "22 GB de memoria interna para grabar ~40 min de 4K sin comprar tarjeta microSD",
+        "Compatible con emisora DJI RC-N3 / RC 2 y gafas DJI Goggles 3 si decides ampliarlo"
+      ],
+      "pros": [
+        "Precio imbatible de 199 €/$ con grabación 4K real y 22 GB incluidos",
+        "Ecosistema escalable: hoy vuela solo y mañana puedes pilotarlo con mando o FPV",
+        "Grabación de voz mediante el micrófono del móvil con filtro automático de hélices"
+      ],
+      "cons": [
+        "No se pliega: ocupa algo más de ancho en el bolsillo que un HOVERAir X1",
+        "Sin sensores de obstáculos: cuidado con ramas al usar el modo Órbita"
+      ],
+      "analysis": "El DJI Neo ha revolucionado el segmento de los drones selfie al ofrecer despegue en mano, seguimiento por inteligencia artificial y vídeo 4K por apenas 199 €/$. Su funcionamiento sin mando es inmediato: pulsas el selector superior para elegir entre Seguir, Órbita o Dronie, mantienes pulsado el botón de inicio y el dron despega solo de tu palma, ejecuta el plano y regresa a posarse en tu mano extendida. Aunque no es plegable y su sonido es algo agudo, su compatibilidad con mandos O4 y gafas FPV lo convierte en la puerta de entrada más versátil del mercado.",
+      "queryES": "DJI Neo dron",
+      "queryUS": "DJI Neo drone"
+    },
+    {
+      "name": "HOVERAir X1",
+      "badge": "El Más Compacto (125 g Plegable)",
+      "bestFor": "Quienes priorizan que quepa en el bolsillo del pantalón o chaqueta al plegarse",
+      "category": "Cámara Voladora Plegable",
+      "flightTime": "11 min nominales",
+      "cameraSpec": "2.7K/30fps · 1080p/60fps HDR",
+      "rangeSpec": "Autónomo (App WiFi hasta 30 m)",
+      "weightClass": "125 g (Clase C0)",
+      "priceRange": "349 € / 349 $",
+      "keySpecs": [
+        "Diseño plegable por la mitad que ocupa exactamente lo mismo que un teléfono",
+        "Peso ultraligero de 125 gramos con jaula protectora cerrada alrededor de las hélices",
+        "32 GB de almacenamiento interno eMMC de alta velocidad",
+        "Control por voz y modos automáticos listos en 3 segundos sin smartphone"
+      ],
+      "pros": [
+        "Portabilidad absoluta: cabe en cualquier bolsillo delantero o riñonera pequeña",
+        "Muy silencioso y discreto alrededor de personas en plazas o miradores"
+      ],
+      "cons": [
+        "Su autonomía de 10–11 minutos obliga a llevar al menos dos baterías",
+        "Frente al DJI Neo, cuesta más y se queda en 2.7K sin opción de añadir mando físico"
+      ],
+      "analysis": "El HOVERAir X1 fue el pionero que popularizó el concepto de 'cámara voladora de bolsillo'. Su mayor baza frente al DJI Neo sigue siendo el factor forma: al doblar sus brazos por la mitad queda totalmente plano y cabe en el bolsillo de unos vaqueros. Es extremadamente rápido de desplegar para capturar un Dronie o una órbita de 15 segundos durante una excursión. No obstante, su resolución 2.7K y sus 11 minutos de batería hacen que hoy compita en desventaja de precio frente al Neo salvo que la compacidad extrema sea tu prioridad número uno.",
+      "queryES": "HOVERAir X1",
+      "queryUS": "HOVERAir X1"
+    },
+    {
+      "name": "HOVERAir X1 ProMax",
+      "badge": "Bestia 8K para Deportes",
+      "bestFor": "Ciclismo, esquí, trail y creadores exigentes que no quieren usar emisora",
+      "category": "Cámara Voladora Pro",
+      "flightTime": "16 min nominales",
+      "cameraSpec": "8K/30fps · 4K/120fps · 1/1.3\" CMOS",
+      "rangeSpec": "Autónomo (Beacon opcional hasta 1 km)",
+      "weightClass": "192 g (Clase C0)",
+      "priceRange": "699 € / 699 $",
+      "keySpecs": [
+        "Sensor de 1/1.3\" con grabación hasta 8K/30fps y cámara lenta 4K/120fps",
+        "Seguimiento autónomo a 42 km/h sostenidos (picos de 60 km/h) con sensores traseros",
+        "64 GB internos ampliables mediante ranura microSD hasta 1 TB",
+        "Resistencia al viento de nivel 5 (38 km/h) y despegue sobre nieve o agua"
+      ],
+      "pros": [
+        "Calidad de imagen cinematográfica de 10 bits HLG en un chasis plegable de 192 g",
+        "Sensores dToF traseros e inferiores para evitar choques al seguirte de frente"
+      ],
+      "cons": [
+        "Precio elevado de 699 €/$ frente a drones tradicionales con gimbal de 3 ejes",
+        "La autonomía real ronda los 13–14 minutos grabando en altas resoluciones"
+      ],
+      "analysis": "El HOVERAir X1 ProMax lleva el formato de dron selfie de bolsillo a un nivel profesional. Mantiene la portabilidad plegable del X1 original, pero estrena un sensor CMOS de 1/1.3 pulgadas capaz de grabar en 8K/30fps o 4K/120fps en perfil HLG de 10 bits. Además, añade sensores traseros de proximidad para evitar impactos cuando vuela de espaldas grabándote de frente y alcanza 42 km/h en seguimiento autónomo, superando con holgura al DJI Neo en deportes de acción.",
+      "queryES": "HOVERAir X1 ProMax",
+      "queryUS": "HOVERAir X1 ProMax"
+    },
+    {
+      "name": "DJI Flip",
+      "badge": "Mejor Sensor y Autonomía",
+      "bestFor": "Quienes desean funciones autónomas en mano sin renunciar a 31 min y cámara Pro",
+      "category": "Dron Plegable Híbrido",
+      "flightTime": "31 min nominales",
+      "cameraSpec": "4K/60fps HDR · 1/1.3\" f/1.7 · 48 MP",
+      "rangeSpec": "Autónomo / App / O4 hasta 13 km",
+      "weightClass": "249 g (Clase C0)",
+      "priceRange": "439 € / 439 $",
+      "keySpecs": [
+        "Aros protectores de fibra de carbono que se pliegan en plano bajo el cuerpo",
+        "Sensor 1/1.3\" con ISO nativo dual, 4K/60fps HDR y fotografía de 48 MP",
+        "31 minutos de autonomía, más del doble que los microdrones selfie puros",
+        "Funciona sin mando por botones laterales o con DJI RC 2 para vuelos largos"
+      ],
+      "pros": [
+        "Calidad de vídeo nocturno y rango dinámico muy superiores al Neo y al X1",
+        "Autonomía real de 26–28 minutos para no quedarte a medias en una ruta"
+      ],
+      "cons": [
+        "Con 249 g y aros plegados ocupa un bolsillo grande de abrigo, no de pantalón",
+        "Sensores de obstáculos limitados al plano frontal e inferior"
+      ],
+      "analysis": "Aunque es ligeramente más voluminoso que un HOVERAir, el DJI Flip se merece un lugar destacado entre los drones autónomos porque resuelve sus dos puntos débiles históricos: la poca batería y los sensores pequeños en baja luz. Con sus protectores de carbono plegables despega de la palma con un toque en el botón lateral de modo, te sigue o orbita sin mando y entrega vídeo 4K/60fps HDR de nivel profesional durante media hora por carga.",
+      "queryES": "DJI Flip dron",
+      "queryUS": "DJI Flip drone"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funcionan los drones selfie sin mando: despegue y aterrizaje en mano",
+      "level": 2,
+      "paragraphs": [
+        "La magia de esta nueva generación de drones autónomos reside en la combinación de visión artificial en el propio procesador del dron y protectores de hélices integrales. Al pulsar el botón de selección en el fuselaje, un LED o locución de voz te confirma el modo elegido (Seguir, Órbita, Alejamiento o Zoom).",
+        "Al mantener pulsado el botón de despegue con la palma abierta y el brazo extendido, las cámaras inferiores analizan tu mano y el dron se eleva suavemente hasta situarse a un metro frente a tu rostro, bloquea tu silueta y comienza a grabar sin que hayas tocado el móvil. Al terminar el plano o al acercar la palma abierta debajo del chasis, los sensores inferiores detectan tu mano y apagan los motores al instante."
+      ],
+      "bullets": [
+        "No requieren calibración de brújula ni espera larga de satélites para planos cortos.",
+        "Las hélices totalmente carenadas evitan cortes en los dedos al recogerlos en vuelo.",
+        "El almacenamiento interno (22 a 64 GB) permite salir a grabar sin recordar la tarjeta microSD."
+      ]
+    },
+    {
+      "heading": "Limitaciones reales: viento, baja luz y ausencia de sensores laterales",
+      "level": 2,
+      "paragraphs": [
+        "Un dron de 125 a 192 gramos es extremadamente práctico, pero las leyes de la física siguen aplicando. Aunque soportan brisas moderadas, si intentas lanzar un DJI Neo o HOVERAir X1 en un acantilado con rachas de 35 km/h, el dron consumirá mucha batería para mantener el sitio y el vídeo puede inclinarse.",
+        "Además, los modelos más baratos (DJI Neo y HOVERAir X1 estándar) no incorporan sensores de evasión laterales ni traseros. Si activas el modo Órbita en un claro del bosque demasiado estrecho, el dron girará a ciegas y puede golpear una rama."
+      ],
+      "callout": {
+        "type": "tip",
+        "label": "Seguridad al usar modos automáticos",
+        "text": "Antes de pulsar el botón de Órbita o Dronie, mira siempre detrás y a los lados de tu posición para asegurarte de que hay al menos 8–10 metros libres de ramas, farolas o cables."
+      }
+    },
+    {
+      "heading": "Audio con cancelación de hélices: la novedad para vloggers",
+      "level": 2,
+      "paragraphs": [
+        "Tradicionalmente, el audio grabado cerca de un dron era inservible por el zumbido agudo de cuatro hélices girando a 15.000 RPM. Tanto la app de DJI (para Neo y Flip) como la de HOVERAir permiten grabar tu voz desde el micrófono del móvil o unos auriculares inalámbricos mientras el dron filma.",
+        "El software sincroniza automáticamente la pista de audio con el vídeo MP4 y aplica un filtro de inteligencia artificial que elimina casi por completo la frecuencia del zumbido de las hélices, dejando tu voz limpia como si llevaras un cámara silencioso delante."
+      ]
+    },
+    {
+      "heading": "Normativa para drones selfie de menos de 250 gramos",
+      "level": 2,
+      "paragraphs": [
+        "Al pesar entre 125 y 249 gramos, todos estos drones entran en la clase C0 en Europa (AESA/EASA) y en la categoría más permisiva de microdrones en Latinoamérica. No necesitas aprobar exámenes de piloto para uso recreativo.",
+        "Sin embargo, al llevar cámara integrada, en España y la UE sigue siendo obligatorio registrarse como operador UAS en AESA, pegar el número identificador en el chasis y respetar las zonas prohibidas en ENAIRE Drones (aeropuertos, parques nacionales o aglomeraciones)."
+      ],
+      "table": {
+        "caption": "Guía rápida de elección según tu presupuesto y uso",
+        "headers": [
+          "Objetivo principal",
+          "Mejor elección",
+          "Por qué destaca"
+        ],
+        "rows": [
+          [
+            "Gastar lo mínimo con 4K real",
+            "DJI Neo (199 €/$)",
+            "Imbatible en precio y ampliable con mando O4"
+          ],
+          [
+            "Máxima compacidad en el bolsillo",
+            "HOVERAir X1 (349 €/$)",
+            "Se pliega plano al tamaño de un móvil (125 g)"
+          ],
+          [
+            "Deportes rápidos (bici/esquí)",
+            "HOVERAir X1 ProMax (699 €/$)",
+            "42 km/h sostenidos, sensores traseros y 8K/4K120"
+          ],
+          [
+            "Calidad nocturna y 30 min de vuelo",
+            "DJI Flip (439 €/$)",
+            "Sensor 1/1.3\" HDR y 31 min de autonomía"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Baterías extra y transferencia rápida al teléfono",
+      "level": 2,
+      "paragraphs": [
+        "En drones tan pequeños, las baterías duran entre 11 y 16 minutos reales (salvo los 26–31 minutos del DJI Flip). Por ello, comprar el combo con dos o tres baterías y un centro de carga múltiple resulta casi obligatorio si pasas el día fuera.",
+        "Para subir los vídeos a redes sociales al instante, todos integran transferencia WiFi de alta velocidad (QuickTransfer) que descarga un clip 4K de 20 segundos directamente a la galería de tu smartphone en pocos segundos sin usar cables."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu primer dron selfie autónomo",
+    "paragraphs": [
+      "Si quieres probar la experiencia por el menor dinero posible y tener un equipo 4K sólido para viajes y paseos, el DJI Neo es el ganador indiscutible por 199 €/$.",
+      "Si eres ciclista, esquiador o creador que exige cámara lenta 4K/120fps y seguimiento a alta velocidad sin mando, da el salto al HOVERAir X1 ProMax; y si prefieres la mejor calidad de imagen general con media hora de batería, elige el DJI Flip."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito llevar el teléfono móvil en la mano para volar el DJI Neo o el HOVERAir X1?",
+      "answer": "No. Ambos modelos incorporan botones físicos en la parte superior para seleccionar el modo de vuelo (Seguir, Órbita, Dronie, etc.) y despegar directamente desde tu mano sin sacar el móvil del bolsillo."
+    },
+    {
+      "question": "¿Puedo pilotar manualmente un dron selfie si quiero hacer planos de paisaje altos?",
+      "answer": "Desde la aplicación móvil dispones de joysticks virtuales en pantalla con un alcance de unos 30 a 50 metros por WiFi. Además, el DJI Neo y el DJI Flip permiten emparejar mandos físicos O4 (como DJI RC-N3 o RC 2) para volar a varios kilómetros."
+    },
+    {
+      "question": "¿Son seguros si chocan contra una persona por accidente?",
+      "answer": "Al pesar entre 125 y 249 gramos y contar con jaulas protectoras cerradas alrededor de las hélices, el riesgo de corte o lesión grave es mínimo comparado con drones convencionales de aspas expuestas, aunque nunca debes volarlos sobre multitudes."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-flip-analisis-opiniones",
+    "dji-mini-4-pro-opiniones-analisis",
+    "dji-mini-4k-analisis-opiniones",
+    "dji-neo-analisis-opiniones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

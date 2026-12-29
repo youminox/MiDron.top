@@ -1,0 +1,221 @@
+{
+  "id": 53,
+  "slug": "cuando-cambiar-helices-dron-marcas-a-b",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "helices-repuestos-seguridad",
+  "title": "Cuándo Cambiar las Hélices de un Dron, Cómo Identificar A/B y Par de Apriete",
+  "metaDescription": "Guía práctica en español sobre cuando cambiar helices dron marcas: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "cuando cambiar helices dron marcas",
+  "secondaryKeywords": [
+    "hélices originales dji mini 4 pro",
+    "ifixit essential electronics kit",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre cuando cambiar helices dron marcas para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "Hélices Originales DJI Mini 4 Pro",
+    "iFixit Essential Electronics Kit"
+  ],
+  "droneSpecBadge": {
+    "category": "Seguridad y Repuestos",
+    "weight": "Inspección: Antes de cada despegue",
+    "camera": "Regla A/B: Horario (CW) vs Antihorario (CCW)",
+    "flightTime": "Tornillos: Cambiar siempre con fijador azul",
+    "regulationAlert": "Invertir hélices A y B o reutilizar tornillos pasados de rosca provoca vuelcos al despegar."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "wordCount": 1671,
+  "readTime": "8 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Debes cambiar las hélices de un dron de inmediato si presentan muescas en el borde de ataque, grietas blancas por torsión cerca del tornillo, puntas desgastadas o deformación térmica, y de forma preventiva cada 100–150 horas de vuelo. Al instalarlas, empareja siempre las hélices marcadas (A o con anillo de color) en los motores con la misma marca y las lisas (B) en los contrarios, usando tornillos nuevos con fijador de roscas.",
+  "comparisonTable": {
+    "caption": "Guía visual de inspección de hélices y criterio de sustitución",
+    "headers": [
+      "Estado de la hélice",
+      "Síntoma en vuelo",
+      "Nivel de riesgo",
+      "Decisión técnica"
+    ],
+    "rows": [
+      [
+        "Polvo leve o restos de hierba verde",
+        "Ninguno si está limpia y recta",
+        "Nulo",
+        "Limpiar con paño húmedo y volar"
+      ],
+      [
+        "Muesca pequeña en el borde (< 1 mm)",
+        "Zumbido más agudo y leve vibración",
+        "Moderado",
+        "Sustituir el par completo del motor afectado"
+      ],
+      [
+        "Línea blanca de estrés cerca del buje",
+        "Riesgo de fractura por fuerza centrífuga",
+        "Crítico (Muy alto)",
+        "Cambiar INMEDIATAMENTE antes de despegar"
+      ],
+      [
+        "Punta doblada o deformada por calor",
+        "Efecto gelatina (jello) y pérdida de empuje",
+        "Alto",
+        "Sustituir el par completo inmediatamente"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hélices Originales DJI Mini 4 Pro",
+      "badge": "Repuesto Certificado OEM",
+      "bestFor": "Sustituir palas dañadas manteniendo el balanceo de fábrica, el bajo nivel sonoro y los tornillos con Loctite preaplicado",
+      "category": "Hélices de Bajo Ruido",
+      "flightTime": "Equilibrado dinámico de fábrica",
+      "cameraSpec": "Incluye 2 pares + 12 tornillos nuevos",
+      "rangeSpec": "Marcado visual claro para brazos A y B",
+      "weightClass": "0,9 g por pala",
+      "priceRange": "12 € / 12 $",
+      "keySpecs": [
+        "Diseño aerodinámico de bajo ruido calibrado para los motores brushless de la serie Mini",
+        "Tornillos originales incluidos con gota de fijador de roscas azul preaplicado",
+        "Balanceo uniforme que evita vibraciones en el sensor de 4K y el gimbal",
+        "Marcas de identificación grabadas para distinguir sentido horario y antihorario"
+      ],
+      "pros": [
+        "Evitan los fallos de despegue y pérdida de autonomía comunes en hélices baratas no originales",
+        "Incluyen tornillos nuevos para no reutilizar cabezas desgastadas"
+      ],
+      "cons": [
+        "El destornillador incluido en los packs básicos es muy pequeño y de acero blando",
+        "Las puntas naranjas son flexibles pero sensibles a roces con ramas o paredes"
+      ],
+      "analysis": "Ahorrar tres euros comprando hélices genéricas sin marca en un dron de 800 euros es uno de los peores negocios en aeromodelismo. Las Hélices Originales de DJI pasan un control de equilibrado estático y dinámico estricto para no generar resonancias armónicas que afecten a la IMU ni al estabilizador de la cámara. Además, cada caja oficial incluye un juego completo de tornillos nuevos recubiertos con fijador de roscas azul, un detalle crítico para impedir que las vibraciones aflojen una pala en pleno vuelo.",
+      "queryES": "Hélices originales DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro Original Propellers"
+    },
+    {
+      "name": "iFixit Essential Electronics Kit",
+      "badge": "Precisión de Tornillería",
+      "bestFor": "Cambiar tornillos de hélices tamaño PH000 / PH0 sin barrer ni redondear las cabezas blandas de fábrica",
+      "category": "Kit de Destornilladores de Precisión",
+      "flightTime": "16 puntas magnéticas de acero S2",
+      "cameraSpec": "Incluye puntas Phillips PH000, PH00, PH0 y Torx",
+      "rangeSpec": "Mango ergonómico con tapa giratoria",
+      "weightClass": "260 g",
+      "priceRange": "29 € / 29 $",
+      "keySpecs": [
+        "Puntas mecanizadas de acero S2 que encajan con exactitud en los microtornillos de DJI",
+        "Cabeza giratoria que permite aplicar presión vertical controlada sin dañar la rosca",
+        "Incluye pinzas de precisión y palancas de apertura para mantenimiento general",
+        "Estuche magnético compacto ideal para llevar en el taller o viaje"
+      ],
+      "pros": [
+        "Elimina el problema clásico de redondear la cabeza del tornillo con el mini destornillador de regalo",
+        "Sirve también para reparar mandos, gafas FPV y electrónica doméstica"
+      ],
+      "cons": [
+        "No incluye fijador de roscas líquido adicional",
+        "Algo más pesado para llevar en rutas ultraligeras de montaña"
+      ],
+      "analysis": "Quien ha cambiado hélices en un DJI Mini 2, Mini 3 o Mini 4 Pro conoce la pesadilla del tornillo redondeado. Los tornillos M1.6 de las hélices llevan fijador de roscas de fábrica y vienen bastante apretados; si intentas sacarlos con el pequeño destornillador metálico incluido en la caja del dron, es muy fácil deformar la cruz Phillips y dejar el tornillo atrapado en el motor. Usar una punta PH000 o PH00 de acero endurecido del kit iFixit Essential Electronics aplica un par limpio y vertical desde el primer giro.",
+      "queryES": "iFixit Essential Electronics Kit",
+      "queryUS": "iFixit Essential Electronics Kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-cambiar-las-helices",
+      "heading": "Señales exactas de que debes cambiar una hélice de inmediato",
+      "level": 2,
+      "paragraphs": [
+        "Las hélices soportan fuerzas centrífugas enormes girando entre 8.000 y 15.000 revoluciones por minuto. Una inspección visual y táctil de 15 segundos antes de cada vuelo puede salvar tu dron de una caída libre. Pasa la yema del dedo por el borde de ataque y el borde de fuga de cada pala buscando muescas, dientes o astillamientos tras haber rozado hierba alta o pequeñas ramas.",
+        "Presta especial atención a la zona de plástico cercana a los tornillos: si tras un golpe leve aparece una línea blanquecina en el plástico oscuro, es una marca de fatiga por estrés estructural y la pala puede partirse en el aire. Asimismo, aunque no hayas sufrido ningún golpe, sustituye todo el juego de forma preventiva cada 100 a 150 horas de vuelo o si notas un zumbido más grave en estacionario."
+      ]
+    },
+    {
+      "id": "como-identificar-helices-a-y-b",
+      "heading": "Cómo identificar hélices A y B (sentido horario CW y antihorario CCW)",
+      "level": 2,
+      "paragraphs": [
+        "En un cuadricóptero estándar, dos motores diagonales giran en sentido horario (CW) y los otros dos motores diagonales giran en sentido antihorario (CCW) para anular el par de giro y mantener el dron estable. Por ello existen dos tipos de hélices con inclinación aerodinámica opuesta, habitualmente denominadas A y B (o marcadas con un pequeño anillo/raya en la base y sin marca en el par contrario).",
+        "Nunca memorices solo 'izquierda o derecha': comprueba siempre el símbolo grabado en el brazo del motor o junto al buje y hazlo coincidir con la marca impresa en el paquete de la hélice. Si montas una hélice A en un motor B, al acelerar para despegar ese brazo empujará hacia abajo en lugar de hacia arriba y el dron volcará inmediatamente sobre el suelo."
+      ],
+      "bullets": [
+        "Los motores con la misma marca están siempre situados en diagonal (delantero izquierdo con trasero derecho; delantero derecho con trasero izquierdo).",
+        "En sistemas de liberación rápida (como Air 3 o Mavic 3), las hélices A tienen un anillo de color (gris o naranja) que coincide con los puntos del mismo color en la base del motor.",
+        "Cambia siempre las dos palas de un mismo motor juntas (el par completo), nunca una sola pala suelta, para mantener el equilibrio de pesos."
+      ]
+    },
+    {
+      "id": "par-de-apriete-y-fijador-roscas",
+      "heading": "El secreto de los tornillos: fijador azul y par de apriete correcto",
+      "level": 2,
+      "paragraphs": [
+        "Cada vez que sustituyas un par de hélices con fijación por tornillo (como en toda la serie DJI Mini o drones cinewhoop), desecha los tornillos viejos e instala los tornillos nuevos que vienen en la bolsa de repuesto. Los tornillos originales traen una pequeña película azul en la rosca (fijador anaeróbico de resistencia media equivalente a Loctite 243) que impide que se aflojen con las vibraciones del motor.",
+        "Al apretar, hazlo hasta que el tornillo haga tope firme pero sin forzar en exceso: las palas deben poder pivotar libremente hacia los lados con un toque suave del dedo para alinearse por fuerza centrífuga al girar. Si aprietas demasiado hasta inmovilizar la pala, el dron vibrará violentamente al despegar; si aprietas poco, la pala vibrará y el tornillo puede soltarse."
+      ],
+      "callout": {
+        "label": "Cuidado con el Loctite líquido cerca del plástico",
+        "text": "Si alguna vez aplicas fijador de roscas líquido manualmente, pon una microgota solo en la punta del tornillo. El fijador de roscas anaeróbico tradicional ataca ciertos plásticos de policarbonato y puede volver quebradiza la base de la hélice si entra en contacto directo con ella."
+      }
+    },
+    {
+      "id": "como-sacar-tornillo-barrido",
+      "heading": "Qué hacer si se ha pasado de rosca la cabeza de un tornillo",
+      "level": 2,
+      "paragraphs": [
+        "Si intentaste sacar un tornillo con un destornillador inadecuado y la cabeza Phillips quedó redonda, detente antes de empeorarlo. Prueba primero colocando una banda ancha de goma elástica plana entre la punta de un destornillador PH000 de buena calidad (como el de iFixit) y la cabeza del tornillo, presionando firmemente hacia abajo mientras giras despacio en sentido antihorario.",
+        "Si la goma no agarra, puedes usar unos alicates de corte fino o alicates de extracción de precisión para sujetar el borde exterior de la cabeza del tornillo (con el motor bien sujeto y lejos de imanes sueltos) y darle un cuarto de vuelta inicial hasta que afloje el fijador de roscas."
+      ]
+    },
+    {
+      "id": "almacenamiento-helices-repuesto",
+      "heading": "Cómo guardar las hélices de repuesto sin que pierdan su forma",
+      "level": 2,
+      "paragraphs": [
+        "Llevar hélices de repuesto sueltas en el bolsillo de la mochila junto a cables o baterías es un error habitual: acaban doblándose por la presión y cuando las necesitas en una emergencia provocan vibraciones en la cámara.",
+        "Guárdalas siempre dentro de su caja de cartón original o en un estuche rígido plano específico para hélices, en un lugar fresco alejado del salpicadero del coche en verano, ya que temperaturas superiores a 55 °C pueden deformar suavemente el paso aerodinámico del polímero."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist de montaje seguro tras cambiar hélices",
+    "paragraphs": [
+      "Una vez instaladas las hélices nuevas, comprueba tres cosas antes de volar: primero, verifica que cada pareja coincide en diagonal (A con A, B con B); segundo, mueve suavemente cada pala con el dedo para confirmar que gira libremente sobre el tornillo sin rozar el brazo ni estar floja verticalmente.",
+      "Tercero, realiza un primer despegue de prueba a 1 metro de altura sobre césped durante 20 segundos escuchando el sonido de los motores y comprobando en pantalla que no haya vibraciones ni avisos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo reutilizar los tornillos viejos al cambiar las hélices?",
+      "answer": "No es recomendable. Cada paquete de hélices originales incluye tornillos nuevos porque el fijador de roscas azul pierde eficacia tras el primer montaje y las cabezas pequeñas se desgastan fácilmente, aumentando el riesgo de que una hélice se suelte o no puedas sacarla en el futuro."
+    },
+    {
+      "question": "¿Por qué las hélices de mi dron están sueltas y bailan cuando el dron está apagado?",
+      "answer": "En drones con palas plegables fijadas por tornillos (como DJI Mini o Mavic), es completamente normal y necesario que las palas pivoten libremente en el plano horizontal. Al girar el motor, la fuerza centrífuga las estira y las alinea automáticamente."
+    },
+    {
+      "question": "¿Qué pasa si monto una hélice B donde va una hélice A?",
+      "answer": "El dron no podrá despegar correctamente: ese motor generará empuje hacia abajo en vez de hacia arriba, haciendo que el dron dé una voltereta violenta sobre sí mismo en el primer segundo y pudiendo dañar el gimbal o partir el resto de hélices."
+    },
+    {
+      "question": "¿Son buenas las hélices silenciosas de terceros como Master Airscrew?",
+      "answer": "Las marcas reconocidas y especializadas como Master Airscrew ofrecen buen rendimiento en ciertos modelos, aunque las hélices originales del fabricante siguen siendo la opción más segura para no alterar el perfil de vibraciones de la IMU ni perder la garantía oficial."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-imprescindibles-dron",
+    "accesorios-sunnylife-startrc-drones",
+    "mando-dji-rc-2-vs-dji-rc-n2",
+    "mejores-helices-landing-pad-protectores-dron",
+    "mejores-baterias-cargadores-hubs-drones"
+  ]
+}

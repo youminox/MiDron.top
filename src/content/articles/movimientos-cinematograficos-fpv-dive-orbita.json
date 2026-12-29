@@ -1,0 +1,232 @@
+{
+  "id": 112,
+  "slug": "movimientos-cinematograficos-fpv-dive-orbita",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "drones-fpv-inmersivos",
+  "title": "6 Movimientos Cinematográficos con Cinewhoop FPV: Dive, Órbita y Fly-Through",
+  "metaDescription": "Guía práctica en español sobre movimientos cinematograficos dron fpv: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "movimientos cinematograficos dron fpv",
+  "secondaryKeywords": [
+    "dji avata 2",
+    "skyreat nd avata 2",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre movimientos cinematograficos dron fpv para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Avata 2",
+    "Skyreat ND Avata 2"
+  ],
+  "droneSpecBadge": {
+    "category": "Técnica de Vuelo Cinematográfico FPV",
+    "weight": "Inclinación de cámara (Uptilt): 15° – 25°",
+    "camera": "Regla de 180° (1/120 s a 60 fps) con filtros ND",
+    "flightTime": "Modo Acro / Manual o Motion Control fluido",
+    "regulationAlert": "Practica movimientos como Dive y Split-S primero en simulador y siempre con observador VLOS."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "wordCount": 1698,
+  "readTime": "9 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los seis movimientos cinematográficos esenciales en FPV con cinewhoop son el Fly-Through (atravesar huecos en plano secuencia), la Órbita coordinada (combinando yaw y roll), el Dive vertical (picado paralelo a fachadas o cascadas), el Reveal ascendente, el Orbit-Out en espiral y el Split-S de transición. Para que luzcan suaves y sin tirones, ajusta la inclinación de cámara entre 15° y 25°, aplica filtros ND para respetar la regla de obturación 180° y mantén movimientos continuos sin corregir en exceso los sticks.",
+  "comparisonTable": {
+    "caption": "Guía técnica de los 6 movimientos FPV: combinación de sticks y dificultad",
+    "headers": [
+      "Movimiento FPV",
+      "Sticks implicados (Modo 2)",
+      "Uptilt recomendado",
+      "Dificultad",
+      "Aplicación visual ideal"
+    ],
+    "rows": [
+      [
+        "1. Fly-Through",
+        "Throttle constante + micro Roll/Yaw",
+        "10° – 15°",
+        "Baja / Media",
+        "Interiores, coches, pérgolas, arcos"
+      ],
+      [
+        "2. Órbita coordinada",
+        "Yaw (izq/der) + Roll opuesto suave",
+        "15° – 20°",
+        "Media",
+        "Edificios, monumentos, personas"
+      ],
+      [
+        "3. Dive (Picado)",
+        "Pitch adelante + Throttle al 10–15%",
+        "20° – 30°",
+        "Media / Alta",
+        "Acantilados, cascadas, rascacielos"
+      ],
+      [
+        "4. Reveal ascendente",
+        "Throttle suave + Pitch ligeramente atrás",
+        "10° – 15°",
+        "Baja",
+        "Paisajes tras copa de árbol o tejado"
+      ],
+      [
+        "5. Orbit-Out (Espiral)",
+        "Yaw + Roll + Throttle ascendente",
+        "15° – 20°",
+        "Media",
+        "Cierre épico de plano secuencia"
+      ],
+      [
+        "6. Split-S de transición",
+        "Roll 180° + Pitch atrás + Throttle",
+        "20° – 25°",
+        "Alta (Modo Manual)",
+        "Cambio rápido de dirección o bajada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Avata 2",
+      "badge": "Cinewhoop Listo para Grabar",
+      "bestFor": "Ejecutar planos secuencia Fly-Through, Órbitas y Dives con seguridad y calidad 4K/60fps",
+      "category": "Dron Cinewhoop FPV",
+      "flightTime": "23 min nominales (17–19 min reales)",
+      "cameraSpec": "CMOS 1/1.3\" 4K/60fps · FOV 155° · RockSteady / Gyroflow",
+      "rangeSpec": "Transmisión O4 hasta 10 km CE / 13 km FCC",
+      "weightClass": "377 g (Clase C1)",
+      "priceRange": "999 € / 999 $",
+      "keySpecs": [
+        "Protectores de hélices integrados ideales para Fly-Through cerca de personas u objetos",
+        "Estabilización RockSteady 3.0+ o exportación de datos Gyroflow para suavidad extrema",
+        "Compatible con DJI RC Motion 3 (fácil) y FPV Remote Controller 3 (Modo Manual Acro)",
+        "Grabación en 10-bit D-Log M para igualar color con cámaras de cine en postproducción"
+      ],
+      "pros": [
+        "Permite hacer órbitas y fly-throughs fluidos desde el primer día con el Motion 3",
+        "El botón de freno de emergencia salva el dron al instante si calculas mal un hueco"
+      ],
+      "cons": [
+        "En Dives muy bruscos en modo Manual puede sufrir cierto propwash si cortas gas al 0%",
+        "Necesitas el mando FPV Remote Controller 3 aparte para desbloquear el modo Acro completo"
+      ],
+      "analysis": "El DJI Avata 2 es la plataforma más accesible para dominar los movimientos cinematográficos FPV sin pasar meses soldando componentes. Su gran baza es la versatilidad de su cámara de 1/1.3 pulgadas con 155° de ángulo de visión y compatibilidad nativa con Gyroflow: puedes grabar sin estabilización interna para luego aplicar un suavizado matemático perfecto en edición que elimina cualquier microcorrección de los sticks. Además, sus conductos protectores de hélices permiten arriesgar en Fly-Throughs por pasillos o ventanales con mucha más tranquilidad que un dron de fibra de carbono abierto.",
+      "queryES": "DJI Avata 2",
+      "queryUS": "DJI Avata 2"
+    },
+    {
+      "name": "Skyreat ND Avata 2",
+      "badge": "Desenfoque de Movimiento 180°",
+      "bestFor": "Lograr sensación de velocidad real en Dives y Fly-Throughs a plena luz del día",
+      "category": "Kit Filtros ND FPV",
+      "flightTime": "Peso ultraligero ~1,2 g por filtro",
+      "cameraSpec": "Pack ND8, ND16, ND32, ND64 + UV/CPL",
+      "rangeSpec": "Vidrio óptico multicapa con clip de seguridad",
+      "weightClass": "1,2 g",
+      "priceRange": "39 € / 35 $",
+      "keySpecs": [
+        "Permiten fijar la obturación en 1/120 s (a 60 fps) o 1/60 s (a 30 fps) bajo sol intenso",
+        "Añaden desenfoque de movimiento (motion blur) natural que multiplica la sensación de velocidad",
+        "Montura a presión diseñada para no soltarse durante maniobras Acro o aterrizajes",
+        "Recubrimiento hidrofóbico y antirreflejos para evitar destellos en giros hacia el sol"
+      ],
+      "pros": [
+        "Transforman un vídeo FPV que parece estático en una toma cinematográfica vibrante",
+        "Protegen la lente original del Avata 2 frente a ramas o polvo en vuelos rasantes"
+      ],
+      "cons": [
+        "Si usas un ND demasiado oscuro (ND32/ND64) en interiores, el vídeo saldrá subexpuesto",
+        "Hay que cambiar de filtro manualmente si pasas de exterior soleado a interior en un plano"
+      ],
+      "analysis": "Un error clásico al grabar movimientos FPV a plena luz del día es dejar la velocidad de obturación en automático (1/2000 s o más rápido). Eso congela cada brizna de hierba y hace que volar a 60 km/h parezca ir a 15 km/h. El kit de filtros Skyreat ND para el DJI Avata 2 resuelve este problema al instante: acoplando un ND16 o ND32 en días soleados puedes aplicar la regla de 180° (1/120 s grabando a 60 fps), introduciendo un desenfoque lateral natural en árboles y paredes que dispara la inmersión visual.",
+      "queryES": "Skyreat filtros ND DJI Avata 2",
+      "queryUS": "Skyreat ND filters DJI Avata 2"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Ajustes previos: ángulo de cámara, rates y regla de obturación 180°",
+      "level": 2,
+      "paragraphs": [
+        "Antes de practicar maniobras, prepara la física del dron. En un cinewhoop, el ángulo de inclinación de la cámara (uptilt) define tu velocidad de crucero natural: para interiores y Fly-Throughs lentos usa entre 10° y 15°; para exteriores, Dives y seguimiento de coches sube a 20° o 25°. Si pones 0° de inclinación, cada vez que avances rápido estarás mirando al suelo.",
+        "En el apartado de vídeo, graba en 4K a 60 fps (o 50 fps en Europa para evitar parpadeos de luces LED en interiores) y aplica filtros ND para bloquear la obturación al doble de los fotogramas por segundo (1/120 s a 60 fps). Si vuelas en modo Manual (Acro), reduce la sensibilidad central de tus sticks (rates suaves con algo de Expo) para evitar tirones nerviosos en cámara."
+      ],
+      "bullets": [
+        "Graba siempre con FOV amplio (Wide) si vas a estabilizar después en Gyroflow.",
+        "Desactiva el balance de blancos automático (AWB) y fíjalo en 5500K en exteriores para que el color no cambie al girar.",
+        "Practica primero 5 horas en simuladores (Liftoff, Uncrashed o Tryp FPV) antes de intentar un Dive real."
+      ]
+    },
+    {
+      "heading": "Fly-Through y Reveal: la base del plano secuencia inmersivo",
+      "level": 2,
+      "paragraphs": [
+        "El Fly-Through consiste en atravesar espacios estrechos (ventanales, arcos, pasillos o entre las ramas de un árbol) en una sola toma continua sin cortes. El secreto para que quede elegante es mantener una velocidad constante y alinear el horizonte antes de entrar al hueco: usa pequeñas correcciones de Yaw (eje vertical) en lugar de inclinar demasiado el dron con el Roll.",
+        "El Reveal ascendente es el complemento perfecto al salir de un espacio cerrado o tras volar rasante sobre un muro: avanzas mirando un primer plano cercano (un tejado o copa de árbol) y, al rebasarlo, subes suavemente el acelerador mientras inclinas ligeramente atrás para descubrir todo el paisaje del fondo de golpe."
+      ]
+    },
+    {
+      "heading": "Órbita coordinada y Orbit-Out en espiral",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los drones estabilizados que hacen órbitas automáticas pulsando un botón, en FPV manual la órbita exige coordinar ambos pulgares al mismo tiempo. Si quieres orbitar un edificio hacia la derecha manteniendo la fachada en el centro del encuadre, debes empujar el Yaw ligeramente hacia la izquierda (para apuntar al centro) mientras aplicas Roll hacia la derecha (para desplazarte lateralmente), compensando con un toque de Pitch adelante para no alejarte.",
+        "El Orbit-Out añade dinamismo al final de la órbita: vas abriendo el radio mientras subes acelerador poco a poco, dibujando una espiral ascendente que aleja la cámara del sujeto hasta mostrar el entorno completo."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si vuelas con el DJI RC Motion 3, las órbitas coordinadas se simplifican enormemente usando el joystick lateral combinado con una leve inclinación de muñeca hacia el centro del sujeto."
+      }
+    },
+    {
+      "heading": "El Dive vertical: cómo evitar el temido 'propwash'",
+      "level": 2,
+      "paragraphs": [
+        "El Dive (picado) es el movimiento más espectacular del FPV: consiste en asomarse al borde de un acantilado, cascada o edificio alto, inclinar el morro hacia abajo y caer en paralelo a la pared vertical. El error número uno de los principiantes es cortar el acelerador al 0% durante la caída.",
+        "Cuando bajas en picado sin gas y luego aceleras de golpe abajo para recuperar la horizontal, el dron atraviesa su propia turbulencia de aire sucio generando vibraciones bruscas llamadas 'propwash'. Para evitarlo, mantén siempre un 10% a 15% de acelerador durante el descenso para que las hélices muerdan aire limpio, y comienza a recoger el morro progresivamente con antelación suficiente para no rozar el suelo."
+      ]
+    },
+    {
+      "heading": "Split-S de transición y seguridad con observador",
+      "level": 2,
+      "paragraphs": [
+        "El Split-S es una maniobra Acro clásica que permite pasar de volar hacia adelante a bajar en picado mirando hacia atrás en menos de un segundo. Se ejecuta reduciendo el gas al mínimo, girando el dron 180° boca abajo sobre su eje longitudinal (Roll) y tirando inmediatamente del Pitch hacia atrás para completar medio looping descendente hasta quedar nivelado.",
+        "Recuerda que tanto el Dive como el Split-S implican pérdida rápida de altitud y zonas ciegas detrás del dron. Ejecútalos únicamente en espacios despejados, tras comprobar que no hay cables ni personas debajo, y siempre acompañado de tu observador visual (VLOS) obligatorio."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si estás empezando con el DJI Avata 2 en modo Manual, activa la opción de 'Límite de actitud' desactivada solo en campo abierto y ten localizado el botón de pausa/freno de emergencia por si te desorientas."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer un Dive o un Split-S con el mando DJI RC Motion 3?",
+      "answer": "Con el Motion 3 puedes hacer picados suaves inclinando el mando hacia abajo (especialmente con el modo Easy Acro para giros preprogramados), pero no puedes ejecutar un Dive vertical de 90° real ni un Split-S libre porque el dron mantiene autolimitación de ángulo. Para maniobras Acro reales necesitas el FPV Remote Controller 3 en modo Manual."
+    },
+    {
+      "question": "¿Es mejor usar RockSteady interno o estabilizar después con Gyroflow?",
+      "answer": "Para vuelos rápidos recreativos, RockSteady 3.0+ ofrece resultados excelentes directos de tarjeta. Sin embargo, para trabajos profesionales con movimientos complejos como Dives y Fly-Throughs, grabar con la estabilización desactivada y procesar en Gyroflow permite ajustar la suavidad exacta sin recortes bruscos."
+    },
+    {
+      "question": "¿Qué ángulo de inclinación de cámara recomiendas para empezar en FPV?",
+      "answer": "Para empezar en interiores o hacer Fly-Throughs lentos con cinewhoop, un ángulo de 10° a 15° es el más cómodo porque te permite volar despacio viendo bien el suelo y los marcos de las puertas."
+    },
+    {
+      "question": "¿Cómo evito que la toma se vea borrosa al hacer giros rápidos con filtro ND?",
+      "answer": "No uses filtros ND demasiado oscuros (como ND64) si vas a hacer giros violentos a la sombra. Mantén la obturación en 1/120 s (a 60 fps) o sube a 1/240 s si notas que la estabilización electrónica genera artefactos de desenfoque (motion blur jello) en las esquinas."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-avata-2-analisis-opiniones",
+    "mejores-drones-fpv-listos-para-volar",
+    "mejores-drones-betafpv",
+    "mejores-gafas-mandos-fpv-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

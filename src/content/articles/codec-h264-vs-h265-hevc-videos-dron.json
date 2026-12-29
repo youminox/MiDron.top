@@ -1,0 +1,262 @@
+{
+  "id": 130,
+  "slug": "codec-h264-vs-h265-hevc-videos-dron",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-optica-tarjetas-sd",
+  "title": "Códec H.264 vs H.265 (HEVC) en Drones: Calidad, Peso de Archivo y Edición",
+  "metaDescription": "Guía práctica en español sobre h264 vs h265 video dron cual elegir: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "h264 vs h265 video dron cual elegir",
+  "secondaryKeywords": [
+    "sandisk extreme portable ssd 1tb",
+    "dji mini 4 pro",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre h264 vs h265 video dron cual elegir para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "SanDisk Extreme Portable SSD 1TB",
+    "DJI Mini 4 Pro"
+  ],
+  "droneSpecBadge": {
+    "category": "Flujo de Trabajo y Vídeo Aéreo",
+    "weight": "N/A (Configuración de cámara)",
+    "camera": "4K/60fps · 100–150 Mbps · 8-bit vs 10-bit",
+    "flightTime": "Sin impacto en autonomía de vuelo",
+    "regulationAlert": "Verifica la clase de velocidad U3 / V30 en tu microSD para evitar cortes de grabación en bitrates de 150 Mbps."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "wordCount": 1671,
+  "readTime": "8 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Elige H.265 (HEVC) si tu dron graba en perfil plano D-Log M o HLG de 10 bits, necesitas exprimir el rango dinámico en etalonaje o quieres reducir hasta un 40% el peso de los archivos 4K sin perder detalle. Elige H.264 si editas en ordenadores antiguos, necesitas reproducir clips directamente en cualquier móvil o entregas material rápido de 8 bits sin corrección de color avanzada.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica directa entre H.264 (AVC) y H.265 (HEVC) en drones de consumo y prosumer",
+    "headers": [
+      "Parámetro técnico",
+      "H.264 (MPEG-4 AVC)",
+      "H.265 (HEVC)",
+      "Impacto real en dron"
+    ],
+    "rows": [
+      [
+        "Profundidad de color habitual",
+        "8 bits (16,7 millones de colores)",
+        "10 bits (1.070 millones de colores)",
+        "H.265 evita el banding en cielos y degradados"
+      ],
+      [
+        "Eficiencia de compresión",
+        "Estándar (1x)",
+        "Hasta un 35–50% más eficiente",
+        "Más minutos 4K en la misma microSD"
+      ],
+      [
+        "Bitrate típico en DJI Mini 4 Pro",
+        "100–150 Mbps en 4K",
+        "100–150 Mbps con mayor detalle retenido",
+        "Menos macrobloques en agua y follaje"
+      ],
+      [
+        "Carga de CPU/GPU al editar",
+        "Baja; fluido en casi cualquier PC",
+        "Alta; requiere aceleración por hardware",
+        "H.265 puede dar tirones en Premiere/Resolve sin proxy"
+      ],
+      [
+        "Compatibilidad universal",
+        "Casi 100% en móviles, TV y web",
+        "Requiere sistemas modernos (macOS/Win11)",
+        "H.264 es inmediato para clientes sin conocimientos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "Referencia 10-bit H.265",
+      "bestFor": "Pilotos que graban en D-Log M / HLG 10 bits con compresión HEVC limpia",
+      "category": "Ultraligero C0 Pro",
+      "flightTime": "34 min nominales (25–27 min reales)",
+      "cameraSpec": "CMOS 1/1.3\" · 4K/60fps HDR · D-Log M 10-bit · H.264 y H.265 hasta 150 Mbps",
+      "rangeSpec": "OcuSync O4: hasta 10 km CE / 20 km FCC",
+      "weightClass": "249 g (Clase C0)",
+      "priceRange": "799 € – 1.129 €",
+      "keySpecs": [
+        "Soporte nativo H.264 (8 bits) y H.265 (8 y 10 bits)",
+        "Bitrate máximo de 150 Mbps en 4K",
+        "Perfil D-Log M exclusivo bajo H.265"
+      ],
+      "pros": [
+        "Permite aprovechar 10 bits en formato sub-250g",
+        "Excelente retención de detalle en sombras con HEVC",
+        "Transferencia QuickTransfer por Wi-Fi a 30 MB/s"
+      ],
+      "cons": [
+        "Los clips D-Log M 4K/60fps en H.265 exigen PC potente o proxies",
+        "No incluye almacenamiento SSD externo de serie"
+      ],
+      "analysis": "El DJI Mini 4 Pro ejemplifica por qué el salto a H.265 marca la diferencia en fotografía aérea. Aunque permite grabar en H.264 en perfil Normal de 8 bits, sus modos avanzados D-Log M y HLG de 10 bits bloquean automáticamente el códec en H.265 (HEVC). Al mantener un bitrate de hasta 150 Mbps, el procesador del dron dedica la mayor eficiencia del HEVC a conservar texturas complejas como olas, copas de árboles y transiciones suaves en atardeceres sin generar artefactos de compresión.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    },
+    {
+      "name": "SanDisk Extreme Portable SSD 1TB",
+      "badge": "Almacenamiento de Edición",
+      "bestFor": "Editar proyectos 4K H.265 directamente desde disco externo sin saturar el portátil",
+      "category": "SSD Externo NVMe",
+      "flightTime": "N/A",
+      "cameraSpec": "Lectura hasta 1.050 MB/s · Escritura hasta 1.000 MB/s · USB 3.2 Gen 2",
+      "rangeSpec": "Resistencia IP65 contra agua y polvo en campo",
+      "weightClass": "52 g",
+      "priceRange": "95 € – 125 €",
+      "keySpecs": [
+        "Velocidad sostenida suficiente para multicapa 4K/60fps HEVC",
+        "Carcasa de silicona resistente a caídas de hasta 3 metros",
+        "Cifrado por hardware AES 256 bits"
+      ],
+      "pros": [
+        "Copia una microSD de 128 GB en menos de dos minutos",
+        "Tamaño de bolsillo ideal para mochilas de dron",
+        "Protección IP65 útil en rodajes en playa o montaña"
+      ],
+      "cons": [
+        "Cable USB-C incluido es algo corto para torres de sobremesa",
+        "Alcanza temperatura tibia en transferencias prolongadas"
+      ],
+      "analysis": "Trabajar con archivos H.265 en 4K a 60 o 100 fps exige un almacenamiento externo rápido si no quieres llenar el disco interno de tu ordenador en dos salidas de vuelo. El SanDisk Extreme Portable SSD de 1 TB ofrece velocidades de hasta 1.050 MB/s por USB-C, lo que permite editar directamente en DaVinci Resolve o Premiere Pro y generar archivos proxy sin cuellos de botella de lectura ni pérdida de fotogramas.",
+      "queryES": "SanDisk Extreme Portable SSD 1TB",
+      "queryUS": "SanDisk Extreme Portable SSD 1TB"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué diferencia realmente a H.264 de H.265 en la cámara de un dron",
+      "level": 2,
+      "paragraphs": [
+        "Ambos formatos son algoritmos de compresión con pérdida diseñados para reducir el gigantesco flujo de datos sin comprimir que genera el sensor CMOS de un dron. H.264 (AVC) divide cada fotograma en macrobloques fijos de hasta 16x16 píxeles, mientras que H.265 (HEVC) utiliza unidades de codificación variables de hasta 64x64 píxeles.",
+        "En una toma aérea amplia, donde el 40% del encuadre puede ser un cielo uniforme o una masa de agua, H.265 agrupa esas zonas homogéneas con enorme eficiencia y reserva bits para los bordes de edificios, rocas o vegetación en movimiento. El resultado práctico es que, a igualdad de bitrate (por ejemplo, 100 Mbps), un clip H.265 conserva bastante más nitidez fina que uno H.264."
+      ],
+      "bullets": [
+        "H.264 utiliza macrobloques de 16x16 píxeles: más rápido de decodificar, menos eficiente en 4K.",
+        "H.265 utiliza bloques adaptativos de hasta 64x64 píxeles: mejor compresión en cielos y superficies lisas.",
+        "En 1080p la diferencia visual es pequeña, pero en 4K/60fps o 5.1K la ventaja de H.265 es evidente."
+      ]
+    },
+    {
+      "heading": "Por qué los 10 bits (D-Log M y HLG) exigen H.265",
+      "level": 2,
+      "paragraphs": [
+        "El motivo principal por el que marcas como DJI, Autel o Potensic vinculan sus perfiles logarítmicos a H.265 es la profundidad de color. Un archivo de 8 bits en H.264 registra 256 niveles por canal RGB (unos 16,7 millones de tonos), mientras que un archivo de 10 bits en H.265 registra 1.024 niveles por canal (más de 1.070 millones de tonos).",
+        "Cuando grabas un amanecer con alto contraste y luego levantas sombras o recuperas altas luces en edición, los clips de 8 bits se rompen con rapidez mostrando bandas escalonadas en el cielo (color banding). Con 10 bits en H.265 tienes margen real para aplicar LUTs y ajustar exposición sin degradar la imagen."
+      ],
+      "callout": {
+        "type": "tip",
+        "label": "Regla rápida de exposición en D-Log M",
+        "text": "Si activas H.265 con D-Log M de 10 bits, mantén el histograma ligeramente desplazado hacia la derecha (+0.3 o +0.7 EV) sin quemar nubes. Así reducirás el ruido cromático en las sombras al recuperar el color."
+      }
+    },
+    {
+      "heading": "Peso de archivo, bitrates y tarjetas microSD recomendadas",
+      "level": 2,
+      "paragraphs": [
+        "Existe el mito de que H.265 siempre ocupa la mitad que H.264 en un dron. En la práctica, muchos drones modernos fijan el mismo bitrate máximo (por ejemplo 130 o 150 Mbps) en ambos códecs para priorizar la calidad de imagen frente al ahorro de espacio.",
+        "A 150 Mbps constantes, tanto H.264 como H.265 consumen aproximadamente 1,12 GB por minuto de grabación. La diferencia real está en que H.265 te permite bajar a un bitrate intermedio manteniendo la misma limpieza visual, o bien aprovechar esos 150 Mbps para guardar información de color de 10 bits. En cualquier caso, necesitas tarjetas microSD con certificación U3 y V30 reales (al menos 30 MB/s de escritura sostenida) para evitar errores de escritura en pleno vuelo."
+      ],
+      "table": {
+        "caption": "Consumo aproximado de almacenamiento por minuto según bitrate de grabación en dron",
+        "headers": [
+          "Bitrate del dron",
+          "MB por segundo",
+          "GB por minuto",
+          "Capacidad útil en microSD 128 GB"
+        ],
+        "rows": [
+          [
+            "60 Mbps (1080p / 4K ligero)",
+            "7,5 MB/s",
+            "0,45 GB/min",
+            "~260 minutos"
+          ],
+          [
+            "100 Mbps (4K/30fps estándar)",
+            "12,5 MB/s",
+            "0,75 GB/min",
+            "~155 minutos"
+          ],
+          [
+            "150 Mbps (4K/60fps 10-bit)",
+            "18,75 MB/s",
+            "1,12 GB/min",
+            "~105 minutos"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El cuello de botella oculto: decodificación y edición en ordenador o móvil",
+      "level": 2,
+      "paragraphs": [
+        "Grabar en H.265 tiene un peaje técnico claro en la sala de edición. Al usar compresión inter-frame mucho más compleja, tu ordenador necesita decodificar varios fotogramas adyacentes solo para mostrar un punto concreto de la línea de tiempo.",
+        "Los procesadores Apple Silicon (M1 en adelante) y las tarjetas NVIDIA RTX o Intel QuickSync recientes incluyen motores de hardware dedicados para H.265 10-bit 4:2:0, reproduciendo clips 4K/60fps con total soltura. Sin embargo, si editas en un portátil con más de cinco años o sin aceleración HEVC por hardware, la línea de tiempo irá a saltos salvo que generes archivos proxy en ProRes o DNxHR."
+      ],
+      "bullets": [
+        "En Windows, instala la extensión oficial 'Extensiones de vídeo HEVC' desde Microsoft Store si no puedes previsualizar miniaturas.",
+        "En DaVinci Resolve gratuito para Windows, algunos perfiles 10-bit H.265 requieren la versión Studio para aceleración por GPU.",
+        "Si entregas el vídeo en bruto por WhatsApp o a un cliente tradicional el mismo día, H.264 evita incompatibilidades."
+      ]
+    },
+    {
+      "heading": "Cuándo conviene cada códec según tu tipo de vuelo",
+      "level": 2,
+      "paragraphs": [
+        "No existe un códec único perfecto para todos los escenarios. Si estás haciendo una inspección rápida de un tejado, grabando clips familiares para subirlos directamente desde el móvil con la app DJI Fly o volando con un equipo cuyo ordenador de edición es modesto, H.264 en perfil Normal ahorra tiempo y dolores de cabeza.",
+        "Por el contrario, si buscas calidad cinematográfica, grabas paisajes con alto rango dinámico (amaneceres, nieve, costa) o realizas trabajos comerciales donde vas a etalonar el material, H.265 de 10 bits es obligatorio para no desperdiciar el potencial del sensor de tu dron."
+      ],
+      "callout": {
+        "type": "warning",
+        "label": "Error frecuente al cambiar de códec",
+        "text": "Si cambias de H.265 D-Log M a H.264, recuerda que el perfil de color volverá automáticamente a Normal. Revisa también la velocidad de obturación y el filtro ND antes de despegar."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido antes de elegir H.264 o H.265 en tu próximo vuelo",
+    "paragraphs": [
+      "Antes de despegar, decide el destino final de tus tomas. Si vas a editar en ordenador moderno o tableta reciente y quieres corregir color, selecciona H.265 junto con D-Log M o HLG. Asegúrate de llevar una tarjeta microSD V30 formateada desde el propio dron y un lector USB 3.0 o SSD externo para descargar el material sin saturar tu equipo.",
+      "Si necesitas inmediatez absoluta, compatibilidad con televisores antiguos o edición rápida desde un teléfono de gama media, mantén H.264 en perfil Normal con una ligera reducción de nitidez (-1) en los ajustes de cámara para lograr un aspecto más orgánico."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿H.265 tiene mejor calidad de imagen que H.264 en un dron?",
+      "answer": "Sí, especialmente en 4K y en escenas con agua, hierba o gradientes de cielo. H.265 comprime de forma más inteligente y habilita la grabación en 10 bits en la mayoría de drones modernos, reduciendo el banding y mejorando el margen de edición."
+    },
+    {
+      "question": "¿Por qué mis vídeos en H.265 se ven entrecortados en el PC?",
+      "answer": "Porque H.265 exige mucha potencia de cálculo para descomprimirse en tiempo real. Si tu tarjeta gráfica o procesador no tiene decodificador HEVC por hardware para 10 bits, la reproducción irá a tirones. La solución es crear proxies en tu editor de vídeo."
+    },
+    {
+      "question": "¿Puedo grabar en H.264 a 10 bits en drones DJI Mini o Air?",
+      "answer": "No en los modelos de consumo habituales como DJI Mini 4 Pro, Air 3 o Mavic 3. En estos drones, los modos de 10 bits (D-Log M, D-Log y HLG) requieren seleccionar obligatoriamente el códec H.265."
+    },
+    {
+      "question": "¿Qué tarjeta microSD necesito para grabar 4K en H.265 a 150 Mbps?",
+      "answer": "Necesitas una tarjeta microSDXC con certificación UHS-I U3 y clase de vídeo V30 (como SanDisk Extreme o Samsung PRO Plus). Esto garantiza al menos 30 MB/s de escritura continua, superando los 18,75 MB/s que demanda un flujo de 150 Mbps."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-nd-polarizados-drones",
+    "mejores-tarjetas-microsd-drones-4k",
+    "filtros-freewell-drones-dji",
+    "filtros-kf-concept-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

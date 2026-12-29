@@ -1,0 +1,265 @@
+{
+  "id": 58,
+  "slug": "fotografia-aerea-raw-dng-vs-jpeg-horquillado-aeb",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-optica-tarjetas-sd",
+  "title": "Fotografía Aérea en RAW (DNG) y Horquillado AEB de 5 Disparos para Máximo Rango",
+  "metaDescription": "Guía práctica en español sobre fotografia aerea raw aeb hdr dron: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "fotografia aerea raw aeb hdr dron",
+  "secondaryKeywords": [
+    "dji air 3s",
+    "sandisk extreme microsdxc",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre fotografia aerea raw aeb hdr dron para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Air 3S",
+    "SanDisk Extreme microSDXC"
+  ],
+  "droneSpecBadge": {
+    "category": "Fotografía Aérea Avanzada",
+    "weight": "Formato DNG (12/14 bits) vs JPEG (8 bits)",
+    "camera": "Horquillado AEB: 3 o 5 tomas (±0,7 EV)",
+    "flightTime": "Exige tarjetas microSD U3 / V30",
+    "regulationAlert": "Disparar en AEB de 5 fotos RAW exige mantener el dron en estacionario sin viento racheado para evitar imágenes fantasma."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "wordCount": 1773,
+  "readTime": "9 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Disparar fotografía aérea en formato RAW (DNG) de 12 o 14 bits conserva toda la información sin comprimir del sensor, permitiendo recuperar luces quemadas, levantar sombras sin ruido destructivo y corregir el balance de blancos en edición. Combinar el formato DNG con el horquillado automático de exposición (AEB) de 5 disparos añade hasta 3 pasos extra de rango dinámico en amaneceres, atardeceres y paisajes de alto contraste.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre JPEG, RAW (DNG) y horquillado AEB en drones",
+    "headers": [
+      "Modo de captura",
+      "Profundidad de color",
+      "Peso aproximado por foto",
+      "Rango dinámico recuperable",
+      "Velocidad en tarjeta SD"
+    ],
+    "rows": [
+      [
+        "JPEG estándar",
+        "8 bits (16,7 millones de tonos)",
+        "4 – 8 MB",
+        "Limitado (luces quemadas irrecuperables)",
+        "Clase 10 / U1 suficiente"
+      ],
+      [
+        "RAW (DNG) simple",
+        "12 o 14 bits (miles de millones)",
+        "20 – 45 MB",
+        "Alto (recupera +2 EV en sombras)",
+        "Recomendada U3 / V30"
+      ],
+      [
+        "AEB 3 disparos (DNG)",
+        "12/14 bits x 3 tomas (-0,7 / 0 / +0,7)",
+        "60 – 130 MB por ráfaga",
+        "Muy alto (cubre cielo y tierra)",
+        "Obligatoria U3 / V30"
+      ],
+      [
+        "AEB 5 disparos (DNG)",
+        "12/14 bits x 5 tomas (-1,3 a +1,3 EV)",
+        "100 – 220 MB por ráfaga",
+        "Máximo rango HDR sin halos",
+        "U3 / V30 de escritura >90 MB/s"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Air 3S (Doble Cámara DNG 14-bit)",
+      "badge": "Máximo rango dinámico en formato compacto",
+      "bestFor": "Fotografía de paisaje HDR en DNG con sensor de 1 pulgada",
+      "flightTime": "45 min máximos",
+      "cameraSpec": "Sensor CMOS 1\" 50 MP (12,5 MP Quad Bayer) + Tele 70 mm 48 MP",
+      "rangeSpec": "Transmisión O4 hasta 10 km CE",
+      "weightClass": "724 g (Clase C1)",
+      "priceRange": "1.099 € – 1.599 € / $1.099 – $1.599 USD",
+      "keySpecs": [
+        "Captura en formato DNG de 14 bits con hasta 14 pasos de rango dinámico",
+        "Horquillado AEB automático de 3 y 5 exposiciones en ambas lentes",
+        "42 GB de almacenamiento interno rápido (eMMC) además de ranura microSD",
+        "Disparo panorámico libre que guarda los archivos RAW originales"
+      ],
+      "pros": [
+        "El sensor de 1 pulgada ofrece sombras muy limpias incluso a ISO 400",
+        "Los 42 GB internos permiten guardar ráfagas AEB sin cuello de botella",
+        "La lente de 70 mm comprime la perspectiva en arquitectura y montaña"
+      ],
+      "cons": [
+        "Los archivos DNG de 50 MP consumen espacio rápidamente en ráfagas AEB",
+        "La apertura fija f/1.8 requiere filtros ND si buscas largas exposiciones"
+      ],
+      "analysis": "El DJI Air 3S destaca en fotografía aérea gracias a la combinación de un sensor principal de una pulgada con un procesado que entrega archivos DNG limpios y con un rango dinámico sobresaliente. Al activar el modo AEB de cinco disparos en horas doradas, el dron captura la secuencia completa en menos de dos segundos gracias a su obturador electrónico rápido y la vuelca en los 42 GB internos o en una tarjeta microSD V30. Poder editar estos cinco DNG en Lightroom o Camera Raw elimina por completo los halos artificiales que suele generar el modo HDR automático en JPEG.",
+      "queryES": "DJI Air 3S",
+      "queryUS": "DJI Air 3S Drone"
+    },
+    {
+      "name": "Tarjeta SanDisk Extreme microSDXC 128 GB / 256 GB (U3 / V30 / A2)",
+      "badge": "Estándar fiable para ráfagas DNG y AEB",
+      "bestFor": "Evitar bloqueos de búfer al disparar secuencias de 5 fotos RAW",
+      "flightTime": "Almacenamiento de estado sólido",
+      "cameraSpec": "Lectura hasta 190 MB/s, escritura sostenida hasta 90–130 MB/s",
+      "rangeSpec": "Compatible con todos los drones DJI, Autel y Potensic",
+      "weightClass": "0,5 g (incluye adaptador SD)",
+      "priceRange": "18 € – 32 € / $18 – $30 USD",
+      "keySpecs": [
+        "Certificación V30 (mínimo 30 MB/s sostenidos) y UHS-I U3",
+        "Categoría A2 optimizada para lectura aleatoria de metadatos",
+        "Resistente a temperaturas extremas (-25 °C a 85 °C) y golpes",
+        "Incluye licencia temporal de software de recuperación RescuePRO"
+      ],
+      "pros": [
+        "Vacía el búfer tras una ráfaga AEB de 5 DNG en pocos segundos",
+        "Tasa de fallos muy baja frente a tarjetas genéricas sin certificación V30",
+        "Precio muy accesible en capacidades de 128 GB y 256 GB"
+      ],
+      "cons": [
+        "Las velocidades máximas de 190 MB/s requieren el lector propio de SanDisk",
+        "Existen falsificaciones en vendedores externos no verificados"
+      ],
+      "analysis": "Cuando disparas una secuencia AEB de 5 fotografías en formato DNG de 48 o 50 megapíxeles, el dron necesita escribir más de 200 MB de golpe en la memoria. Si utilizas una tarjeta lenta U1 o de clase antigua, el obturador quedará bloqueado durante 15 o 20 segundos mientras la cámara vacía el búfer, haciéndote perder la luz exacta del atardecer o consumiendo batería en estacionario. La gama SanDisk Extreme con certificación V30 y U3 garantiza una velocidad de escritura sostenida más que suficiente para ráfagas RAW continuas y panorámicas esféricas sin errores de escritura.",
+      "queryES": "SanDisk Extreme microSDXC 128GB V30 A2",
+      "queryUS": "SanDisk Extreme 128GB microSDXC UHS-I"
+    }
+  ],
+  "sections": [
+    {
+      "level": 2,
+      "heading": "Por qué el JPEG del dron arruina las escenas de alto contraste",
+      "paragraphs": [
+        "Cuando disparas en JPEG, el procesador interno del dron aplica automáticamente reducción de ruido, enfoque artificial, perfil de color y una compresión agresiva de 8 bits. En ese proceso se descarta más del 80% de la información tonal capturada por el sensor, fijando para siempre el balance de blancos y la curva de exposición.",
+        "En fotografía aérea, casi todas las escenas interesantes presentan un contraste extremo: un cielo brillante en la mitad superior y un paisaje terrestre en sombra en la mitad inferior. Un archivo JPEG de 8 bits suele quemar las nubes en blanco puro o empastar el bosque en negro sin detalle, haciendo imposible recuperar información en edición."
+      ],
+      "callout": {
+        "label": "Regla de exposición en DNG",
+        "text": "En sensores pequeños de dron, expón ligeramente hacia las altas luces (-0,3 EV o -0,7 EV) viendo el histograma: es mucho más fácil rescatar sombras en un DNG que reconstruir un cielo quemado."
+      }
+    },
+    {
+      "level": 2,
+      "heading": "Qué es el formato DNG y qué ventajas reales aporta",
+      "paragraphs": [
+        "DNG (Digital Negative) es el formato RAW estándar adoptado por la mayoría de fabricantes de drones como DJI, Autel y Potensic. A diferencia del JPEG, guarda los datos brutos de luminancia de cada fotodiodo del sensor con una profundidad de 12 o 14 bits por canal, lo que multiplica exponencialmente las transiciones tonales suaves en degradados de cielo y mar.",
+        "Al abrir un archivo DNG en Adobe Lightroom, Camera Raw o Capture One puedes modificar el balance de blancos sin degradar la imagen, aplicar perfiles de corrección de lente precisos y emplear herramientas modernas de reducción de ruido por IA que dejan muy atrás al procesado interno del dron."
+      ],
+      "bullets": [
+        "Corrección de temperatura de color libre sin tintes verdosos o magenta.",
+        "Control total sobre la nitidez para evitar el aspecto sobrecargado del JPEG.",
+        "Recuperación de hasta 2,5 pasos de luz en sombras en sensores de 1/1.3\" o 1\"."
+      ]
+    },
+    {
+      "level": 2,
+      "heading": "Cómo funciona el horquillado AEB (Auto Exposure Bracketing)",
+      "paragraphs": [
+        "Incluso un sensor de una pulgada en RAW puede quedarse corto cuando disparas directamente hacia el sol durante el amanecer o el atardecer. El horquillado AEB resuelve esta limitación física tomando automáticamente una ráfaga rápida de 3 o 5 fotografías consecutivas con distintos niveles de exposición, normalmente separadas por intervalos de 0,7 pasos de luz (EV).",
+        "En una secuencia AEB de 5 disparos, el dron captura una toma a -1,3 EV (para salvar el sol y las nubes), otra a -0,7 EV, la toma central a 0 EV, una a +0,7 EV y la última a +1,3 EV (para iluminar con claridad las sombras del terreno). Al fusionar esas cinco capturas en tu ordenador obtienes un único archivo DNG HDR de 16 bits con un rango dinámico espectacular."
+      ],
+      "table": {
+        "caption": "Configuración recomendada de parámetros según el tipo de escena aérea",
+        "headers": [
+          "Escena",
+          "Modo recomendado",
+          "ISO fijo",
+          "Compensación base",
+          "Consejo de vuelo"
+        ],
+        "rows": [
+          [
+            "Mediodía con sol duro",
+            "DNG simple o AEB 3",
+            "100",
+            "-0,7 EV",
+            "Activar histograma y cebras de sobreexposición"
+          ],
+          [
+            "Amanecer / Atardecer frontal",
+            "AEB 5 disparos (DNG)",
+            "100",
+            "-0,3 EV",
+            "Mantener estacionario 3 segundos sin mover sticks"
+          ],
+          [
+            "Paisaje nublado uniforme",
+            "DNG simple (48/50 MP)",
+            "100 – 200",
+            "0,0 EV",
+            "Priorizar resolución máxima si no hay viento"
+          ],
+          [
+            "Hora azul / Ciudad nocturna",
+            "AEB 5 o DNG simple",
+            "100 – 400",
+            "0,0 EV",
+            "Velocidad de obturación >= 1/15 s para evitar trepidación"
+          ]
+        ]
+      }
+    },
+    {
+      "level": 2,
+      "heading": "Errores al disparar en AEB que arruinan la fusión HDR",
+      "paragraphs": [
+        "El primer error habitual es disparar una ráfaga AEB mientras el dron está en movimiento o bajo ráfagas de viento fuertes. Aunque el software de edición incluye alineación automática, si los árboles, olas o coches se desplazan demasiado entre el primer y el quinto disparo aparecerán bordes dobles o artefactos fantasma.",
+        "El segundo fallo frecuente es activar el modo de alta resolución (48 MP o 50 MP) junto con el AEB en sensores Quad Bayer cuando hay poca luz. En condiciones de penumbra, el modo estándar de 12 MP agrupa cuatro píxeles en uno (pixel binning), captando mucha más luz y generando menos ruido en las tomas sobreexpuestas del horquillado."
+      ]
+    },
+    {
+      "level": 2,
+      "heading": "Flujo rápido de edición: de 5 DNG a un HDR natural",
+      "paragraphs": [
+        "Evita el aspecto artificial saturado de los HDR antiguos. En Lightroom Classic o Camera Raw, selecciona las 5 tomas DNG de la ráfaga, pulsa el atajo de combinación HDR y marca únicamente las opciones de Alineación Automática y Eliminación de Fantasmas en nivel Bajo si hay agua o vegetación en movimiento.",
+        "El resultado será un nuevo archivo DNG fusionado con margen de sobra en el deslizador de Altas Luces y Sombras. Ajusta el contraste mediante la curva de tonos, recupera las nubes bajando las altas luces entre -60 y -80 y levanta las sombras suavemente para conservar la tridimensionalidad natural de la luz."
+      ],
+      "callout": {
+        "label": "Tip de almacenamiento",
+        "text": "Una vez creado el archivo DNG HDR fusionado en tu ordenador, puedes archivar o eliminar los 5 originales si necesitas ahorrar espacio, ya que el HDR resultante conserva los datos RAW sin pérdida."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué tarjeta microSD comprar para ráfagas DNG y AEB",
+    "paragraphs": [
+      "No compres tarjetas microSD basándote únicamente en la capacidad o en la etiqueta general de 100 MB/s de lectura. Para fotografía aérea en RAW y ráfagas AEB necesitas asegurarte de que incluya los logotipos U3 y V30, que garantizan una escritura mínima sostenida de 30 MB/s.",
+      "Un modelo de 128 GB o 256 GB de marcas contrastadas como SanDisk Extreme o Samsung EVO Plus / PRO Plus ofrece el mejor equilibrio entre fiabilidad térmica y precio para llevar siempre dos unidades en la mochila."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor disparar en RAW + JPEG o solo en RAW (DNG)?",
+      "answer": "Si ya editas tus fotos en ordenador o móvil, dispara solo en RAW (DNG). Guardar ambos archivos duplica innecesariamente la escritura en la tarjeta microSD, ralentiza el vaciado del búfer en ráfagas AEB y ocupa espacio extra sin aportar ventajas, ya que el DNG incluye una vista previa JPEG incrustada."
+    },
+    {
+      "question": "¿Por qué mis fotos DNG se ven más apagadas y con menos enfoque que los JPEG?",
+      "answer": "Es completamente normal. El archivo DNG muestra la lectura lineal pura del sensor sin contraste añadido, sin saturación y sin máscara de enfoque. Esa apariencia plana es precisamente lo que te da margen para editar luces y colores a tu gusto sin dañar la imagen."
+    },
+    {
+      "question": "¿Cuántos disparos AEB conviene usar: 3 o 5?",
+      "answer": "Usa AEB de 3 disparos en días con luz moderada o cuando el viento mueva ligeramente el dron, ya que la ráfaga termina más rápido. Reserva el AEB de 5 disparos para amaneceres, atardeceres o contraluces fuertes con el dron bien estabilizado."
+    },
+    {
+      "question": "¿Puedo fusionar fotos AEB directamente desde la app DJI Fly?",
+      "answer": "La app DJI Fly no fusiona los archivos DNG de una ráfaga AEB; los guarda por separado en la tarjeta. Para un resultado limpio necesitas fusionarlos en Lightroom, Camera Raw, Affinity Photo o Photomatix, o bien usar el modo Foto HDR automático en JPEG si buscas inmediatez."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-nd-polarizados-drones",
+    "mejores-tarjetas-microsd-drones-4k",
+    "filtros-freewell-drones-dji",
+    "filtros-kf-concept-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

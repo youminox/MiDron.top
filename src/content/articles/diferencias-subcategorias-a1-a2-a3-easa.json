@@ -1,0 +1,256 @@
+{
+  "id": 57,
+  "slug": "diferencias-subcategorias-a1-a2-a3-easa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "drones-profesionales-fotografia",
+  "title": "Subcategorías A1, A2 y A3 de Categoría Abierta EASA: Distancias y Exámenes",
+  "metaDescription": "Guía práctica en español sobre diferencias categorias a1 a2 a3 drones: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "diferencias categorias a1 a2 a3 drones",
+  "secondaryKeywords": [
+    "dji air 3s",
+    "dji mavic 3 pro",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre diferencias categorias a1 a2 a3 drones para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Air 3S",
+    "DJI Mavic 3 Pro"
+  ],
+  "droneSpecBadge": {
+    "category": "Normativa Europea EASA / AESA",
+    "weight": "A1 (hasta 900 g C1) | A2 (hasta 4 kg C2) | A3 (hasta 25 kg C3/C4)",
+    "camera": "Reglamento (UE) 2019/947 en vigor",
+    "flightTime": "Altura máxima: 120 m AGL en todas las subcategorías",
+    "regulationAlert": "Volar sin marcado de clase por encima de 250 g desde 2024 te relega obligatoriamente a subcategoría A3."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "wordCount": 1813,
+  "readTime": "9 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las subcategorías A1, A2 y A3 de la Categoría Abierta EASA definen a qué distancia de personas y edificios puedes volar según el peso y el marcado de clase de tu dron. A1 permite volar cerca de personas (drones C0 y C1); A2 permite acercarse hasta 30 metros o 5 metros en modo baja velocidad (drones C2); y A3 obliga a mantener 150 metros de distancia respecto a zonas urbanas, residenciales o industriales.",
+  "comparisonTable": {
+    "caption": "Requisitos operativos, distancias y formación en Categoría Abierta EASA",
+    "headers": [
+      "Subcategoría",
+      "Marcado de clase admitido",
+      "Distancia a personas no participantes",
+      "Distancia a zonas urbanas",
+      "Formación obligatoria"
+    ],
+    "rows": [
+      [
+        "A1 (Sobre personas)",
+        "C0 (menos de 250 g) y C1 (hasta 900 g)",
+        "C0: sobrevuelo accidental / C1: evitar sobrevuelo",
+        "Permitido (respetando zonas UAS)",
+        "C0: sin examen / C1: examen online A1/A3"
+      ],
+      [
+        "A2 (Cerca de personas)",
+        "C2 (hasta 4 kg)",
+        "30 m (o 5 m con modo baja velocidad)",
+        "Permitido (respetando zonas UAS)",
+        "Examen A1/A3 + autopráctica + examen presencial/online A2"
+      ],
+      [
+        "A3 (Lejos de personas)",
+        "C3, C4 (hasta 25 kg) y legados de más de 250 g",
+        "Ninguna persona en el área de vuelo",
+        "Mínimo 150 m de zonas residenciales/comerciales",
+        "Examen online A1/A3"
+      ],
+      [
+        "Transitorio sin etiqueta",
+        "Drones anteriores a 2024 de menos de 250 g",
+        "Equivalente a A1 (sin sobrevuelo concentraciones)",
+        "Permitido",
+        "Registro operador (si tiene cámara)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Air 3S (Clase C1)",
+      "badge": "Doble cámara en subcategoría A1",
+      "bestFor": "Volar en entornos urbanos y cerca de personas sin examen A2",
+      "flightTime": "45 min máximos",
+      "cameraSpec": "Principal 1\" 50 MP + Tele 70 mm 1/1.3\" 48 MP, 4K/60fps HDR",
+      "rangeSpec": "O4 hasta 10 km CE / 20 km FCC",
+      "weightClass": "724 g — Etiqueta de Clase C1",
+      "priceRange": "1.099 € – 1.599 € / $1.099 – $1.599 USD",
+      "keySpecs": [
+        "Marcado de clase C1 oficial de fábrica para volar en subcategoría A1",
+        "Identificación a distancia directa (Remote ID) integrada",
+        "Sensores LiDAR frontales y detección omnidireccional nocturna",
+        "14 pasos de rango dinámico en vídeo 10-bit D-Log M"
+      ],
+      "pros": [
+        "Solo exige el examen gratuito online A1/A3 para operar en entornos poblados",
+        "Ahorra los trámites y la distancia mínima de 30 m de la subcategoría A2",
+        "Autonomía real superior a 35 minutos incluso con viento moderado"
+      ],
+      "cons": [
+        "No puedes sobrevolar concentraciones de personas bajo ningún concepto",
+        "En España exige comunicación previa al Ministerio del Interior si vuelas en ciudad"
+      ],
+      "analysis": "El DJI Air 3S aprovecha al máximo el límite de 900 gramos de la clase C1 para ofrecer un sistema de doble cámara con sensor principal de una pulgada dentro de la subcategoría A1. Esto supone una ventaja operativa enorme frente a drones más pesados: puedes operar en entornos urbanos o periurbanos simplemente con el registro de operador y el certificado online A1/A3, evitando el examen adicional A2 y la restricción de mantener 30 metros de separación lateral respecto a terceros. Incluye además Remote ID integrado y limitación de altura configurable a 120 metros desde el despegue.",
+      "queryES": "DJI Air 3S Fly More Combo",
+      "queryUS": "DJI Air 3S Drone"
+    },
+    {
+      "name": "DJI Mavic 3 Pro (Clase C2)",
+      "badge": "Referencia profesional en subcategoría A2",
+      "bestFor": "Producción audiovisual con triple cámara bajo certificado A2",
+      "flightTime": "43 min máximos",
+      "cameraSpec": "Hasselblad 4/3\" 20 MP + Tele 70 mm + Tele 166 mm, Apple ProRes",
+      "rangeSpec": "O3+ hasta 8 km CE / 15 km FCC",
+      "weightClass": "958 g — Etiqueta de Clase C2",
+      "priceRange": "2.099 € – 2.799 € / $2.199 – $2.899 USD",
+      "keySpecs": [
+        "Marcado de clase C2 de serie para operar en subcategorías A2 y A3",
+        "Modo de baja velocidad integrado (máx. 3 m/s) para acercarse a 5 metros",
+        "Sensor principal 4/3\" con apertura variable f/2.8–f/11",
+        "Transmisión directa de identificador remoto (DRI)"
+      ],
+      "pros": [
+        "Permite aproximarse hasta 5 metros de personas usando el modo baja velocidad",
+        "Calidad cinematográfica inigualable con triple distancia focal óptica",
+        "Gran estabilidad frente a ráfagas de viento de hasta 12 m/s"
+      ],
+      "cons": [
+        "Requiere aprobar el examen teórico A2 y declarar formación práctica",
+        "Su peso de 958 g impide operarlo legalmente dentro de la subcategoría A1"
+      ],
+      "analysis": "Al superar los 900 gramos de peso máximo al despegue, el DJI Mavic 3 Pro entra de lleno en la clase C2 y exige operar bajo las reglas de la subcategoría A2 (o A3 si no dispones del título). Para exprimir su sensor Hasselblad de cuatro tercios en trabajos cerca de edificaciones o vías públicas, el piloto debe completar el examen A2 ante AESA y activar el modo de baja velocidad (limitado a 3 m/s), que reduce la distancia de seguridad horizontal respecto a personas no participantes de 30 metros a solo 5 metros.",
+      "queryES": "DJI Mavic 3 Pro",
+      "queryUS": "DJI Mavic 3 Pro"
+    }
+  ],
+  "sections": [
+    {
+      "level": 2,
+      "heading": "Qué es la Categoría Abierta y por qué se divide en A1, A2 y A3",
+      "paragraphs": [
+        "El Reglamento de Ejecución (UE) 2019/947 de EASA estructura las operaciones con drones según el nivel de riesgo que representan para terceros en tierra y para el espacio aéreo. La Categoría Abierta agrupa los vuelos de bajo riesgo que no requieren autorización operacional previa, siempre que se respeten tres pilares universales: vuelo dentro del alcance visual del piloto (VLOS), altura máxima de 120 metros sobre el terreno (AGL) y peso al despegue inferior a 25 kilogramos.",
+        "Dentro de este marco, el riesgo en tierra depende directamente de la energía cinética del dron (su masa) y de la proximidad a personas ajenas a la operación. Por eso EASA dividió la Categoría Abierta en tres subcategorías progresivas: A1 (vuelo muy cerca de personas), A2 (vuelo a distancia media de personas) y A3 (vuelo lejos de personas y núcleos urbanos)."
+      ],
+      "callout": {
+        "label": "Regla de oro EASA",
+        "text": "Un dron siempre puede volar en una subcategoría más restrictiva que la de su clase (por ejemplo, un C1 puede volar en A3), pero nunca en una subcategoría más permisiva (un C2 jamás puede operar en A1)."
+      }
+    },
+    {
+      "level": 2,
+      "heading": "Subcategoría A1: drones C0 y C1 cerca de personas",
+      "paragraphs": [
+        "La subcategoría A1 es la más flexible para creadores de contenido, viajeros y fotografía urbana. Admite drones con marcado de clase C0 (menos de 250 gramos, como el DJI Mini 4 Pro) y drones con marcado C1 (menos de 900 gramos, como el DJI Air 3S). En ambos casos está terminantemente prohibido sobrevolar concentraciones de personas, entendidas como grupos donde los asistentes no pueden dispersarse rápidamente (conciertos, manifestaciones o playas abarrotadas).",
+        "Con un dron C0 se tolera el sobrevuelo breve e involuntario de personas aisladas, mientras que con un C1 el piloto debe planificar la trayectoria para no pasar por encima de nadie y apartar la aeronave de inmediato si alguien entra en la zona. Para volar un C0 basta con registrarse como operador si tiene cámara; para un C1 es obligatorio aprobar la formación online A1/A3 y emitir señal Remote ID."
+      ],
+      "bullets": [
+        "Peso máximo: 250 g en C0 y 900 g en C1.",
+        "Velocidad máxima en C0: limitada a 19 m/s por hardware.",
+        "Edad mínima del piloto en España: 16 años (con excepciones bajo supervisión)."
+      ]
+    },
+    {
+      "level": 2,
+      "heading": "Subcategoría A2: regla de los 30 metros y modo de baja velocidad",
+      "paragraphs": [
+        "La subcategoría A2 está diseñada específicamente para drones con marcado de clase C2 (hasta 4 kilogramos de masa máxima al despegue). Su regla principal exige mantener una distancia horizontal mínima de 30 metros respecto a cualquier persona no participante en la operación. Esta separación protege a los transeúntes ante un fallo de motor o pérdida de enlace.",
+        "Sin embargo, la normativa contempla una ventaja técnica clave: si el dron C2 dispone de un modo de baja velocidad seleccionable (limitado a un máximo de 3 m/s, unos 10,8 km/h) y el piloto lo activa, la distancia mínima horizontal puede reducirse de 30 metros a tan solo 5 metros. En ningún caso se permite el sobrevuelo directo de personas no participantes."
+      ]
+    },
+    {
+      "level": 2,
+      "heading": "Subcategoría A3: vuelos en campo abierto y drones sin etiqueta",
+      "paragraphs": [
+        "La subcategoría A3 es el entorno natural para drones pesados de clase C3 y C4 (hasta 25 kg), drones autoconstruidos (FPV de más de 250 g) y todos aquellos modelos comerciales antiguos de más de 250 gramos fabricados sin marcado de clase antes de 2024. El requisito operativo es estricto: debes asegurarte de que ninguna persona no participante esté en peligro dentro de toda la zona donde vaya a volar el dron durante la sesión.",
+        "Además, tienes que mantener una distancia horizontal mínima de 150 metros respecto a zonas residenciales, comerciales, industriales o recreativas (como parques públicos, urbanizaciones o polígonos). En la práctica, A3 queda reservada para descampados rurales, fincas privadas despejadas o zonas agrícolas alejadas de núcleos habitados."
+      ],
+      "table": {
+        "caption": "Pasos para obtener los certificados A1/A3 y A2 en España (AESA)",
+        "headers": [
+          "Trámite",
+          "Coste oficial",
+          "Formato del examen",
+          "Validez"
+        ],
+        "rows": [
+          [
+            "Registro de Operador UAS",
+            "Gratuito",
+            "Tramitación telemática en sede AESA",
+            "Renovable según normativa"
+          ],
+          [
+            "Certificado A1/A3",
+            "Gratuito",
+            "40 preguntas tipo test online (75% aciertos)",
+            "5 años en toda la UE/EASA"
+          ],
+          [
+            "Autopráctica A2",
+            "Gratuito",
+            "Declaración responsable en condiciones A3",
+            "Requisito previo al examen A2"
+          ],
+          [
+            "Certificado A2",
+            "Gratuito",
+            "30 preguntas tipo test (meteorología, rendimiento, mitigación)",
+            "5 años en toda la UE/EASA"
+          ]
+        ]
+      }
+    },
+    {
+      "level": 2,
+      "heading": "Errores frecuentes al elegir subcategoría de vuelo",
+      "paragraphs": [
+        "Uno de los fallos más habituales consiste en confundir la subcategoría de vuelo con las zonas geográficas UAS. Que tengas un dron C0 en subcategoría A1 o un certificado A2 no te autoriza automáticamente a despegar en un parque nacional, cerca de un aeropuerto (CTR) o sobre edificios en casco urbano sin cumplir los requisitos del Real Decreto 517/2024.",
+        "Otro error común ocurre con la regla del 1:1 en subcategoría A2: aunque la norma fije 30 metros (o 5 metros en baja velocidad), conviene aplicar siempre la regla de mantener al menos tanta distancia horizontal como altura lleve el dron. Si vuelas a 60 metros de altura, mantén 60 metros de separación lateral respecto a terceros para absorber cualquier deriva por viento en caso de caída libre."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir clase de dron según dónde vayas a volar",
+    "paragraphs": [
+      "Si tu prioridad es viajar, grabar en entornos urbanos o evitar trámites avanzados, elige un dron con marcado C0 (menos de 250 g) o C1 (hasta 900 g). El salto a C1 con modelos como el DJI Air 3S te da una resistencia al viento muy superior manteniendo las ventajas de la subcategoría A1 con solo el examen gratuito A1/A3.",
+      "Reserva los drones de clase C2 (más de 900 g) exclusivamente para producciones audiovisuales o inspecciones técnicas donde necesites sensores de cuatro tercios o cargas útiles específicas y estés dispuesto a aprobar el examen A2 y respetar la separación de 30 o 5 metros."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo volar un dron de más de 250 g sin marcado de clase en la ciudad?",
+      "answer": "No. Desde el 1 de enero de 2024, cualquier dron sin etiqueta de clase C0, C1 o C2 cuyo peso supere los 250 gramos queda relegado permanentemente a la subcategoría A3, lo que obliga a volar a un mínimo de 150 metros de distancia de zonas residenciales, comerciales, industriales o recreativas."
+    },
+    {
+      "question": "¿El certificado A1/A3 y el A2 de España sirven en otros países?",
+      "answer": "Sí. Tanto el registro de operador como los certificados de competencia A1/A3 y A2 emitidos por AESA son válidos en todos los Estados miembros de la Unión Europea más Noruega, Islandia, Liechtenstein y Suiza bajo el paraguas común de EASA."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el examen A1/A3 y el examen A2?",
+      "answer": "El examen A1/A3 consta de 40 preguntas básicas sobre seguridad aérea, espacio aéreo y normativa general. El examen A2 añade 30 preguntas técnicas más profundas sobre meteorología, rendimiento de vuelo del dron (efecto suelo, centro de gravedad, baterías) y medidas de mitigación de riesgo en tierra."
+    },
+    {
+      "question": "¿Qué pasa si vuelo en modo baja velocidad con un dron C2 sin haberlo activado?",
+      "answer": "Si no activas expresamente el limitador de velocidad a un máximo de 3 m/s, la distancia mínima legal respecto a personas no participantes sigue siendo de 30 metros. Acercarte a menos distancia sin ese modo activo constituye una infracción de los límites de la subcategoría A2."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-air-3s-analisis-opiniones",
+    "mejores-drones-camara-4k-estabilizador",
+    "mejores-drones-profesionales-fotografia-aerea",
+    "mejores-drones-autel-robotics",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

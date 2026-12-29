@@ -1,0 +1,235 @@
+{
+  "id": 168,
+  "slug": "cuantos-vatios-usb-c-pd-necesita-hub-dji",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "baterias-carga-energia",
+  "title": "Cuántos Vatios (30W, 65W o 100W) USB-C PD Necesita tu Hub de Carga DJI",
+  "metaDescription": "Guía práctica en español sobre cuantos vatios cargador usb c pd dji: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "cuantos vatios cargador usb c pd dji",
+  "secondaryKeywords": [
+    "anker prime 67w gan",
+    "ugreen nexode 100w gan",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre cuantos vatios cargador usb c pd dji para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "Anker Prime 67W GaN",
+    "UGREEN Nexode 100W GaN"
+  ],
+  "droneSpecBadge": {
+    "category": "Energía y Protocolo USB-C PD",
+    "weight": "Serie Mini: 30 W máx. | Air 3S / Mavic 3: 65–100 W",
+    "camera": "Protocolo obligatorio: USB-C Power Delivery (PD)",
+    "flightTime": "Carga 3 baterías: 1h 10min (100W) a 3h (30W)",
+    "regulationAlert": "Usar cargadores de móvil antiguos (5V/2A = 10W) multiplica por 3 el tiempo de carga."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "wordCount": 1536,
+  "readTime": "8 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La potencia USB-C Power Delivery (PD) que necesita tu hub DJI depende del dron: los hubs de la serie Mini (Mini 4K, Mini 3, Mini 4 Pro) aprovechan un máximo de 30 W, el DJI Flip alcanza hasta 65 W para cargar dos baterías a la vez, y los hubs del Air 3S, Avata 2 o Mavic 3 requieren entre 65 W y 100 W para alcanzar su velocidad máxima de carga.",
+  "comparisonTable": {
+    "caption": "Potencia máxima admitida y tiempos aproximados de carga según el hub DJI",
+    "headers": [
+      "Hub / Dron DJI",
+      "Potencia PD óptima",
+      "¿Carga en paralelo o secuencial?",
+      "Tiempo para 3 baterías",
+      "Cargador recomendado"
+    ],
+    "rows": [
+      [
+        "DJI Mini 4K / Mini 2 SE",
+        "29–30 W",
+        "Secuencial (1 a 1)",
+        "~180 – 210 min",
+        "30 W o 65 W GaN"
+      ],
+      [
+        "DJI Mini 4 Pro / Mini 3",
+        "30 W (37 W con Plus)",
+        "Secuencial (1 a 1)",
+        "~160 – 180 min",
+        "30 W o 67 W multipuerto"
+      ],
+      [
+        "DJI Flip (Hub paralelo)",
+        "65 W",
+        "Paralelo (2 a la vez con 65 W)",
+        "~70 min (2 bat.) / ~105 min (3)",
+        "65 W – 67 W GaN PD"
+      ],
+      [
+        "DJI Air 3 / Air 3S",
+        "65 W – 100 W",
+        "Secuencial con acumulación",
+        "~180 min (65W) / ~140 min (100W)",
+        "100 W GaN USB-C PD"
+      ],
+      [
+        "DJI Mavic 3 / Mavic 3 Pro",
+        "100 W",
+        "Secuencial (1 a 1)",
+        "~190 – 210 min",
+        "100 W GaN USB-C PD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Anker Prime 67W GaN",
+      "badge": "Equilibrio Viaje 67W",
+      "bestFor": "Pilotos de Mini 4 Pro, Flip o Air 3S que quieren cargar el hub y el mando DJI RC 2 a la vez",
+      "category": "Cargador Pared GaN 3 Puertos",
+      "flightTime": "Entrega hasta 67 W reales en un puerto USB-C",
+      "cameraSpec": "2 puertos USB-C PD + 1 puerto USB-A",
+      "rangeSpec": "Tecnología GaN compacta con control térmico ActiveShield",
+      "weightClass": "144 g aprox.",
+      "priceRange": "49 € / 55 $",
+      "keySpecs": [
+        "Potencia total de 67 W con reparto inteligente entre 3 puertos",
+        "Compatible con perfiles PD 3.0 y PPS (5V/9V/12V/15V/20V)",
+        "Tamaño un 50% menor que un cargador de portátil tradicional de 65 W",
+        "Suficiente para cargar a máxima velocidad el hub del Mini 4 Pro y el mando simultáneamente"
+      ],
+      "pros": [
+        "Muy compacto y ligero para llevar en el maletín del dron",
+        "Permite cargar el hub (30 W) + el mando DJI RC 2 (25 W) al mismo tiempo",
+        "Control térmico fiable sin sobrecalentamientos"
+      ],
+      "cons": [
+        "Si conectas dos dispositivos, cada puerto USB-C se reparte la potencia (p. ej. 45W + 20W)",
+        "No alcanza los 100 W completos requeridos por el hub del Mavic 3"
+      ],
+      "analysis": "El Anker Prime 67W GaN es el punto dulce para casi todos los pilotos de drones ligeros y medios. Al tener dos puertos USB-C, puedes conectar el hub del DJI Mini 4 Pro en un puerto y el mando DJI RC 2 en el otro para tener todo listo al mismo tiempo en una sola toma de pared.",
+      "queryES": "Anker Prime 67W GaN",
+      "queryUS": "Anker Prime 67W GaN Charger"
+    },
+    {
+      "name": "UGREEN Nexode 100W GaN",
+      "badge": "Máxima Potencia 100W",
+      "bestFor": "Propietarios de DJI Air 3S, Mavic 3 o Avata 2 que necesitan los 100 W completos del hub",
+      "category": "Cargador GaN 100W Multipuerto",
+      "flightTime": "Entrega hasta 100 W en el puerto principal C1",
+      "cameraSpec": "3 puertos USB-C + 1 puerto USB-A",
+      "rangeSpec": "Protocolos PD 3.0, QC 4+ y PPS",
+      "weightClass": "235 g aprox.",
+      "priceRange": "59 € / 59 $",
+      "keySpecs": [
+        "Salida máxima de 100 W (20V/5A) en USB-C1/C2",
+        "Permite cargar un hub de Mavic 3 / Air 3S a tope de velocidad",
+        "Admite carga simultánea de 65 W + 30 W al usar dos puertos USB-C",
+        "Chip GaN de alta eficiencia energética"
+      ],
+      "pros": [
+        "Más económico que el cargador oficial DJI 100W y con más puertos",
+        "Sirve también para el portátil de edición, tablet y teléfono en viajes",
+        "Incluye reparto 65W + 30W ideal para cargar dos equipos a la vez"
+      ],
+      "cons": [
+        "Requiere un cable USB-C certificado de 100 W (5A con chip E-Marker)",
+        "Algo más pesado que un cargador de 30 W o 65 W"
+      ],
+      "analysis": "El UGREEN Nexode 100W GaN sustituye con ventaja al cargador oficial DJI de 100 W cuando viajas. No solo alimenta a máxima potencia los hubs de Air 3S y Mavic 3, sino que ofrece puertos extra para recargar el mando y tu ordenador portátil sin llevar múltiples transformadores.",
+      "queryES": "UGREEN Nexode 100W GaN",
+      "queryUS": "UGREEN Nexode 100W GaN Charger"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué Es USB-C Power Delivery (PD) y Por Qué No Vale Cualquier Cargador",
+      "level": 2,
+      "paragraphs": [
+        "Los cargadores antiguos de smartphone solo entregan 5 voltios (5 V / 2 A = 10 W). Aunque el conector USB-C encaje físicamente, una batería de dron de 2S (7,3–8,6 V), 3S (11,5 V) o 4S (15,4 V) necesita voltajes más altos de 9 V, 12 V, 15 V o 20 V para cargarse de forma eficiente.",
+        "El protocolo USB-C Power Delivery (PD) permite que el hub de carga DJI dialogue electrónicamente con el cargador de pared y negocie exactamente el voltaje y amperaje óptimos. Sin soporte PD, el hub cae al modo lento de 5 V y tarda hasta tres veces más en completar cada batería."
+      ]
+    },
+    {
+      "heading": "¿Se Estropea un Hub de 30 W si lo Conecto a un Cargador de 100 W?",
+      "level": 2,
+      "paragraphs": [
+        "Es una duda muy común y la respuesta es no: la potencia en vatios (W) la demanda el receptor (el hub), nunca la empuja a la fuerza el cargador. Si conectas el hub de un DJI Mini 4 Pro (tope 30 W) a un cargador UGREEN de 100 W, el hub negociará 12V/2.5A o 15V/2A y tomará únicamente 30 W.",
+        "Por eso, comprar un cargador GaN de 65 W o 100 W es una inversión a futuro: funciona con total seguridad en drones pequeños y te servirá si algún día saltas a un Air 3S o Mavic 3."
+      ],
+      "callout": {
+        "type": "info",
+        "label": "Regla del Cable 100W (E-Marker)",
+        "text": "Para superar los 60 W (20V/3A) en hubs de Air 3S o Mavic 3, necesitas un cable USB-C a USB-C certificado para 100 W (5A) con chip E-Marker; un cable estándar de móvil limitará la carga a 60 W."
+      }
+    },
+    {
+      "heading": "Carga Secuencial vs Acumulación de Energía vs Carga Paralela",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de hubs DJI (Mini 4 Pro, Mini 4K, Mavic 3) cargan de manera secuencial: detectan qué batería tiene más carga restante y la llenan al 100% antes de pasar a la siguiente. Así vuelves a volar en el menor tiempo posible.",
+        "Modelos recientes como el hub del Air 3 / Air 3S añaden acumulación de energía (pulsando el botón lateral, transfiere la energía residual de varias baterías casi vacías a la que tenga más carga), mientras que el hub del DJI Flip permite carga en paralelo de dos baterías a la vez si lo alimentas con un cargador de 65 W."
+      ],
+      "bullets": [
+        "Con 30 W en DJI Flip: carga las baterías de una en una.",
+        "Con 65 W en DJI Flip: carga dos baterías simultáneamente en ~70 minutos."
+      ]
+    },
+    {
+      "heading": "Cómo Calcular el Cargador Ideal si Cargas Dron y Mando a la Vez",
+      "level": 2,
+      "paragraphs": [
+        "Cuando vuelves a casa o al hotel tras una sesión, normalmente necesitas cargar tanto las baterías del hub como el mando con pantalla (DJI RC 2 absorbe unos 25–27 W por PD). Si usas un cargador de un solo puerto de 30 W, tendrás que esperar horas.",
+        "Un cargador GaN multipuerto de 65 W a 100 W reparte la potencia automáticamente (por ejemplo, 45 W + 20 W o 65 W + 30 W), permitiéndote dejar conectado el hub y el mando durante la noche en un único enchufe."
+      ],
+      "callout": {
+        "type": "tip",
+        "label": "Carga en Coche o Campo",
+        "text": "En carretera, busca un adaptador de mechero USB-C PD de al menos 65 W (12V/24V) o una power bank de 65–100 W; los puertos USB integrados de la mayoría de coches solo dan 5–15 W y apenas cargan el hub."
+      }
+    },
+    {
+      "heading": "Errores Frecuentes al Cargar con Adaptadores Genéricos",
+      "level": 2,
+      "paragraphs": [
+        "Evita conectar el hub a puertos USB-A con cables adaptadores USB-A a USB-C si buscas carga rápida: muchos adaptadores USB-A antiguos usan protocolos propietarios (como Quick Charge o VOOC) que el hub DJI no reconoce, bajando a 10 W.",
+        "Utiliza siempre puertos nativos USB-C con etiqueta PD (Power Delivery) y cables USB-C a USB-C de buena sección."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué Potencia Comprar según tu Dron",
+    "paragraphs": [
+      "Si solo vuelas un DJI Mini 4K o Mini 4 Pro y ya tienes un cargador USB-C PD de 30 W o 45 W de tu móvil o tablet, es suficiente para ir al tope del hub. Si vas a comprar uno nuevo, elige directamente un modelo GaN de 65–67 W con dos puertos USB-C.",
+      "Si vuelas un DJI Air 3S, Avata 2 o Mavic 3 Pro, ve directo a un cargador GaN de 100 W junto con un cable certificado de 100 W."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar el cargador de mi portátil USB-C de 65W o 100W para el hub DJI?",
+      "answer": "Sí, siempre que utilice el estándar USB-C Power Delivery (PD), como los cargadores de MacBook, Dell, Lenovo o ASUS recientes. El hub negociará automáticamente el voltaje adecuado sin riesgo de sobrecarga."
+    },
+    {
+      "question": "¿Por qué mi cargador de 65W tarda mucho con un hub de Air 3S o Mavic 3?",
+      "answer": "Comprueba dos cosas: que no estés usando un puerto secundario limitado a 20 W mientras hay otro cable conectado, y que el cable USB-C sea de buena calidad. Además, los últimos 15% de cada batería siempre se cargan más despacio por seguridad de las celdas."
+    },
+    {
+      "question": "¿Un cargador de 100W carga más rápido un DJI Mini 4 Pro que uno de 30W?",
+      "answer": "No. El hub del DJI Mini 4 Pro está limitado electrónicamente a unos 30 W (37 W en ciertos perfiles con batería Plus). Con 100 W cargará exactamente a la misma velocidad que con 30 W, aunque te sobrará potencia para cargar el mando a la vez."
+    },
+    {
+      "question": "¿Necesito el cargador oficial de DJI o sirven marcas como Anker y UGREEN?",
+      "answer": "Marcas reconocidas con tecnología GaN y certificación USB-C PD como Anker o UGREEN funcionan igual de bien que el cargador oficial de DJI, suelen ser más compactas y ofrecen más puertos para tus otros dispositivos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baterias-cargadores-hubs-drones",
+    "bateria-inteligente-dji-mini-4-pro-mini-3",
+    "centro-carga-bidireccional-dji-mini-4-pro",
+    "mejores-estaciones-energia-bolsas-lipo-drones",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}

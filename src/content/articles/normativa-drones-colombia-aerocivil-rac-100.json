@@ -1,0 +1,248 @@
+{
+  "id": 110,
+  "slug": "normativa-drones-colombia-aerocivil-rac-100",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "drones-profesionales-fotografia",
+  "title": "Normativa de Drones en Colombia (Aerocivil RAC 100): Categoría Abierta y Requisitos",
+  "metaDescription": "Guía práctica en español sobre normativa drones colombia aerocivil: pasos técnicos verificados, tabla de referencia, errores comunes y consejos de vuelo seguro en MiDron.top.",
+  "primaryKeyword": "normativa drones colombia aerocivil",
+  "secondaryKeywords": [
+    "dji mini 4 pro",
+    "potensic atom 4k",
+    "amazon espana",
+    "drones fotografia aerea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa y técnica sobre normativa drones colombia aerocivil para pilotos hispanohablantes",
+  "amazonBrandsModels": [
+    "DJI Mini 4 Pro",
+    "Potensic ATOM 4K"
+  ],
+  "droneSpecBadge": {
+    "category": "Normativa Aeronáutica Colombia (RAC 100)",
+    "weight": "Categoría Abierta: 200 g a 25 kg (Exento < 200 g)",
+    "camera": "Reglamento Aeronáutico RAC 100 (vigente desde 2023/2024)",
+    "flightTime": "Techo máximo: 120 m (400 pies) AGL · Radio 750 m",
+    "regulationAlert": "Todo dron entre 200 g y 25 kg en Categoría Abierta exige registro ante la Aerocivil."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "wordCount": 1728,
+  "readTime": "9 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La normativa de drones en Colombia está regida por la Aeronáutica Civil (Aerocivil) bajo el reglamento RAC 100, que sustituyó al antiguo Apéndice 13 del RAC 91. Divide las operaciones en Categoría Abierta (bajo riesgo, entre 200 g y 25 kg) y Categoría Específica. En Categoría Abierta no necesitas autorización de vuelo previa ni licencia compleja, pero debes registrar la aeronave si pesa 200 gramos o más, mantener altura máxima de 120 metros (400 pies), distancia máxima de 750 metros en VLOS y alejarte mínimo 9 km de aeropuertos.",
+  "comparisonTable": {
+    "caption": "Estructura de categorías y requisitos bajo el RAC 100 de la Aerocivil en Colombia",
+    "headers": [
+      "Categoría RAC 100",
+      "Rango de peso (MTOW)",
+      "Registro Aerocivil",
+      "Autorización por vuelo",
+      "Límites principales"
+    ],
+    "rows": [
+      [
+        "Juguetes / Micro (< 200 g)",
+        "Menor a 200 gramos",
+        "No obligatorio",
+        "No",
+        "Respetar zonas prohibidas y privacidad"
+      ],
+      [
+        "Categoría Abierta",
+        "200 g hasta 25 kg",
+        "Obligatorio (Operador + UAS)",
+        "No (Operación libre en reglas)",
+        "Máx. 120 m altura · 750 m radio · VLOS"
+      ],
+      [
+        "Categoría Específica",
+        "Hasta 250 kg (o riesgo medio)",
+        "Obligatorio + Certificado Operador",
+        "Sí (Permiso previo Aerocivil)",
+        "Vuelos nocturnos, BVLOS, sobre aglomeraciones"
+      ],
+      [
+        "Categoría Certificada",
+        "Transporte / Alto riesgo",
+        "Matrícula aeronáutica completa",
+        "Sí (Plan de vuelo ATC)",
+        "Equivalente a aviación tripulada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DJI Mini 4 Pro",
+      "badge": "Seguridad 360° en Colombia",
+      "bestFor": "Creadores y viajeros en Colombia que buscan máxima calidad y sensores anticolisión",
+      "category": "Dron Ultraligero Sub-250g",
+      "flightTime": "34 min nominales (25–28 min reales)",
+      "cameraSpec": "CMOS 1/1.3\" 4K/60fps HDR · 10-bit D-Log M",
+      "rangeSpec": "O4 hasta 20 km (norma FCC en Colombia)",
+      "weightClass": "249 g",
+      "priceRange": "799 € / 759 $",
+      "keySpecs": [
+        "Peso de 249 gramos que entra cómodamente en Categoría Abierta del RAC 100",
+        "Opera en potencia FCC en territorio colombiano para enlace ultraestable",
+        "Sensores omnidireccionales ideales para zonas boscosas y cafeteras de Colombia",
+        "Remote ID integrado para cumplir estándares de identificación electrónica"
+      ],
+      "pros": [
+        "Excelente rango dinámico para contrastes fuertes entre selva tropical y cielos nublados",
+        "Muy fácil de transportar en vuelos domésticos entre Bogotá, Medellín y Cartagena"
+      ],
+      "cons": [
+        "Al pesar 249 g (superando los 200 g del umbral RAC 100) sí requiere registro en la plataforma Aerocivil",
+        "La batería Plus sube el peso a 290 g aunque sigue dentro de Categoría Abierta (<25 kg)"
+      ],
+      "analysis": "El DJI Mini 4 Pro es una herramienta sobresaliente para volar en Colombia cumpliendo el RAC 100. Un detalle fundamental que muchos viajeros pasan por alto es que el umbral de exención total en Colombia es de 200 gramos (no 250 g como en Europa o EE. UU.), por lo que un dron de 249 gramos como el Mini 4 Pro entra en Categoría Abierta y debe registrarse en la base de datos de la Aerocivil. Gracias a sus sensores 360° y su enlace O4 bajo norma FCC, ofrece una seguridad enorme al grabar en entornos complejos como el Eje Cafetero, Guatapé o zonas costeras.",
+      "queryES": "DJI Mini 4 Pro",
+      "queryUS": "DJI Mini 4 Pro"
+    },
+    {
+      "name": "Potensic ATOM 4K",
+      "badge": "Opción Económica Categoría Abierta",
+      "bestFor": "Aficionados en Colombia que buscan un dron 4K de 3 ejes asequible para Categoría Abierta",
+      "category": "Dron Ultraligero 4K",
+      "flightTime": "32 min nominales (25–27 min reales)",
+      "cameraSpec": "Sensor Sony 1/3\" · 4K/30fps · Gimbal 3 ejes",
+      "rangeSpec": "PixSync 3.0 hasta 6 km",
+      "weightClass": "249 g",
+      "priceRange": "299 € / 289 $",
+      "keySpecs": [
+        "Peso de 249 g apto para operar en Categoría Abierta tras registro simple",
+        "Gimbal mecánico de 3 ejes con resistencia al viento de nivel 5 (38 km/h)",
+        "Batería de larga duración con hub de carga rápida paralela en el kit Fly More",
+        "Retorno a casa automático (RTH) por GPS ante pérdida de enlace"
+      ],
+      "pros": [
+        "Precio muy accesible para iniciarse en fotografía aérea en regla",
+        "Fácil de calibrar y volar en zonas rurales y miradores permitidos"
+      ],
+      "cons": [
+        "Sin sensores anticolisión frontales ni laterales",
+        "Con 249 g también supera el límite de 200 g y requiere registro en Aerocivil"
+      ],
+      "analysis": "Para quienes desean iniciarse en Colombia con un presupuesto ajustado pero sin renunciar a vídeo 4K estabilizado mecánicamente, el Potensic ATOM 4K ofrece prestaciones muy superiores a los drones de juguete. Con sus 249 gramos cumple sobradamente los parámetros de Categoría Abierta del RAC 100 tras completar el registro gratuito de propietario y aeronave en la web de la Aerocivil, permitiendo disfrutar de tomas estables incluso con brisas de montaña.",
+      "queryES": "Potensic ATOM 4K",
+      "queryUS": "Potensic ATOM 4K"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Del antiguo Apéndice 13 al nuevo RAC 100: el gran cambio en Colombia",
+      "level": 2,
+      "paragraphs": [
+        "Durante años, volar un dron en Colombia estuvo regido por el Apéndice 13 del RAC 91, que distinguía principalmente entre Clase A (recreativo) y Clase B (comercial). Con la entrada en vigor del Reglamento Aeronáutico de Colombia RAC 100 ('Operación de Sistemas de Aeronaves no Tripuladas - UAS'), la Aerocivil modernizó el marco legal alineándolo con el enfoque basado en el riesgo de la OACI y la normativa europea.",
+        "El cambio más positivo para pilotos aficionados y creadores de contenido es la creación de la Categoría Abierta. Bajo esta modalidad, ya no importa si el vuelo es recreativo o comercial básico: mientras tu dron pese entre 200 gramos y 25 kg y operes dentro de las reglas estándar de bajo riesgo, no necesitas tramitar permisos de vuelo individuales ante la Aerocivil ni obtener una licencia de piloto comercial."
+      ],
+      "bullets": [
+        "El umbral mínimo de aplicación en Colombia es de 200 gramos (cuidado: los DJI Mini de 249 g SÍ están incluidos en Categoría Abierta).",
+        "Drones de menos de 200 g (como el DJI Neo de 135 g o mini drones de interior) están exentos de registro.",
+        "La Categoría Abierta cubre tanto uso recreativo como actividades profesionales que cumplan estrictamente las distancias de seguridad."
+      ]
+    },
+    {
+      "heading": "Requisitos obligatorios en Categoría Abierta del RAC 100",
+      "level": 2,
+      "paragraphs": [
+        "Para volar legalmente en Categoría Abierta en territorio colombiano debes cumplir cuatro pilares técnicos. Primero, la altura máxima de vuelo es de 120 metros (400 pies) sobre el nivel del terreno (AGL). Segundo, la distancia horizontal máxima respecto al piloto remoto no puede superar los 750 metros, manteniendo siempre el contacto visual directo (VLOS) sin depender de gafas FPV en solitario.",
+        "Tercero, los vuelos deben realizarse exclusivamente de día (entre la salida y la puesta del sol) y en condiciones meteorológicas visuales claras. Cuarto, está prohibido volar sobre aglomeraciones de personas (conciertos, estadios, plazas llenas) y debes mantener una distancia horizontal prudente respecto a personas no involucradas en la operación."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Respeta un radio mínimo de seguridad de 9 kilómetros alrededor de aeropuertos internacionales/nacionales (como El Dorado en Bogotá o José María Córdova en Medellín) y 2 kilómetros alrededor de helipuertos."
+      }
+    },
+    {
+      "heading": "Registro de operador y aeronave ante la Aerocivil",
+      "level": 2,
+      "paragraphs": [
+        "Todo propietario de un UAS cuyo peso de despegue sea igual o superior a 200 gramos (y hasta 25 kg) debe inscribirse y registrar su aeronave en la base de datos oficial habilitada por la Aerocivil (portal de registro UAS). El trámite es digital y requiere los datos personales del propietario/operador, marca, modelo y número de serie del dron.",
+        "Una vez registrado, el sistema genera un código o identificador único que debe colocarse de forma visible y duradera en el cuerpo del dron. Si además vas a operar en Categoría Específica (por ejemplo, vuelos nocturnos, BVLOS, aspersión agrícola o sobre zonas urbanas densas con drones pesados), necesitarás un Certificado de Operador UAS, póliza de responsabilidad civil y cursos de piloto remoto en centros de instrucción aprobados (CIAC)."
+      ],
+      "table": {
+        "caption": "Distancias mínimas de seguridad en Categoría Abierta (RAC 100)",
+        "headers": [
+          "Zona o Infraestructura",
+          "Distancia mínima horizontal",
+          "Excepción"
+        ],
+        "rows": [
+          [
+            "Aeropuertos con pista / controlados",
+            "9 km (5 millas náuticas)",
+            "Solo con autorización ATC en Específica"
+          ],
+          [
+            "Helipuertos urbanos y hospitalarios",
+            "2 km (aprox. 1 MN)",
+            "Permiso expreso en Categoría Específica"
+          ],
+          [
+            "Bases militares, policía y cárceles",
+            "Prohibido el sobrevuelo",
+            "Ninguna en Categoría Abierta"
+          ],
+          [
+            "Palacio de Nariño / sedes presidenciales",
+            "Radio de restricción permanente",
+            "Autorización de seguridad nacional"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Parques Nacionales Naturales y turismo en Colombia",
+      "level": 2,
+      "paragraphs": [
+        "Colombia es un destino extraordinario para la fotografía aérea, pero la autorización aeronáutica de la Aerocivil no te da permiso automático para despegar dentro de parques nacionales o propiedades privadas. Parques Nacionales Naturales de Colombia (PNN) restringe el uso de drones en áreas protegidas como el Parque Tayrona, el Valle del Cocora (zonas protegidas), los Nevados o Gorgona para proteger la fauna y evitar molestias a visitantes, exigiendo permisos previos de investigación o filmación comercial.",
+        "En ciudades históricas como el Centro Amurallado de Cartagena o la Plaza de Bolívar en Bogotá, ten especial precaución con los conos de aproximación de aeropuertos (el aeropuerto Rafael Núñez está a menos de 4 km del centro de Cartagena) y con las zonas de seguridad presidencial y militar."
+      ],
+      "callout": {
+        "label": "Consejo técnico",
+        "text": "Si viajas a Colombia como turista con un dron personal, no hay prohibición aduanera de ingreso para una unidad de uso personal, pero debes llevar las baterías LiPo siempre en el equipaje de mano dentro de la cabina del avión."
+      }
+    },
+    {
+      "heading": "Seguridad, privacidad y póliza de responsabilidad civil",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la Categoría Abierta simplifica los trámites para drones de menos de 25 kg, la responsabilidad civil y penal por cualquier daño a terceros recae íntegramente sobre el operador del dron. Si realizas trabajos profesionales en eventos privados o zonas urbanas autorizadas, contar con un seguro de responsabilidad civil frente a terceros es altamente recomendable y obligatorio en cuanto pases a Categoría Específica.",
+        "Por último, respeta el derecho a la intimidad: no grabes ventanas de viviendas privadas ni propiedades cerradas sin consentimiento expreso de sus dueños."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un dron de 249 gramos como el DJI Mini 4 Pro necesita registro en Colombia?",
+      "answer": "Sí. A diferencia de Europa o Estados Unidos donde el límite es de 250 gramos, el RAC 100 de la Aerocivil fija el umbral de exención por debajo de 200 gramos. Por tanto, cualquier dron de 249 g entra en Categoría Abierta y debe registrarse."
+    },
+    {
+      "question": "¿Necesito curso o licencia de piloto para volar recreativamente en Categoría Abierta?",
+      "answer": "No necesitas licencia ni permiso de vuelo previo para operaciones en Categoría Abierta de bajo riesgo (día, máx. 120 m de altura, máx. 750 m de distancia en VLOS y fuera de zonas restringidas), aunque debes conocer y cumplir el RAC 100."
+    },
+    {
+      "question": "¿Puedo volar un dron de noche en Colombia sin permiso?",
+      "answer": "No en Categoría Abierta. El RAC 100 exige que todos los vuelos de Categoría Abierta se realicen en horario diurno (entre la salida y puesta del sol). Los vuelos nocturnos requieren autorización en Categoría Específica."
+    },
+    {
+      "question": "¿Qué pasa si vuelo cerca del aeropuerto de Cartagena o Medellín?",
+      "answer": "Volar dentro del radio de 9 km de un aeropuerto controlado sin autorización de torre de control y permiso en Categoría Específica constituye una infracción aeronáutica grave que puede acarrear el decomiso del equipo y multas económicas."
+    }
+  ],
+  "relatedSlugs": [
+    "dji-air-3s-analisis-opiniones",
+    "mejores-drones-camara-4k-estabilizador",
+    "mejores-drones-profesionales-fotografia-aerea",
+    "mejores-drones-autel-robotics",
+    "mejores-accesorios-imprescindibles-dron"
+  ]
+}
