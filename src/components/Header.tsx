@@ -120,7 +120,10 @@ export default function Header() {
       </div>
 
       {menuOpen && (
-        <div className="border-t border-[#100d0c]/10 bg-[#ece0d8] px-5 py-4 md:hidden">
+        <div
+          className="border-t border-[#100d0c]/10 bg-[#ece0d8] py-4 md:hidden"
+          style={{ paddingInline: "var(--pad)" }}
+        >
           <div className="flex flex-col gap-3">
             {navLinks.map((lnk) => (
               <Link
@@ -132,7 +135,7 @@ export default function Header() {
                 {lnk.label}
               </Link>
             ))}
-            <div className="flex items-center gap-2 pt-2">
+            <div className="flex flex-wrap items-center gap-2 pt-2">
               <span className="text-xs font-bold text-[#100d0c]/70">Tienda Amazon:</span>
               <button
                 type="button"

@@ -130,13 +130,13 @@ export default function HomePage() {
               </Link>
             </div>
 
-            <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
               {featuredWithPhotos.map((item) => (
                 <Link
                   key={item.slug}
                   href={`/${item.slug}/`}
                   data-reveal=""
-                  className="group flex flex-col overflow-hidden rounded-[1.5rem] border border-[#100d0c]/12 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#c8101a]/55 hover:shadow-xl"
+                  className="group flex min-w-0 flex-col overflow-hidden rounded-[1.5rem] border border-[#100d0c]/12 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#c8101a]/55 hover:shadow-xl"
                 >
                   <div className="aspect-[3/2] w-full overflow-hidden bg-[#e0d4ce]">
                     <img
@@ -188,7 +188,7 @@ export default function HomePage() {
             </p>
           </div>
 
-          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {CLUSTERS.map((c) => {
               const activeCount = countByCluster.get(c.id) || 0;
               return (
@@ -196,7 +196,7 @@ export default function HomePage() {
                   key={c.id}
                   href={`/categoria/${c.id}/`}
                   data-reveal=""
-                  className="group flex flex-col justify-between rounded-3xl border border-[#100d0c]/12 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#c8101a]/50 hover:shadow-lg"
+                  className="group flex min-w-0 flex-col justify-between rounded-3xl border border-[#100d0c]/12 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#c8101a]/50 hover:shadow-lg"
                 >
                   <div>
                     <div className="flex items-center justify-between">
@@ -242,13 +242,13 @@ export default function HomePage() {
               </Link>
             </div>
 
-            <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
               {featuredInfos.map((art) => (
                 <Link
                   key={art.slug}
                   href={`/${art.slug}/`}
                   data-reveal=""
-                  className="group flex flex-col justify-between rounded-3xl border border-[#100d0c]/12 bg-white/90 p-6 transition-all duration-300 hover:-translate-y-0.5 hover:border-[#0a2a9c]/50 hover:shadow-lg"
+                  className="group flex min-w-0 flex-col justify-between rounded-3xl border border-[#100d0c]/12 bg-white/90 p-6 transition-all duration-300 hover:-translate-y-0.5 hover:border-[#0a2a9c]/50 hover:shadow-lg"
                 >
                   <div>
                     <span className="inline-flex rounded-full bg-[#0a2a9c]/10 px-2.5 py-0.5 font-mono text-[10px] font-bold uppercase text-[#0a2a9c]">
@@ -273,8 +273,8 @@ export default function HomePage() {
 
       {/* 7. E-E-A-T Methodology & Home FAQs */}
       <section className="relative z-10 border-t border-[#100d0c]/10 bg-white py-16 sm:py-24">
-        <div className="wrap grid gap-12 lg:grid-cols-12">
-          <div className="space-y-5 lg:col-span-5">
+        <div className="wrap grid grid-cols-1 gap-10 sm:gap-12 lg:grid-cols-12">
+          <div className="min-w-0 space-y-5 lg:col-span-5">
             <span className="inline-flex rounded-full bg-[#c8101a]/12 px-3.5 py-1 font-mono text-[11px] font-bold uppercase tracking-wider text-[#c8101a]">
               Metodología Editorial E-E-A-T
             </span>
@@ -297,7 +297,7 @@ export default function HomePage() {
             </div>
           </div>
 
-          <div className="space-y-3 lg:col-span-7">
+          <div className="min-w-0 space-y-3 lg:col-span-7">
             <h3 className="ravel-h text-3xl">Preguntas frecuentes.</h3>
             {HOME_FAQS.map((faq) => (
               <details
@@ -305,8 +305,8 @@ export default function HomePage() {
                 className="group rounded-2xl border border-[#100d0c]/15 bg-[#faf6f3] p-5 open:border-[#c8101a]/50"
               >
                 <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-black text-[#100d0c]">
-                  <span>{faq.q}</span>
-                  <span className="text-[#c8101a] transition-transform group-open:rotate-45">+</span>
+                  <span className="min-w-0 break-words">{faq.q}</span>
+                  <span className="shrink-0 text-[#c8101a] transition-transform group-open:rotate-45">+</span>
                 </summary>
                 <p className="mt-3 text-sm leading-relaxed text-[#100d0c]/82">{faq.a}</p>
               </details>

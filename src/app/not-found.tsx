@@ -2,8 +2,8 @@ import Link from "next/link";
 
 export default function NotFound() {
   return (
-    <section className="flex min-h-[70vh] items-center justify-center bg-[#ece0d8] px-6 py-28">
-      <div className="max-w-xl rounded-[2rem] border border-[#100d0c]/15 bg-white p-10 text-center shadow-sm">
+    <section className="flex min-h-[70vh] items-center justify-center bg-[#ece0d8] px-5 py-24 sm:px-6 sm:py-28">
+      <div className="max-w-xl rounded-[2rem] border border-[#100d0c]/15 bg-white p-6 text-center shadow-sm sm:p-10">
         <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#c8101a]">
           Error 404 · Ruta fuera de alcance
         </p>

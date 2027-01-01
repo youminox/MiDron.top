@@ -32,7 +32,7 @@ export default function ClusterHubView({
       <div className="wrap">
         <nav
           aria-label="Ruta de navegación"
-          className="flex items-center gap-2 font-mono text-xs font-semibold text-[#100d0c]/65"
+          className="flex flex-wrap items-center gap-2 font-mono text-xs font-semibold text-[#100d0c]/65"
         >
           <Link href="/" className="hover:text-[#c8101a]">
             Inicio
@@ -41,13 +41,13 @@ export default function ClusterHubView({
           <span className="text-[#100d0c]">{cluster ? cluster.shortName : "Guías"}</span>
         </nav>
 
-        <div className="mt-6 rounded-[2rem] bg-[#100d0c] p-8 text-[#ece0d8] sm:p-12">
+        <div className="mt-6 rounded-[2rem] bg-[#100d0c] p-6 text-[#ece0d8] sm:p-12">
           <span className="inline-flex rounded-full bg-[#c8101a] px-3.5 py-1 font-mono text-[11px] font-bold uppercase tracking-wider text-white">
             {cluster ? `${cluster.icon} Categoría Especializada` : "Archivo Editorial Completo"}
           </span>
           <h1
-            className="mt-4 font-black tracking-[-0.05em] text-white"
-            style={{ fontSize: "clamp(34px, 5.2vw, 66px)", lineHeight: 0.94 }}
+            className="mt-4 break-words font-black tracking-[-0.05em] text-white"
+            style={{ fontSize: "clamp(28px, 5.2vw, 66px)", lineHeight: 0.94 }}
           >
             {title}
           </h1>
@@ -59,13 +59,13 @@ export default function ClusterHubView({
           </p>
         </div>
 
-        <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {pageItems.map((item) => (
             <Link
               key={item.slug}
               href={`/${item.slug}/`}
               data-reveal=""
-              className="group flex flex-col overflow-hidden rounded-3xl border border-[#100d0c]/15 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#c8101a]/50 hover:shadow-xl"
+              className="group flex min-w-0 flex-col overflow-hidden rounded-3xl border border-[#100d0c]/15 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#c8101a]/50 hover:shadow-xl"
             >
               {item.requiresImage && item.image && (
                 <div className="overflow-hidden bg-[#e0d4ce]">

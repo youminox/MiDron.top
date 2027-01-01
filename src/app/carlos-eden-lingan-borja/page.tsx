@@ -47,13 +47,13 @@ export default function CarlosEdenLinganBorjaPage() {
 
       <section className="bg-[#ece0d8] pb-20 pt-28 sm:pt-32">
         <div className="wrap max-w-4xl space-y-10">
-          <header className="rounded-[2rem] bg-[#100d0c] p-8 text-[#ece0d8] sm:p-12">
+          <header className="rounded-[2rem] bg-[#100d0c] p-6 text-[#ece0d8] sm:p-12">
             <span className="inline-flex rounded-full bg-[#c8101a] px-3.5 py-1 font-mono text-[11px] font-bold uppercase tracking-wider text-white">
               Propietario Legal y Responsable Editorial
             </span>
             <h1
               className="mt-5 font-black tracking-[-0.05em] text-white"
-              style={{ fontSize: "clamp(34px, 5.2vw, 62px)", lineHeight: 0.94 }}
+              style={{ fontSize: "clamp(28px, 5.2vw, 62px)", lineHeight: 0.94 }}
             >
               {LEGAL_OWNER.name}.
             </h1>
@@ -65,7 +65,7 @@ export default function CarlosEdenLinganBorjaPage() {
             </p>
           </header>
 
-          <div className="space-y-8 rounded-[2rem] border border-[#100d0c]/15 bg-white p-7 shadow-sm sm:p-10">
+          <div className="space-y-8 rounded-[2rem] border border-[#100d0c]/15 bg-white p-6 shadow-sm sm:p-10">
             <section className="space-y-4">
               <h2 className="ravel-h text-3xl sm:text-4xl">
                 Por qué creé {SITE_DOMAIN}: la visión editorial de Charlie Lingan.
@@ -133,20 +133,20 @@ export default function CarlosEdenLinganBorjaPage() {
                 .
               </p>
 
-              <div className="grid gap-4 pt-2 sm:grid-cols-3">
-                <div className="rounded-2xl bg-[#f5ede7] p-4">
+              <div className="grid grid-cols-1 gap-4 pt-2 sm:grid-cols-3">
+                <div className="min-w-0 break-words rounded-2xl bg-[#f5ede7] p-4">
                   <p className="font-mono text-[11px] font-bold uppercase text-[#c8101a]">
                     Titular Legal
                   </p>
                   <p className="mt-1 text-sm font-black text-[#100d0c]">{LEGAL_OWNER.name}</p>
                 </div>
-                <div className="rounded-2xl bg-[#f5ede7] p-4">
+                <div className="min-w-0 break-words rounded-2xl bg-[#f5ede7] p-4">
                   <p className="font-mono text-[11px] font-bold uppercase text-[#c8101a]">
                     Domicilio
                   </p>
                   <p className="mt-1 text-sm font-black text-[#100d0c]">{LEGAL_OWNER.address}</p>
                 </div>
-                <div className="rounded-2xl bg-[#f5ede7] p-4">
+                <div className="min-w-0 break-words rounded-2xl bg-[#f5ede7] p-4">
                   <p className="font-mono text-[11px] font-bold uppercase text-[#c8101a]">
                     Correo Directo
                   </p>

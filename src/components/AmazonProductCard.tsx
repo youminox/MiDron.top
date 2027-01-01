@@ -159,9 +159,9 @@ export default function AmazonProductCard({
   return (
     <article
       data-reveal=""
-      className="group rounded-3xl border border-[#100d0c]/15 bg-white/90 p-6 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-[#c8101a]/45 hover:shadow-xl sm:p-7"
+      className="group min-w-0 overflow-hidden rounded-3xl border border-[#100d0c]/15 bg-white/90 p-5 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-[#c8101a]/45 hover:shadow-xl sm:p-7"
     >
-      <div className="grid gap-5 sm:grid-cols-[148px_minmax(0,1fr)] sm:items-start">
+      <div className="grid grid-cols-1 gap-5 sm:grid-cols-[148px_minmax(0,1fr)] sm:items-start">
         {/* White-framed HD Product Image (ES Live) or Clean Technical Fallback */}
         <a
           href={
@@ -219,9 +219,9 @@ export default function AmazonProductCard({
         </a>
 
         {/* Header Info + Live ES Price/Stock Block */}
-        <div className="flex flex-col justify-between gap-4">
+        <div className="flex min-w-0 flex-col justify-between gap-4">
           <div className="flex flex-wrap items-start justify-between gap-3">
-            <div className="space-y-1.5">
+            <div className="min-w-0 space-y-1.5">
               <div className="flex flex-wrap items-center gap-2">
                 {typeof rankIndex === "number" && (
                   <span className="inline-flex h-7 min-w-7 items-center justify-center rounded-full bg-[#100d0c] px-2.5 font-mono text-xs font-bold text-[#ece0d8]">
@@ -229,7 +229,7 @@ export default function AmazonProductCard({
                   </span>
                 )}
                 {product.badge && (
-                  <span className="inline-flex rounded-full bg-[#c8101a]/12 px-3 py-0.5 font-mono text-[11px] font-bold uppercase tracking-wider text-[#c8101a]">
+                  <span className="inline-flex break-words rounded-2xl bg-[#c8101a]/12 px-3 py-1 font-mono text-[11px] font-bold uppercase leading-snug tracking-wider text-[#c8101a] sm:rounded-full">
                     {product.badge}
                   </span>
                 )}
@@ -240,7 +240,7 @@ export default function AmazonProductCard({
                 )}
               </div>
 
-              <h3 className="text-2xl font-black tracking-[-0.03em] text-[#100d0c] sm:text-[26px]">
+              <h3 className="break-words text-2xl font-black tracking-[-0.03em] text-[#100d0c] sm:text-[26px]">
                 {product.name}
               </h3>
               <p className="text-sm font-semibold text-[#0a2a9c]">
@@ -295,7 +295,7 @@ export default function AmazonProductCard({
                       onClick={() =>
                         setSelectedVariationAsin(isSelected ? null : v.asin)
                       }
-                      className={`rounded-full border px-3 py-1 text-xs font-bold transition-colors ${
+                      className={`max-w-full break-words rounded-2xl border px-3 py-1 text-left text-xs font-bold transition-colors sm:rounded-full ${
                         isSelected
                           ? "border-[#c8101a] bg-[#c8101a] text-white"
                           : "border-[#100d0c]/15 bg-white text-[#100d0c] hover:border-[#c8101a] hover:text-[#c8101a]"
@@ -326,7 +326,7 @@ export default function AmazonProductCard({
                   <p className="text-xs font-semibold text-amber-900/85">
                     Alternativas disponibles ahora mismo en stock:
                   </p>
-                  <div className="grid gap-2 sm:grid-cols-2">
+                  <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
                     {alternatives.map((alt) => (
                       <a
                         key={alt.asin}
@@ -336,7 +336,7 @@ export default function AmazonProductCard({
                         }
                         target="_blank"
                         rel="nofollow sponsored noopener noreferrer"
-                        className="flex items-center gap-2.5 rounded-xl border border-amber-200 bg-white p-2.5 transition-colors hover:border-[#c8101a]"
+                        className="flex min-w-0 items-center gap-2.5 rounded-xl border border-amber-200 bg-white p-2.5 transition-colors hover:border-[#c8101a]"
                       >
                         {(alt.image_medium_url || alt.image_large_url) && (
                           <img
@@ -378,22 +378,22 @@ export default function AmazonProductCard({
       {(product.flightTime || product.cameraSpec || product.rangeSpec || product.weightClass) && (
         <div className="mt-4 flex flex-wrap gap-2">
           {product.weightClass && (
-            <span className="rounded-xl bg-[#f5ede7] px-3 py-1 font-mono text-xs font-bold text-[#100d0c]">
+            <span className="break-words rounded-xl bg-[#f5ede7] px-3 py-1 font-mono text-xs font-bold text-[#100d0c]">
               Peso: {product.weightClass}
             </span>
           )}
           {product.cameraSpec && (
-            <span className="rounded-xl bg-[#f5ede7] px-3 py-1 font-mono text-xs font-bold text-[#100d0c]">
+            <span className="break-words rounded-xl bg-[#f5ede7] px-3 py-1 font-mono text-xs font-bold text-[#100d0c]">
               Cámara: {product.cameraSpec}
             </span>
           )}
           {product.flightTime && (
-            <span className="rounded-xl bg-[#f5ede7] px-3 py-1 font-mono text-xs font-bold text-[#100d0c]">
+            <span className="break-words rounded-xl bg-[#f5ede7] px-3 py-1 font-mono text-xs font-bold text-[#100d0c]">
               Vuelo: {product.flightTime}
             </span>
           )}
           {product.rangeSpec && (
-            <span className="rounded-xl bg-[#f5ede7] px-3 py-1 font-mono text-xs font-bold text-[#100d0c]">
+            <span className="break-words rounded-xl bg-[#f5ede7] px-3 py-1 font-mono text-xs font-bold text-[#100d0c]">
               Alcance: {product.rangeSpec}
             </span>
           )}
@@ -407,7 +407,7 @@ export default function AmazonProductCard({
           {product.keySpecs.map((spec) => (
             <span
               key={spec}
-              className="rounded-full border border-[#100d0c]/12 bg-[#faf6f3] px-3 py-1 text-xs font-semibold text-[#100d0c]/80"
+              className="break-words rounded-2xl border border-[#100d0c]/12 bg-[#faf6f3] px-3.5 py-1.5 text-xs font-semibold leading-snug text-[#100d0c]/80"
             >
               {spec}
             </span>
@@ -416,17 +416,17 @@ export default function AmazonProductCard({
       )}
 
       {!compact && (product.pros?.length > 0 || product.cons?.length > 0) && (
-        <div className="mt-5 grid gap-4 border-t border-[#100d0c]/10 pt-5 sm:grid-cols-2">
+        <div className="mt-5 grid grid-cols-1 gap-4 border-t border-[#100d0c]/10 pt-5 sm:grid-cols-2">
           {product.pros?.length > 0 && (
-            <div className="rounded-2xl bg-[#0a2a9c]/[0.05] p-4">
+            <div className="min-w-0 rounded-2xl bg-[#0a2a9c]/[0.05] p-4">
               <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#0a2a9c]">
                 Puntos fuertes
               </p>
               <ul className="mt-2 space-y-1.5 text-sm text-[#100d0c]/85">
                 {product.pros.map((pro) => (
                   <li key={pro} className="flex gap-2">
-                    <span className="font-black text-[#0a2a9c]">✓</span>
-                    <span>{pro}</span>
+                    <span className="shrink-0 font-black text-[#0a2a9c]">✓</span>
+                    <span className="min-w-0 break-words">{pro}</span>
                   </li>
                 ))}
               </ul>
@@ -434,15 +434,15 @@ export default function AmazonProductCard({
           )}
 
           {product.cons?.length > 0 && (
-            <div className="rounded-2xl bg-[#c8101a]/[0.05] p-4">
+            <div className="min-w-0 rounded-2xl bg-[#c8101a]/[0.05] p-4">
               <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#c8101a]">
                 Aspectos a valorar
               </p>
               <ul className="mt-2 space-y-1.5 text-sm text-[#100d0c]/85">
                 {product.cons.map((con) => (
                   <li key={con} className="flex gap-2">
-                    <span className="font-black text-[#c8101a]">–</span>
-                    <span>{con}</span>
+                    <span className="shrink-0 font-black text-[#c8101a]">–</span>
+                    <span className="min-w-0 break-words">{con}</span>
                   </li>
                 ))}
               </ul>

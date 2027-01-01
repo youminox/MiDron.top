@@ -12,13 +12,13 @@ export default function SobreNosotrosPage() {
   return (
     <section className="bg-[#ece0d8] pb-20 pt-28 sm:pt-32">
       <div className="wrap max-w-4xl space-y-8">
-        <header className="rounded-[2rem] bg-[#100d0c] p-8 text-[#ece0d8] sm:p-12">
+        <header className="rounded-[2rem] bg-[#100d0c] p-6 text-[#ece0d8] sm:p-12">
           <span className="inline-flex rounded-full bg-[#c8101a] px-3.5 py-1 font-mono text-[11px] font-bold uppercase tracking-wider text-white">
             Metodología Editorial E-E-A-T
           </span>
           <h1
             className="mt-4 font-black tracking-[-0.05em] text-white"
-            style={{ fontSize: "clamp(34px, 5vw, 58px)", lineHeight: 0.94 }}
+            style={{ fontSize: "clamp(28px, 5vw, 58px)", lineHeight: 0.94 }}
           >
             Cómo investigamos y evaluamos cada dron.
           </h1>
@@ -32,7 +32,7 @@ export default function SobreNosotrosPage() {
           </p>
         </header>
 
-        <div className="space-y-6 rounded-[2rem] border border-[#100d0c]/15 bg-white p-8 shadow-sm text-[17px] leading-[1.7] text-[#100d0c]/90">
+        <div className="space-y-6 rounded-[2rem] border border-[#100d0c]/15 bg-white p-6 shadow-sm text-[17px] leading-[1.7] text-[#100d0c]/90 sm:p-8">
           <h2 className="ravel-h text-3xl">1. Criterios técnicos reales (sin cifras infladas).</h2>
           <p>
             Muchos drones económicos prometen &ldquo;cámara 4K&rdquo; o &ldquo;35 minutos de vuelo&rdquo; que en

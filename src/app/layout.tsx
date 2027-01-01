@@ -16,7 +16,6 @@ import {
 
 const hanken = Hanken_Grotesk({
   subsets: ["latin"],
-  weight: ["600", "900"],
   variable: "--font-hanken",
   display: "swap",
 });

@@ -4,9 +4,9 @@ import { CLUSTERS, LEGAL_OWNER, SITE_DOMAIN } from "@/lib/site";
 export default function Footer() {
   return (
     <footer className="relative z-10 border-t border-[#100d0c]/15 bg-[#100d0c] text-[#ece0d8]">
-      <div className="wrap py-14 sm:py-16">
-        <div className="grid gap-10 md:grid-cols-12">
-          <div className="space-y-4 md:col-span-4">
+      <div className="wrap pb-24 pt-14 sm:py-16">
+        <div className="grid grid-cols-1 gap-10 md:grid-cols-12">
+          <div className="min-w-0 space-y-4 md:col-span-4">
             <Link
               href="/"
               className="inline-block text-3xl font-black tracking-[-0.06em] text-white"
@@ -25,7 +25,7 @@ export default function Footer() {
             </p>
           </div>
 
-          <div className="md:col-span-4">
+          <div className="min-w-0 md:col-span-4">
             <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#c8101a]">
               Categorías de Drones y Accesorios
             </p>
@@ -43,7 +43,7 @@ export default function Footer() {
             </ul>
           </div>
 
-          <div className="md:col-span-4">
+          <div className="min-w-0 md:col-span-4">
             <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#c8101a]">
               Herramientas y Transparencia Legal
             </p>

@@ -12,8 +12,8 @@ export default function PoliticaDePrivacidadPage() {
   return (
     <section className="bg-[#ece0d8] pb-20 pt-28 sm:pt-32">
       <div className="wrap max-w-4xl space-y-8">
-        <header className="rounded-[2rem] bg-[#100d0c] p-8 text-[#ece0d8] sm:p-10">
-          <h1 className="font-black tracking-[-0.045em] text-white text-4xl sm:text-5xl">
+        <header className="rounded-[2rem] bg-[#100d0c] p-6 text-[#ece0d8] sm:p-10">
+          <h1 className="text-3xl font-black tracking-[-0.045em] text-white sm:text-5xl">
             Política de Privacidad.
           </h1>
           <p className="mt-3 text-sm text-[#ece0d8]/75">
@@ -21,7 +21,7 @@ export default function PoliticaDePrivacidadPage() {
           </p>
         </header>
 
-        <div className="space-y-5 rounded-[2rem] border border-[#100d0c]/15 bg-white p-8 text-[16px] leading-relaxed text-[#100d0c]/90">
+        <div className="space-y-5 break-words rounded-[2rem] border border-[#100d0c]/15 bg-white p-6 text-[16px] leading-relaxed text-[#100d0c]/90 sm:p-8">
           <h2 className="ravel-h text-2xl">1. Responsable del tratamiento.</h2>
           <p>
             El sitio web <strong>{SITE_DOMAIN}</strong> es propiedad de{" "}

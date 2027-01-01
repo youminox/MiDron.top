@@ -136,7 +136,7 @@ export default function AmazonLiveComparisonBlock({
   if (!products || products.length === 0) return null;
 
   return (
-    <div className="space-y-5">
+    <div className="min-w-0 space-y-5">
       {/* Toolbar: Region Indicator + Cards/Table View Toggle */}
       {products.length >= 2 && (
         <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-[#100d0c]/12 bg-white/80 px-4 py-3">
@@ -207,7 +207,7 @@ export default function AmazonLiveComparisonBlock({
           ))}
         </div>
       ) : (
-        <div className="overflow-x-auto rounded-3xl border border-[#100d0c]/15 bg-white shadow-sm">
+        <div className="w-full max-w-full overflow-x-auto overscroll-x-contain rounded-2xl border border-[#100d0c]/15 bg-white shadow-sm sm:rounded-3xl">
           <table className="w-full min-w-[660px] border-collapse text-left text-sm">
             <thead className="bg-[#100d0c] text-[#ece0d8]">
               <tr>

@@ -12,8 +12,8 @@ export default function AvisoAfiliadosAmazonPage() {
   return (
     <section className="bg-[#ece0d8] pb-20 pt-28 sm:pt-32">
       <div className="wrap max-w-4xl space-y-8">
-        <header className="rounded-[2rem] bg-[#100d0c] p-8 text-[#ece0d8] sm:p-10">
-          <h1 className="font-black tracking-[-0.045em] text-white text-4xl sm:text-5xl">
+        <header className="rounded-[2rem] bg-[#100d0c] p-6 text-[#ece0d8] sm:p-10">
+          <h1 className="text-3xl font-black tracking-[-0.045em] text-white sm:text-5xl">
             Aviso de Afiliados de Amazon.
           </h1>
           <p className="mt-3 text-sm text-[#ece0d8]/75">
@@ -21,7 +21,7 @@ export default function AvisoAfiliadosAmazonPage() {
           </p>
         </header>
 
-        <div className="space-y-5 rounded-[2rem] border border-[#100d0c]/15 bg-white p-8 text-[16px] leading-relaxed text-[#100d0c]/90">
+        <div className="space-y-5 break-words rounded-[2rem] border border-[#100d0c]/15 bg-white p-6 text-[16px] leading-relaxed text-[#100d0c]/90 sm:p-8">
           <p className="rounded-2xl border-l-4 border-[#c8101a] bg-[#faf5f2] p-5 font-bold text-[#100d0c]">
             En calidad de Afiliado de Amazon, {SITE_DOMAIN} (propiedad de {LEGAL_OWNER.name}) obtiene
             ingresos por las compras adscritas que cumplen los requisitos aplicables.

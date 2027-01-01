@@ -17,13 +17,13 @@ export default function MapaDelSitioPage() {
   return (
     <section className="bg-[#ece0d8] pb-20 pt-28 sm:pt-32">
       <div className="wrap space-y-10">
-        <header className="rounded-[2rem] bg-[#100d0c] p-8 text-[#ece0d8] sm:p-12">
+        <header className="rounded-[2rem] bg-[#100d0c] p-6 text-[#ece0d8] sm:p-12">
           <span className="inline-flex rounded-full bg-[#c8101a] px-3.5 py-1 font-mono text-[11px] font-bold uppercase tracking-wider text-white">
             Índice HTML Completo · Rastreo Limpio
           </span>
           <h1
             className="mt-4 font-black tracking-[-0.05em] text-white"
-            style={{ fontSize: "clamp(34px, 5vw, 62px)", lineHeight: 0.94 }}
+            style={{ fontSize: "clamp(28px, 5vw, 62px)", lineHeight: 0.94 }}
           >
             Mapa del sitio.
           </h1>
@@ -33,8 +33,8 @@ export default function MapaDelSitioPage() {
           </p>
         </header>
 
-        <div className="grid gap-6 md:grid-cols-2">
-          <div className="rounded-3xl border border-[#100d0c]/15 bg-white p-6">
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+          <div className="min-w-0 rounded-3xl border border-[#100d0c]/15 bg-white p-6">
             <h2 className="ravel-h text-2xl">Páginas Principales y Legales.</h2>
             <ul className="mt-4 space-y-2 text-sm font-bold text-[#100d0c]">
               <li>
@@ -85,7 +85,7 @@ export default function MapaDelSitioPage() {
             </ul>
           </div>
 
-          <div className="rounded-3xl border border-[#100d0c]/15 bg-white p-6">
+          <div className="min-w-0 rounded-3xl border border-[#100d0c]/15 bg-white p-6">
             <h2 className="ravel-h text-2xl">Categorías (Hubs Temáticos).</h2>
             <ul className="mt-4 space-y-2 text-sm font-bold text-[#100d0c]">
               {CLUSTERS.map((c) => (
@@ -118,7 +118,7 @@ export default function MapaDelSitioPage() {
                     {list.length} artículos activos
                   </span>
                 </div>
-                <ul className="mt-4 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+                <ul className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3">
                   {list.map((art) => (
                     <li key={art.slug} className="text-sm">
                       <Link

@@ -144,7 +144,7 @@ export default function AmazonHomeShowcase() {
           </Link>
         </div>
 
-        <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {FEATURED_DRONES.map((drone) => {
             const live = region === "ES" ? liveMap[drone.id] : null;
             const imgUrl =
@@ -170,7 +170,7 @@ export default function AmazonHomeShowcase() {
               <article
                 key={drone.id}
                 data-reveal=""
-                className="group flex flex-col justify-between overflow-hidden rounded-[1.75rem] border border-[#100d0c]/15 bg-white p-5 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#c8101a]/50 hover:shadow-xl"
+                className="group flex min-w-0 flex-col justify-between overflow-hidden rounded-[1.75rem] border border-[#100d0c]/15 bg-white p-5 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#c8101a]/50 hover:shadow-xl"
               >
                 <div>
                   <a

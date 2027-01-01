@@ -145,7 +145,7 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
           {/* Breadcrumbs */}
           <nav
             aria-label="Ruta de navegación"
-            className="flex flex-wrap items-center gap-2 font-mono text-xs font-semibold text-[#100d0c]/65"
+            className="flex flex-wrap items-center gap-x-2 gap-y-1 break-words font-mono text-xs font-semibold text-[#100d0c]/65"
           >
             <Link href="/" className="hover:text-[#c8101a]">
               Inicio
@@ -164,12 +164,12 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
 
           {/* Dual Header Template: Photo Variant vs Typographic Editorial Variant */}
           <header
-            className={`mt-6 rounded-[2rem] border border-[#100d0c]/15 p-6 sm:p-10 ${
+            className={`mt-6 rounded-[2rem] border border-[#100d0c]/15 p-5 sm:p-10 ${
               hasPhoto ? "bg-white/90" : "bg-[#100d0c] text-[#ece0d8]"
             }`}
           >
-            <div className={hasPhoto ? "grid items-center gap-8 lg:grid-cols-12" : "max-w-4xl"}>
-              <div className={hasPhoto ? "lg:col-span-7" : ""}>
+            <div className={hasPhoto ? "grid grid-cols-1 items-center gap-6 sm:gap-8 lg:grid-cols-12" : "max-w-4xl"}>
+              <div className={hasPhoto ? "min-w-0 lg:col-span-7" : "min-w-0"}>
                 <div className="flex flex-wrap items-center gap-2">
                   {cluster && (
                     <Link
@@ -204,10 +204,10 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
                 </div>
 
                 <h1
-                  className={`mt-5 font-black tracking-[-0.045em] ${
+                  className={`mt-5 break-words font-black tracking-[-0.045em] ${
                     hasPhoto ? "text-[#100d0c]" : "text-white"
                   }`}
-                  style={{ fontSize: "clamp(32px, 4.4vw, 58px)", lineHeight: 0.98 }}
+                  style={{ fontSize: "clamp(28px, 4.4vw, 58px)", lineHeight: 0.98 }}
                 >
                   {article.title}
                 </h1>
@@ -223,17 +223,17 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
                 {article.droneSpecBadge && (
                   <div className="mt-5 flex flex-wrap gap-2">
                     {article.droneSpecBadge.weight && (
-                      <span className="rounded-xl bg-[#c8101a]/15 px-3 py-1 font-mono text-xs font-bold">
+                      <span className="break-words rounded-2xl bg-[#c8101a]/15 px-3 py-1 font-mono text-xs font-bold">
                         Peso: {article.droneSpecBadge.weight}
                       </span>
                     )}
                     {article.droneSpecBadge.camera && (
-                      <span className="rounded-xl bg-[#0a2a9c]/15 px-3 py-1 font-mono text-xs font-bold">
+                      <span className="break-words rounded-2xl bg-[#0a2a9c]/15 px-3 py-1 font-mono text-xs font-bold">
                         Cámara: {article.droneSpecBadge.camera}
                       </span>
                     )}
                     {article.droneSpecBadge.flightTime && (
-                      <span className="rounded-xl bg-black/10 px-3 py-1 font-mono text-xs font-bold">
+                      <span className="break-words rounded-2xl bg-black/10 px-3 py-1 font-mono text-xs font-bold">
                         Autonomía: {article.droneSpecBadge.flightTime}
                       </span>
                     )}
@@ -242,7 +242,7 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
               </div>
 
               {hasPhoto && article.image && (
-                <div className="lg:col-span-5">
+                <div className="min-w-0 lg:col-span-5">
                   <div className="overflow-hidden rounded-3xl border border-[#100d0c]/15 bg-[#ece0d8] shadow-lg">
                     <img
                       src={article.image}
@@ -258,7 +258,7 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
           </header>
 
           {/* Affiliate Transparency Notice */}
-          <div className="mt-5 rounded-2xl border border-[#100d0c]/12 bg-white/70 px-5 py-3 text-xs leading-relaxed text-[#100d0c]/75">
+          <div className="mt-5 rounded-2xl border border-[#100d0c]/12 bg-white/70 px-4 py-3 text-xs leading-relaxed text-[#100d0c]/75 sm:px-5">
             <strong>Transparencia editorial:</strong> Como Afiliado de Amazon, {SITE_DOMAIN} puede
             recibir una pequeña comisión si compras a través de nuestros enlaces directos a Amazon
             España o Amazon USA/Latam, sin ningún coste adicional para ti.{" "}
@@ -268,13 +268,13 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
             .
           </div>
 
-          <div className="mt-10 grid gap-10 lg:grid-cols-12">
+          <div className="mt-8 grid grid-cols-1 gap-8 sm:mt-10 sm:gap-10 lg:grid-cols-12">
             {/* Main Editorial Column */}
-            <div className="space-y-10 lg:col-span-8">
+            <div className="min-w-0 space-y-8 sm:space-y-10 lg:col-span-8">
               {/* Direct Answer / Verdict Box */}
               <section
                 aria-label="Resumen y respuesta directa"
-                className="rounded-3xl border-l-4 border-[#c8101a] bg-white p-6 shadow-sm sm:p-8"
+                className="rounded-3xl border-l-4 border-[#c8101a] bg-white p-5 shadow-sm sm:p-8"
               >
                 <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#c8101a]">
                   {isTx ? "Veredicto rápido y clave de compra" : "Respuesta directa"}
@@ -288,11 +288,11 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
               {article.comparisonTable && article.comparisonTable.rows?.length > 0 && (() => {
                 const cleanTable = stripStaticPriceColumns(article.comparisonTable);
                 return (
-                  <section id="tabla-comparativa" className="scroll-mt-28">
-                    <h2 className="ravel-h text-3xl sm:text-4xl">
+                  <section id="tabla-comparativa" className="min-w-0 scroll-mt-28">
+                    <h2 className="ravel-h break-words text-3xl sm:text-4xl">
                       {cleanTable.caption || "Tabla comparativa rápida."}
                     </h2>
-                    <div className="mt-5 overflow-x-auto rounded-3xl border border-[#100d0c]/15 bg-white shadow-sm">
+                    <div className="mt-5 w-full max-w-full overflow-x-auto overscroll-x-contain rounded-2xl border border-[#100d0c]/15 bg-white shadow-sm sm:rounded-3xl">
                       <table className="w-full min-w-[560px] border-collapse text-left text-sm">
                         <thead className="bg-[#100d0c] text-[#ece0d8]">
                           <tr>
@@ -327,8 +327,8 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
 
               {/* Products Section (Transactional Top Placement — Creators API Live ES) */}
               {isTx && article.products && article.products.length > 0 && (
-                <section id="modelos-recomendados" className="scroll-mt-28 space-y-6">
-                  <h2 className="ravel-h text-3xl sm:text-4xl">
+                <section id="modelos-recomendados" className="min-w-0 scroll-mt-28 space-y-6">
+                  <h2 className="ravel-h break-words text-3xl sm:text-4xl">
                     {article.transactionalSubtype === "single-product"
                       ? "Análisis del modelo y alternativas recomendadas."
                       : "Modelos seleccionados y análisis real."}
@@ -341,13 +341,13 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
               {(article.sections || []).map((sec, idx) => {
                 const secId = sec.id || slugifyHeading(sec.heading, idx);
                 return (
-                  <section key={secId} id={secId} className="scroll-mt-28 space-y-4">
+                  <section key={secId} id={secId} className="min-w-0 scroll-mt-28 space-y-4">
                     {sec.level === 3 ? (
-                      <h3 className="text-2xl font-black tracking-[-0.03em] text-[#100d0c]">
+                      <h3 className="break-words text-2xl font-black tracking-[-0.03em] text-[#100d0c]">
                         {sec.heading}
                       </h3>
                     ) : (
-                      <h2 className="ravel-h text-3xl sm:text-4xl">{sec.heading}</h2>
+                      <h2 className="ravel-h break-words text-3xl sm:text-4xl">{sec.heading}</h2>
                     )}
 
                     {(sec.paragraphs || []).map((p, pIdx) => (
@@ -357,14 +357,14 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
                     ))}
 
                     {sec.bullets && sec.bullets.length > 0 && (
-                      <ul className="space-y-2.5 rounded-3xl border border-[#100d0c]/12 bg-white/80 p-6">
+                      <ul className="space-y-2.5 rounded-3xl border border-[#100d0c]/12 bg-white/80 p-5 sm:p-6">
                         {sec.bullets.map((b, bIdx) => (
                           <li
                             key={bIdx}
                             className="flex gap-3 text-[16px] leading-relaxed text-[#100d0c]/88"
                           >
                             <span className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-[#c8101a]" />
-                            <span>{b}</span>
+                            <span className="min-w-0 break-words">{b}</span>
                           </li>
                         ))}
                       </ul>
@@ -384,7 +384,7 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
                     {sec.table && sec.table.rows?.length > 0 && (() => {
                       const cleanSecTable = stripStaticPriceColumns(sec.table);
                       return (
-                        <div className="overflow-x-auto rounded-3xl border border-[#100d0c]/15 bg-white shadow-sm">
+                        <div className="w-full max-w-full overflow-x-auto overscroll-x-contain rounded-2xl border border-[#100d0c]/15 bg-white shadow-sm sm:rounded-3xl">
                           <table className="w-full min-w-[520px] border-collapse text-left text-sm">
                             <thead className="bg-[#100d0c] text-[#ece0d8]">
                               <tr>
@@ -421,8 +421,8 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
 
               {/* Contextual Amazon Products for Informational Articles */}
               {!isTx && article.products && article.products.length > 0 && (
-                <section className="space-y-5">
-                  <h2 className="ravel-h text-3xl sm:text-4xl">
+                <section className="min-w-0 space-y-5">
+                  <h2 className="ravel-h break-words text-3xl sm:text-4xl">
                     Equipo recomendado en Amazon para esta guía.
                   </h2>
                   <AmazonLiveComparisonBlock
@@ -437,9 +437,9 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
               {article.buyersGuide && (
                 <section
                   id="guia-de-compra"
-                  className="scroll-mt-28 rounded-3xl border border-[#100d0c]/15 bg-white p-6 sm:p-8"
+                  className="scroll-mt-28 rounded-3xl border border-[#100d0c]/15 bg-white p-5 sm:p-8"
                 >
-                  <h2 className="ravel-h text-3xl sm:text-4xl">{article.buyersGuide.heading}</h2>
+                  <h2 className="ravel-h break-words text-3xl sm:text-4xl">{article.buyersGuide.heading}</h2>
                   <div className="mt-4 space-y-4">
                     {article.buyersGuide.paragraphs.map((p, idx) => (
                       <p key={idx} className="text-[17px] leading-[1.68] text-[#100d0c]/90">
@@ -452,8 +452,8 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
 
               {/* FAQs */}
               {article.faqs && article.faqs.length > 0 && (
-                <section id="preguntas-frecuentes" className="scroll-mt-28 space-y-4">
-                  <h2 className="ravel-h text-3xl sm:text-4xl">Preguntas frecuentes.</h2>
+                <section id="preguntas-frecuentes" className="min-w-0 scroll-mt-28 space-y-4">
+                  <h2 className="ravel-h break-words text-3xl sm:text-4xl">Preguntas frecuentes.</h2>
                   <div className="space-y-3">
                     {article.faqs.map((faq) => (
                       <details
@@ -461,8 +461,8 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
                         className="group rounded-2xl border border-[#100d0c]/15 bg-white p-5 open:border-[#c8101a]/50"
                       >
                         <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-black text-[#100d0c]">
-                          <span>{faq.question}</span>
-                          <span className="text-[#c8101a] transition-transform group-open:rotate-45">
+                          <span className="min-w-0 break-words">{faq.question}</span>
+                          <span className="shrink-0 text-[#c8101a] transition-transform group-open:rotate-45">
                             +
                           </span>
                         </summary>
@@ -476,7 +476,7 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
               )}
 
               {/* E-E-A-T Editorial Author Box */}
-              <section className="rounded-3xl border border-[#100d0c]/15 bg-[#100d0c] p-6 text-[#ece0d8] sm:p-8">
+              <section className="rounded-3xl border border-[#100d0c]/15 bg-[#100d0c] p-5 text-[#ece0d8] sm:p-8">
                 <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#ff878e]">
                   Equipo Editorial y Verificación Técnica
                 </p>
@@ -502,10 +502,10 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
             </div>
 
             {/* Sidebar: TOC + Comparator CTA + Related Published Articles */}
-            <aside className="space-y-6 lg:col-span-4">
+            <aside className="min-w-0 space-y-6 lg:col-span-4">
               <div className="sticky top-24 space-y-6">
                 {tocItems.length > 0 && (
-                  <div className="rounded-3xl border border-[#100d0c]/15 bg-white/90 p-6">
+                  <div className="rounded-3xl border border-[#100d0c]/15 bg-white/90 p-5 sm:p-6">
                     <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#c8101a]">
                       Índice del artículo
                     </p>
@@ -516,10 +516,10 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
                             href={`#${item.id}`}
                             className="flex gap-2 font-semibold text-[#100d0c]/85 transition-colors hover:text-[#c8101a]"
                           >
-                            <span className="font-mono text-xs text-[#c8101a]">
+                            <span className="shrink-0 font-mono text-xs text-[#c8101a]">
                               {String(idx + 1).padStart(2, "0")}
                             </span>
-                            <span>{item.label}</span>
+                            <span className="min-w-0 break-words">{item.label}</span>
                           </a>
                         </li>
                       ))}
@@ -527,7 +527,7 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
                   </div>
                 )}
 
-                <div className="rounded-3xl bg-[#100d0c] p-6 text-[#ece0d8]">
+                <div className="rounded-3xl bg-[#100d0c] p-5 text-[#ece0d8] sm:p-6">
                   <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#ff878e]">
                     Herramienta Gratuita
                   </p>
@@ -541,13 +541,13 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
                   <div className="mt-4 flex flex-col gap-2.5">
                     <Link
                       href="/comparador-drones/"
-                      className="inline-flex items-center justify-center rounded-full bg-[#c8101a] px-4 py-2.5 text-sm font-black text-white transition-colors hover:bg-[#a90c15]"
+                      className="inline-flex items-center justify-center rounded-full bg-[#c8101a] px-4 py-2.5 text-center text-sm font-black text-white transition-colors hover:bg-[#a90c15]"
                     >
                       Abrir Comparador de Drones →
                     </Link>
                     <Link
                       href="/categoria/drones-camara-ultraligeros/"
-                      className="inline-flex items-center justify-center rounded-full border border-white/25 px-4 py-2.5 text-sm font-black text-white transition-colors hover:bg-white/10"
+                      className="inline-flex items-center justify-center rounded-full border border-white/25 px-4 py-2.5 text-center text-sm font-black text-white transition-colors hover:bg-white/10"
                     >
                       Ver Drones &lt; 250 g (C0)
                     </Link>
@@ -555,7 +555,7 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
                 </div>
 
                 {related.length > 0 && (
-                  <div className="rounded-3xl border border-[#100d0c]/15 bg-white/90 p-6">
+                  <div className="rounded-3xl border border-[#100d0c]/15 bg-white/90 p-5 sm:p-6">
                     <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#c8101a]">
                       Guías Relacionadas
                     </p>
@@ -567,7 +567,7 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
                         >
                           <Link
                             href={`/${rel.slug}/`}
-                            className="block text-sm font-black leading-snug text-[#100d0c] transition-colors hover:text-[#c8101a]"
+                            className="block break-words text-sm font-black leading-snug text-[#100d0c] transition-colors hover:text-[#c8101a]"
                           >
                             {rel.title}
                           </Link>

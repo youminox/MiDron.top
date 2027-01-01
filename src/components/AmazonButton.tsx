@@ -52,14 +52,14 @@ export default function AmazonButton({
     <a
       href={href}
       target="_blank"
-      rel="nofollow sponsored noopener noreferrer"
+      rel="nofollow sponsored"
       className={
         className ||
-        "inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-[#c8101a] px-6 py-2.5 text-sm font-black tracking-tight text-white transition-all duration-300 hover:scale-[1.03] hover:bg-[#a90c15] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c8101a] focus-visible:ring-offset-2"
+        "inline-flex min-h-[48px] max-w-full items-center justify-center gap-2 rounded-full bg-[#c8101a] px-5 py-2.5 text-sm font-black tracking-tight text-white transition-all duration-300 hover:scale-[1.03] hover:bg-[#a90c15] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c8101a] focus-visible:ring-offset-2 sm:px-6"
       }
     >
       <span>{label}</span>
-      <span className="rounded-full bg-black/20 px-2 py-0.5 text-[11px] font-semibold">
+      <span className="shrink-0 rounded-full bg-black/20 px-2 py-0.5 text-[11px] font-semibold">
         {storeTag}
       </span>
     </a>

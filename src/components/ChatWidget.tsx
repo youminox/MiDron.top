@@ -182,7 +182,7 @@ export default function ChatWidget() {
   };
 
   return (
-    <div className="fixed bottom-5 right-5 z-50">
+    <div className="fixed bottom-4 right-4 z-50 sm:bottom-5 sm:right-5">
       {!open ? (
         <button
           type="button"
@@ -194,7 +194,7 @@ export default function ChatWidget() {
           <span>Asesor MiDron IA</span>
         </button>
       ) : (
-        <div className="flex h-[560px] w-[min(94vw,410px)] flex-col overflow-hidden rounded-[1.75rem] border border-[#100d0c]/20 bg-[#ece0d8] shadow-2xl">
+        <div className="flex h-[min(560px,calc(100dvh-6rem))] max-h-[calc(100vh-6rem)] w-[min(calc(100vw-2rem),410px)] flex-col overflow-hidden rounded-[1.75rem] border border-[#100d0c]/20 bg-[#ece0d8] shadow-2xl sm:w-[min(calc(100vw-2.5rem),410px)]">
           <div className="flex items-center justify-between bg-[#100d0c] px-5 py-4 text-[#ece0d8]">
             <div>
               <p className="text-sm font-black tracking-tight text-white">
@@ -233,7 +233,7 @@ export default function ChatWidget() {
                   }`}
                 >
                   <div
-                    className={`max-w-[88%] rounded-2xl px-4 py-2.5 leading-relaxed whitespace-pre-wrap ${
+                    className={`max-w-[88%] rounded-2xl px-4 py-2.5 leading-relaxed whitespace-pre-wrap break-words ${
                       m.role === "user"
                         ? "bg-[#c8101a] text-white"
                         : "border border-[#100d0c]/10 bg-white text-[#100d0c]"
@@ -395,7 +395,7 @@ export default function ChatWidget() {
               value={input}
               onChange={(e) => setInput(e.target.value)}
               placeholder="Consulta modelo, normativa o filtro ND..."
-              className="flex-1 rounded-full border border-[#100d0c]/15 bg-[#faf5f2] px-4 py-2 text-sm text-[#100d0c] placeholder:text-[#100d0c]/45 focus:border-[#c8101a] focus:outline-none"
+              className="min-w-0 flex-1 rounded-full border border-[#100d0c]/15 bg-[#faf5f2] px-4 py-2 text-base text-[#100d0c] placeholder:text-[#100d0c]/45 focus:border-[#c8101a] focus:outline-none sm:text-sm"
             />
             <button
               type="submit"

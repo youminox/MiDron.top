@@ -179,7 +179,7 @@ export default function DroneInteractiveComparator({
       }`}
     >
       <div className="wrap">
-        <div className="rounded-[2.25rem] border border-[#100d0c]/15 bg-[#100d0c] p-7 text-[#ece0d8] shadow-xl sm:p-11">
+        <div className="rounded-[2.25rem] border border-[#100d0c]/15 bg-[#100d0c] p-5 text-[#ece0d8] shadow-xl sm:p-11">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div className="max-w-3xl">
               <span className="inline-flex rounded-full bg-[#c8101a] px-3.5 py-1 font-mono text-[11px] font-bold uppercase tracking-wider text-white">
@@ -188,14 +188,14 @@ export default function DroneInteractiveComparator({
               {standalone ? (
                 <h1
                   className="mt-4 font-black tracking-[-0.05em] text-white"
-                  style={{ fontSize: "clamp(34px, 5vw, 64px)", lineHeight: 0.94 }}
+                  style={{ fontSize: "clamp(28px, 5vw, 64px)", lineHeight: 0.94 }}
                 >
                   Comparador interactivo de drones.
                 </h1>
               ) : (
                 <h2
                   className="mt-4 font-black tracking-[-0.05em] text-white"
-                  style={{ fontSize: "clamp(34px, 5vw, 62px)", lineHeight: 0.94 }}
+                  style={{ fontSize: "clamp(28px, 5vw, 62px)", lineHeight: 0.94 }}
                 >
                   Compara autonomía, cámara, alcance y peso.
                 </h2>
@@ -218,15 +218,15 @@ export default function DroneInteractiveComparator({
           </div>
 
           {/* 5-Axis Filter Controls */}
-          <div className="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-5">
-            <label className="flex flex-col gap-1.5 rounded-2xl bg-white/8 p-4">
+          <div className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-5">
+            <label className="flex min-w-0 flex-col gap-1.5 rounded-2xl bg-white/8 p-4">
               <span className="font-mono text-[11px] font-bold uppercase text-[#ff9da2]">
                 1. Peso y Clase Legal
               </span>
               <select
                 value={weightFilter}
                 onChange={(e) => setWeightFilter(e.target.value)}
-                className="rounded-xl bg-[#1a1614] px-3 py-2 text-sm font-bold text-white focus:outline-none focus:ring-2 focus:ring-[#c8101a]"
+                className="w-full min-w-0 rounded-xl bg-[#1a1614] px-3 py-2 text-base font-bold text-white focus:outline-none focus:ring-2 focus:ring-[#c8101a] sm:text-sm"
               >
                 {Object.entries(WEIGHT_LABELS).map(([k, v]) => (
                   <option key={k} value={k}>
@@ -236,14 +236,14 @@ export default function DroneInteractiveComparator({
               </select>
             </label>
 
-            <label className="flex flex-col gap-1.5 rounded-2xl bg-white/8 p-4">
+            <label className="flex min-w-0 flex-col gap-1.5 rounded-2xl bg-white/8 p-4">
               <span className="font-mono text-[11px] font-bold uppercase text-[#ff9da2]">
                 2. Presupuesto
               </span>
               <select
                 value={budgetFilter}
                 onChange={(e) => setBudgetFilter(e.target.value)}
-                className="rounded-xl bg-[#1a1614] px-3 py-2 text-sm font-bold text-white focus:outline-none focus:ring-2 focus:ring-[#c8101a]"
+                className="w-full min-w-0 rounded-xl bg-[#1a1614] px-3 py-2 text-base font-bold text-white focus:outline-none focus:ring-2 focus:ring-[#c8101a] sm:text-sm"
               >
                 {Object.entries(BUDGET_LABELS).map(([k, v]) => (
                   <option key={k} value={k}>
@@ -253,14 +253,14 @@ export default function DroneInteractiveComparator({
               </select>
             </label>
 
-            <label className="flex flex-col gap-1.5 rounded-2xl bg-white/8 p-4">
+            <label className="flex min-w-0 flex-col gap-1.5 rounded-2xl bg-white/8 p-4">
               <span className="font-mono text-[11px] font-bold uppercase text-[#ff9da2]">
                 3. Resolución Cámara
               </span>
               <select
                 value={cameraFilter}
                 onChange={(e) => setCameraFilter(e.target.value)}
-                className="rounded-xl bg-[#1a1614] px-3 py-2 text-sm font-bold text-white focus:outline-none focus:ring-2 focus:ring-[#c8101a]"
+                className="w-full min-w-0 rounded-xl bg-[#1a1614] px-3 py-2 text-base font-bold text-white focus:outline-none focus:ring-2 focus:ring-[#c8101a] sm:text-sm"
               >
                 {Object.entries(CAMERA_LABELS).map(([k, v]) => (
                   <option key={k} value={k}>
@@ -270,7 +270,7 @@ export default function DroneInteractiveComparator({
               </select>
             </label>
 
-            <label className="flex flex-col gap-1.5 rounded-2xl bg-white/8 p-4">
+            <label className="flex min-w-0 flex-col gap-1.5 rounded-2xl bg-white/8 p-4">
               <span className="font-mono text-[11px] font-bold uppercase text-[#ff9da2]">
                 4. Autonomía Real Mín: {minFlightMin} min
               </span>
@@ -285,7 +285,7 @@ export default function DroneInteractiveComparator({
               />
             </label>
 
-            <label className="flex flex-col gap-1.5 rounded-2xl bg-white/8 p-4">
+            <label className="flex min-w-0 flex-col gap-1.5 rounded-2xl bg-white/8 p-4">
               <span className="font-mono text-[11px] font-bold uppercase text-[#ff9da2]">
                 5. Alcance Mínimo: {minRangeKm === 0 ? "Todos" : `${minRangeKm} km`}
               </span>
@@ -321,7 +321,7 @@ export default function DroneInteractiveComparator({
 
         {/* Side-by-Side Comparison Matrix (Up to 3 Selected Drones) */}
         {comparedModels.length > 0 && (
-          <div className="mt-8 rounded-[2rem] border border-[#100d0c]/15 bg-white p-6 shadow-md sm:p-8">
+          <div className="mt-8 rounded-[2rem] border border-[#100d0c]/15 bg-white p-5 shadow-md sm:p-8">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <h3 className="ravel-h text-2xl sm:text-3xl">
                 Comparativa cara a cara ({comparedModels.length} modelos).
@@ -333,7 +333,7 @@ export default function DroneInteractiveComparator({
               </span>
             </div>
 
-            <div className="mt-6 grid gap-5 lg:grid-cols-3">
+            <div className="mt-6 grid grid-cols-1 gap-5 lg:grid-cols-3">
               {comparedModels.map((m) => {
                 const flightPct = Math.min(100, Math.round((m.realFlightMin / 38) * 100));
                 const rangePct = Math.min(100, Math.round((m.rangeKm / 20) * 100));
@@ -350,7 +350,7 @@ export default function DroneInteractiveComparator({
                 return (
                   <div
                     key={m.id}
-                    className="flex flex-col justify-between rounded-3xl border border-[#100d0c]/15 bg-[#faf6f3] p-5"
+                    className="flex min-w-0 flex-col justify-between rounded-3xl border border-[#100d0c]/15 bg-[#faf6f3] p-5"
                   >
                     <div>
                       <div className="flex items-start justify-between gap-3">
@@ -503,13 +503,13 @@ export default function DroneInteractiveComparator({
         )}
 
         {/* Interactive Selectable Catalog Grid */}
-        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {filteredModels.map((m) => {
             const isSelected = selectedIds.includes(m.id);
             return (
               <div
                 key={m.id}
-                className={`flex flex-col justify-between rounded-3xl border p-5 transition-all ${
+                className={`flex min-w-0 flex-col justify-between rounded-3xl border p-5 transition-all ${
                   isSelected
                     ? "border-[#c8101a] bg-white shadow-lg ring-2 ring-[#c8101a]/25"
                     : "border-[#100d0c]/12 bg-white/85 hover:border-[#100d0c]/35"
