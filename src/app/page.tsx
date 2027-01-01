@@ -9,6 +9,7 @@ import { CLUSTERS, LEGAL_OWNER, SITE_DOMAIN, SITE_NAME, SITE_URL } from "@/lib/s
 import { SUBTYPE_LABELS } from "@/lib/types";
 import RavelDroneScrollFilm from "@/components/home/RavelDroneScrollFilm";
 import RavelDroneShowcaseSection from "@/components/home/RavelDroneShowcaseSection";
+import AmazonHomeShowcase from "@/components/home/AmazonHomeShowcase";
 import DroneInteractiveComparator from "@/components/DroneInteractiveComparator";
 
 export const revalidate = 86400;
@@ -99,6 +100,9 @@ export default function HomePage() {
 
       {/* 3. Interactive Drone Comparator (Autonomy, Camera 4K, Range, Weight & Budget) */}
       <DroneInteractiveComparator publishedSlugs={publishedSlugs} />
+
+      {/* 3b. Live Amazon Spain Showcase (4 Star Drones from Repository Catalog) */}
+      <AmazonHomeShowcase />
 
       {/* 4. Mandatory Visual Gallery: EXCLUSIVELY the 20 Day-1 Transactional Articles with Real WebP Photos */}
       {featuredWithPhotos.length > 0 && (

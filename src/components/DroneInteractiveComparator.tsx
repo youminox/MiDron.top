@@ -7,6 +7,17 @@ import {
   type DroneComparatorModel,
 } from "@/lib/drone-comparator-data";
 import { COMPARATOR_PRESET_EVENT } from "@/lib/chat-constants";
+import {
+  detectUserAmazonRegion,
+  REGION_EVENT,
+  type AmazonRegion,
+} from "@/lib/amazon";
+import {
+  fetchAmazonBundle,
+  formatFetchedAtES,
+  pickPrimarySearchItem,
+  type AmazonLiveProduct,
+} from "@/lib/amazon-creators-client";
 import AmazonButton from "@/components/AmazonButton";
 
 interface DroneInteractiveComparatorProps {
@@ -70,6 +81,22 @@ export default function DroneInteractiveComparator({
     "dji-mini-4k",
     "potensic-atom-4k",
   ]);
+  const [region, setRegion] = useState<AmazonRegion>("ES");
+  const [liveByModelId, setLiveByModelId] = useState<
+    Record<string, AmazonLiveProduct | null>
+  >({});
+
+  useEffect(() => {
+    setRegion(detectUserAmazonRegion());
+    const onRegion = (e: Event) => {
+      const custom = e as CustomEvent<AmazonRegion>;
+      if (custom.detail === "ES" || custom.detail === "US") {
+        setRegion(custom.detail);
+      }
+    };
+    window.addEventListener(REGION_EVENT, onRegion);
+    return () => window.removeEventListener(REGION_EVENT, onRegion);
+  }, []);
 
   useEffect(() => {
     const onPreset = (e: Event) => {
@@ -97,6 +124,30 @@ export default function DroneInteractiveComparator({
       .map((id) => DRONE_COMPARATOR_MODELS.find((m) => m.id === id))
       .filter((m): m is DroneComparatorModel => Boolean(m));
   }, [selectedIds]);
+
+  useEffect(() => {
+    if (region !== "ES" || comparedModels.length === 0) {
+      setLiveByModelId({});
+      return;
+    }
+    let cancelled = false;
+    async function loadComparedLive() {
+      const res = await fetchAmazonBundle({
+        searchQueries: comparedModels.map((m) => m.queryES),
+        country: "ES",
+      });
+      if (cancelled) return;
+      const next: Record<string, AmazonLiveProduct | null> = {};
+      for (const m of comparedModels) {
+        next[m.id] = pickPrimarySearchItem(res.searches[m.queryES]);
+      }
+      setLiveByModelId(next);
+    }
+    loadComparedLive();
+    return () => {
+      cancelled = true;
+    };
+  }, [region, comparedModels]);
 
   const toggleSelect = (id: string) => {
     setSelectedIds((prev) => {
@@ -287,6 +338,14 @@ export default function DroneInteractiveComparator({
                 const flightPct = Math.min(100, Math.round((m.realFlightMin / 38) * 100));
                 const rangePct = Math.min(100, Math.round((m.rangeKm / 20) * 100));
                 const hasReview = Boolean(m.reviewSlug && publishedSet.has(m.reviewSlug));
+                const live = region === "ES" ? liveByModelId[m.id] : null;
+                const liveImg = live?.image_medium_url || live?.image_large_url || null;
+                const showLivePrice = Boolean(
+                  region === "ES" && live && live.price_display && !live.is_out_of_stock
+                );
+                const fetchedLabel = showLivePrice
+                  ? formatFetchedAtES(live?.fetched_at)
+                  : null;
 
                 return (
                   <div
@@ -294,18 +353,57 @@ export default function DroneInteractiveComparator({
                     className="flex flex-col justify-between rounded-3xl border border-[#100d0c]/15 bg-[#faf6f3] p-5"
                   >
                     <div>
-                      <div className="flex items-start justify-between gap-2">
-                        <div>
+                      <div className="flex items-start justify-between gap-3">
+                        <div className="min-w-0 flex-1">
                           <span className="inline-flex rounded-full bg-[#100d0c] px-2.5 py-0.5 font-mono text-[10px] font-bold text-[#ece0d8]">
                             {m.classLabel}
                           </span>
                           <h4 className="mt-2 text-xl font-black tracking-tight text-[#100d0c]">
                             {m.name}
                           </h4>
+                          {showLivePrice && live && (
+                            <div className="mt-2 flex flex-wrap items-baseline gap-1.5">
+                              <span className="font-mono text-lg font-black text-[#c8101a]">
+                                {live.price_display}
+                              </span>
+                              {live.list_price_display &&
+                                live.list_price_display !== live.price_display && (
+                                  <span className="font-mono text-xs text-[#100d0c]/45 line-through">
+                                    {live.list_price_display}
+                                  </span>
+                                )}
+                              {live.savings_percentage && live.savings_percentage > 0 && (
+                                <span className="rounded-full bg-emerald-600 px-1.5 py-0.5 font-mono text-[10px] font-black text-white">
+                                  -{live.savings_percentage}%
+                                </span>
+                              )}
+                              {live.in_stock && (
+                                <span className="font-mono text-[10px] font-bold text-emerald-700">
+                                  ✓ En stock
+                                </span>
+                              )}
+                            </div>
+                          )}
+                          {region === "ES" && live?.is_out_of_stock && (
+                            <span className="mt-1.5 inline-block rounded-full bg-amber-100 px-2 py-0.5 font-mono text-[10px] font-bold text-amber-900">
+                              Temporalmente sin stock
+                            </span>
+                          )}
                         </div>
-                        <span className="rounded-xl bg-[#c8101a]/12 px-2.5 py-1 font-mono text-xs font-black text-[#c8101a]">
-                          ~{m.priceEur} €
-                        </span>
+                        {liveImg ? (
+                          <div className="flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-[#100d0c]/10 bg-white p-1.5">
+                            <img
+                              src={liveImg}
+                              alt={m.name}
+                              loading="lazy"
+                              className="h-full w-full object-contain"
+                            />
+                          </div>
+                        ) : (
+                          <span className="rounded-xl bg-[#0a2a9c]/10 px-2.5 py-1 font-mono text-[11px] font-black text-[#0a2a9c]">
+                            {m.brand}
+                          </span>
+                        )}
                       </div>
 
                       <div className="mt-4 space-y-3 text-xs">
@@ -378,8 +476,16 @@ export default function DroneInteractiveComparator({
                       <AmazonButton
                         queryES={m.queryES}
                         queryUS={m.queryUS}
-                        label="Ver precio en Amazon"
+                        asinES={live?.asin}
+                        directUrlES={live?.detail_page_url}
+                        regionOverride={region}
+                        label={showLivePrice ? "Ver oferta en Amazon" : "Ver en Amazon"}
                       />
+                      {fetchedLabel && (
+                        <p className="text-center text-[10px] text-[#100d0c]/55">
+                          Amazon.es · {fetchedLabel}
+                        </p>
+                      )}
                       {hasReview && m.reviewSlug && (
                         <Link
                           href={`/${m.reviewSlug}/`}
@@ -414,8 +520,8 @@ export default function DroneInteractiveComparator({
                     <span className="font-mono text-[10px] font-bold uppercase text-[#0a2a9c]">
                       {m.brand} · {m.weightGrams} g
                     </span>
-                    <span className="font-mono text-xs font-black text-[#100d0c]">
-                      ~{m.priceEur} €
+                    <span className="rounded-full bg-[#ece0d8] px-2 py-0.5 font-mono text-[10px] font-black text-[#100d0c]">
+                      {m.classLabel.split(" ")[0]} {m.classLabel.split(" ")[1] || ""}
                     </span>
                   </div>
                   <h4 className="mt-1.5 text-lg font-black tracking-tight text-[#100d0c]">
